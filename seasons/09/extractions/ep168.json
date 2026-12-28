@@ -1,0 +1,1756 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 168,
+ "title": "Episode 168 - From Osman to Nicopolis:",
+ "url": "https://historyofthegermans.com/2024/10/ottomans/",
+ "published": "2024-10-31",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Battle of Lechfeld (955)",
+     "aliases": [
+      "battle on the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Battle after which western Europe had no enemy to fear on its eastern flank for over 400 years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Battle of Nicopolis",
+     "aliases": [
+      "Nikopol"
+     ],
+     "type": "EVENT",
+     "description": "Catastrophic defeat of a crusading army by the Ottomans on 25 September 1396.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Nikopol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Bulgaria outside which the crusaders were defeated in 1396.",
+     "dates": []
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Country of the city of Nikopol.",
+     "dates": []
+    },
+    {
+     "name": "John the Fearless",
+     "aliases": [
+      "John the Fearless of Burgundy",
+      "Count of Nevers",
+      "John of Nevers",
+      "Nevers"
+     ],
+     "type": "PERSON",
+     "description": "Count of Nevers and future duke of Burgundy, whose rash charge lost the battle of Nicopolis when he was 25.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy later held by John of Nevers.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottomans",
+      "Ottoman Turks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Empire that grew from Osman's small Anatolian beylik and expanded across the Balkans.",
+     "dates": []
+    },
+    {
+     "name": "Osman I",
+     "aliases": [
+      "Osman",
+      "Osman Bey"
+     ],
+     "type": "PERSON",
+     "description": "Turkic bey of Söğüt who defeated the Byzantines at Bapheus and founded the Ottoman dynasty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1304,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Sheikh Edabali",
+     "aliases": [
+      "Edabali",
+      "Edebali"
+     ],
+     "type": "PERSON",
+     "description": "Venerable sheikh who interpreted Osman's dream of empire and gave him his daughter as wife.",
+     "dates": []
+    },
+    {
+     "name": "Osman's dream",
+     "aliases": [
+      "this dream"
+     ],
+     "type": "EVENT",
+     "description": "Dream of a great tree and a ring of universal empire that Osman had in Edabali's garden.",
+     "dates": []
+    },
+    {
+     "name": "Anatolia",
+     "aliases": [
+      "Asia Minor",
+      "Turkish Anatolia"
+     ],
+     "type": "LOCATION",
+     "description": "Land transformed from Christian Byzantine Asia Minor into Muslim Turkish Anatolia.",
+     "dates": []
+    },
+    {
+     "name": "Seljuks",
+     "aliases": [
+      "Seljuk Turks",
+      "Seljuk"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Turkic tribe that took Baghdad in 1055 and then settled in Anatolia.",
+     "dates": []
+    },
+    {
+     "name": "Sultanate of Rum",
+     "aliases": [
+      "Seljuk Rum Sultanate",
+      "Seljuk Sultanate of Konya",
+      "Seljuk Sultans of Rum"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seljuk state in Anatolia with its capital at Konya, which lasted 200 years and collapsed after the Mongol invasion of 1242.",
+     "dates": []
+    },
+    {
+     "name": "Baghdad",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of the Abbasid caliph, taken by the Seljuks in 1055 and sacked by Timur in 1401.",
+     "dates": []
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantine empire",
+      "Byzantines"
+     ],
+     "type": "LOCATION",
+     "description": "Ancient empire that shrank to the city of Constantinople under Turkish and western attacks.",
+     "dates": []
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of the Byzantine Empire, besieged by the Ottomans from 1395.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Manzikert",
+     "aliases": [
+      "great battle at Manzikert"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of a huge Byzantine army by the Seljuks in 1071.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1071,
+       "end_year": 1071
+      }
+     ]
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "aliases": [
+      "Alexis Comnenus"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor whose request for help kicked off the Crusades.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who received the Byzantine request that started the Crusades.",
+     "dates": []
+    },
+    {
+     "name": "Crusades",
+     "aliases": [
+      "Crusades"
+     ],
+     "type": "EVENT",
+     "description": "Wars set off by the Byzantine request for help after Manzikert.",
+     "dates": []
+    },
+    {
+     "name": "Konya",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of the Seljuk sultans of Rum, taken for a short time by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Myriokephalon",
+     "aliases": [
+      "Myriokephalon"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the last Byzantine attempt to regain central Anatolia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who defeated the Seljuks and took Konya on the third crusade, dying a few weeks later.",
+     "dates": []
+    },
+    {
+     "name": "Third Crusade",
+     "aliases": [
+      "third crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade on which Barbarossa took Konya and died.",
+     "dates": []
+    },
+    {
+     "name": "Rumi",
+     "aliases": [
+      "Jalāl al-Dīn Muḥammad"
+     ],
+     "type": "PERSON",
+     "description": "Poet, jurist and mystic from Khorasan who founded the Mevlevi Order.",
+     "dates": []
+    },
+    {
+     "name": "Khorasan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Persian region where Rumi was born.",
+     "dates": []
+    },
+    {
+     "name": "Mevlevi Order",
+     "aliases": [
+      "Mevlevi Order of the Whirling Dervishes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order of the Whirling Dervishes founded by Rumi, which spread across Anatolia.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order whose forced conversions in Prussia are contrasted with Turkish tolerance.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land conquered and converted by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Mongols",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Steppe power whose invasion of 1242 broke up the Seljuk sultanate.",
+     "dates": []
+    },
+    {
+     "name": "Beyliks",
+     "aliases": [
+      "beyliks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dozens of small vassal principalities that followed the Seljuk sultanate.",
+     "dates": []
+    },
+    {
+     "name": "Sack of Constantinople",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Sack of the city by a western crusading army in 1204.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1204,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Latin Empire",
+     "aliases": [
+      "Latin empire"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Western-ruled empire in Constantinople that fell in 1262.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1262,
+       "end_year": 1262
+      }
+     ]
+    },
+    {
+     "name": "Söğüt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small town that was Osman's headquarters.",
+     "dates": []
+    },
+    {
+     "name": "Genghis Khan",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Conqueror who built the largest empire ever by attracting diverse groups.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Bapheus",
+     "aliases": [
+      "battle of Bapheus"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Osman over the only field army of the Byzantine emperor.",
+     "dates": []
+    },
+    {
+     "name": "Orhan",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Osman, who conquered Bithynia and gained Gallipoli in 1354.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    },
+    {
+     "name": "Bithynia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Ancient province conquered by Osman and Orhan.",
+     "dates": []
+    },
+    {
+     "name": "Bursa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City taken by the Ottomans in 1323, their first capital.",
+     "dates": []
+    },
+    {
+     "name": "Nicaea",
+     "aliases": [
+      "Nicea"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by the Ottomans in 1331.",
+     "dates": []
+    },
+    {
+     "name": "Nicomedia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City taken by the Ottomans in 1337.",
+     "dates": []
+    },
+    {
+     "name": "Andronikos II",
+     "aliases": [
+      "Andronikus II"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor who hired Catalan mercenaries and had their leader murdered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1304,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Catalan mercenaries",
+     "aliases": [
+      "Catalans",
+      "Catalan mercenaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mercenary army that turned on its Byzantine employer, devastated Thrace and took the duchy of Athens.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1304,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Roger de Flor",
+     "aliases": [
+      "Roger Blum"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Catalan mercenaries, son of a German falconer of Frederick II, murdered by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1304,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose falconer was the father of Roger de Flor.",
+     "dates": []
+    },
+    {
+     "name": "Gallipoli",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortress on the Dardanelles that became the first Ottoman base in Europe in 1354.",
+     "dates": []
+    },
+    {
+     "name": "Thrace",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region devastated by the Catalans.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Athens",
+     "aliases": [
+      "duchy of Athens"
+     ],
+     "type": "LOCATION",
+     "description": "Territory carved out by the Catalan mercenaries.",
+     "dates": []
+    },
+    {
+     "name": "Stefan Dušan",
+     "aliases": [
+      "Stefan Dusan"
+     ],
+     "type": "PERSON",
+     "description": "Serbian leader who declared himself emperor of a multiethnic realm and died in 1355.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Serbia",
+     "aliases": [
+      "Serbs",
+      "Despotate of Serbia"
+     ],
+     "type": "LOCATION",
+     "description": "Balkan realm that became an Ottoman client state after 1389.",
+     "dates": []
+    },
+    {
+     "name": "John V Palaiologos",
+     "aliases": [
+      "John V"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor from the age of eight, whose reign began with civil war.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1341,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Murad I",
+     "aliases": [
+      "Murat I",
+      "Murad"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who conquered much of the Balkans and died at Kosovo.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1389,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Balkans",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region conquered by the Ottomans from 1354.",
+     "dates": []
+    },
+    {
+     "name": "Sipahi",
+     "aliases": [
+      "Sipahis"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ottoman cavalry paid through timars.",
+     "dates": []
+    },
+    {
+     "name": "Janissaries",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Slave infantry of the sultan, recruited from Christian boys of subjugated lands.",
+     "dates": []
+    },
+    {
+     "name": "Timar",
+     "aliases": [
+      "timar",
+      "timars"
+     ],
+     "type": "ARTIFACT",
+     "description": "Share in the income of an estate given to a soldier for his service, not hereditary.",
+     "dates": []
+    },
+    {
+     "name": "Devshirme",
+     "aliases": [
+      "devsirme"
+     ],
+     "type": "EVENT",
+     "description": "Regular collection of boys from the provinces to be trained as Janissaries.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Kosovo",
+     "aliases": [
+      "battle on the Kosovo field",
+      "battle of the Kosovo"
+     ],
+     "type": "EVENT",
+     "description": "Ottoman victory over the Serbs on 15 June 1389 in which both commanders died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1389,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Lazar Hrebeljanović",
+     "aliases": [
+      "Lazar",
+      "prince Lazar"
+     ],
+     "type": "PERSON",
+     "description": "Serbian prince defeated and killed at Kosovo.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1389,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Bayezid I",
+     "aliases": [
+      "Bayezid",
+      "the Thunderbolt"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who won at Nicopolis, besieged Constantinople and was beaten by Timur at Ankara.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1389,
+       "end_year": 1402
+      }
+     ]
+    },
+    {
+     "name": "Milos Obilic",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nobleman who killed the sultan at Kosovo according to Serbian lore.",
+     "dates": []
+    },
+    {
+     "name": "Pristina",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place near the field of Kosovo.",
+     "dates": []
+    },
+    {
+     "name": "Stefan Lazarevic",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Lazar who fought on the Ottoman side at Nicopolis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Ottoman siege of Constantinople",
+     "aliases": [
+      "siege of Constantinople"
+     ],
+     "type": "EVENT",
+     "description": "Siege begun by the Ottomans in 1395.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1395,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Manuel II Palaeologus",
+     "aliases": [
+      "Manuel II Paleologos",
+      "Manuel II"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor who offered church union in return for a crusade.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface IX",
+     "aliases": [
+      "Boniface IX"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope offered the union of the churches if he preached a crusade.",
+     "dates": []
+    },
+    {
+     "name": "Pope Benedict XIII",
+     "aliases": [
+      "Benedict XIII"
+     ],
+     "type": "PERSON",
+     "description": "Obstinate pope in Avignon.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "blind King of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King whose last words at battle echoed in the minds of the crusaders.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ war"
+     ],
+     "type": "EVENT",
+     "description": "War in temporary hiatus in 1396.",
+     "dates": []
+    },
+    {
+     "name": "Buda",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the crusading army gathered.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary and host of the crusade, who fled up the Danube after Nicopolis.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Sigismund on the Ottoman frontier.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Father of Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Enguerrand de Coucy",
+     "aliases": [
+      "Lord Enguerrand de Coucy"
+     ],
+     "type": "PERSON",
+     "description": "French lord who joined the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Ivan Stratismir",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Tsar of Bulgaria who joined the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Mircea the Elder",
+     "aliases": [
+      "Mircea the elder"
+     ],
+     "type": "PERSON",
+     "description": "Voivode of Wallachia who joined the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Wallachia",
+     "aliases": [
+      "Walachia"
+     ],
+     "type": "LOCATION",
+     "description": "Principality of Mircea the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Vlad the Impaler",
+     "aliases": [
+      "Dracula"
+     ],
+     "type": "PERSON",
+     "description": "Known as Dracula, grandson of Mircea the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Knights Hospitallers",
+      "knights hospitaller"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose head joined the crusade of 1396.",
+     "dates": []
+    },
+    {
+     "name": "Timur",
+     "aliases": [
+      "Tamerlane"
+     ],
+     "type": "PERSON",
+     "description": "Steppe ruler who sacked Baghdad and defeated Bayezid, giving Europe a 30 year breather.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1401,
+       "end_year": 1402
+      }
+     ]
+    },
+    {
+     "name": "Battle of Ankara",
+     "aliases": [
+      "battle of Ankara"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Bayezid by Timur in 1402.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1402,
+       "end_year": 1402
+      }
+     ]
+    },
+    {
+     "name": "Mehmed I",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sultan who stitched the Ottoman empire back together.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Battle of Nicopolis",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Nikopol",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 2,
+     "evidence": "Outside the city of Nikopol in Bulgaria, the mightiest knights and princes of Europe gathered"
+    },
+    {
+     "source": "Nikopol",
+     "predicate": "lay in",
+     "category": "place",
+     "target": "Bulgaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Outside the city of Nikopol in Bulgaria"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "led the charge at",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 4,
+     "evidence": "Nevers demanded the honour of leading the charge himself"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "had",
+     "category": "participation",
+     "target": "Osman's dream",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "the young suitor had fallen asleep in Edabali’s garden and dreamt"
+    },
+    {
+     "source": "Sheikh Edabali",
+     "predicate": "interpreted",
+     "category": "participation",
+     "target": "Osman's dream",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "told Osman that this dream was a sign that he and his descendants would once rule"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "married the daughter of",
+     "category": "family",
+     "target": "Sheikh Edabali",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "gave him his daughter as his wife"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "So how did he end up founding an empire"
+    },
+    {
+     "source": "Seljuks",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Baghdad",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 21,
+     "evidence": "in 1055 they were able to take over Baghdad, the capital of the Abbasid Khalif"
+    },
+    {
+     "source": "Seljuks",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Manzikert",
+     "start_year": 1071,
+     "end_year": 1071,
+     "paragraph": 22,
+     "evidence": "The conflict culminated in a great battle at Manzikert in 1071 where a huge Byzantine army was destroyed"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Manzikert",
+     "start_year": 1071,
+     "end_year": 1071,
+     "paragraph": 22,
+     "evidence": "The conflict culminated in a great battle at Manzikert in 1071 where a huge Byzantine army was destroyed"
+    },
+    {
+     "source": "Alexios I Komnenos",
+     "predicate": "asked for help from",
+     "category": "alliance_and_politics",
+     "target": "Pope Urban II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "emperor Alexis Comnenus request for help to pope Urban II that kicked off the Crusades"
+    },
+    {
+     "source": "Battle of Manzikert",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Crusades",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "This defeat triggered emperor Alexis Comnenus request for help to pope Urban II that kicked off the Crusades"
+    },
+    {
+     "source": "Sultanate of Rum",
+     "predicate": "had its capital at",
+     "category": "place",
+     "target": "Konya",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "established their capital at Konya where they reigned as the Seljuk Sultans of Rum"
+    },
+    {
+     "source": "Seljuks",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Sultanate of Rum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "established their capital at Konya where they reigned as the Seljuk Sultans of Rum"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Myriokephalon",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 23,
+     "evidence": "In 1176 a last ditch attempt to remove the Seljuks and regain central Anatolia ended with the defeat at Myriokephalon"
+    },
+    {
+     "source": "Seljuks",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Myriokephalon",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 23,
+     "evidence": "In 1176 a last ditch attempt to remove the Seljuks and regain central Anatolia ended with the defeat at Myriokephalon"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Konya",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Barbarossa did defeat the Seljuks a few years later and took Konya in the third crusade"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Barbarossa did defeat the Seljuks a few years later and took Konya in the third crusade"
+    },
+    {
+     "source": "Seljuks",
+     "predicate": "settled and transformed",
+     "category": "rule_and_office",
+     "target": "Anatolia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "transformed Christian Byzantine Asia Minor into Muslim Turkish Anatolia"
+    },
+    {
+     "source": "Rumi",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Khorasan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Born in the rich cultural crucible of Khorasan in Persia"
+    },
+    {
+     "source": "Rumi",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Mevlevi Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The Mevlevi Order Rumi founded spread across Anatolia"
+    },
+    {
+     "source": "Mevlevi Order",
+     "predicate": "spread across",
+     "category": "place",
+     "target": "Anatolia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The Mevlevi Order Rumi founded spread across Anatolia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the conquest of Prussia by the Teutonic Knights we have discussed in episodes 130 following"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "brought down",
+     "category": "conflict",
+     "target": "Sultanate of Rum",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 35,
+     "evidence": "the Seljuk Sultanate of Konya collapsed when the Mongols invaded in 1242"
+    },
+    {
+     "source": "Beyliks",
+     "predicate": "emerged from",
+     "category": "other",
+     "target": "Sultanate of Rum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The Sultanate broke down into dozens of small vassal principalities called the Beyliks"
+    },
+    {
+     "source": "Sack of Constantinople",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": 1204,
+     "end_year": 1204,
+     "paragraph": 36,
+     "evidence": "in 1204 when a western crusading army sacked the great city"
+    },
+    {
+     "source": "Latin Empire",
+     "predicate": "ruled from",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "a Latin emperor reigned in Constantinople who spent most of his time fighting"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "had his headquarters in",
+     "category": "place",
+     "target": "Söğüt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "His headquarters were in Söğüt, a small town"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "was one of the leaders of",
+     "category": "membership",
+     "target": "Beyliks",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "His was neither the largest nor the richest of the Beyliks"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Bapheus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "At the battle of Bapheus Osman’s forces routed the Byzantines"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Bapheus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "At the battle of Bapheus Osman’s forces routed the Byzantines"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Orhan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Osman and his equally gifted son Orhan used these forces"
+    },
+    {
+     "source": "Orhan",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Bithynia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "used these forces to conquer the ancient province of Bithynia"
+    },
+    {
+     "source": "Osman I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Bithynia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "used these forces to conquer the ancient province of Bithynia"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Bursa",
+     "start_year": 1323,
+     "end_year": 1323,
+     "paragraph": 45,
+     "evidence": "One by one its great cities fell to the Ottomans, Bursa in 1323, Nicea in 1331 and Nicomedia in 1337"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Nicaea",
+     "start_year": 1331,
+     "end_year": 1331,
+     "paragraph": 45,
+     "evidence": "One by one its great cities fell to the Ottomans, Bursa in 1323, Nicea in 1331 and Nicomedia in 1337"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Nicomedia",
+     "start_year": 1337,
+     "end_year": 1337,
+     "paragraph": 45,
+     "evidence": "One by one its great cities fell to the Ottomans, Bursa in 1323, Nicea in 1331 and Nicomedia in 1337"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "had its first capital at",
+     "category": "place",
+     "target": "Bursa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Bursa became the first capital of the Ottoman state"
+    },
+    {
+     "source": "Andronikos II",
+     "predicate": "was emperor of",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The emperor, Andronikus II had lost his last field army"
+    },
+    {
+     "source": "Andronikos II",
+     "predicate": "hired",
+     "category": "alliance_and_politics",
+     "target": "Catalan mercenaries",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "This time these helpers weren’t crusaders but an army of battle-hardened Catalan mercenaries"
+    },
+    {
+     "source": "Roger de Flor",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Catalan mercenaries",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Their leader was a man called Roger de Flor or Roger Blum"
+    },
+    {
+     "source": "Andronikos II",
+     "predicate": "had murdered",
+     "category": "conflict",
+     "target": "Roger de Flor",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The emperor responds by having Roger de Flor murdered"
+    },
+    {
+     "source": "Catalan mercenaries",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The Catalans are now genuinely angry and besiege Constantinople"
+    },
+    {
+     "source": "Catalan mercenaries",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Thrace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The Catalans devastated Thrace and finally cut out their own little place in the sun"
+    },
+    {
+     "source": "Catalan mercenaries",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Athens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "finally cut out their own little place in the sun, the duchy of Athens"
+    },
+    {
+     "source": "John V Palaiologos",
+     "predicate": "was emperor of",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": 1341,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "when in 1341 John V, a child of eight became emperor"
+    },
+    {
+     "source": "Orhan",
+     "predicate": "gained",
+     "category": "conflict",
+     "target": "Gallipoli",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 52,
+     "evidence": "in 1354 they offered Gallipoli to their true lord, Orhan, the son of Osman"
+    },
+    {
+     "source": "Orhan",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Murad I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "city after city fell to Orhan and his son Murad I"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "expanded into",
+     "category": "conflict",
+     "target": "Balkans",
+     "start_year": 1354,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "And with that the Ottomans gained a bridgehead on the European continent"
+    },
+    {
+     "source": "Stefan Dušan",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Serbia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "The great Serbian leader Stefan Dusan had conquered large parts of Southeastern Europe"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "served as elite infantry of",
+     "category": "membership",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "The second pillar of the Ottoman army were the famous Janissaries"
+    },
+    {
+     "source": "Sipahi",
+     "predicate": "served as cavalry of",
+     "category": "membership",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Sipahi were a cavalry force paid through timars"
+    },
+    {
+     "source": "Sipahi",
+     "predicate": "were paid through",
+     "category": "other",
+     "target": "Timar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Sipahi were a cavalry force paid through timars"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "were recruited through",
+     "category": "other",
+     "target": "Devshirme",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the main recruitment model was the devsirme or collection"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "were first tested at",
+     "category": "participation",
+     "target": "Battle of Kosovo",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 64,
+     "evidence": "On June 15, 1389 this new force was put to the test for the first time"
+    },
+    {
+     "source": "Lazar Hrebeljanović",
+     "predicate": "ruled part of",
+     "category": "rule_and_office",
+     "target": "Serbia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the largest of which was ruled by Lazar Hrebeljanović"
+    },
+    {
+     "source": "Lazar Hrebeljanović",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Kosovo",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 68,
+     "evidence": "Both commanders, the sultan Murat I and prince Lazar perished"
+    },
+    {
+     "source": "Murad I",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Kosovo",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 68,
+     "evidence": "Both commanders, the sultan Murat I and prince Lazar perished"
+    },
+    {
+     "source": "Bayezid I",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Kosovo",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 67,
+     "evidence": "squared up to sultan Murad I and his son Bayezid, the Thunderbolt"
+    },
+    {
+     "source": "Murad I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bayezid I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "squared up to sultan Murad I and his son Bayezid, the Thunderbolt"
+    },
+    {
+     "source": "Battle of Kosovo",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Pristina",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 67,
+     "evidence": "near Pristina on the field of Kosovo"
+    },
+    {
+     "source": "Milos Obilic",
+     "predicate": "killed according to Serbian lore",
+     "category": "conflict",
+     "target": "Murad I",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 68,
+     "evidence": "Serbian lore has it that the sultan was killed by a nobleman called Milos Obilic"
+    },
+    {
+     "source": "Serbia",
+     "predicate": "became a client state of",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "the Despotate of Serbia, a client state of the Ottomans"
+    },
+    {
+     "source": "Lazar Hrebeljanović",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Stefan Lazarevic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Lazar’s son, Stefan Lazarevic was standing alongside his father’s foe"
+    },
+    {
+     "source": "Stefan Lazarevic",
+     "predicate": "fought on the Ottoman side at",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 85,
+     "evidence": "when 1,500 Serbs under Stefan Lazarevic appeared"
+    },
+    {
+     "source": "Bayezid I",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 70,
+     "evidence": "sultan Bayezid I when they surveyed the grand European army that had gathered outside Nikopol"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 83,
+     "evidence": "The Janissaries were positioned on top of a hill"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "began",
+     "category": "participation",
+     "target": "Ottoman siege of Constantinople",
+     "start_year": 1395,
+     "end_year": 1395,
+     "paragraph": 73,
+     "evidence": "In 1395 Ottoman forces began the siege of Constantinople"
+    },
+    {
+     "source": "Ottoman siege of Constantinople",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": 1395,
+     "end_year": 1395,
+     "paragraph": 73,
+     "evidence": "In 1395 Ottoman forces began the siege of Constantinople"
+    },
+    {
+     "source": "Bayezid I",
+     "predicate": "continued",
+     "category": "participation",
+     "target": "Ottoman siege of Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "Sultan Bayezid returned to his siege of Constantinople"
+    },
+    {
+     "source": "Manuel II Palaeologus",
+     "predicate": "offered church union to",
+     "category": "church",
+     "target": "Pope Boniface IX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "made an offer to the Roman pope Boniface IX he could not refuse"
+    },
+    {
+     "source": "Manuel II Palaeologus",
+     "predicate": "was emperor of",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "The emperor Manuel II Paleologos knew this"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "hosted and fought in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "It comprised the host, king Sigismund of Hungary, the second son of emperor Karl IV"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "king Sigismund of Hungary, the second son of emperor Karl IV"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "the host, king Sigismund of Hungary"
+    },
+    {
+     "source": "Battle of Nicopolis",
+     "predicate": "was preceded by a muster at",
+     "category": "place",
+     "target": "Buda",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "The crusading army gathered in Buda"
+    },
+    {
+     "source": "Enguerrand de Coucy",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "Lord Enguerrand de Coucy who fans of Barbara Tuchman’s distant mirror might remember"
+    },
+    {
+     "source": "Ivan Stratismir",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "Ivan Stratismir, the tsar of Bulgaria"
+    },
+    {
+     "source": "Ivan Stratismir",
+     "predicate": "was tsar of",
+     "category": "rule_and_office",
+     "target": "Bulgaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "Ivan Stratismir, the tsar of Bulgaria"
+    },
+    {
+     "source": "Mircea the Elder",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "Mircea the elder the Voivode of Walachia and father of Vlad the Impaler"
+    },
+    {
+     "source": "Mircea the Elder",
+     "predicate": "was voivode of",
+     "category": "rule_and_office",
+     "target": "Wallachia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "Mircea the elder the Voivode of Walachia and father of Vlad the Impaler"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 79,
+     "evidence": "the head of the knights hospitaller and most noble amongst them"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was later duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "John the count of Nevers and future duke of Burgundy"
+    },
+    {
+     "source": "Timur",
+     "predicate": "sacked",
+     "category": "conflict",
+     "target": "Baghdad",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 88,
+     "evidence": "had sacked Baghdad in 1401 where he left one of his much admired pyramid of human skulls"
+    },
+    {
+     "source": "Timur",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Ankara",
+     "start_year": 1402,
+     "end_year": 1402,
+     "paragraph": 88,
+     "evidence": "Bayezid rode out to meet him and was comprehensively beaten at the battle of Ankara"
+    },
+    {
+     "source": "Bayezid I",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Ankara",
+     "start_year": 1402,
+     "end_year": 1402,
+     "paragraph": 88,
+     "evidence": "Bayezid rode out to meet him and was comprehensively beaten at the battle of Ankara"
+    },
+    {
+     "source": "Timur",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Bayezid I",
+     "start_year": 1402,
+     "end_year": 1402,
+     "paragraph": 88,
+     "evidence": "ended his life in a metal cage Timur had devised for him"
+    },
+    {
+     "source": "Mehmed I",
+     "predicate": "reunited",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "the next great Ottoman sultan Mehmed I was able to stitch the Ottoman empire back together again"
+    }
+   ]
+  }
+ ]
+}
