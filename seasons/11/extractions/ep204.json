@@ -1,0 +1,1262 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 204,
+ "title": "Episode 204 – Rudolf IV - Forger and Founder",
+ "url": "https://historyofthegermans.com/2025/08/rudolf_der_stifter/",
+ "published": "2025-08-28",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Rudolf IV the Founder",
+     "aliases": [
+      "Rudolf IV",
+      "Rudolf of Habsburg",
+      "duke Rudolf the Founder",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria who founded a cathedral and a university and had the Privilegium Maius forged.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1339,
+       "end_year": 1339
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1358,
+       "end_year": 1365
+      },
+      {
+       "kind": "death",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Stephansdom",
+     "aliases": [
+      "Stephansdom"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Vienna begun by Rudolf IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1358,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Cenotaph of Rudolf IV",
+     "aliases": [
+      "cenotaph"
+     ],
+     "type": "ARTIFACT",
+     "description": "Funeral monument in the Stephansdom with an inscription in a secret script.",
+     "dates": []
+    },
+    {
+     "name": "Alphabetum Kaldeorum",
+     "aliases": [
+      "Alphabetum Kaldeorum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Secret script probably created by Rudolf IV himself.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Habsburgs with a new cathedral and university.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1358,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Wise",
+     "aliases": [
+      "duke Albrecht the Wise of Austria",
+      "Albrecht the Wise",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria who gained Carinthia and brought his family closer to the Luxemburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1358
+      },
+      {
+       "kind": "death",
+       "start_year": 1358,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Austria",
+     "aliases": [
+      "Albrecht, called “with the Plait”"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Rudolf IV who divided the lands with Leopold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1379
+      }
+     ]
+    },
+    {
+     "name": "Leopold III of Austria",
+     "aliases": [
+      "Leopold, called the Just",
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Impetuous brother of Rudolf IV, who led the campaign to Sempach.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "House of Habsburg",
+      "Habsburg family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that became a junior partner of the Luxemburgs and invented an ancient past.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1339,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs",
+      "Luxemburgers",
+      "House of Luxemburg",
+      "counts of Luxemburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the kings of Bohemia and leading power in the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty in Bavaria and the Palatinate, weakened by divisions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenbergs",
+      "Babenberg family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that ruled Austria until 1246.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1246,
+       "end_year": 1246
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of the Luxemburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1339,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of the Angevins and neighbour of Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1339,
+       "end_year": 1339
+      }
+     ]
+    },
+    {
+     "name": "John the Blind of Bohemia",
+     "aliases": [
+      "John, the Blind King of Bohemia",
+      "king John",
+      "king John of Bohemia",
+      "John of Bohemia",
+      "John",
+      "Blind King John"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and famous knight.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1339
+      }
+     ]
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [
+      "Henry, duke of Carinthia and count of Tyrol",
+      "Henry of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Carinthia and count of Tyrol who left only a daughter.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [
+      "Margarete",
+      "Margarete Maultasch"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Tyrol who threw out her husband and later gave Tyrol to the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1363
+      }
+     ]
+    },
+    {
+     "name": "Johann-Heinrich of Luxemburg",
+     "aliases": [
+      "Johann-Heinrich of Moravia",
+      "Johann-Heinrich",
+      "Johann-Heinrich of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Bohemia and first husband of Margarete Maultasch.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1341
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ludwig the Bavarian",
+     "aliases": [
+      "emperor Ludwig the Bavarian",
+      "Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who granted a civil divorce to win Tyrol for his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Ludwig of Brandenburg",
+     "aliases": [
+      "another Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ludwig the Bavarian and second husband of Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Austria",
+     "aliases": [
+      "his brother Otto"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Albrecht the Wise, also enfeoffed with Carinthia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia",
+      "duchy of Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that became part of Austria in 1335.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol",
+      "county of Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine county gained by Rudolf IV from Margarete Maultasch.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Divorce of Margarete Maultasch",
+     "aliases": [
+      "the first civil divorce in European history since the Romans"
+     ],
+     "type": "EVENT",
+     "description": "Civil divorce granted by Ludwig the Bavarian.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1341,
+       "end_year": 1341
+      }
+     ]
+    },
+    {
+     "name": "Emperor Karl IV",
+     "aliases": [
+      "Karl of Luxemburg",
+      "emperor Karl IV",
+      "Karl IV",
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and emperor, father-in-law of Rudolf IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1346,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Catherine of Bohemia",
+     "aliases": [
+      "Catherine",
+      "Catherine of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Karl IV and wife of Rudolf IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1357,
+       "end_year": 1357
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull of 1356",
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "List of prince-electors that left out the Habsburgs.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "University of Vienna",
+     "aliases": [
+      "university in Vienna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Second oldest university in the empire after Prague.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Meinhard III of Tyrol",
+     "aliases": [
+      "Meinhard"
+     ],
+     "type": "PERSON",
+     "description": "Son of Margarete Maultasch who died before her.",
+     "dates": []
+    },
+    {
+     "name": "Inheritance agreement between Karl IV and Rudolf IV",
+     "aliases": [
+      "the other would inherit their lands in their entirety"
+     ],
+     "type": "EVENT",
+     "description": "Agreement that the surviving family would inherit the lands of the other.",
+     "dates": []
+    },
+    {
+     "name": "Privilegium Maius",
+     "aliases": [
+      "Privilegium Maius"
+     ],
+     "type": "ARTIFACT",
+     "description": "Forged charters that made Austria nearly independent and its duke an archduke.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1358,
+       "end_year": 1359
+      }
+     ]
+    },
+    {
+     "name": "Privilegium Minus",
+     "aliases": [
+      "Privilegium Minus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Genuine privilege of Barbarossa for the dukes of Austria.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Letters of Caesar and Nero for Austria",
+     "aliases": [
+      "letters from Caesar and Nero"
+     ],
+     "type": "ARTIFACT",
+     "description": "Invented ancient letters inside the Privilegium Maius.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "emperor Barbarossa",
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who granted the Privilegium Minus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor said in the forgery to have confirmed the letters of Caesar and Nero.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1058
+      }
+     ]
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [
+      "Francesco Petrarca",
+      "Petrarca",
+      "Petrarch"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who called the letters ridiculous forgeries.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg ruler who confirmed the whole Privilegium Maius.",
+     "dates": []
+    },
+    {
+     "name": "Maria Theresa",
+     "aliases": [
+      "Maria Theresa"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg heiress whose succession relied on the Privilegium Maius.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1740,
+       "end_year": 1740
+      }
+     ]
+    },
+    {
+     "name": "Leopold of Babenberg",
+     "aliases": [
+      "Leopold of Babenberg"
+     ],
+     "type": "PERSON",
+     "description": "Saint of the Babenberg family adopted as an ancestor by the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Austrian Chronicle of the 95 Rulers",
+     "aliases": [
+      "Austrian Chronicle of the 95 Rulers"
+     ],
+     "type": "ARTIFACT",
+     "description": "Invented history that traces Austria back to a knight after the flood.",
+     "dates": []
+    },
+    {
+     "name": "Division of the Habsburg lands (1379)",
+     "aliases": [
+      "in 1379 they divided the Habsburg lands amongst themselves"
+     ],
+     "type": "EVENT",
+     "description": "Partition between the brothers Albrecht and Leopold.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1379,
+       "end_year": 1379
+      }
+     ]
+    },
+    {
+     "name": "Battle of Sempach",
+     "aliases": [
+      "Sempach"
+     ],
+     "type": "EVENT",
+     "description": "Battle that cost the Habsburgs their ancestral lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Salzburg",
+     "aliases": [
+      "archbishopric of Salzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church land between the Habsburg possessions.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Land whose rank Rudolf IV tried to raise above all others.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1365
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Cenotaph of Rudolf IV",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Stephansdom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "In a niche to the left of the main altar in the Stephansdom"
+    },
+    {
+     "source": "Cenotaph of Rudolf IV",
+     "predicate": "commemorates",
+     "category": "other",
+     "target": "Rudolf IV the Founder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "This is the grave of duke Rudolf the Founder"
+    },
+    {
+     "source": "Cenotaph of Rudolf IV",
+     "predicate": "is inscribed in",
+     "category": "other",
+     "target": "Alphabetum Kaldeorum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "It is written in a script I have never seen before, the Alphabetum Kaldeorum"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "probably created",
+     "category": "creation",
+     "target": "Alphabetum Kaldeorum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "a script most people believe he had created himself"
+    },
+    {
+     "source": "Stephansdom",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the great cathedral in the centre of Vienna"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf IV the Founder",
+     "start_year": 1339,
+     "end_year": 1339,
+     "paragraph": 10,
+     "evidence": "the birth of Rudolf, the eldest son of duke Albrecht the Wise of Austria"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Albrecht III of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Rudolf lived and so did his younger brothers Albrecht and Leopold"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Leopold III of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Rudolf lived and so did his younger brothers Albrecht and Leopold"
+    },
+    {
+     "source": "John the Blind of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "John, the Blind King of Bohemia"
+    },
+    {
+     "source": "John the Blind of Bohemia",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "king John of Bohemia from the House of Luxemburg"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Henry, duke of Carinthia and count of Tyrol was on his last legs"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Henry, duke of Carinthia and count of Tyrol was on his last legs"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "All he was leaving behind was a daughter, Margarete"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Johann-Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Margarete had been married to Johann-Heinrich of Moravia"
+    },
+    {
+     "source": "John the Blind of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann-Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Johann-Heinrich of Moravia, the son of king John of Bohemia"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "enfeoffed with Carinthia and Tyrol",
+     "category": "rule_and_office",
+     "target": "Albrecht the Wise",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 22,
+     "evidence": "declared Carinthia and Tyrol vacant fiefs and awarded them to Albrecht and his brother Otto"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "enfeoffed with Carinthia and Tyrol",
+     "category": "rule_and_office",
+     "target": "Otto of Austria",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 22,
+     "evidence": "declared Carinthia and Tyrol vacant fiefs and awarded them to Albrecht and his brother Otto"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "defended Tyrol against",
+     "category": "conflict",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "took advantage of the topography and sent the Habsburgs packing"
+    },
+    {
+     "source": "John the Blind of Bohemia",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "John, who never backed out of a fight, invaded Austria"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "threw out her husband",
+     "category": "conflict",
+     "target": "Johann-Heinrich of Luxemburg",
+     "start_year": 1341,
+     "end_year": 1341,
+     "paragraph": 26,
+     "evidence": "she threw her husband out"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "granted",
+     "category": "rule_and_office",
+     "target": "Divorce of Margarete Maultasch",
+     "start_year": 1341,
+     "end_year": 1341,
+     "paragraph": 29,
+     "evidence": "as emperor he granted her a civil divorce"
+    },
+    {
+     "source": "Divorce of Margarete Maultasch",
+     "predicate": "ended the marriage of",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": 1341,
+     "end_year": 1341,
+     "paragraph": 29,
+     "evidence": "That set Margarete free to marry the son of Ludwig, another Ludwig"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Ludwig of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "set Margarete free to marry the son of Ludwig, another Ludwig"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "set Margarete free to marry the son of Ludwig, another Ludwig"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "sought an alliance with",
+     "category": "alliance_and_politics",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Albrecht changed his allegiance and sought to get closer to the Luxemburgs"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Catherine of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Catherine, the daughter of Karl of Luxemburg"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "was elected against",
+     "category": "conflict",
+     "target": "Emperor Ludwig the Bavarian",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 33,
+     "evidence": "elected king of the Romans in opposition to Ludwig the Bavarian"
+    },
+    {
+     "source": "John the Blind of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Now his son Karl IV was busy building a territorial connection"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Catherine of Bohemia",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 34,
+     "evidence": "in 1357, Rudolf of Habsburg and Catherine of Bohemia were joined in matrimony"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 37,
+     "evidence": "Karl IV promulgated his Golden Bull of 1356"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "left out",
+     "category": "rule_and_office",
+     "target": "House of Habsburg",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 37,
+     "evidence": "Who was missing from that list? The Bavarians and the Habsburgs"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "left out",
+     "category": "rule_and_office",
+     "target": "House of Wittelsbach",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 37,
+     "evidence": "Who was missing from that list? The Bavarians and the Habsburgs"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Albrecht the Wise",
+     "start_year": 1358,
+     "end_year": 1358,
+     "paragraph": 39,
+     "evidence": "Albrecht the Wise succumbed to his many ailments. Rudolf took over"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "began the construction of",
+     "category": "creation",
+     "target": "Stephansdom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Rudolf kicked off the construction of a magnificent church in Vienna, the Stephansdom"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Vienna",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 42,
+     "evidence": "In 1365 he founded a university in Vienna"
+    },
+    {
+     "source": "University of Vienna",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "In 1365 he founded a university in Vienna"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "when he acquired the Tyrol"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "handed Tyrol to",
+     "category": "rule_and_office",
+     "target": "Rudolf IV the Founder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "through an agreement with Margarete Maultasch"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Meinhard III of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Margarete Maultasch, whose son Meinhard had died"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Inheritance agreement between Karl IV and Rudolf IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Karl and Rudolf agreed that in case either of their families were to die out"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Inheritance agreement between Karl IV and Rudolf IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Karl and Rudolf agreed that in case either of their families were to die out"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "had forged",
+     "category": "creation",
+     "target": "Privilegium Maius",
+     "start_year": 1358,
+     "end_year": 1359,
+     "paragraph": 65,
+     "evidence": "Rudolf pursued some tangible political objectives with this forgery"
+    },
+    {
+     "source": "Letters of Caesar and Nero for Austria",
+     "predicate": "were included in",
+     "category": "creation",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "privileges that had been awarded to the dukes of Austria by"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was named in the forgery as confirming",
+     "category": "other",
+     "target": "Letters of Caesar and Nero for Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "In it the emperor Henry IV confirms the existence of certain privileges"
+    },
+    {
+     "source": "Petrarch",
+     "predicate": "exposed",
+     "category": "other",
+     "target": "Letters of Caesar and Nero for Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "He called them “such ridiculous forgeries”"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "asked for advice",
+     "category": "other",
+     "target": "Petrarch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "he sent copies to one of the 14th century most learned men, Francesco Petrarca"
+    },
+    {
+     "source": "Privilegium Maius",
+     "predicate": "was based on",
+     "category": "creation",
+     "target": "Privilegium Minus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "based on a genuine privilege issued by Barbarossa in 1158, the so-called Privilegium Minus"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Privilegium Minus",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 66,
+     "evidence": "a genuine privilege issued by Barbarossa in 1158"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "confirmed in part",
+     "category": "rule_and_office",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "granted his son-in-law some of the privileges he had included, but rejected others"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "confirmed",
+     "category": "rule_and_office",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Friedrich III, who would confirm the whole of Privilegium Maius"
+    },
+    {
+     "source": "Privilegium Maius",
+     "predicate": "was used to legitimise the inheritance of",
+     "category": "rule_and_office",
+     "target": "Maria Theresa",
+     "start_year": 1740,
+     "end_year": 1740,
+     "paragraph": 66,
+     "evidence": "used as late as 1740 to legitimise the inheritance of Maria Theresa"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "claimed as an ancestor",
+     "category": "other",
+     "target": "Leopold of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "the Habsburgs appropriated Leopold of Babenberg"
+    },
+    {
+     "source": "Leopold of Babenberg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "Leopold of Babenberg, from the family that had ruled Austria"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": 1246,
+     "paragraph": 72,
+     "evidence": "the family that had ruled Austria from its inception until 1246"
+    },
+    {
+     "source": "Austrian Chronicle of the 95 Rulers",
+     "predicate": "glorified",
+     "category": "other",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "the right to rule the known world had come down to the House of Habsburg"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "agreed on",
+     "category": "rule_and_office",
+     "target": "Division of the Habsburg lands (1379)",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 79,
+     "evidence": "in 1379 they divided the Habsburg lands amongst themselves"
+    },
+    {
+     "source": "Albrecht III of Austria",
+     "predicate": "agreed on",
+     "category": "rule_and_office",
+     "target": "Division of the Habsburg lands (1379)",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 79,
+     "evidence": "in 1379 they divided the Habsburg lands amongst themselves"
+    },
+    {
+     "source": "Division of the Habsburg lands (1379)",
+     "predicate": "violated",
+     "category": "rule_and_office",
+     "target": "Privilegium Maius",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 79,
+     "evidence": "in direct violation of the Privilegium Maius"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "led the campaign to",
+     "category": "participation",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 80,
+     "evidence": "brought the younger and more impetuous brother, Leopold, to a hill near the Sempach lake"
+    },
+    {
+     "source": "Archbishopric of Salzburg",
+     "predicate": "lay between the lands of",
+     "category": "place",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the county of Tyrol, the archbishopric of Salzburg"
+    }
+   ]
+  }
+ ]
+}

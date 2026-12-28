@@ -1,0 +1,1413 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 205,
+ "title": "Episode 205 – Sempach, Death of a Duke, Birth of a Nation",
+ "url": "https://historyofthegermans.com/2025/09/sempach/",
+ "published": "2025-09-04",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Battle of Sempach",
+     "aliases": [
+      "battle of Sempach",
+      "Sempach"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Lucerne and three cantons over Leopold III that broke Habsburg power in Switzerland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Robert Walser",
+     "aliases": [
+      "Robert Walser"
+     ],
+     "type": "PERSON",
+     "description": "Swiss writer who described the battle of Sempach.",
+     "dates": []
+    },
+    {
+     "name": "Leopold III of Austria",
+     "aliases": [
+      "Archduke Leopold III",
+      "duke Leopold",
+      "Leopold III",
+      "Leopold",
+      "archduke Leopold",
+      "Duke Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Military man of the family who conquered much and died at Sempach.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1351,
+       "end_year": 1351
+      },
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1386
+      },
+      {
+       "kind": "death",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Austria",
+     "aliases": [
+      "Albrecht, called “with the Plait”",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Elder brother of Leopold III, interested in administration and finance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1379
+      }
+     ]
+    },
+    {
+     "name": "Rudolf IV the Founder",
+     "aliases": [
+      "Rudolf the Founder",
+      "Rudolf IV",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose early death in 1365 left the lands to his brothers.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "House of Habsburg",
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that lost its ancestral homeland to the Swiss.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1308,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that tried to win back Tyrol after 1365.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that outgrew its rivals under Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Karl IV",
+     "aliases": [
+      "Karl IV",
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who expanded the power base of the Luxemburgs.",
+     "dates": []
+    },
+    {
+     "name": "Privilegium Maius",
+     "aliases": [
+      "Privilegium Maius"
+     ],
+     "type": "ARTIFACT",
+     "description": "Forgery that gave the Habsburgs a unique rank as archdukes.",
+     "dates": []
+    },
+    {
+     "name": "Stephan II of Lower Bavaria",
+     "aliases": [
+      "duke Stephen of Lower Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach duke beaten by the Habsburg brothers over Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "County defended against the Wittelsbachs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Division of the Habsburg lands (1379)",
+     "aliases": [
+      "Albrecht and Leopold agreed to divide up the Habsburg lands"
+     ],
+     "type": "EVENT",
+     "description": "Partition into a western and an eastern share.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1379,
+       "end_year": 1379
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria",
+      "duchy of Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Share of Albrecht III.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Share of Albrecht III.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Share of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carniola",
+     "aliases": [
+      "Carniola"
+     ],
+     "type": "LOCATION",
+     "description": "Share of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Trieste",
+     "aliases": [
+      "Trieste"
+     ],
+     "type": "LOCATION",
+     "description": "Port that submitted to Leopold III to escape Venice.",
+     "dates": []
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "Venetians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Sea power that oppressed Trieste.",
+     "dates": []
+    },
+    {
+     "name": "Vorarlberg",
+     "aliases": [
+      "Vorarlberg",
+      "county of Feldkirch"
+     ],
+     "type": "LOCATION",
+     "description": "County acquired as a road to Lake Constance.",
+     "dates": []
+    },
+    {
+     "name": "Swiss Confederation",
+     "aliases": [
+      "Swiss Confederation",
+      "the Swiss",
+      "Swiss"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance of cantons and cities that became a permanent union.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1291,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Zurich",
+     "aliases": [
+      "Zurich"
+     ],
+     "type": "LOCATION",
+     "description": "Free imperial city and later member of the confederation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Berne",
+     "aliases": [
+      "Berne",
+      "Bern"
+     ],
+     "type": "LOCATION",
+     "description": "Free imperial city with a large territory.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Lucerne",
+     "aliases": [
+      "Lucerne"
+     ],
+     "type": "LOCATION",
+     "description": "Habsburg city that joined the confederates and fought at Sempach.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Zug",
+     "aliases": [
+      "Zug"
+     ],
+     "type": "LOCATION",
+     "description": "Habsburg city that joined the confederates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Solothurn",
+     "aliases": [
+      "Solothurn"
+     ],
+     "type": "LOCATION",
+     "description": "City that joined the confederation in 1393.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1393,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Glarus",
+     "aliases": [
+      "Glarus"
+     ],
+     "type": "LOCATION",
+     "description": "Land that joined the confederation in 1393.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1393,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Uri",
+     "aliases": [
+      "Uri"
+     ],
+     "type": "LOCATION",
+     "description": "One of the three original cantons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1315,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Schwyz",
+     "aliases": [
+      "Schwyz"
+     ],
+     "type": "LOCATION",
+     "description": "One of the three original cantons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1315,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Nidwalden",
+     "aliases": [
+      "Nidwalden"
+     ],
+     "type": "LOCATION",
+     "description": "One of the three original cantons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1315,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Battle of Morgarten",
+     "aliases": [
+      "Morgarten",
+      "battle of Morgarten"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of a Habsburg army of knights by men of the cantons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1315,
+       "end_year": 1315
+      }
+     ]
+    },
+    {
+     "name": "Gotthard Pass",
+     "aliases": [
+      "Gotthard Pass"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass that made the cantons important.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm Tell",
+     "aliases": [
+      "Wilhelm Tell"
+     ],
+     "type": "PERSON",
+     "description": "Legendary Swiss hero who did not exist.",
+     "dates": []
+    },
+    {
+     "name": "Arnold von Winkelried",
+     "aliases": [
+      "Arnold von Winkelried"
+     ],
+     "type": "PERSON",
+     "description": "Legendary hero of Sempach, probably invented.",
+     "dates": []
+    },
+    {
+     "name": "Bundesbrief",
+     "aliases": [
+      "Bundesbrief",
+      "Bundesbrief of 1291"
+     ],
+     "type": "ARTIFACT",
+     "description": "First compact of the three cantons, possibly made in 1308 and backdated to 1291.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1291,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who made Schwyz and Uri immediate.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry VII",
+     "aliases": [
+      "emperor Henry VII",
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who wanted soldiers from the cantons for his journey to Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Wernher von Homberg",
+     "aliases": [
+      "Wernher von Homberg",
+      "Von Homberg",
+      "Homberg"
+     ],
+     "type": "PERSON",
+     "description": "Condottiere and imperial reeve of the three cantons.",
+     "dates": []
+    },
+    {
+     "name": "Volker Reinhard",
+     "aliases": [
+      "Volker Reinhard",
+      "Reinhard"
+     ],
+     "type": "PERSON",
+     "description": "Historian who links the Bundesbrief to the hiring of mercenaries.",
+     "dates": []
+    },
+    {
+     "name": "Einsiedeln Abbey",
+     "aliases": [
+      "abbey of Einsiedeln"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey attacked by the men of Schwyz.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Ludwig the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who supported the cantons against the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Enguerrand de Coucy",
+     "aliases": [
+      "Enguerrand de Coucy"
+     ],
+     "type": "PERSON",
+     "description": "French lord whose mercenaries were beaten by the militia of Berne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1375
+      }
+     ]
+    },
+    {
+     "name": "Barbara Tuchman",
+     "aliases": [
+      "Barbara Tuchman"
+     ],
+     "type": "PERSON",
+     "description": "Author of A Distant Mirror.",
+     "dates": []
+    },
+    {
+     "name": "A Distant Mirror",
+     "aliases": [
+      "A Distant Mirror"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book with Enguerrand de Coucy as its main figure.",
+     "dates": []
+    },
+    {
+     "name": "County of Savoy",
+     "aliases": [
+      "counts of Savoy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Western rivals of the Swiss cities.",
+     "dates": []
+    },
+    {
+     "name": "Basel",
+     "aliases": [
+      "Basel"
+     ],
+     "type": "LOCATION",
+     "description": "City taken over by Leopold III after the Ugly Carnival.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1376,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Ugly Carnival of Basel",
+     "aliases": [
+      "Ugly Carnival of 1376"
+     ],
+     "type": "EVENT",
+     "description": "Riot against Leopold III and his knights during a tournament.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1376,
+       "end_year": 1376
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Basel",
+     "aliases": [
+      "bishop of Basel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Broke bishopric bought out by Leopold III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1376,
+       "end_year": 1376
+      }
+     ]
+    },
+    {
+     "name": "Pfaffenbrief",
+     "aliases": [
+      "Pfaffenbrief"
+     ],
+     "type": "ARTIFACT",
+     "description": "Permanent alliance seen as the foundation of the Swiss Confederation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Konstanz accord",
+     "aliases": [
+      "Konstanz accord"
+     ],
+     "type": "EVENT",
+     "description": "Alliance of Swiss and southern German cities.",
+     "dates": []
+    },
+    {
+     "name": "Brugg",
+     "aliases": [
+      "Brugg"
+     ],
+     "type": "LOCATION",
+     "description": "Place where the army of Leopold III gathered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Sempach",
+     "aliases": [
+      "city of Sempach",
+      "town of Sempach"
+     ],
+     "type": "LOCATION",
+     "description": "Habsburg town taken over by Lucerne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Königsfelden Abbey",
+     "aliases": [
+      "abbey of Königsfelden"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Memorial to Albrecht I and burial place of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I of Habsburg",
+     "aliases": [
+      "king Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "King murdered by his nephew and commemorated at Königsfelden.",
+     "dates": []
+    },
+    {
+     "name": "Leopold of Babenberg",
+     "aliases": [
+      "saint Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Saint whose memory merged with that of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg Castle",
+     "aliases": [
+      "Habichtsburg",
+      "ancestral seat, the Habsburg itself"
+     ],
+     "type": "LOCATION",
+     "description": "Ancestral seat lost to the Swiss.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm of Austria",
+     "aliases": [
+      "William the Courteous"
+     ],
+     "type": "PERSON",
+     "description": "Son of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Leopold IV of Austria",
+     "aliases": [
+      "Leopold the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Son of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Ernst the Iron",
+     "aliases": [
+      "Ernst the Iron"
+     ],
+     "type": "PERSON",
+     "description": "Son of Leopold III.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich IV of Tyrol",
+     "aliases": [
+      "Friedrich with the empty pockets"
+     ],
+     "type": "PERSON",
+     "description": "Youngest son of Leopold III.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Robert Walser",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Battle of Sempach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Swiss writer Robert Walser described the battle of Sempach"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 75,
+     "evidence": "His dead body was found the next morning, together with 400 noble knights"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "had forged",
+     "category": "creation",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "took umbrage and forged the Privilegium Maius"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Rudolf IV the Founder",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 17,
+     "evidence": "Hence the duchy went to his brothers, Albrecht, aged 16 and Leopold, aged 14"
+    },
+    {
+     "source": "Albrecht III of Austria",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Rudolf IV the Founder",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 17,
+     "evidence": "Hence the duchy went to his brothers, Albrecht, aged 16 and Leopold, aged 14"
+    },
+    {
+     "source": "Emperor Karl IV",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "his ruthless expansion of the Luxemburg power base from Bohemia"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "tried to win back",
+     "category": "conflict",
+     "target": "County of Tyrol",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 17,
+     "evidence": "The Wittelsbachs used this to make a bid for the Tyrol"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Stephan II of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the brothers defeated duke Stephen of Lower Bavaria"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "agreed on",
+     "category": "rule_and_office",
+     "target": "Division of the Habsburg lands (1379)",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Albrecht and Leopold agreed to divide up the Habsburg lands"
+    },
+    {
+     "source": "Albrecht III of Austria",
+     "predicate": "agreed on",
+     "category": "rule_and_office",
+     "target": "Division of the Habsburg lands (1379)",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Albrecht and Leopold agreed to divide up the Habsburg lands"
+    },
+    {
+     "source": "Albrecht III of Austria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Albrecht took Austria and Styria"
+    },
+    {
+     "source": "Albrecht III of Austria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Albrecht took Austria and Styria"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Leopold received the periphery, that means Carinthia, Carniola"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Carniola",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "Leopold received the periphery, that means Carinthia, Carniola"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": 1379,
+     "end_year": 1379,
+     "paragraph": 20,
+     "evidence": "bits of Friuli as well as the Tyrol and the ancestral lands"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Trieste",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "He moved southwards and acquired Trieste"
+    },
+    {
+     "source": "Trieste",
+     "predicate": "submitted to escape",
+     "category": "conflict",
+     "target": "Republic of Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "in order to get rid of the oppressive Venetians"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Vorarlberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the county of Feldkirch, better known as Vorarlberg"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Morgarten",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 26,
+     "evidence": "The defeat of an Austrian force at Morgarten in 1315"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "emperor Frederick II granted the lands immediately to the north of the pass"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Uri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "emperor Frederick II granted the lands immediately to the north of the pass"
+    },
+    {
+     "source": "Bundesbrief",
+     "predicate": "allied",
+     "category": "alliance_and_politics",
+     "target": "Uri",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 41,
+     "evidence": "the first compact amongst the three cantons, the Bundesbrief of 1291"
+    },
+    {
+     "source": "Bundesbrief",
+     "predicate": "allied",
+     "category": "alliance_and_politics",
+     "target": "Schwyz",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 41,
+     "evidence": "the first compact amongst the three cantons, the Bundesbrief of 1291"
+    },
+    {
+     "source": "Bundesbrief",
+     "predicate": "allied",
+     "category": "alliance_and_politics",
+     "target": "Nidwalden",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 41,
+     "evidence": "the first compact amongst the three cantons, the Bundesbrief of 1291"
+    },
+    {
+     "source": "Volker Reinhard",
+     "predicate": "wrote about the origin of",
+     "category": "creation",
+     "target": "Bundesbrief",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "was actually produced 20 years later in 1308"
+    },
+    {
+     "source": "Emperor Henry VII",
+     "predicate": "appointed as reeve",
+     "category": "rule_and_office",
+     "target": "Wernher von Homberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he appointed one of his generals, Wernher von Homberg as imperial reeve"
+    },
+    {
+     "source": "Wernher von Homberg",
+     "predicate": "encouraged",
+     "category": "creation",
+     "target": "Bundesbrief",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "not only allowed them to draft the Bundesbrief but actually encouraged it"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Einsiedeln Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "an attack of the men of Schwyz against the abbey of Einsiedeln"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Morgarten",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 44,
+     "evidence": "found itself defeated at the battle of Morgarten in 1315"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Swiss Confederation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Ludwig the Bavarian supported the three cantons against the Habsburgs"
+    },
+    {
+     "source": "Berne",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Enguerrand de Coucy",
+     "start_year": 1375,
+     "end_year": 1375,
+     "paragraph": 52,
+     "evidence": "On Christmas Day the city militia attacked them"
+    },
+    {
+     "source": "Barbara Tuchman",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "A Distant Mirror",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Barbara Tuchman’s A Distant Mirror"
+    },
+    {
+     "source": "A Distant Mirror",
+     "predicate": "tells the story of",
+     "category": "other",
+     "target": "Enguerrand de Coucy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the key protagonist in Barbara Tuchman’s A Distant Mirror"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "County of Savoy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "namely Leopold, but also the counts of Savoy"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "bought out",
+     "category": "rule_and_office",
+     "target": "Bishopric of Basel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "he was broke and so Leopold was able to buy him out"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "barely escaped from",
+     "category": "participation",
+     "target": "Ugly Carnival of Basel",
+     "start_year": 1376,
+     "end_year": 1376,
+     "paragraph": 59,
+     "evidence": "Duke Leopold barely escaped on a barge across the river"
+    },
+    {
+     "source": "Ugly Carnival of Basel",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Basel",
+     "start_year": 1376,
+     "end_year": 1376,
+     "paragraph": 56,
+     "evidence": "It could have kicked off already at Basel’s Ugly Carnival of 1376"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "took control of",
+     "category": "rule_and_office",
+     "target": "Basel",
+     "start_year": 1376,
+     "end_year": 1376,
+     "paragraph": 60,
+     "evidence": "which he then leveraged into a full takeover of the place"
+    },
+    {
+     "source": "Pfaffenbrief",
+     "predicate": "founded, in the view of lawyers",
+     "category": "creation",
+     "target": "Swiss Confederation",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 63,
+     "evidence": "the foundational step towards the Swiss Confederation"
+    },
+    {
+     "source": "Lucerne",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Pfaffenbrief",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 62,
+     "evidence": "the cities of Zurich, Lucerne, and Zug agreed a permanent alliance"
+    },
+    {
+     "source": "Zurich",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Pfaffenbrief",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 62,
+     "evidence": "the cities of Zurich, Lucerne, and Zug agreed a permanent alliance"
+    },
+    {
+     "source": "Zug",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Pfaffenbrief",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 62,
+     "evidence": "the cities of Zurich, Lucerne, and Zug agreed a permanent alliance"
+    },
+    {
+     "source": "Berne",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "Konstanz accord",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Berne, Solothurn, Zurich and Zug entered into an alliance"
+    },
+    {
+     "source": "Lucerne",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Sempach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Lucerne co-opted the city of Sempach"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "gathered his army in",
+     "category": "place",
+     "target": "Brugg",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 68,
+     "evidence": "They were all to gather in his city of Brugg"
+    },
+    {
+     "source": "Lucerne",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 77,
+     "evidence": "the forces of Lucerne, Uri, Schwyz and Nidwalden defeated the army of duke Leopold"
+    },
+    {
+     "source": "Uri",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 77,
+     "evidence": "the forces of Lucerne, Uri, Schwyz and Nidwalden defeated the army of duke Leopold"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 77,
+     "evidence": "the forces of Lucerne, Uri, Schwyz and Nidwalden defeated the army of duke Leopold"
+    },
+    {
+     "source": "Nidwalden",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 77,
+     "evidence": "the forces of Lucerne, Uri, Schwyz and Nidwalden defeated the army of duke Leopold"
+    },
+    {
+     "source": "Battle of Sempach",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 73,
+     "evidence": "in an open field near the town of Sempach"
+    },
+    {
+     "source": "Arnold von Winkelried",
+     "predicate": "broke the line, by legend, in",
+     "category": "participation",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 74,
+     "evidence": "The story goes that when wave after wave had been broken"
+    },
+    {
+     "source": "Wilhelm Tell",
+     "predicate": "is a legendary hero of",
+     "category": "other",
+     "target": "Swiss Confederation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Wilhelm Tell did not exist"
+    },
+    {
+     "source": "Berne",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederation",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 78,
+     "evidence": "added Berne, Solothurn and Glarus"
+    },
+    {
+     "source": "Solothurn",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederation",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 78,
+     "evidence": "added Berne, Solothurn and Glarus"
+    },
+    {
+     "source": "Glarus",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederation",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 78,
+     "evidence": "added Berne, Solothurn and Glarus"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Habsburg Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "taking even their ancestral seat, the Habsburg itself"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Königsfelden Abbey",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 79,
+     "evidence": "Leopold III’s body was brought to the grand abbey of Königsfelden"
+    },
+    {
+     "source": "Königsfelden Abbey",
+     "predicate": "was built in memory of",
+     "category": "creation",
+     "target": "Albrecht I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "originally built as a memorial to the murdered king Albrecht I"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was merged in memory with",
+     "category": "other",
+     "target": "Leopold of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "got mashed up with that of saint Leopold"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wilhelm of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "William the Courteous, Leopold the Fat, Ernst the Iron and Friedrich with the empty pockets"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Leopold IV of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "William the Courteous, Leopold the Fat, Ernst the Iron and Friedrich with the empty pockets"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ernst the Iron",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "William the Courteous, Leopold the Fat, Ernst the Iron and Friedrich with the empty pockets"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Friedrich IV of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "William the Courteous, Leopold the Fat, Ernst the Iron and Friedrich with the empty pockets"
+    },
+    {
+     "source": "Wernher von Homberg",
+     "predicate": "was reeve of",
+     "category": "rule_and_office",
+     "target": "Swiss Confederation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Wernher von Homberg as imperial reeve for the three cantons"
+    },
+    {
+     "source": "Gotthard Pass",
+     "predicate": "opened trade for",
+     "category": "other",
+     "target": "Uri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "When the Gotthard Pass opened up in the 13th century"
+    }
+   ]
+  }
+ ]
+}

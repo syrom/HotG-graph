@@ -1,0 +1,1619 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 209,
+ "title": "Episode 209 – The First Habsburg Emperor",
+ "url": "https://historyofthegermans.com/2025/10/reichserzschlafmutze/",
+ "published": "2025-10-16",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III",
+      "Friedrich",
+      "Friedrich V",
+      "Friedrich V, archduke of Austria",
+      "emperor Frederick III"
+     ],
+     "type": "PERSON",
+     "description": "First Habsburg emperor, mocked as the imperial arch sleepyhead, who ruled for 53 years.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1415,
+       "end_year": 1415
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1440,
+       "end_year": 1493
+      },
+      {
+       "kind": "death",
+       "start_year": 1493,
+       "end_year": 1493
+      }
+     ]
+    },
+    {
+     "name": "Georg Voigt",
+     "aliases": [
+      "Georg Voigt"
+     ],
+     "type": "PERSON",
+     "description": "Historian who sneered at Frederick III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1878,
+       "end_year": 1878
+      }
+     ]
+    },
+    {
+     "name": "Albrecht V of Austria",
+     "aliases": [
+      "Albrecht II",
+      "Albrecht, King of the Romans",
+      "king Albrecht II"
+     ],
+     "type": "PERSON",
+     "description": "King who died of dysentery before his son was born.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1439,
+       "end_year": 1439
+      }
+     ]
+    },
+    {
+     "name": "Elisabeth of Luxemburg",
+     "aliases": [
+      "Elisabeth",
+      "queen Elisabeth"
+     ],
+     "type": "PERSON",
+     "description": "Widow of Albrecht who had the crown of St. Stephen stolen for her son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1442
+      },
+      {
+       "kind": "death",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Ladislaus Postumus",
+     "aliases": [
+      "Ladislaus",
+      "Ladislaus Postumus",
+      "little Ladislaus",
+      "young Ladislaus"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht born after his death, heir to Hungary, Bohemia and Austria.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1440,
+       "end_year": 1440
+      },
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "emperor Sigismund",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Father of Elisabeth, who ruled Hungary for half a century.",
+     "dates": []
+    },
+    {
+     "name": "Władysław III of Poland",
+     "aliases": [
+      "Wladyslaw III",
+      "Wladyslaw"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland elected king of Hungary, killed at Varna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1444
+      },
+      {
+       "kind": "death",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom split between Ladislaus and Władysław.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom run by a council of barons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1436,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria",
+      "duchy of Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Third realm of Ladislaus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Crown of St. Stephen",
+     "aliases": [
+      "crown of St. Stephen"
+     ],
+     "type": "ARTIFACT",
+     "description": "Sacred crown of Hungary, stolen for the coronation of Ladislaus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Theft of the crown of St. Stephen",
+     "aliases": [
+      "this heist"
+     ],
+     "type": "EVENT",
+     "description": "Break-in at Visegrád Castle by a lady-in-waiting.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Helene Kottanerin",
+     "aliases": [
+      "Helene Kottanerin",
+      "lady Helene"
+     ],
+     "type": "PERSON",
+     "description": "Lady-in-waiting who stole the crown and wrote about it.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Visegrád Castle",
+     "aliases": [
+      "Visegrad Castle"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where the crown was kept.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Pope Sylvester II",
+     "aliases": [
+      "pope Sylvester II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who by tradition gave the crown to King Stephen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "King Stephen",
+      "Stephen I"
+     ],
+     "type": "PERSON",
+     "description": "First king of Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Albrecht VI of Austria",
+     "aliases": [
+      "Albrecht VI"
+     ],
+     "type": "PERSON",
+     "description": "Warlike younger brother of Frederick III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Ernst the Iron",
+     "aliases": [
+      "Ernst the Iron"
+     ],
+     "type": "PERSON",
+     "description": "Father of Frederick III and Albrecht VI.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Cymburga of Masovia",
+     "aliases": [
+      "Cymburga of Masovia"
+     ],
+     "type": "PERSON",
+     "description": "Strong and beautiful mother of Frederick III.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich IV of Tyrol",
+     "aliases": [
+      "Friedrich IV of the Tyrol",
+      "Friedrich IV"
+     ],
+     "type": "PERSON",
+     "description": "Uncle and guardian who refused to give up Styria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1424,
+       "end_year": 1439
+      },
+      {
+       "kind": "death",
+       "start_year": 1439,
+       "end_year": 1439
+      }
+     ]
+    },
+    {
+     "name": "Innsbruck",
+     "aliases": [
+      "Innsbruck"
+     ],
+     "type": "LOCATION",
+     "description": "Birthplace of Frederick III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Tyrol",
+     "aliases": [
+      "Sigismund",
+      "Sigismund of the Tyrol"
+     ],
+     "type": "PERSON",
+     "description": "Cousin and ward of Frederick III.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1427,
+       "end_year": 1427
+      },
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "House of Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose lands were again under one man after 77 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Imperial election of 1440",
+     "aliases": [
+      "the prince-electors unanimously chose Friedrich V of Austria"
+     ],
+     "type": "EVENT",
+     "description": "Unanimous election of Frederick III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "Aeneas Silvio Piccolomini",
+      "Piccolomini"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who moved from the council to the service of Frederick III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1443
+      }
+     ]
+    },
+    {
+     "name": "Imperial Reform",
+     "aliases": [
+      "Reichsreform",
+      "reform of the empire",
+      "Imperial Reform"
+     ],
+     "type": "EVENT",
+     "description": "Call for courts and peace in the empire from the 1420s on.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1425,
+       "end_year": 1425
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire without revenues, courts or peace.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "Council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council that ended the schism but not the abuses.",
+     "dates": []
+    },
+    {
+     "name": "Council of Basel",
+     "aliases": [
+      "Council of Basel"
+     ],
+     "type": "EVENT",
+     "description": "Church council that fell out with the pope and elected its own.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1431,
+       "end_year": 1449
+      }
+     ]
+    },
+    {
+     "name": "Compactata of Prague",
+     "aliases": [
+      "Compactata of Prague/Basel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Agreement that brought Bohemia back to the church.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1436,
+       "end_year": 1436
+      }
+     ]
+    },
+    {
+     "name": "Pope Eugene IV",
+     "aliases": [
+      "Pope Eugene IV",
+      "pope Eugene IV",
+      "Eugene IV",
+      "Eugene",
+      "pope Eugene"
+     ],
+     "type": "PERSON",
+     "description": "Pope who fought the Council of Basel and called the crusade of Varna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1431,
+       "end_year": 1447
+      }
+     ]
+    },
+    {
+     "name": "Antipope Felix V",
+     "aliases": [
+      "Felix V",
+      "antipope Felix V"
+     ],
+     "type": "PERSON",
+     "description": "Former duke of Savoy elected pope by the Council of Basel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1443
+      }
+     ]
+    },
+    {
+     "name": "Council of Ferrara",
+     "aliases": [
+      "Ferrara council"
+     ],
+     "type": "EVENT",
+     "description": "Rival council ordered by Eugene IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1437,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "Friedrich Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor whose name raised hopes.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich the Handsome",
+     "aliases": [
+      "Friedrich the Handsome"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king left out of the count of emperors.",
+     "dates": []
+    },
+    {
+     "name": "Joachim of Fiore",
+     "aliases": [
+      "Joachim of Fiore"
+     ],
+     "type": "PERSON",
+     "description": "Prophet of a Last Emperor.",
+     "dates": []
+    },
+    {
+     "name": "Reformatio Frederici",
+     "aliases": [
+      "Reformatio Frederici"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law of Frederick III against feuding.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Kammergericht",
+     "aliases": [
+      "Kammergericht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Court with lawyers and written proceedings that replaced the Hofgericht.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Hofgericht",
+     "aliases": [
+      "Hofgericht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old royal court of nobles that travelled with the ruler.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "type": "LOCATION",
+     "description": "City of the brilliant court of 1442.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City of the royal coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Zurich",
+     "aliases": [
+      "Zurich"
+     ],
+     "type": "LOCATION",
+     "description": "City that turned to the Habsburgs against its confederates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Swiss Confederation",
+     "aliases": [
+      "Swiss Confederation",
+      "Confederates",
+      "other Swiss"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Confederation that besieged Zurich.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Battle of Varna",
+     "aliases": [
+      "battle that took place at Varna"
+     ],
+     "type": "EVENT",
+     "description": "Bloody defeat of the crusaders on the Black Sea.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Sultan Mehmed II",
+     "aliases": [
+      "Mehmed II"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who was a boy of 12 at the time of the crusade.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1432,
+       "end_year": 1432
+      },
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottomans",
+      "Ottoman Empire",
+      "Turks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Empire that swept through the Balkans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1439,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Fall of Constantinople",
+     "aliases": [
+      "Constantinople was attacked in 1453"
+     ],
+     "type": "EVENT",
+     "description": "End of the Byzantine Empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1453,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Vlad II Dracul",
+     "aliases": [
+      "Vlad II Dracul"
+     ],
+     "type": "PERSON",
+     "description": "Voivode of Wallachia and crusader.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Armagnac War",
+     "aliases": [
+      "Armagnac War"
+     ],
+     "type": "EVENT",
+     "description": "Invasion of French mercenaries that Frederick III had invited.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1444,
+       "end_year": 1445
+      }
+     ]
+    },
+    {
+     "name": "Armagnacs",
+     "aliases": [
+      "Armagnacs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rough mercenaries from the Hundred Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1445
+      }
+     ]
+    },
+    {
+     "name": "Charles VII of France",
+     "aliases": [
+      "king Charles VII of France",
+      "King Charles VII of France"
+     ],
+     "type": "PERSON",
+     "description": "King who sent the mercenaries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Louis XI of France",
+     "aliases": [
+      "dauphin of France"
+     ],
+     "type": "PERSON",
+     "description": "Dauphin who led the mercenaries to Switzerland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Vienna",
+     "aliases": [
+      "Konkordat of Vienna",
+      "Concordat of Vienna"
+     ],
+     "type": "ARTIFACT",
+     "description": "Treaty that gave the pope great influence and income in the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1448,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Pragmatic Sanction of Bourges",
+     "aliases": [
+      "Pragmatic Sanction of Bourges"
+     ],
+     "type": "ARTIFACT",
+     "description": "French law that limited papal power.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1438,
+       "end_year": 1438
+      }
+     ]
+    },
+    {
+     "name": "Diocese of Vienna",
+     "aliases": [
+      "bishopric of Vienna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric that Rudolf IV had wanted and Frederick III obtained.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf IV the Founder",
+     "aliases": [
+      "Rudolf the Founder"
+     ],
+     "type": "PERSON",
+     "description": "Duke who had built St. Stephen's as a cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Imperial coronation of 1452",
+     "aliases": [
+      "crowned emperor in St. Peter’s in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Last imperial coronation in Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of the coronation and wedding of Frederick III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Eleanor of Portugal",
+     "aliases": [
+      "Eleanor of Portugal",
+      "Eleanor"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Frederick III, crowned empress in 1452.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Pope Nicholas V",
+     "aliases": [
+      "pope Nicholas V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who hosted the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Georg Voigt",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Frederick III",
+     "start_year": 1878,
+     "end_year": 1878,
+     "paragraph": 2,
+     "evidence": "In 1878 the historian Georg Voigt sneered"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "His wife, the formidable Elisabeth, daughter of emperor Sigismund"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Elisabeth, daughter of emperor Sigismund"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ladislaus Postumus",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 29,
+     "evidence": "the heir to king Albrecht II, the baby boy Ladislaus Postumus"
+    },
+    {
+     "source": "Elisabeth of Luxemburg",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Ladislaus Postumus",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 20,
+     "evidence": "Elisabeth and her son, whom she named Ladislaus"
+    },
+    {
+     "source": "Władysław III of Poland",
+     "predicate": "was elected king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 17,
+     "evidence": "the Hungarians elected Wladyslaw as king of Hungary"
+    },
+    {
+     "source": "Elisabeth of Luxemburg",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Theft of the crown of St. Stephen",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 18,
+     "evidence": "So Elisabeth had it stolen"
+    },
+    {
+     "source": "Helene Kottanerin",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Theft of the crown of St. Stephen",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 19,
+     "evidence": "the lady who snuck into the vaults of Visegrad Castle, Helene Kottanerin"
+    },
+    {
+     "source": "Theft of the crown of St. Stephen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Visegrád Castle",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 19,
+     "evidence": "the lady who snuck into the vaults of Visegrad Castle"
+    },
+    {
+     "source": "Theft of the crown of St. Stephen",
+     "predicate": "removed",
+     "category": "conflict",
+     "target": "Crown of St. Stephen",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 18,
+     "evidence": "So Elisabeth had it stolen"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "gave, by tradition",
+     "category": "church",
+     "target": "Crown of St. Stephen",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 18,
+     "evidence": "by tradition a papal gift from pope Sylvester II to King Stephen"
+    },
+    {
+     "source": "Crown of St. Stephen",
+     "predicate": "was given, by tradition, to",
+     "category": "rule_and_office",
+     "target": "Stephen I of Hungary",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 18,
+     "evidence": "by tradition a papal gift from pope Sylvester II to King Stephen"
+    },
+    {
+     "source": "Ladislaus Postumus",
+     "predicate": "was crowned with",
+     "category": "rule_and_office",
+     "target": "Crown of St. Stephen",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 20,
+     "evidence": "a boy, on whose head she then placed said crown"
+    },
+    {
+     "source": "Albrecht VI of Austria",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Elisabeth of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "With his help she pushed Wladyslaw III out of western Hungary"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "Ladislaus Postumus",
+     "start_year": 1440,
+     "end_year": 1452,
+     "paragraph": 23,
+     "evidence": "Friedrich, took charge of the boy"
+    },
+    {
+     "source": "Ernst the Iron",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Frederick III",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 25,
+     "evidence": "just when his father, Ernst the Iron, had come to Tyrol"
+    },
+    {
+     "source": "Cymburga of Masovia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Frederick III",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 25,
+     "evidence": "he was the son of Cymburga of Masovia, a famous beauty"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Innsbruck",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 25,
+     "evidence": "He was born in 1415 in Innsbruck"
+    },
+    {
+     "source": "Friedrich IV of Tyrol",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "Emperor Frederick III",
+     "start_year": 1424,
+     "end_year": 1424,
+     "paragraph": 26,
+     "evidence": "he grew up at the court of his uncle Friedrich IV of the Tyrol"
+    },
+    {
+     "source": "Albrecht VI of Austria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Frederick III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Friedrich’s younger brother, the already mentioned Albrecht VI"
+    },
+    {
+     "source": "Friedrich IV of Tyrol",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Tyrol",
+     "start_year": 1427,
+     "end_year": 1427,
+     "paragraph": 29,
+     "evidence": "leaving behind a 12-year-old son by the name of Sigismund"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "Sigismund of Tyrol",
+     "start_year": 1439,
+     "end_year": 1439,
+     "paragraph": 29,
+     "evidence": "Sigismund and the Tyrol were placed under Friedrich’s guardianship"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "up to this point, most powerful Habsburg"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Imperial election of 1440",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 33,
+     "evidence": "the prince-electors unanimously chose Friedrich V of Austria"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1440,
+     "end_year": 1493,
+     "paragraph": 2,
+     "evidence": "He ruled from 1440 to 1493"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "criticised the state of",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Aeneas Silvio Piccolomini expressed it best when he harangued the Germans"
+    },
+    {
+     "source": "Imperial Reform",
+     "predicate": "was meant to change",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1425,
+     "end_year": 1425,
+     "paragraph": 41,
+     "evidence": "the famous Reichsreform, reform of the empire"
+    },
+    {
+     "source": "Council of Basel",
+     "predicate": "agreed",
+     "category": "church",
+     "target": "Compactata of Prague",
+     "start_year": 1436,
+     "end_year": 1436,
+     "paragraph": 49,
+     "evidence": "The Compactata of Prague/Basel were agreed"
+    },
+    {
+     "source": "Compactata of Prague",
+     "predicate": "brought back to the church",
+     "category": "church",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1436,
+     "end_year": 1436,
+     "paragraph": 49,
+     "evidence": "Bohemia returned to the bosom of mother church"
+    },
+    {
+     "source": "Pope Eugene IV",
+     "predicate": "fought against",
+     "category": "church",
+     "target": "Council of Basel",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 51,
+     "evidence": "Eugene IV first tried to simply dissolve the council"
+    },
+    {
+     "source": "Pope Eugene IV",
+     "predicate": "called",
+     "category": "church",
+     "target": "Council of Ferrara",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 51,
+     "evidence": "he ordered the council to move to Ferrara"
+    },
+    {
+     "source": "Council of Basel",
+     "predicate": "elected as pope",
+     "category": "church",
+     "target": "Antipope Felix V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Basel council elected a new pope, Felix V"
+    },
+    {
+     "source": "Council of Basel",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Pope Eugene IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Basel suspended and then deposed pope Eugene IV"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "mandated",
+     "category": "church",
+     "target": "Council of Basel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "The Council of Constance had mandated a series of subsequent church councils"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "raised hopes for",
+     "category": "other",
+     "target": "Emperor Frederick III",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 61,
+     "evidence": "that age-old prophecy of Joachim of Fiore that there would be a Last Emperor"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "took his name after",
+     "category": "other",
+     "target": "Emperor Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "to appear closer to the legendary Hohenstaufen emperors Friedrich Barbarossa and Friedrich II"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "ignored in counting",
+     "category": "other",
+     "target": "Friedrich the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "conveniently writing his ancestor Friedrich the Handsome out of history"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was crowned king in",
+     "category": "rule_and_office",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "his imperial progress to his coronation in Aachen"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Reformatio Frederici",
+     "start_year": 1442,
+     "end_year": 1442,
+     "paragraph": 69,
+     "evidence": "Friedrich issued the Reformatio Frederici, his first stab at imperial reform"
+    },
+    {
+     "source": "Reformatio Frederici",
+     "predicate": "was issued in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1442,
+     "end_year": 1442,
+     "paragraph": 69,
+     "evidence": "In 1442 he held court in Frankfurt"
+    },
+    {
+     "source": "Reformatio Frederici",
+     "predicate": "was a first step of",
+     "category": "rule_and_office",
+     "target": "Imperial Reform",
+     "start_year": 1442,
+     "end_year": 1442,
+     "paragraph": 69,
+     "evidence": "his first stab at imperial reform"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Friedrich III established the Kammergericht as a replacement for the Hofgericht"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Hofgericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Friedrich III established the Kammergericht as a replacement for the Hofgericht"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "was secretary to",
+     "category": "rule_and_office",
+     "target": "Antipope Felix V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "even served as private secretary to antipope Felix V"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "was adviser to",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick III",
+     "start_year": 1443,
+     "end_year": 1443,
+     "paragraph": 79,
+     "evidence": "Friedrich picked up one of his most important advisers in Basel"
+    },
+    {
+     "source": "Pope Eugene IV",
+     "predicate": "called for",
+     "category": "church",
+     "target": "Battle of Varna",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 82,
+     "evidence": "pope Eugene IV believed it was time for a final push to drive the Turks out"
+    },
+    {
+     "source": "Władysław III of Poland",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Varna",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 84,
+     "evidence": "The young king of Poland and Hungary fell, his body was never found"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Varna",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 84,
+     "evidence": "Still the crusaders lost"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 82,
+     "evidence": "ruled by a 12-year-old boy, Mehmed II"
+    },
+    {
+     "source": "Vlad II Dracul",
+     "predicate": "took part in the crusade of",
+     "category": "participation",
+     "target": "Battle of Varna",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 83,
+     "evidence": "Vlad II Dracul, the voivode of Wallachia"
+    },
+    {
+     "source": "Battle of Varna",
+     "predicate": "left without help before",
+     "category": "conflict",
+     "target": "Fall of Constantinople",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 84,
+     "evidence": "no European forces came down landside"
+    },
+    {
+     "source": "Zurich",
+     "predicate": "asked for help",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "Zurich then sought support from the Habsburgs, specifically Friedrich III"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Zurich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "The Confederates besieged Zurich"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "asked for help",
+     "category": "alliance_and_politics",
+     "target": "Charles VII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 90,
+     "evidence": "formally addressed to king Charles VII of France"
+    },
+    {
+     "source": "Charles VII of France",
+     "predicate": "sent",
+     "category": "conflict",
+     "target": "Armagnacs",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 91,
+     "evidence": "sent an army of allegedly 20,000 to Switzerland"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Armagnacs",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 92,
+     "evidence": "The dauphin of France took these mercenaries to Switzerland"
+    },
+    {
+     "source": "Armagnacs",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Armagnac War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "The Armagnacs had enough and retreated into Alsace"
+    },
+    {
+     "source": "Armagnac War",
+     "predicate": "damaged the standing of",
+     "category": "other",
+     "target": "Emperor Frederick III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "These disasters wiped out whatever goodwill Friedrich had had in the empire"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Armagnac War",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 92,
+     "evidence": "Of the 2,000 Swiss, 1,500 lay dead"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "concluded",
+     "category": "church",
+     "target": "Concordat of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 102,
+     "evidence": "The settlement that Friedrich and his aides negotiated"
+    },
+    {
+     "source": "Concordat of Vienna",
+     "predicate": "gave influence to",
+     "category": "church",
+     "target": "Pope Eugene IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 106,
+     "evidence": "Friedrich III handed pope Eugene everything and the kitchen sink"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "gained",
+     "category": "church",
+     "target": "Diocese of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 107,
+     "evidence": "the establishment of the much longed-for bishopric of Vienna"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eleanor of Portugal",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 108,
+     "evidence": "he got married there too, to Eleanor of Portugal"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was crowned emperor in",
+     "category": "rule_and_office",
+     "target": "Imperial coronation of 1452",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 109,
+     "evidence": "On March 19, 1452 he was crowned emperor in St. Peter’s in Rome"
+    },
+    {
+     "source": "Eleanor of Portugal",
+     "predicate": "was crowned empress in",
+     "category": "rule_and_office",
+     "target": "Imperial coronation of 1452",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 109,
+     "evidence": "as was his wife"
+    },
+    {
+     "source": "Imperial coronation of 1452",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 109,
+     "evidence": "crowned emperor in St. Peter’s in Rome"
+    },
+    {
+     "source": "Pope Nicholas V",
+     "predicate": "hosted",
+     "category": "participation",
+     "target": "Imperial coronation of 1452",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 109,
+     "evidence": "splendid festivities hosted by the new pope Nicholas V"
+    },
+    {
+     "source": "Rudolf IV the Founder",
+     "predicate": "had prepared the way for",
+     "category": "church",
+     "target": "Diocese of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 107,
+     "evidence": "Rudolf the Founder had built the church of St. Stephen in Vienna as a cathedral"
+    }
+   ]
+  }
+ ]
+}

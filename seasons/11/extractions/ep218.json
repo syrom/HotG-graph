@@ -1,0 +1,1443 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 218,
+ "title": "Episode 218 – Of Hedgehogs and Herons",
+ "url": "https://historyofthegermans.com/2025/12/218/",
+ "published": "2025-12-11",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian",
+      "Maximilian of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Young duke who won at Guinegate and lost his wife, children and power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Mary of Burgundy",
+     "aliases": [
+      "Marie of Burgundy",
+      "Marie",
+      "Mary of Burgundy"
+     ],
+     "type": "PERSON",
+     "description": "Duchess who died at the age of 26 after a fall from her horse.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1482
+      },
+      {
+       "kind": "death",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Louis XI of France",
+     "aliases": [
+      "Louis XI",
+      "Louis",
+      "king Louis XI of France",
+      "Industrious Spider"
+     ],
+     "type": "PERSON",
+     "description": "King of France who wore the Burgundians down by war, bribes and propaganda.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "War of the Burgundian Succession",
+     "aliases": [
+      "Burgundian war",
+      "Burgundian War"
+     ],
+     "type": "EVENT",
+     "description": "War between France and the Habsburgs over the Burgundian lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Ghent",
+     "aliases": [
+      "Ghent"
+     ],
+     "type": "LOCATION",
+     "description": "City that swore allegiance and then turned against Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "St. Omer",
+     "aliases": [
+      "St. Omer"
+     ],
+     "type": "LOCATION",
+     "description": "City in Artois relieved by Maximilian's generals.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Valenciennes",
+     "aliases": [
+      "Valenciennes"
+     ],
+     "type": "LOCATION",
+     "description": "City relieved by Maximilian's generals.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Cambrai",
+     "aliases": [
+      "Cambrai"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial city handed back by Louis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III",
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who threatened imperial war but could send no help.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Charles the Bold",
+     "aliases": [
+      "Charles the Bold",
+      "Charles the Reckless"
+     ],
+     "type": "PERSON",
+     "description": "Late duke who left empty coffers.",
+     "dates": []
+    },
+    {
+     "name": "Matthias Corvinus",
+     "aliases": [
+      "Matthias Hunyadi"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary who invaded Styria and later attacked Vienna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Land invaded by the Hungarians and raided by the Turks.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Tyrol",
+     "aliases": [
+      "Sigismund of Tyrol",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Cousin who sent a bill instead of help.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "Land that Sigismund wanted to sell to the Wittelsbachs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Albrecht IV of Bavaria-Munich",
+     "aliases": [
+      "Albrecht IV of Bayern-München"
+     ],
+     "type": "PERSON",
+     "description": "Duke who tried to buy Tyrol and Further Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "House of Wittelsbach",
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich rivals of the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "House of Habsburg",
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty with only one male heir.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Margaret of York",
+     "aliases": [
+      "Margaret of York",
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Edward IV who worked for the English alliance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "King of England drawn into an alliance with Burgundy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "François II of Brittany",
+     "aliases": [
+      "duke François of Brittany"
+     ],
+     "type": "PERSON",
+     "description": "Duke of independent Brittany and ally against France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Brittany",
+     "aliases": [
+      "Brittany"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy still independent of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Ferdinand II of Aragon",
+     "aliases": [
+      "Ferdinand of Aragon"
+     ],
+     "type": "PERSON",
+     "description": "King who unified Spain by marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Isabella I of Castile",
+     "aliases": [
+      "Isabella of Castile"
+     ],
+     "type": "PERSON",
+     "description": "Queen who unified Spain by marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Spain"
+     ],
+     "type": "LOCATION",
+     "description": "New major power that sided with the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Guelders",
+     "aliases": [
+      "Guelders",
+      "duchy of Guelders"
+     ],
+     "type": "LOCATION",
+     "description": "Province of castles and marshes in revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Holland",
+     "aliases": [
+      "Holland"
+     ],
+     "type": "LOCATION",
+     "description": "County split between Cods and Hooks.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Hook and Cod wars",
+     "aliases": [
+      "eternal conflict between Cods and Hooks"
+     ],
+     "type": "EVENT",
+     "description": "Old feud in Holland rekindled by French money.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1478,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Philip the Handsome",
+     "aliases": [
+      "Philip",
+      "Philipp",
+      "little Philip"
+     ],
+     "type": "PERSON",
+     "description": "Son and heir of Mary, kept by the estates in Ghent.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1478,
+       "end_year": 1478
+      },
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Estates General of the Netherlands",
+     "aliases": [
+      "Estates General"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly that made peace with France over Maximilian's head.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Order of the Golden Fleece",
+     "aliases": [
+      "Order of the Golden Fleece",
+      "Golden Fleece"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Burgundian order of knights.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1479,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Battle of Guinegate",
+     "aliases": [
+      "battle of Guinegate",
+      "Guinegate"
+     ],
+     "type": "EVENT",
+     "description": "First great victory of Maximilian, on 7 August 1479.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1479,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "Thérouanne",
+     "aliases": [
+      "Thérouanne"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged before the battle of Guinegate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1479,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "Philippe de Crèvecœur",
+     "aliases": [
+      "Philippe de Crèvecœur"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the French army at Guinegate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1479,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "Leopold III of Austria",
+     "aliases": [
+      "Leopold III"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor who died with his men at Sempach.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Sempach",
+     "aliases": [
+      "battle of Sempach"
+     ],
+     "type": "EVENT",
+     "description": "Battle remembered at Guinegate.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Beer tax of 1480",
+     "aliases": [
+      "a beer tax"
+     ],
+     "type": "EVENT",
+     "description": "Tax that set off a string of rebellions.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1480,
+       "end_year": 1480
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "Margaret",
+      "Margarethe",
+      "little Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Maximilian promised to the dauphin at the age of two.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1480,
+       "end_year": 1480
+      },
+      {
+       "kind": "activity",
+       "start_year": 1480,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Death of Mary of Burgundy",
+     "aliases": [
+      "She landed on a tree trunk"
+     ],
+     "type": "EVENT",
+     "description": "Riding accident while hunting herons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Church of Our Lady in Bruges",
+     "aliases": [
+      "Church of Our Lady in Bruges"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial church of Mary of Burgundy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Albrecht Dürer",
+     "aliases": [
+      "Albrecht Dürer"
+     ],
+     "type": "PERSON",
+     "description": "Artist of the Death of the Virgin.",
+     "dates": []
+    },
+    {
+     "name": "Death of the Virgin",
+     "aliases": [
+      "Death of the Virgin"
+     ],
+     "type": "ARTIFACT",
+     "description": "Work showing the last moments of Mary of Burgundy as those of the Virgin.",
+     "dates": []
+    },
+    {
+     "name": "Johannes Trithemius",
+     "aliases": [
+      "Johannes Trithemius",
+      "Trithemius"
+     ],
+     "type": "PERSON",
+     "description": "Abbot and reputed magician said to have called up Mary's ghost.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1507,
+       "end_year": 1507
+      }
+     ]
+    },
+    {
+     "name": "Doctor Faustus legend",
+     "aliases": [
+      "Dr. Faustus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Tale that grew out of the story of the ghost.",
+     "dates": []
+    },
+    {
+     "name": "Philippe de Commynes",
+     "aliases": [
+      "Philippe de Commynes"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who tells of the joy of Louis XI.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Charles VIII of France",
+     "aliases": [
+      "Charles VIII",
+      "dauphin Charles"
+     ],
+     "type": "PERSON",
+     "description": "Son of Louis XI, engaged to little Margaret.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1480,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "William de la Marck",
+     "aliases": [
+      "William de la Marck",
+      "Boar of the Ardennes"
+     ],
+     "type": "PERSON",
+     "description": "Brutal nobleman who killed the bishop of Liège.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Louis of Bourbon",
+     "aliases": [
+      "Louis of Bourbon"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Liège murdered by William de la Marck.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Liège",
+     "aliases": [
+      "Liège"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by William de la Marck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Arras (1482)",
+     "aliases": [
+      "The treaty the estates negotiated with king Louis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace that gave Burgundy and Artois to France as the dowry of Margaret.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1482,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Artois",
+     "aliases": [
+      "Artois"
+     ],
+     "type": "LOCATION",
+     "description": "Land given to France as part of the dowry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "Flanders",
+      "county of Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Richest land, recognised as a fief of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [
+      "Bruges"
+     ],
+     "type": "LOCATION",
+     "description": "City where Mary was buried.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "City under fire from the Hungarians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "John the Fearless",
+     "aliases": [
+      "John the Fearless"
+     ],
+     "type": "PERSON",
+     "description": "Duke murdered on orders of the dauphin.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Mary of Burgundy",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 7,
+     "evidence": "the wedding night of Maximilian of Habsburg and Marie of Burgundy"
+    },
+    {
+     "source": "Ghent",
+     "predicate": "swore allegiance to",
+     "category": "rule_and_office",
+     "target": "Emperor Maximilian I",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 11,
+     "evidence": "the citizens of Ghent swore him allegiance as the new duke"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "relieved",
+     "category": "conflict",
+     "target": "St. Omer",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 12,
+     "evidence": "to relieve the cities of St. Omer and Valenciennes"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "relieved",
+     "category": "conflict",
+     "target": "Valenciennes",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 12,
+     "evidence": "to relieve the cities of St. Omer and Valenciennes"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "gave up",
+     "category": "rule_and_office",
+     "target": "Cambrai",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 12,
+     "evidence": "as well as the imperial city of Cambrai"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Louis XI of France",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 13,
+     "evidence": "accompanied by the threat of imperial war"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1477,
+     "end_year": 1483,
+     "paragraph": 8,
+     "evidence": "attacks by the Industrious Spider, king Louis XI of France"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1477,
+     "end_year": 1483,
+     "paragraph": 37,
+     "evidence": "As we follow the Burgundian war"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "had formally declared war on Friedrich III and invaded Styria"
+    },
+    {
+     "source": "Sigismund of Tyrol",
+     "predicate": "refused to support",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 18,
+     "evidence": "sent Maximilian a bill for 150,000 gulden of reparations"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "paid",
+     "category": "alliance_and_politics",
+     "target": "Sigismund of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the annual subsidy of 50,000 gulden he received from Louis XI"
+    },
+    {
+     "source": "Albrecht IV of Bavaria-Munich",
+     "predicate": "wanted to buy",
+     "category": "alliance_and_politics",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "in the process of selling the Tyrol and Further Austria"
+    },
+    {
+     "source": "Albrecht IV of Bavaria-Munich",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the House of Wittelsbach, specifically Albrecht IV of Bayern-München"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Edward IV of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The sister of king Edward IV was dragging her brother"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "one person Maximilian could rely on to rally power to his side"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "into a military alliance with Burgundy"
+    },
+    {
+     "source": "François II of Brittany",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1481,
+     "end_year": 1481,
+     "paragraph": 59,
+     "evidence": "The alliance with Brittany was signed"
+    },
+    {
+     "source": "François II of Brittany",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Brittany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "came duke François of Brittany"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Isabella I of Castile",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 22,
+     "evidence": "Ferdinand of Aragon and Isabella of Castile had married in 1469"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Spain",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 22,
+     "evidence": "thereby unified Spain"
+    },
+    {
+     "source": "Isabella I of Castile",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Spain",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 22,
+     "evidence": "thereby unified Spain"
+    },
+    {
+     "source": "Spain",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 22,
+     "evidence": "Spain swung behind the empire and against the kingdom of France"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "funded",
+     "category": "conflict",
+     "target": "Hook and Cod wars",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 31,
+     "evidence": "Louis’ money had rekindled the eternal conflict between Cods and Hooks"
+    },
+    {
+     "source": "Hook and Cod wars",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Holland",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 31,
+     "evidence": "The second theatre was in Holland"
+    },
+    {
+     "source": "Duchy of Guelders",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Maximilian I",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 32,
+     "evidence": "the province rose up"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Louis XI of France",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 39,
+     "evidence": "once again offered a truce to last one year"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 40,
+     "evidence": "in June 1478 Marie gave birth to a boy"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 40,
+     "evidence": "in June 1478 Marie gave birth to a boy"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "showed to the people",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 40,
+     "evidence": "to the market square and showed his naked body to the people"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Thérouanne",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 43,
+     "evidence": "They enveloped the city of Thérouanne"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Guinegate",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 50,
+     "evidence": "The victory of Guinegate was Maximilian’s first major success"
+    },
+    {
+     "source": "Battle of Guinegate",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 44,
+     "evidence": "the two armies came together near the village of Guinegate"
+    },
+    {
+     "source": "Philippe de Crèvecœur",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Guinegate",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 45,
+     "evidence": "the overall commander of the French forces, Philippe de Crèvecœur"
+    },
+    {
+     "source": "Order of the Golden Fleece",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Guinegate",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 42,
+     "evidence": "including the members of the Order of the Golden Fleece"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Leopold III at the battle of Sempach"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "like his ancestor, Maximilian refused to leave the men"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "introduced",
+     "category": "rule_and_office",
+     "target": "Beer tax of 1480",
+     "start_year": 1480,
+     "end_year": 1480,
+     "paragraph": 55,
+     "evidence": "when Maximilian introduced a beer tax in the spring of 1480"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": 1480,
+     "end_year": 1480,
+     "paragraph": 56,
+     "evidence": "the baptism of their daughter Margaret"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": 1480,
+     "end_year": 1480,
+     "paragraph": 56,
+     "evidence": "the baptism of their daughter Margaret"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "died in",
+     "category": "other",
+     "target": "Death of Mary of Burgundy",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 62,
+     "evidence": "before she died on March 27th"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Church of Our Lady in Bruges",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 65,
+     "evidence": "accompany her coffin to the Church of Our Lady in Bruges"
+    },
+    {
+     "source": "Church of Our Lady in Bruges",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "accompany her coffin to the Church of Our Lady in Bruges"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Death of the Virgin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "its apotheosis in Albrecht Dürer’s Death of the Virgin"
+    },
+    {
+     "source": "Death of the Virgin",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Mary of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "showing Mary’s last moments"
+    },
+    {
+     "source": "Johannes Trithemius",
+     "predicate": "was said to have conjured up",
+     "category": "other",
+     "target": "Mary of Burgundy",
+     "start_year": 1507,
+     "end_year": 1507,
+     "paragraph": 66,
+     "evidence": "to conjure up his first wife, Mary of Burgundy"
+    },
+    {
+     "source": "Johannes Trithemius",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "Doctor Faustus legend",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "This story became the source for the story of Dr. Faustus"
+    },
+    {
+     "source": "Philippe de Commynes",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Louis XI of France",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 68,
+     "evidence": "as the chronicler Philippe de Commynes reports"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles VIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "His son, the future Charles VIII, was still only 12 years old"
+    },
+    {
+     "source": "Estates General of the Netherlands",
+     "predicate": "opposed",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 69,
+     "evidence": "demanded a share in the guardianship of the ducal children"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "William de la Marck",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 73,
+     "evidence": "opened another frontier and unleashed William de la Marck"
+    },
+    {
+     "source": "William de la Marck",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Louis of Bourbon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "by his own hands killed its bishop, Louis of Bourbon"
+    },
+    {
+     "source": "Louis of Bourbon",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Liège",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "killed its bishop, Louis of Bourbon"
+    },
+    {
+     "source": "William de la Marck",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Liège",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "took over the city and by his own hands killed its bishop"
+    },
+    {
+     "source": "Estates General of the Netherlands",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Arras (1482)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "The treaty the estates negotiated with king Louis set forth"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Arras (1482)",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 78,
+     "evidence": "signed the treaty in March 1483"
+    },
+    {
+     "source": "Treaty of Arras (1482)",
+     "predicate": "gave to France",
+     "category": "alliance_and_politics",
+     "target": "Artois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "should include the duchy and county of Burgundy, the Artois"
+    },
+    {
+     "source": "Treaty of Arras (1482)",
+     "predicate": "recognised as a French fief",
+     "category": "rule_and_office",
+     "target": "County of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "The county of Flanders was recognised as a fief of France"
+    },
+    {
+     "source": "Margaret of Austria",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Charles VIII of France",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 71,
+     "evidence": "sought a marriage between the dauphin Charles and his 2-year-old daughter Margarethe"
+    },
+    {
+     "source": "Estates General of the Netherlands",
+     "predicate": "was guardian of",
+     "category": "rule_and_office",
+     "target": "Philip the Handsome",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 76,
+     "evidence": "under the sole guardianship of the Estates General in Ghent"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 78,
+     "evidence": "Matthias Hunyadi’s cannon were breaking the walls of Vienna"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 77,
+     "evidence": "since peace was now reigning across the lands"
+    }
+   ]
+  }
+ ]
+}
