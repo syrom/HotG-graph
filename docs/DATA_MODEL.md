@@ -18,7 +18,7 @@ The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same wh
 | `aliases` | Other names used in the podcast |
 | `dates` | See below |
 | `appearances` | List of `season`, `episode` and `source`: `extracted` (found while reading the episode, by the model or in the notes) or `text_match` (an unambiguous name found in the transcript) |
-| `mentions` | Number of sections in which the entity was extracted. Seasons 5, 6, 7, 9, 10 and 11 were read by whole episode, except 164, so their numbers are lower |
+| `mentions` | Number of sections in which the entity was extracted. Seasons 4, 5, 6, 7, 9, 10 and 11 were read by whole episode, except 164, so their numbers are lower |
 | `connections` | Number of distinct linked entities |
 | `x`, `y` | Layout position |
 
@@ -44,7 +44,7 @@ All dates are whole years. `birth` and `death` are used for people, `start` and 
 | `relation` | Short past-tense phrase, for example "was parent of" |
 | `directed` | False for symmetric relations such as marriage |
 | `metadata.category` | family, rule_and_office, conflict, alliance_and_politics, church, participation, place, membership, creation or other |
-| `metadata.start_year`, `end_year` | Years of the relation, if stated |
+| `metadata.start_year`, `end_year` | Years of the relation, if stated. If the podcast gives only the end ("until 1247") or only the start, both fields hold that one year |
 | `metadata.evidence` | List of `season`, `episode`, `paragraph` and verbatim `quote` |
 
 ## Corrections in a season's `overrides.json`

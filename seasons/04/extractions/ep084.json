@@ -1,0 +1,1350 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 84,
+ "title": "Episode 84 - The Art of Hunting with Birds",
+ "url": "https://historyofthegermans.com/2026/01/art-of-hunting-with-birds/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Obsessive falconer who trusted observation more than the authority of Aristotle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1227,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "De arte venandi cum avibus",
+     "aliases": [
+      "De Arte venandi cum Avibus",
+      "The Art of Hunting with Birds",
+      "famous falconry book",
+      "de arte venandi cum avibus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Falconry book of Frederick II, known from a splendid manuscript of about 1260 and based on his own observations.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "LOCATION",
+     "description": "Former capital of the Palatinate and home of the Bibliotheca Palatina.",
+     "dates": []
+    },
+    {
+     "name": "Church of the Holy Spirit, Heidelberg",
+     "aliases": [
+      "Heiliggeistkirche",
+      "Church of the Holy Spirit"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Heidelberg, built between 1398 and 1515.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1398,
+       "end_year": 1398
+      }
+     ]
+    },
+    {
+     "name": "Bibliotheca Palatina",
+     "aliases": [
+      "Bibliotheca Palatina"
+     ],
+     "type": "ARTIFACT",
+     "description": "Greatest library of Renaissance Germany, taken to Rome after 1622.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1622,
+       "end_year": 1622
+      }
+     ]
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "University of Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University served by the Bibliotheca Palatina.",
+     "dates": []
+    },
+    {
+     "name": "Counts palatine on the Rhine",
+     "aliases": [
+      "counts palatine on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who built up the library.",
+     "dates": []
+    },
+    {
+     "name": "Catholic League",
+     "aliases": [
+      "Catholic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance that sacked the Palatinate in 1622.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1622,
+       "end_year": 1622
+      }
+     ]
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Calvinist territory sacked in 1622.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1622,
+       "end_year": 1622
+      }
+     ]
+    },
+    {
+     "name": "Count Tilly",
+     "aliases": [
+      "Count Tilly"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the Bavarian troops who seized the library.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1622,
+       "end_year": 1622
+      }
+     ]
+    },
+    {
+     "name": "Sack of Heidelberg (1622)",
+     "aliases": [
+      "sacked the Calvinist Palatinate"
+     ],
+     "type": "EVENT",
+     "description": "Seizure of the Palatinate and its library.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1622,
+       "end_year": 1622
+      }
+     ]
+    },
+    {
+     "name": "Lorsch Gospels",
+     "aliases": [
+      "Evangeliar of Lorsch"
+     ],
+     "type": "ARTIFACT",
+     "description": "Manuscript made about 810 at the court of Charlemagne, now split between Rome and Alba Iulia.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 810,
+       "end_year": 810
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor at whose court the Lorsch Gospels were made.",
+     "dates": []
+    },
+    {
+     "name": "Vatican Library",
+     "aliases": [
+      "Vatican Library"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Library holding one half of the Lorsch Gospels.",
+     "dates": []
+    },
+    {
+     "name": "Alba Iulia",
+     "aliases": [
+      "Alba Iulia"
+     ],
+     "type": "LOCATION",
+     "description": "Town in Transylvania with the other half.",
+     "dates": []
+    },
+    {
+     "name": "Foggia",
+     "aliases": [
+      "Foggia"
+     ],
+     "type": "LOCATION",
+     "description": "Small town that became the effective capital, perhaps for the sake of falconry.",
+     "dates": []
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo"
+     ],
+     "type": "LOCATION",
+     "description": "Older capital of the kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Michael Scot",
+     "aliases": [
+      "Michael Scot"
+     ],
+     "type": "PERSON",
+     "description": "Astrologer and translator of Aristotle.",
+     "dates": []
+    },
+    {
+     "name": "Aristotle",
+     "aliases": [
+      "Aristotle",
+      "Prince of Philosophers"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher whose claims on birds Frederick checked and corrected.",
+     "dates": []
+    },
+    {
+     "name": "Liber animalium",
+     "aliases": [
+      "Liber Animalium",
+      "de Animalis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Aristotle's work on animals.",
+     "dates": []
+    },
+    {
+     "name": "Albertus Magnus",
+     "aliases": [
+      "Albertus Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who used the new translations.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Aquinas",
+     "aliases": [
+      "Thomas Aquinas"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who used the new translations.",
+     "dates": []
+    },
+    {
+     "name": "Thomas of Antioch",
+     "aliases": [
+      "Thomas of Antioch"
+     ],
+     "type": "PERSON",
+     "description": "Court doctor who had studied in Baghdad.",
+     "dates": []
+    },
+    {
+     "name": "Baghdad",
+     "aliases": [
+      "Baghdad"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Thomas of Antioch studied medicine.",
+     "dates": []
+    },
+    {
+     "name": "University of Salerno",
+     "aliases": [
+      "University of Salerno"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Leading medical faculty in Christian Europe.",
+     "dates": []
+    },
+    {
+     "name": "Jacobus Ruffus",
+     "aliases": [
+      "Jacobus Ruffus"
+     ],
+     "type": "PERSON",
+     "description": "Author of the first medieval book on veterinary medicine.",
+     "dates": []
+    },
+    {
+     "name": "Al-Kamil",
+     "aliases": [
+      "Sultan Al Malik of Egypt",
+      "Al Kamil"
+     ],
+     "type": "PERSON",
+     "description": "Sultan of Egypt in regular exchange with Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "kingdom of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom turned into an absolutist regime.",
+     "dates": []
+    },
+    {
+     "name": "Salimbene di Parma",
+     "aliases": [
+      "Salimbene di Parma"
+     ],
+     "type": "PERSON",
+     "description": "Franciscan monk who compared Frederick to the ten plagues and accused him of experiments on people.",
+     "dates": []
+    },
+    {
+     "name": "Franciscan Order",
+     "aliases": [
+      "Franciscan monk"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order of Salimbene.",
+     "dates": []
+    },
+    {
+     "name": "Leonardo Fibonacci",
+     "aliases": [
+      "Leonardo Fibonacci"
+     ],
+     "type": "PERSON",
+     "description": "Great mathematician whom Frederick met.",
+     "dates": []
+    },
+    {
+     "name": "Ibn Sab'in",
+     "aliases": [
+      "Ibn Saib"
+     ],
+     "type": "PERSON",
+     "description": "Arab philosopher and author of the Sicilian Questions.",
+     "dates": []
+    },
+    {
+     "name": "Sicilian Questions",
+     "aliases": [
+      "Sicilian Questions"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book answering questions allegedly posed by Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Jacob ben Anatoli",
+     "aliases": [
+      "Jakob ben Anatoli"
+     ],
+     "type": "PERSON",
+     "description": "Jewish scholar at the court who reported debates on Maimonides.",
+     "dates": []
+    },
+    {
+     "name": "Maimonides",
+     "aliases": [
+      "Maimonides"
+     ],
+     "type": "PERSON",
+     "description": "Jewish philosopher debated at Frederick's court.",
+     "dates": []
+    },
+    {
+     "name": "Judah ben Solomon",
+     "aliases": [
+      "Juda ben Salomon"
+     ],
+     "type": "PERSON",
+     "description": "Jewish scholar and translator who reported debates on the Talmud.",
+     "dates": []
+    },
+    {
+     "name": "Talmud",
+     "aliases": [
+      "Talmud"
+     ],
+     "type": "ARTIFACT",
+     "description": "Primary source of Jewish law and theology.",
+     "dates": []
+    },
+    {
+     "name": "Court of Frederick II",
+     "aliases": [
+      "Frederick’s court",
+      "his court"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Court of Christian, Jewish and Arabic scholars.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Thomas of Monmouth",
+     "aliases": [
+      "Thomas of Monmouth"
+     ],
+     "type": "PERSON",
+     "description": "Monk of Norwich whose book started the blood libel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1177,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "The Life and Miracles of St. William",
+     "aliases": [
+      "The Life and Miracles of St. William of Norfolk"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book that spread the false accusation of ritual murder.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1177,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "William of Norwich",
+     "aliases": [
+      "William was a 12-year-old boy"
+     ],
+     "type": "PERSON",
+     "description": "Boy whose death was falsely blamed on Jews.",
+     "dates": []
+    },
+    {
+     "name": "Theobald of Cambridge",
+     "aliases": [
+      "brother Theobald of Cambridge"
+     ],
+     "type": "PERSON",
+     "description": "Convert quoted as a witness for the false accusation.",
+     "dates": []
+    },
+    {
+     "name": "Norwich",
+     "aliases": [
+      "Norwich"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Benedictine abbey of Thomas of Monmouth.",
+     "dates": []
+    },
+    {
+     "name": "Fulda blood libel case",
+     "aliases": [
+      "killed 34 of their Jewish neighbours"
+     ],
+     "type": "EVENT",
+     "description": "Killing of 34 Jews of Fulda after five children died in a fire at Christmas.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Jews of Fulda",
+     "aliases": [
+      "34 of their Jewish neighbours"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Jewish community that lost 34 members.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Fulda",
+     "aliases": [
+      "Fulda"
+     ],
+     "type": "LOCATION",
+     "description": "Town whose citizens killed their Jewish neighbours.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Trial on the blood libel at Hagenau",
+     "aliases": [
+      "staged a huge public trial"
+     ],
+     "type": "EVENT",
+     "description": "Public hearing of 1236 at which experts proved the accusation false.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Hagenau",
+     "aliases": [
+      "Hagenau"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial palace where the case was brought.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor under whom the Jews came under imperial protection.",
+     "dates": []
+    },
+    {
+     "name": "Roger II of Sicily",
+     "aliases": [
+      "Roger II"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Frederick, who also had Arabic and Jewish scholars at court.",
+     "dates": []
+    },
+    {
+     "name": "Manfred of Sicily",
+     "aliases": [
+      "his son Manfred"
+     ],
+     "type": "PERSON",
+     "description": "Son named as translator of a Hebrew text.",
+     "dates": []
+    },
+    {
+     "name": "Hans Martin Schaller",
+     "aliases": [
+      "Hans Martin Schaller"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who called Frederick a very pious monarch.",
+     "dates": []
+    },
+    {
+     "name": "Louis IX of France",
+     "aliases": [
+      "Louis IX of France",
+      "Louis IX"
+     ],
+     "type": "PERSON",
+     "description": "Pious king, who bought the Crown of Thorns and had the Talmud burned.",
+     "dates": []
+    },
+    {
+     "name": "Crown of Thorns",
+     "aliases": [
+      "Crown of Thorns"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relic bought from Constantinople.",
+     "dates": []
+    },
+    {
+     "name": "Sainte-Chapelle",
+     "aliases": [
+      "Sainte-Chapelle"
+     ],
+     "type": "ARTIFACT",
+     "description": "Gothic chapel in Paris built for the Crown of Thorns.",
+     "dates": []
+    },
+    {
+     "name": "Henry III of England",
+     "aliases": [
+      "King Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Pious king who robbed the Jews and made them wear badges.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso X of Castile",
+     "aliases": [
+      "Alfonso X of Castile"
+     ],
+     "type": "PERSON",
+     "description": "Another exceptional ruler with learned interests.",
+     "dates": []
+    },
+    {
+     "name": "Philip II Augustus of France",
+     "aliases": [
+      "Philippe Auguste"
+     ],
+     "type": "PERSON",
+     "description": "Smartest political operator of the time.",
+     "dates": []
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "Richard the Lionheart"
+     ],
+     "type": "PERSON",
+     "description": "Perhaps the best fighter of the time.",
+     "dates": []
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowicz"
+     ],
+     "type": "PERSON",
+     "description": "Historian known for hero worship of Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Hubert Houben",
+     "aliases": [
+      "Hubert Houben"
+     ],
+     "type": "PERSON",
+     "description": "Modern historian on whom the podcast relies.",
+     "dates": []
+    },
+    {
+     "name": "Olaf Rader",
+     "aliases": [
+      "Olaf Rader"
+     ],
+     "type": "PERSON",
+     "description": "Modern historian on whom the podcast relies.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Church of the Holy Spirit, Heidelberg",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "In the centre of the city of Heidelberg, former capital of the Palatinate, rises the Heiliggeistkirche"
+    },
+    {
+     "source": "Bibliotheca Palatina",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Church of the Holy Spirit, Heidelberg",
+     "start_year": null,
+     "end_year": 1622,
+     "paragraph": 1,
+     "evidence": "This is where the Bibliotheca Palatina"
+    },
+    {
+     "source": "Counts palatine on the Rhine",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Bibliotheca Palatina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Put together by the counts palatine on the Rhine"
+    },
+    {
+     "source": "Bibliotheca Palatina",
+     "predicate": "served",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "It served as the library of the University of Heidelberg"
+    },
+    {
+     "source": "Heidelberg",
+     "predicate": "was capital of",
+     "category": "place",
+     "target": "Electoral Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the city of Heidelberg, former capital of the Palatinate"
+    },
+    {
+     "source": "Catholic League",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Sack of Heidelberg (1622)",
+     "start_year": 1622,
+     "end_year": 1622,
+     "paragraph": 1,
+     "evidence": "In 1622 the Catholic League sacked the Calvinist Palatinate"
+    },
+    {
+     "source": "Count Tilly",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Sack of Heidelberg (1622)",
+     "start_year": 1622,
+     "end_year": 1622,
+     "paragraph": 1,
+     "evidence": "Count Tilly, commander of the Bavarian troops, seized the library"
+    },
+    {
+     "source": "Count Tilly",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Bibliotheca Palatina",
+     "start_year": 1622,
+     "end_year": 1622,
+     "paragraph": 1,
+     "evidence": "Count Tilly, commander of the Bavarian troops, seized the library"
+    },
+    {
+     "source": "Sack of Heidelberg (1622)",
+     "predicate": "struck",
+     "category": "conflict",
+     "target": "Electoral Palatinate",
+     "start_year": 1622,
+     "end_year": 1622,
+     "paragraph": 1,
+     "evidence": "In 1622 the Catholic League sacked the Calvinist Palatinate"
+    },
+    {
+     "source": "Lorsch Gospels",
+     "predicate": "was kept in",
+     "category": "creation",
+     "target": "Bibliotheca Palatina",
+     "start_year": null,
+     "end_year": 1622,
+     "paragraph": 2,
+     "evidence": "Amongst the books in the Bibliotheca Palatina are three of the most famous medieval manuscripts"
+    },
+    {
+     "source": "Lorsch Gospels",
+     "predicate": "was made at the court of",
+     "category": "creation",
+     "target": "Charlemagne",
+     "start_year": 810,
+     "end_year": 810,
+     "paragraph": 2,
+     "evidence": "made in around 810 at the court of Charlemagne"
+    },
+    {
+     "source": "Lorsch Gospels",
+     "predicate": "is kept in part in",
+     "category": "place",
+     "target": "Vatican Library",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "One half of it ended up in the Vatican Library in Rome"
+    },
+    {
+     "source": "Lorsch Gospels",
+     "predicate": "is kept in part in",
+     "category": "place",
+     "target": "Alba Iulia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "That half is today in Alba Iulia in Transylvania"
+    },
+    {
+     "source": "De arte venandi cum avibus",
+     "predicate": "was kept in",
+     "category": "creation",
+     "target": "Bibliotheca Palatina",
+     "start_year": null,
+     "end_year": 1622,
+     "paragraph": 4,
+     "evidence": "The third book and possibly the one outshining even those two"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "De arte venandi cum avibus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "This is the famous falconry book of Frederick II"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Foggia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "moved the effective capital of his kingdom from Palermo to the small town of Foggia"
+    },
+    {
+     "source": "Foggia",
+     "predicate": "replaced as effective capital",
+     "category": "place",
+     "target": "Palermo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "moved the effective capital of his kingdom from Palermo to the small town of Foggia"
+    },
+    {
+     "source": "Michael Scot",
+     "predicate": "served as astrologer",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Michael Scot, his astrologer and multipurpose genius"
+    },
+    {
+     "source": "Michael Scot",
+     "predicate": "translated",
+     "category": "creation",
+     "target": "Liber animalium",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "comes to translate Aristotle, in particular"
+    },
+    {
+     "source": "Aristotle",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Liber animalium",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "In his work, the Liber Animalium"
+    },
+    {
+     "source": "Albertus Magnus",
+     "predicate": "used",
+     "category": "creation",
+     "target": "Liber animalium",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "will make their way into the hands of Albertus Magnus and Thomas Aquinas"
+    },
+    {
+     "source": "Thomas Aquinas",
+     "predicate": "used",
+     "category": "creation",
+     "target": "Liber animalium",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "will make their way into the hands of Albertus Magnus and Thomas Aquinas"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "contradicted",
+     "category": "other",
+     "target": "Aristotle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Frederick II says that Aristotle is sometimes wrong"
+    },
+    {
+     "source": "De arte venandi cum avibus",
+     "predicate": "corrected",
+     "category": "creation",
+     "target": "Aristotle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "where the theory falls short, he puts the prince of philosophers aside"
+    },
+    {
+     "source": "Thomas of Antioch",
+     "predicate": "was court doctor of",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "His court doctor, Thomas of Antioch had studied medicine in Baghdad"
+    },
+    {
+     "source": "Thomas of Antioch",
+     "predicate": "studied in",
+     "category": "place",
+     "target": "Baghdad",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "His court doctor, Thomas of Antioch had studied medicine in Baghdad"
+    },
+    {
+     "source": "Thomas of Antioch",
+     "predicate": "brought eastern medicine to",
+     "category": "creation",
+     "target": "University of Salerno",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "brought the much more advanced medical knowledge of the east to the University of Salerno"
+    },
+    {
+     "source": "Jacobus Ruffus",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Court of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Jacobus Ruffus, nephew of Frederick’s marshal"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "exchanged letters with",
+     "category": "alliance_and_politics",
+     "target": "Al-Kamil",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "he maintained regular exchanges with the court of Sultan Al Malik of Egypt"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "he had turned his kingdom of Sicily into an absolutist regime"
+    },
+    {
+     "source": "Salimbene di Parma",
+     "predicate": "accused of cruel experiments",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "All these allegations are from a book by Salimbene di Parma"
+    },
+    {
+     "source": "Salimbene di Parma",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Franciscan Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Salimbene di Parma, a Franciscan monk"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "met",
+     "category": "other",
+     "target": "Leonardo Fibonacci",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "When he had a chance to meet the great mathematician Leonardo Fibonacci, he took it"
+    },
+    {
+     "source": "Ibn Sab'in",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sicilian Questions",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The Arab philosopher Ibn Saib wrote a book he called the “Sicilian Questions”"
+    },
+    {
+     "source": "Sicilian Questions",
+     "predicate": "was allegedly prompted by",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "included enquiries allegedly posed by Frederick and his court"
+    },
+    {
+     "source": "Jacob ben Anatoli",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Court of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "A Jewish member of his court Jakob ben Anatoli"
+    },
+    {
+     "source": "Jacob ben Anatoli",
+     "predicate": "reported debates on",
+     "category": "creation",
+     "target": "Maimonides",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "describes debates about the works of Maimonides"
+    },
+    {
+     "source": "Judah ben Solomon",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Court of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Juda ben Salomon, who helped translate Arabic and Hebrew texts"
+    },
+    {
+     "source": "Judah ben Solomon",
+     "predicate": "reported debates on",
+     "category": "creation",
+     "target": "Talmud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "reports about discussions of the Talmud"
+    },
+    {
+     "source": "Thomas of Monmouth",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "The Life and Miracles of St. William",
+     "start_year": 1177,
+     "end_year": 1177,
+     "paragraph": 31,
+     "evidence": "publishes a book entitled The Life and Miracles of St. William of Norfolk"
+    },
+    {
+     "source": "Thomas of Monmouth",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Norwich",
+     "start_year": 1177,
+     "end_year": 1177,
+     "paragraph": 31,
+     "evidence": "a monk at the Benedictine abbey of Norwich"
+    },
+    {
+     "source": "The Life and Miracles of St. William",
+     "predicate": "tells the story of",
+     "category": "creation",
+     "target": "William of Norwich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "William was a 12-year-old boy of unusual innocence"
+    },
+    {
+     "source": "The Life and Miracles of St. William",
+     "predicate": "quotes",
+     "category": "creation",
+     "target": "Theobald of Cambridge",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Thomas quotes a convert from Judaism, brother Theobald of Cambridge"
+    },
+    {
+     "source": "Fulda blood libel case",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Fulda",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 33,
+     "evidence": "The citizens of Fulda had killed 34 of their Jewish neighbours"
+    },
+    {
+     "source": "Jews of Fulda",
+     "predicate": "were victims of",
+     "category": "participation",
+     "target": "Fulda blood libel case",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 33,
+     "evidence": "The citizens of Fulda had killed 34 of their Jewish neighbours"
+    },
+    {
+     "source": "Fulda",
+     "predicate": "sought approval from",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 33,
+     "evidence": "needed confirmation that they had acted legally in the destruction of imperial property"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "took under his protection",
+     "category": "rule_and_office",
+     "target": "Jews of Fulda",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Ever since Henry IV, all Jews were unfree serfs of the emperor"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Trial on the blood libel at Hagenau",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 35,
+     "evidence": "And so he staged a huge public trial"
+    },
+    {
+     "source": "Trial on the blood libel at Hagenau",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Hagenau",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 33,
+     "evidence": "brought the bodies of the five children to Frederick’s Pfalz in Hagenau"
+    },
+    {
+     "source": "Trial on the blood libel at Hagenau",
+     "predicate": "dealt with",
+     "category": "rule_and_office",
+     "target": "Fulda blood libel case",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 33,
+     "evidence": "One such case was brought before Frederick in 1236"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "protected",
+     "category": "rule_and_office",
+     "target": "Jews of Fulda",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 36,
+     "evidence": "it was an attempt to end this madness once and for all"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "his grandfather Roger II did so too"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Manfred of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "his son Manfred is cited as the translator of a Hebrew text"
+    },
+    {
+     "source": "Hans Martin Schaller",
+     "predicate": "called pious",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "argued that Frederick was a very pious monarch"
+    },
+    {
+     "source": "Louis IX of France",
+     "predicate": "bought",
+     "category": "creation",
+     "target": "Crown of Thorns",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the Crown of Thorns he had acquired from Constantinople"
+    },
+    {
+     "source": "Louis IX of France",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Sainte-Chapelle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "There he had built the Sainte-Chapelle"
+    },
+    {
+     "source": "Crown of Thorns",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Sainte-Chapelle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "There he had built the Sainte-Chapelle"
+    },
+    {
+     "source": "Louis IX of France",
+     "predicate": "had burned",
+     "category": "conflict",
+     "target": "Talmud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "targeted the Jews and had the Talmud burned"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "tried to rival",
+     "category": "creation",
+     "target": "Sainte-Chapelle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "tried to turn Westminster into a rival of the Sainte-Chapelle"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "is compared with",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The same goes for Alfonso X of Castile, but these guys are the exception"
+    },
+    {
+     "source": "Philip II Augustus of France",
+     "predicate": "is compared with",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Frederick was not the smartest political operator of his time, that was Philippe Auguste"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "is compared with",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "He was not the best fighter, that may have been Richard the Lionheart"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the unfettered hero worship of Ernst Kantorowicz"
+    },
+    {
+     "source": "Hubert Houben",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "in particular by Hubert Houben and Olaf Rader"
+    },
+    {
+     "source": "Olaf Rader",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "in particular by Hubert Houben and Olaf Rader"
+    },
+    {
+     "source": "The Life and Miracles of St. William",
+     "predicate": "spread the accusation behind",
+     "category": "creation",
+     "target": "Fulda blood libel case",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The publication of this book led to copycat accusations of Jewish communities"
+    }
+   ]
+  }
+ ]
+}

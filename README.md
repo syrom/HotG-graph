@@ -2,10 +2,11 @@
 
 A browsable knowledge graph of the [History of the Germans](https://historyofthegermans.com) podcast by Dirk Hoffmann-Becking. It turns episode transcripts into people, organizations, places, events and artifacts, and the relations between them. Every relation carries a short quote from the episode it came from.
 
-Each season is its own graph, because each covers a fairly closed period or subject. Seven seasons are done:
+Each season is its own graph, because each covers a fairly closed period or subject. Eight seasons are done:
 
 | Season | Episodes | Entities | Relations |
 |---|---|---|---|
+| 4, "Friedrich II and the Late Hohenstaufen (1190-1258)" | 70 to 93 | 924 | 1,887 |
 | 5, "Saxony and Eastern Expansion (772-1400)" | 95 to 108 | 752 | 1,418 |
 | 6, "The Hanseatic League (1143-1669)" | 109 to 127 | 637 | 1,301 |
 | 7, "The Teutonic Knights (1190-1525)" | 128 to 137 | 412 | 830 |
@@ -14,11 +15,11 @@ Each season is its own graph, because each covers a fairly closed period or subj
 | 10, "The Holy Roman Empire in the 15th Century" | 185 to 202 | 824 | 1,442 |
 | 11, "The Fall and Rise of the House of Habsburg" | 203 to 237 | 908 | 1,703 |
 
-Season 8 was extracted by a model, seasons 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
+Season 8 was extracted by a model, seasons 4, 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
 
 ## Results
 
-| File in `seasons/05/` to `seasons/11/` | Content |
+| File in `seasons/04/` to `seasons/11/` | Content |
 |---|---|
 | `hotg-season-NN.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
 | `hotg-season-NN.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
@@ -46,7 +47,7 @@ Then check the merged names in the folder's `registry.json`, put corrections in 
 
 ### Without model access
 
-Seasons 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
+Seasons 4, 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
 
 ```bash
 python -m hotg_graph.pipeline --season 9 --only corpus
@@ -108,6 +109,15 @@ python -m hotg_graph.pipeline --season 8 --no-profile
 ```
 
 ## Known limits
+
+### Season 4
+
+- Perplexity Computer read the transcripts and merged the names. There is no test set, so the number of missing relations is unknown. Season 8's scores do not apply.
+- No historian has reviewed it.
+- 172 entries have no year. 10 people have both birth and death years, some of them calculated from ages in the podcast.
+- The Hanseatic League is only mentioned in passing and has no relation. All other entries form one connected graph.
+- Two passages are missing: the history of the Codex Manesse (episode 84) and the reburial of Saint Elisabeth with Konrad von Marburg (episode 82). They share a paragraph with a word of thanks to supporters, and such paragraphs are left out.
+- Clear slips in the podcast were corrected, and several uncertain points were kept. [docs/DECISIONS.md](docs/DECISIONS.md) lists them.
 
 ### Season 5
 

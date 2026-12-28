@@ -1,0 +1,1544 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 72,
+ "title": "Episode 72 - Clouds on the Horizon",
+ "url": "https://historyofthegermans.com/2026/01/episode-72-clouds-on-the-horizon/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "Henry VI",
+      "emperor Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who offered crusade, money and finally vassalage to win papal recognition of his rule in Sicily, all in vain.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Pope Celestine III",
+     "aliases": [
+      "Pope Celestine",
+      "Pope Celestine III",
+      "Celestine III",
+      "Celestine"
+     ],
+     "type": "PERSON",
+     "description": "Pope who refused every offer of Henry VI over Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Kingdom of Sicily",
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Rich kingdom with a fleet, a fief of the papacy, needed as a counterweight to the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1156,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "little Frederick",
+      "baby Frederick",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Son and heir of Henry VI, raised at Foligno and elected king at the age of two.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1194,
+       "end_year": 1194
+      },
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Empress Constance",
+     "aliases": [
+      "Constance"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Henry VI and regent of Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Father of Henry VI, who had eight sons.",
+     "dates": []
+    },
+    {
+     "name": "Conspiracy against Henry VI (1194)",
+     "aliases": [
+      "the whole conspiracy",
+      "The conspiracy"
+     ],
+     "type": "EVENT",
+     "description": "Alleged plan of the Sicilian nobles to murder Henry VI, a month after his coronation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1194,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Sibylla of Acerra",
+     "aliases": [
+      "Tancred’s widow",
+      "The ex-queen Sybil"
+     ],
+     "type": "PERSON",
+     "description": "Widow of Tancred, confined with her daughters in Alsace until 1198.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Lecce",
+     "aliases": [
+      "Tancred"
+     ],
+     "type": "PERSON",
+     "description": "Former king of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Salerno",
+     "aliases": [
+      "bishop of Salerno"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of one of the leading conspirators.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1194
+      }
+     ]
+    },
+    {
+     "name": "Margaritus of Brindisi",
+     "aliases": [
+      "Margarito"
+     ],
+     "type": "PERSON",
+     "description": "Admiral imprisoned on the Trifels for the conspiracy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1191,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Eugenius, admiral of Sicily",
+     "aliases": [
+      "Eugenius"
+     ],
+     "type": "PERSON",
+     "description": "Sicilian admiral imprisoned for the conspiracy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Mont Sainte-Odile",
+     "aliases": [
+      "monastery of St. Odile in Alsace"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery in Alsace where Sibylla was held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [
+      "Pope Innocent III",
+      "Innocent III"
+     ],
+     "type": "PERSON",
+     "description": "One of the greatest popes, who freed Sibylla in 1198.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1198,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "William III of Sicily",
+     "aliases": [
+      "boy king William III",
+      "William III"
+     ],
+     "type": "PERSON",
+     "description": "Former boy king who was locked up at Hohenems for good.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Hohenems Castle",
+     "aliases": [
+      "Hohenems"
+     ],
+     "type": "LOCATION",
+     "description": "Large Hohenstaufen castle near Lake Constance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Trifels Castle",
+     "aliases": [
+      "Trifels"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where the admirals and the bishop were held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Irene Angelina",
+     "aliases": [
+      "Irene",
+      "the Greek beauty"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine princess, first promised to Tancred's son Roger, then wife of Philip of Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Isaac II Angelos",
+     "aliases": [
+      "Byzantine emperor Isaac Angelos",
+      "Isaac Angelos"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor, deposed and blinded by his brother in 1195.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Roger, son of Tancred",
+     "aliases": [
+      "a man called Roger",
+      "Roger"
+     ],
+     "type": "PERSON",
+     "description": "Son of Tancred who died before he could marry Irene.",
+     "dates": []
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Phillip",
+      "Young Phillip"
+     ],
+     "type": "PERSON",
+     "description": "Youngest brother of Henry VI, who left the church, married Irene and became duke of Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1193,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Würzburg",
+     "aliases": [
+      "bishop of Würzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric to which Philip had been elected.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1193,
+       "end_year": 1193
+      }
+     ]
+    },
+    {
+     "name": "Frederick VI of Swabia",
+     "aliases": [
+      "older brother Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Brother who died in the Holy Land.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1191,
+       "end_year": 1191
+      }
+     ]
+    },
+    {
+     "name": "Otto I of Burgundy",
+     "aliases": [
+      "Otto, the second youngest",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry VI who feuded with all his neighbours as count of Burgundy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1200,
+       "end_year": 1200
+      }
+     ]
+    },
+    {
+     "name": "County of Burgundy",
+     "aliases": [
+      "county of Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Inheritance of the empress Beatrice.",
+     "dates": []
+    },
+    {
+     "name": "Conrad II of Swabia",
+     "aliases": [
+      "Conrad"
+     ],
+     "type": "PERSON",
+     "description": "Violent brother of Henry VI, duke of Swabia from 1191.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1191,
+       "end_year": 1196
+      },
+      {
+       "kind": "death",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1191,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "House of Hohenstaufen",
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial family whose control of Sicily was unacceptable to the popes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Overlord of Sicily, encircled by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1156,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Lands of Matilda",
+     "aliases": [
+      "lands of Matilda"
+     ],
+     "type": "LOCATION",
+     "description": "Disputed inheritance of the great countess, under imperial administration.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Crusade of 1197",
+     "aliases": [
+      "the crusade",
+      "his crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade planned by Henry VI with up to 18,000 men to win papal favour.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1195,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "City whose return should reconcile pope and emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Bari",
+     "aliases": [
+      "Bari"
+     ],
+     "type": "LOCATION",
+     "description": "Place where the pope's answer reached the court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "Richard the Lionheart",
+      "Richard"
+     ],
+     "type": "PERSON",
+     "description": "Vassal of Henry VI who was not allowed to join the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Philip II Augustus of France",
+     "aliases": [
+      "King Philippe Auguste",
+      "Philippe Auguste"
+     ],
+     "type": "PERSON",
+     "description": "King of France at war with Richard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Coronation mantle of Roger II",
+     "aliases": [
+      "coronation mantle of King Roger II",
+      "this mantle"
+     ],
+     "type": "ARTIFACT",
+     "description": "Silk mantle with pearls and an Arabic inscription, used in imperial coronations until 1806.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1133,
+       "end_year": 1133
+      },
+      {
+       "kind": "activity",
+       "start_year": 1133,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Roger II of Sicily",
+     "aliases": [
+      "King Roger II",
+      "Roger II"
+     ],
+     "type": "PERSON",
+     "description": "King for whom the mantle was made.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "City where the mantle is kept today.",
+     "dates": []
+    },
+    {
+     "name": "Foligno",
+     "aliases": [
+      "Folignano"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the duke of Spoleto where Frederick lived.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Conrad of Urslingen",
+     "aliases": [
+      "Konrad, duke of Spoleto",
+      "duke Konrad"
+     ],
+     "type": "PERSON",
+     "description": "German noble and duke of Spoleto who raised the little Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Spoleto",
+     "aliases": [
+      "Spoleto"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy administered for the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Hereditary Empire Plan",
+     "aliases": [
+      "Making the empire a hereditary monarchy",
+      "new concept of monarchy"
+     ],
+     "type": "EVENT",
+     "description": "Attempt of Henry VI to end elections in exchange for inheritable fiefs.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Mainz (1196)",
+     "aliases": [
+      "royal assembly in Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Poorly attended assembly at which the plan was first proposed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Würzburg (1196)",
+     "aliases": [
+      "new assembly was set for Würzburg"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which the princes were coerced into accepting the plan.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Erfurt (1196)",
+     "aliases": [
+      "an assembly at Erfurt"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which the princes withdrew their consent.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Election of Frederick II (1196)",
+     "aliases": [
+      "Election of the baby Frederick"
+     ],
+     "type": "EVENT",
+     "description": "Election of the two-year-old promised by the princes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly of March 1196.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Würzburg",
+     "aliases": [
+      "Würzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the second assembly of 1196.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Erfurt",
+     "aliases": [
+      "Erfurt"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly of October 1196.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Privilegium Minus",
+     "aliases": [
+      "Privilegium Minus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Privilege that let the duke of Austria pass on his fief freely.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1156,
+       "end_year": 1156
+      }
+     ]
+    },
+    {
+     "name": "Hermann I of Thuringia",
+     "aliases": [
+      "landgrave of Thuringia"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave who publicly repudiated the agreement on the hereditary empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "House of Capet",
+     "aliases": [
+      "Capetians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French royal family that was rolling up its magnates.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI's negotiations with the papacy (1196)",
+     "aliases": [
+      "a proposal that would address more of the existing conflicts"
+     ],
+     "type": "EVENT",
+     "description": "Talks near Rome in which Celestine III rejected ever greater offers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Montefiascone",
+     "aliases": [
+      "Montefiascone"
+     ],
+     "type": "LOCATION",
+     "description": "Place north of Rome where Henry met the cardinals.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Hartmut Jericke",
+     "aliases": [
+      "Hartmut Jericke"
+     ],
+     "type": "PERSON",
+     "description": "Historian who believes that Henry offered to become a papal vassal for the empire.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who aimed at imperial vassalage.",
+     "dates": []
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [
+      "Alexander III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who aimed at imperial vassalage.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [
+      "Avignon"
+     ],
+     "type": "LOCATION",
+     "description": "Later golden cage of the popes.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": 1194,
+     "end_year": 1194,
+     "paragraph": 3,
+     "evidence": "the birth of his son and heir in the city of Jesi on Christmas day"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Henry’s father, Barbarossa had 8 sons"
+    },
+    {
+     "source": "Sibylla of Acerra",
+     "predicate": "was accused of leading",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Behind it he says are Tancred’s widow"
+    },
+    {
+     "source": "Bishopric of Salerno",
+     "predicate": "was accused through its bishop in",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Other key conspirators were the bishop of Salerno"
+    },
+    {
+     "source": "Margaritus of Brindisi",
+     "predicate": "was accused of",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the admirals Margarito and Eugenius who had frustrated Henry’s siege of Naples"
+    },
+    {
+     "source": "Eugenius, admiral of Sicily",
+     "predicate": "was accused of",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the admirals Margarito and Eugenius who had frustrated Henry’s siege of Naples"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "crushed",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "He invited them to court, confronted them with the proof he had gathered and had them all arrested"
+    },
+    {
+     "source": "Sibylla of Acerra",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Mont Sainte-Odile",
+     "start_year": null,
+     "end_year": 1198,
+     "paragraph": 7,
+     "evidence": "confined to the monastery of St. Odile in Alsace"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "effected the release of",
+     "category": "church",
+     "target": "Sibylla of Acerra",
+     "start_year": 1198,
+     "end_year": 1198,
+     "paragraph": 7,
+     "evidence": "held until Pope Innocent III effected their release in 1198"
+    },
+    {
+     "source": "William III of Sicily",
+     "predicate": "was imprisoned at",
+     "category": "place",
+     "target": "Hohenems Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The former boy king William III was brought to Hohenems"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Hohenems Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Hohenems, one of the largest Hohenstaufen castles near Lake Constance"
+    },
+    {
+     "source": "Margaritus of Brindisi",
+     "predicate": "was imprisoned at",
+     "category": "place",
+     "target": "Trifels Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The admirals and the bishop ended up on the Trifels"
+    },
+    {
+     "source": "Eugenius, admiral of Sicily",
+     "predicate": "was imprisoned at",
+     "category": "place",
+     "target": "Trifels Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The admirals and the bishop ended up on the Trifels"
+    },
+    {
+     "source": "Isaac II Angelos",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Irene Angelina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Irene, the daughter of the Byzantine emperor Isaac Angelos"
+    },
+    {
+     "source": "Irene Angelina",
+     "predicate": "was betrothed to",
+     "category": "family",
+     "target": "Roger, son of Tancred",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "She had been sent to Palermo to marry the son of Tancred"
+    },
+    {
+     "source": "Tancred of Lecce",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Roger, son of Tancred",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "She had been sent to Palermo to marry the son of Tancred"
+    },
+    {
+     "source": "Irene Angelina",
+     "predicate": "was implicated in",
+     "category": "participation",
+     "target": "Conspiracy against Henry VI (1194)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "As a member of the family of Tancred she was implicated in the conspiracy"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Irene Angelina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "He even allowed Phillip to marry her"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Henry VI’s youngest brother, Phillip had fallen deeply in love"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "was elected bishop of",
+     "category": "church",
+     "target": "Bishopric of Würzburg",
+     "start_year": null,
+     "end_year": 1193,
+     "paragraph": 12,
+     "evidence": "had even been elected as bishop of Würzburg but in 1193 he had left the church"
+    },
+    {
+     "source": "Frederick VI of Swabia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Philip of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his older brother Frederick who had died in the Holy Land"
+    },
+    {
+     "source": "Otto I of Burgundy",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Philip of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Otto, the second youngest had inherited his mother’s county of Burgundy"
+    },
+    {
+     "source": "Otto I of Burgundy",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Burgundy",
+     "start_year": null,
+     "end_year": 1200,
+     "paragraph": 12,
+     "evidence": "had inherited his mother’s county of Burgundy"
+    },
+    {
+     "source": "Conrad II of Swabia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The next oldest surviving brother, Conrad had been made duke of Swabia"
+    },
+    {
+     "source": "Conrad II of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1191,
+     "end_year": 1196,
+     "paragraph": 13,
+     "evidence": "Conrad had been made duke of Swabia upon his older brother’s death in 1191"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 13,
+     "evidence": "Phillip became his brother’s successor as duke of Swabia"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "de facto the number 2 in the House of Hohenstaufen"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "was overlord of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1156,
+     "end_year": 1194,
+     "paragraph": 15,
+     "evidence": "by 1194 the Kingdom of Sicily has become a fief of the papacy and only of the papacy"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "had confirmed its overlordship to",
+     "category": "rule_and_office",
+     "target": "Roger II of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "beginning with Roger II had signed multiple agreements with the papacy"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "offered to go on",
+     "category": "participation",
+     "target": "Crusade of 1197",
+     "start_year": 1195,
+     "end_year": 1195,
+     "paragraph": 21,
+     "evidence": "promising to leave with 1,500 well-equipped and well-funded knights"
+    },
+    {
+     "source": "Crusade of 1197",
+     "predicate": "aimed at",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the return of Jerusalem into Christian hands"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "sent cardinals to help plan",
+     "category": "church",
+     "target": "Crusade of 1197",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "does send some cardinals to help plan the upcoming crusade"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "refused to recognise as king of Sicily",
+     "category": "church",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "that will not make you the legitimate King of Sicily"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "sent his answer to",
+     "category": "place",
+     "target": "Bari",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the papal response arrives at the imperial court in Bari"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "was kept from",
+     "category": "participation",
+     "target": "Crusade of 1197",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Henry, as his now overlord, rejected the agreement so that the two kings had to keep fighting"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Philip II Augustus of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the two kings had to keep fighting in France"
+    },
+    {
+     "source": "Coronation mantle of Roger II",
+     "predicate": "was made for",
+     "category": "creation",
+     "target": "Roger II of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "the coronation mantle of King Roger II"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "brought to Germany",
+     "category": "other",
+     "target": "Coronation mantle of Roger II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "150 mules carrying selected treasures from the glittering court of Palermo"
+    },
+    {
+     "source": "Coronation mantle of Roger II",
+     "predicate": "is kept in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "It is today in Vienna, together with the other imperial regalia"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "grew up in",
+     "category": "place",
+     "target": "Foligno",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "This is where his son, little Frederick, had been living for the last year"
+    },
+    {
+     "source": "Conrad of Urslingen",
+     "predicate": "raised",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Little Frederick was left in the care of duke Konrad and his wife"
+    },
+    {
+     "source": "Conrad of Urslingen",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Spoleto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the seat of Konrad, duke of Spoleto"
+    },
+    {
+     "source": "Foligno",
+     "predicate": "was the seat of",
+     "category": "place",
+     "target": "Conrad of Urslingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Folignano, the seat of Konrad, duke of Spoleto"
+    },
+    {
+     "source": "Empress Constance",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "to take over the regency of the kingdom whilst her husband was travelling"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "proposed",
+     "category": "participation",
+     "target": "Hereditary Empire Plan",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 40,
+     "evidence": "He first proposed it at a royal assembly in Mainz in early March 1196"
+    },
+    {
+     "source": "Hereditary Empire Plan",
+     "predicate": "was first proposed at",
+     "category": "participation",
+     "target": "Assembly of Mainz (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 40,
+     "evidence": "He first proposed it at a royal assembly in Mainz in early March 1196"
+    },
+    {
+     "source": "Assembly of Mainz (1196)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 40,
+     "evidence": "He first proposed it at a royal assembly in Mainz in early March 1196"
+    },
+    {
+     "source": "Hereditary Empire Plan",
+     "predicate": "was accepted at",
+     "category": "participation",
+     "target": "Assembly of Würzburg (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 40,
+     "evidence": "There he managed to coerce the princes into accepting the new concept of monarchy"
+    },
+    {
+     "source": "Assembly of Würzburg (1196)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Würzburg",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 40,
+     "evidence": "a new assembly was set for Würzburg 2 weeks later"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was to be elected through",
+     "category": "participation",
+     "target": "Election of Frederick II (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 41,
+     "evidence": "they swore an oath to elect the 2-year-old Frederick"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "demanded",
+     "category": "participation",
+     "target": "Election of Frederick II (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 35,
+     "evidence": "Election of the baby Frederick as Frederick II"
+    },
+    {
+     "source": "Privilegium Minus",
+     "predicate": "was granted by",
+     "category": "creation",
+     "target": "Frederick Barbarossa",
+     "start_year": 1156,
+     "end_year": 1156,
+     "paragraph": 32,
+     "evidence": "the Privilegium Minus granted by Barbarossa in 1156"
+    },
+    {
+     "source": "Hermann I of Thuringia",
+     "predicate": "repudiated",
+     "category": "participation",
+     "target": "Hereditary Empire Plan",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 47,
+     "evidence": "The landgrave of Thuringia and some other Saxon nobles publicly repudiated the agreement"
+    },
+    {
+     "source": "Hereditary Empire Plan",
+     "predicate": "was rejected at",
+     "category": "participation",
+     "target": "Assembly of Erfurt (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 48,
+     "evidence": "The princes simply refused to fulfil their obligations"
+    },
+    {
+     "source": "Assembly of Erfurt (1196)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Erfurt",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 48,
+     "evidence": "He called them to an assembly at Erfurt"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Hereditary Empire Plan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Henry VI’s last move confirmed his worst suspicions"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "made ever greater offers in",
+     "category": "participation",
+     "target": "Henry VI's negotiations with the papacy (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 53,
+     "evidence": "There he revealed an even larger and more comprehensive proposal"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "rejected every offer in",
+     "category": "participation",
+     "target": "Henry VI's negotiations with the papacy (1196)",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 57,
+     "evidence": "Again, Celestine III and his cardinals reject the offer"
+    },
+    {
+     "source": "Henry VI's negotiations with the papacy (1196)",
+     "predicate": "began at",
+     "category": "place",
+     "target": "Montefiascone",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 52,
+     "evidence": "In Montefiascone, 100km north of Rome, Henry VI received the cardinals"
+    },
+    {
+     "source": "Henry VI's negotiations with the papacy (1196)",
+     "predicate": "concerned",
+     "category": "other",
+     "target": "Lands of Matilda",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 51,
+     "evidence": "in exchange for a formal recognition of the imperial ownership of the lands of Matilda"
+    },
+    {
+     "source": "Henry VI's negotiations with the papacy (1196)",
+     "predicate": "concerned",
+     "category": "other",
+     "target": "Kingdom of Sicily",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 54,
+     "evidence": "he would accept the pope as his liege lord for Sicily"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "disputed the ownership of",
+     "category": "conflict",
+     "target": "Lands of Matilda",
+     "start_year": null,
+     "end_year": 1196,
+     "paragraph": 51,
+     "evidence": "the lands of Matilda are still in dispute, 85 years after the death of the great countess"
+    },
+    {
+     "source": "Hartmut Jericke",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Henry VI's negotiations with the papacy (1196)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Hartmut Jericke believes that Henry VI offered to become a papal vassal"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "sought vassalage from the emperors for",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Imperial vassalage was the great objective of Gregory VII and Alexander III"
+    },
+    {
+     "source": "Pope Alexander III",
+     "predicate": "sought vassalage from the emperors for",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Imperial vassalage was the great objective of Gregory VII and Alexander III"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "pits papacy and empire into a fight to the death for the next 60 years"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "was later locked up in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the popes will be locked in the golden cage that is the Palais des Papes in Avignon"
+    },
+    {
+     "source": "House of Capet",
+     "predicate": "was feared as an example by",
+     "category": "other",
+     "target": "Hermann I of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "They could see how the Capetians across the Rhine were rolling up their once overbearing magnates"
+    }
+   ]
+  }
+ ]
+}

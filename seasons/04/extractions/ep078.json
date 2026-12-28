@@ -1,0 +1,2164 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 78,
+ "title": "Episode 78 - A Crusade without Crusaders",
+ "url": "https://historyofthegermans.com/2026/01/episode-78-a-crusade-without-crusaders/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick",
+      "emperor, Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Excommunicated emperor who regained Jerusalem by treaty without a battle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Crusade of Frederick II",
+     "aliases": [
+      "crusade of Frederick II",
+      "his crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade led by an excommunicated emperor that won Jerusalem by negotiation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem",
+      "city of Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "Holy city returned to Christian rule in 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [
+      "kingdom of Jerusalem",
+      "Kingdom of Jerusalem",
+      "Outre-Mer",
+      "crusader states"
+     ],
+     "type": "LOCATION",
+     "description": "String of crusader cities along the coast with its capital at Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1192,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Frederick II",
+     "aliases": [
+      "magnificent coronation in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Coronation of 1220, bought with heavy promises.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1220,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "kingdom of Sicily",
+      "Sicily",
+      "Southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Home of Frederick, where he rebuilt royal power in the 1220s.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Henry (VII) of Germany",
+     "aliases": [
+      "his son Henry",
+      "Henry",
+      "son Henry"
+     ],
+     "type": "PERSON",
+     "description": "Child king of Sicily and of the Romans, left to rule Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1228
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Lecce",
+     "aliases": [
+      "usurper Tancred"
+     ],
+     "type": "PERSON",
+     "description": "Former king whose descendants still schemed in the south.",
+     "dates": []
+    },
+    {
+     "name": "Walter of Palear",
+     "aliases": [
+      "Walter of Pagliara"
+     ],
+     "type": "PERSON",
+     "description": "Chancellor of Sicily sent with troops to Damietta.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Constance of Aragon",
+     "aliases": [
+      "Constance of Aragon",
+      "Constance"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Frederick, able regent of Sicily, buried in Palermo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1222
+      },
+      {
+       "kind": "death",
+       "start_year": 1222,
+       "end_year": 1222
+      }
+     ]
+    },
+    {
+     "name": "Palermo Cathedral",
+     "aliases": [
+      "Palermo Cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial church of Constance of Aragon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1222,
+       "end_year": 1222
+      }
+     ]
+    },
+    {
+     "name": "Pope Honorius III",
+     "aliases": [
+      "Pope Honorius III",
+      "Honorius III",
+      "Honorius"
+     ],
+     "type": "PERSON",
+     "description": "Pope who pressed Frederick for years to leave on crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1227
+      },
+      {
+       "kind": "death",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [
+      "Innocent III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called the Fifth Crusade and planned to lead it.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1216,
+       "end_year": 1216
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "Gregory IX",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Stubborn pope who excommunicated Frederick and invaded Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1227,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Third Crusade",
+     "aliases": [
+      "Third Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade after which the kingdom of Jerusalem recovered the coast.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1189,
+       "end_year": 1192
+      }
+     ]
+    },
+    {
+     "name": "Fourth Crusade",
+     "aliases": [
+      "4th Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that sacked Constantinople for the Venetians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1202,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Acre",
+     "aliases": [
+      "Akkon",
+      "Acre"
+     ],
+     "type": "LOCATION",
+     "description": "De facto capital of the kingdom of Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Saladin",
+     "aliases": [
+      "Saladin",
+      "great Saladin"
+     ],
+     "type": "PERSON",
+     "description": "Founder of a Muslim empire from Syria to Egypt and Yemen.",
+     "dates": []
+    },
+    {
+     "name": "Ayyubid Sultanate",
+     "aliases": [
+      "Ayyubid"
+     ],
+     "type": "LOCATION",
+     "description": "Empire of Saladin and his successors.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Knights Hospitaller",
+      "Hospitallers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order answerable to the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order that wanted its headquarters on the Temple Mount back.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Krak des Chevaliers",
+     "aliases": [
+      "Krak des Chevaliers"
+     ],
+     "type": "ARTIFACT",
+     "description": "Vast crusader fortress in Syria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1217
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice",
+      "Venetians"
+     ],
+     "type": "LOCATION",
+     "description": "Sea republic enriched by carrying crusaders and trading in Alexandria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1204,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Alexandria",
+     "aliases": [
+      "Alexandria"
+     ],
+     "type": "LOCATION",
+     "description": "Egyptian port with a Venetian trading post.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1217
+      }
+     ]
+    },
+    {
+     "name": "John of Brienne",
+     "aliases": [
+      "John of Brienne"
+     ],
+     "type": "PERSON",
+     "description": "Titular king of Jerusalem who lost his crown when his daughter married Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1210,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Maria of Montferrat",
+     "aliases": [
+      "Maria of Montferrat"
+     ],
+     "type": "PERSON",
+     "description": "Queen of Jerusalem and wife of John of Brienne.",
+     "dates": []
+    },
+    {
+     "name": "Isabella of Brienne",
+     "aliases": [
+      "Isabella of Brienne"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Jerusalem and second wife of Frederick II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Fifth Crusade",
+     "aliases": [
+      "Fifth Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Attack on Egypt that took Damietta and ended in the mud of the Nile.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1217,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Andrew II of Hungary",
+     "aliases": [
+      "King Andrew of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "Military leader at the start of the Fifth Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1217
+      }
+     ]
+    },
+    {
+     "name": "Leopold VI of Austria",
+     "aliases": [
+      "duke Leopold of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Military leader at the start of the Fifth Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1217
+      }
+     ]
+    },
+    {
+     "name": "Pelagius of Albano",
+     "aliases": [
+      "papal legate"
+     ],
+     "type": "PERSON",
+     "description": "Papal legate who refused every offer of the sultan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Damietta",
+     "aliases": [
+      "Damietta"
+     ],
+     "type": "LOCATION",
+     "description": "Fortified port on the Nile taken and lost by the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Siege of Damietta",
+     "aliases": [
+      "Damietta fell after a 2-year-long campaign",
+      "siege of Damietta"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that opened the Fifth Crusade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1217,
+       "end_year": 1219
+      }
+     ]
+    },
+    {
+     "name": "Cairo",
+     "aliases": [
+      "Cairo"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Egypt and largest city west of China.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Al-Kamil",
+     "aliases": [
+      "Sultan al Kamil",
+      "Al Kamil",
+      "Sultan Al Kamil",
+      "Sultan Al-Kamil"
+     ],
+     "type": "PERSON",
+     "description": "Sultan of Egypt who offered and finally gave Jerusalem by treaty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1217,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Francis of Assisi",
+     "aliases": [
+      "Saint Francis of Assisi",
+      "Saint Francis",
+      "Francis"
+     ],
+     "type": "PERSON",
+     "description": "Saint who preached before the sultan in 1219.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1219,
+       "end_year": 1219
+      }
+     ]
+    },
+    {
+     "name": "Francis of Assisi's visit to the sultan",
+     "aliases": [
+      "begins preaching"
+     ],
+     "type": "EVENT",
+     "description": "Attempt to convert Al-Kamil, met with respect.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1219,
+       "end_year": 1219
+      }
+     ]
+    },
+    {
+     "name": "Prester John",
+     "aliases": [
+      "Prester John"
+     ],
+     "type": "PERSON",
+     "description": "Legendary Christian king of the east who does not exist.",
+     "dates": []
+    },
+    {
+     "name": "Crusader march on Cairo (1221)",
+     "aliases": [
+      "the crusader army sets off along the Nile"
+     ],
+     "type": "EVENT",
+     "description": "Advance that ended in the flooded camp and capitulation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1221,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Henry of Malta",
+     "aliases": [
+      "Henry of Malta"
+     ],
+     "type": "PERSON",
+     "description": "Admiral of Frederick sent to Damietta.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1221,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "True Cross",
+     "aliases": [
+      "Holy Cross",
+      "fragments of the Holy Cross"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relic captured by Saladin at Hattin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Battle of Hattin",
+     "aliases": [
+      "Battle of Hattin"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Saladin at which the Holy Cross was lost.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [
+      "Hermann von Salza",
+      "von Salza",
+      "Salza"
+     ],
+     "type": "PERSON",
+     "description": "Fourth Grand Master of the Teutonic Knights, friend of Frederick and go-between with the popes.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1165,
+       "end_year": 1165
+      },
+      {
+       "kind": "activity",
+       "start_year": 1209,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Order",
+     "aliases": [
+      "Teutonic Knights",
+      "German House of St. Mary in Jerusalem"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Youngest great military order, founded as a field hospital at Acre and closely tied to Frederick.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1190,
+       "end_year": 1190
+      },
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Siege of Acre (1189-1191)",
+     "aliases": [
+      "siege of Akkon"
+     ],
+     "type": "EVENT",
+     "description": "Siege during which the Teutonic Order was founded.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1189,
+       "end_year": 1191
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city whose burghers helped found the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city whose burghers helped found the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Marriage of Frederick II and Isabella of Brienne",
+     "aliases": [
+      "Frederick gets to marry her"
+     ],
+     "type": "EVENT",
+     "description": "Marriage that brought Frederick the title of king of Jerusalem.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Spoleto",
+     "aliases": [
+      "duchy of Spoleto",
+      "Spoleto"
+     ],
+     "type": "LOCATION",
+     "description": "Papal duchy into which a vassal of Frederick pushed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "March of Ancona",
+     "aliases": [
+      "March of Ancona"
+     ],
+     "type": "LOCATION",
+     "description": "Papal march of value as a bridge to the north.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Second Lombard League",
+     "aliases": [
+      "newly founded Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that blocked the Alpine passes.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1226,
+       "end_year": 1226
+      }
+     ]
+    },
+    {
+     "name": "Ludwig IV of Thuringia",
+     "aliases": [
+      "landgrave Ludwig of Thuringia",
+      "landgrave of Thuringia",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave and friend of Frederick who died at sea of fever.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Crusading camp at Brindisi",
+     "aliases": [
+      "camped before Brindisi"
+     ],
+     "type": "EVENT",
+     "description": "Camp of about 20,000 people hit by hunger and malaria.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Brindisi",
+     "aliases": [
+      "Brindisi"
+     ],
+     "type": "LOCATION",
+     "description": "Port of departure for the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Otranto",
+     "aliases": [
+      "Otranto"
+     ],
+     "type": "LOCATION",
+     "description": "Port where the sick emperor landed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Pozzuoli",
+     "aliases": [
+      "Pozzuoli"
+     ],
+     "type": "LOCATION",
+     "description": "Place of ancient baths where Frederick recovered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Excommunication of Frederick II (1227)",
+     "aliases": [
+      "10 days later pope Gregory IX excommunicated him"
+     ],
+     "type": "EVENT",
+     "description": "Papal ban for the failure to leave on crusade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowicz"
+     ],
+     "type": "PERSON",
+     "description": "Historian quoted on Gregory IX and on the talks with the sultan.",
+     "dates": []
+    },
+    {
+     "name": "Papal invasion of Sicily",
+     "aliases": [
+      "mercenary army to invade Sicily",
+      "papal troops"
+     ],
+     "type": "EVENT",
+     "description": "Attack by the pope's mercenaries during the crusade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Al-Mu'azzam Isa",
+     "aliases": [
+      "emir of Damascus",
+      "sultan’s brother"
+     ],
+     "type": "PERSON",
+     "description": "Brother and rival of Al-Kamil, who died before Frederick landed.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "An-Nasir Dawud",
+     "aliases": [
+      "an-Nasir"
+     ],
+     "type": "PERSON",
+     "description": "Nephew and rival of Al-Kamil.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Hubert Houben",
+     "aliases": [
+      "Hubert Houben"
+     ],
+     "type": "PERSON",
+     "description": "Modern historian of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Olaf Rader",
+     "aliases": [
+      "Olaf Rader"
+     ],
+     "type": "PERSON",
+     "description": "Modern historian of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Fakhr al-Din",
+     "aliases": [
+      "Fakhru’d Din"
+     ],
+     "type": "PERSON",
+     "description": "Envoy of the sultan who negotiated with Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Jaffa (1229)",
+     "aliases": [
+      "10-year peace agreement"
+     ],
+     "type": "EVENT",
+     "description": "Agreement returning Jerusalem, Bethlehem and Nazareth for ten years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Bethlehem",
+     "aliases": [
+      "Bethlehem"
+     ],
+     "type": "LOCATION",
+     "description": "Holy place returned in 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Nazareth",
+     "aliases": [
+      "Nazareth"
+     ],
+     "type": "LOCATION",
+     "description": "Holy place returned in 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Frederick II's crown-wearing in Jerusalem",
+     "aliases": [
+      "walks under the crown of Jerusalem"
+     ],
+     "type": "EVENT",
+     "description": "Ceremony in the Church of the Holy Sepulchre in March 1229.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Church of the Holy Sepulchre",
+     "aliases": [
+      "Church of the Holy Sepulchre",
+      "Holy Sepulchre"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church where Frederick wore the crown of Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Gerold of Lausanne",
+     "aliases": [
+      "patriarch of Jerusalem"
+     ],
+     "type": "PERSON",
+     "description": "Patriarch who laid the city under interdict.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Al-Aqsa Mosque",
+     "aliases": [
+      "Al Aqsa Mosque",
+      "Temple Mount"
+     ],
+     "type": "ARTIFACT",
+     "description": "Third most holy place of Islam, kept by the sultan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1219,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Lucera",
+     "aliases": [
+      "Lucera"
+     ],
+     "type": "LOCATION",
+     "description": "Home of Frederick's Muslim colony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 86,
+     "evidence": "In June 1228 Frederick sets sail for Akkon"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Frederick II",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 4,
+     "evidence": "Frederick II’s magnificent coronation in Rome"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry (VII) of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "He had made his son Henry first king of Sicily"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 10,
+     "evidence": "He had made his son Henry first king of Sicily"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 11,
+     "evidence": "It was the kingdom of Sicily he really cared about"
+    },
+    {
+     "source": "Constance of Aragon",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1212,
+     "end_year": 1216,
+     "paragraph": 14,
+     "evidence": "put his queen, Constance of Aragon, in charge as regent for his son"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Constance of Aragon",
+     "start_year": null,
+     "end_year": 1222,
+     "paragraph": 14,
+     "evidence": "put his queen, Constance of Aragon, in charge as regent for his son"
+    },
+    {
+     "source": "Constance of Aragon",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Palermo Cathedral",
+     "start_year": 1222,
+     "end_year": 1222,
+     "paragraph": 16,
+     "evidence": "In 1222 she died and is buried in Palermo Cathedral"
+    },
+    {
+     "source": "Walter of Palear",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1212,
+     "end_year": 1221,
+     "paragraph": 12,
+     "evidence": "the chancellor Walter of Pagliara"
+    },
+    {
+     "source": "Pope Honorius III",
+     "predicate": "urged to go on crusade",
+     "category": "church",
+     "target": "Emperor Frederick II",
+     "start_year": 1217,
+     "end_year": 1225,
+     "paragraph": 48,
+     "evidence": "pope Honorius urged Frederick in ever more desperate letters"
+    },
+    {
+     "source": "Pope Honorius III",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Innocent III",
+     "start_year": 1216,
+     "end_year": 1216,
+     "paragraph": 28,
+     "evidence": "His successor Honorius III was much too old"
+    },
+    {
+     "source": "Acre",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "Kingdom of Jerusalem",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 19,
+     "evidence": "The de facto capital was Akkon, modern-day Acre"
+    },
+    {
+     "source": "Fourth Crusade",
+     "predicate": "served the interests of",
+     "category": "participation",
+     "target": "Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "had sacked Constantinople on behalf of their Venetian paymasters"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "founded",
+     "category": "rule_and_office",
+     "target": "Ayyubid Sultanate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "His empire now stretched from eastern Turkey through Syria and Jordan to Egypt"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "The Knights Hospitaller and the Templars were the closest thing to a standing army"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "The Knights Hospitaller and the Templars were the closest thing to a standing army"
+    },
+    {
+     "source": "Krak des Chevaliers",
+     "predicate": "protected",
+     "category": "conflict",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Have a look at the Krak des Chevaliers in Syria"
+    },
+    {
+     "source": "Venice",
+     "predicate": "traded in",
+     "category": "place",
+     "target": "Alexandria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "in Alexandria where they had a factory"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Jerusalem",
+     "start_year": 1210,
+     "end_year": 1225,
+     "paragraph": 25,
+     "evidence": "The kingdom was held together by its titular king, John of Brienne"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Maria of Montferrat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "John of Brienne, husband to Maria of Montferrat"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Isabella of Brienne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "on behalf of his daughter, Isabella of Brienne"
+    },
+    {
+     "source": "Maria of Montferrat",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Isabella of Brienne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "first his wife and once she had died on behalf of his daughter"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "called for",
+     "category": "church",
+     "target": "Fifth Crusade",
+     "start_year": 1216,
+     "end_year": 1216,
+     "paragraph": 27,
+     "evidence": "Innocent III had called for a Fifth Crusade in 1216"
+    },
+    {
+     "source": "Andrew II of Hungary",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 29,
+     "evidence": "King Andrew of Hungary and duke Leopold of Austria were the military leaders at the outset"
+    },
+    {
+     "source": "Leopold VI of Austria",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 29,
+     "evidence": "King Andrew of Hungary and duke Leopold of Austria were the military leaders at the outset"
+    },
+    {
+     "source": "Pelagius of Albano",
+     "predicate": "represented the pope on",
+     "category": "church",
+     "target": "Fifth Crusade",
+     "start_year": 1217,
+     "end_year": 1221,
+     "paragraph": 29,
+     "evidence": "Honorius dispatched a papal legate as his representative"
+    },
+    {
+     "source": "Pope Honorius III",
+     "predicate": "sent as legate",
+     "category": "church",
+     "target": "Pelagius of Albano",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 29,
+     "evidence": "Honorius dispatched a papal legate as his representative"
+    },
+    {
+     "source": "Fifth Crusade",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Ayyubid Sultanate",
+     "start_year": 1217,
+     "end_year": 1221,
+     "paragraph": 30,
+     "evidence": "they decided to attack Egypt"
+    },
+    {
+     "source": "Siege of Damietta",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1217,
+     "end_year": 1219,
+     "paragraph": 34,
+     "evidence": "Damietta fell after a 2-year-long campaign"
+    },
+    {
+     "source": "Siege of Damietta",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Damietta",
+     "start_year": 1217,
+     "end_year": 1219,
+     "paragraph": 34,
+     "evidence": "Damietta fell after a 2-year-long campaign"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Saladin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the successor of Saladin, Sultan al Kamil"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "ruled as sultan",
+     "category": "rule_and_office",
+     "target": "Ayyubid Sultanate",
+     "start_year": 1217,
+     "end_year": 1229,
+     "paragraph": 89,
+     "evidence": "the sultan Al Kamil of Egypt"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Cairo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "choke off the source of Cairo’s and hence the source of Ayyubid wealth"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "offered Jerusalem to",
+     "category": "alliance_and_politics",
+     "target": "Fifth Crusade",
+     "start_year": 1219,
+     "end_year": 1221,
+     "paragraph": 35,
+     "evidence": "The Ayyubid is prepared to hand over almost all the crusaders could ask for"
+    },
+    {
+     "source": "Pelagius of Albano",
+     "predicate": "refused the offer of",
+     "category": "alliance_and_politics",
+     "target": "Al-Kamil",
+     "start_year": 1219,
+     "end_year": 1221,
+     "paragraph": 39,
+     "evidence": "In 1221 Al Kamil ups his offer and throws in more land and holy sites. Again, the legate refuses"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 36,
+     "evidence": "For king John of Brienne and the barons of the kingdom of Jerusalem that is a no-brainer"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 38,
+     "evidence": "The Templars and Hospitallers, being knightly orders reporting directly to the pope"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 38,
+     "evidence": "The Templars and Hospitallers, being knightly orders reporting directly to the pope"
+    },
+    {
+     "source": "Francis of Assisi",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Francis of Assisi's visit to the sultan",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 42,
+     "evidence": "In September 1219 Saint Francis of Assisi arrives in Damietta"
+    },
+    {
+     "source": "Francis of Assisi",
+     "predicate": "preached to",
+     "category": "church",
+     "target": "Al-Kamil",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 43,
+     "evidence": "lets him finish his sermon and has him led back safely"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "received Francis at",
+     "category": "participation",
+     "target": "Francis of Assisi's visit to the sultan",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 43,
+     "evidence": "Sultan Al Kamil treats him with respect"
+    },
+    {
+     "source": "Francis of Assisi's visit to the sultan",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 42,
+     "evidence": "In September 1219 Saint Francis of Assisi arrives in Damietta"
+    },
+    {
+     "source": "Fifth Crusade",
+     "predicate": "hoped for the help of",
+     "category": "other",
+     "target": "Prester John",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 47,
+     "evidence": "Prester John and his mighty army did not come to bail them out"
+    },
+    {
+     "source": "Crusader march on Cairo (1221)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 45,
+     "evidence": "the crusader army sets off along the Nile for Cairo"
+    },
+    {
+     "source": "Crusader march on Cairo (1221)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Cairo",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 45,
+     "evidence": "the crusader army sets off along the Nile for Cairo"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Crusader march on Cairo (1221)",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 46,
+     "evidence": "the sultan’s soldiers opened the sluices"
+    },
+    {
+     "source": "Henry of Malta",
+     "predicate": "was sent by Frederick to",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 49,
+     "evidence": "He did however send his admiral, Henry of Malta"
+    },
+    {
+     "source": "Walter of Palear",
+     "predicate": "was sent by Frederick to",
+     "category": "participation",
+     "target": "Fifth Crusade",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 49,
+     "evidence": "his chancellor, Walter of Pagliara with a sizeable troop contingent to Damietta"
+    },
+    {
+     "source": "Henry of Malta",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 49,
+     "evidence": "He did however send his admiral, Henry of Malta"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "True Cross",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 51,
+     "evidence": "the fragments of the Holy Cross Saladin had captured at the Battle of Hattin"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Hattin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the Holy Cross Saladin had captured at the Battle of Hattin"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "was Grand Master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Hermann von Salza, Fourth Grand Master of the Teutonic Knights"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "advised",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1212,
+     "end_year": 1229,
+     "paragraph": 55,
+     "evidence": "a man who will be one of Frederick’s most important advisers"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "was founded at",
+     "category": "creation",
+     "target": "Siege of Acre (1189-1191)",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 57,
+     "evidence": "as a field hospital during the siege of Akkon"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "was founded by burghers of",
+     "category": "creation",
+     "target": "Bremen",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 57,
+     "evidence": "burghers of the trading cities of Bremen and Lübeck"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "was founded by burghers of",
+     "category": "creation",
+     "target": "Lübeck",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 57,
+     "evidence": "burghers of the trading cities of Bremen and Lübeck"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1212,
+     "end_year": 1229,
+     "paragraph": 62,
+     "evidence": "In return the knights support him in Germany, help organise his crusade"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "enjoyed the trust of",
+     "category": "alliance_and_politics",
+     "target": "Pope Honorius III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "enjoyed both the trust of Frederick II and that of Pope Honorius III"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Damietta",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "He was involved in the siege of Damietta and the subsequent lost battle"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "married at",
+     "category": "participation",
+     "target": "Marriage of Frederick II and Isabella of Brienne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 67,
+     "evidence": "Frederick gets to marry her and with it gains the title of king of Jerusalem"
+    },
+    {
+     "source": "Isabella of Brienne",
+     "predicate": "married at",
+     "category": "participation",
+     "target": "Marriage of Frederick II and Isabella of Brienne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 67,
+     "evidence": "The carrot is Isabella of Brienne, queen and heiress of the kingdom of Jerusalem"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Isabella of Brienne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 67,
+     "evidence": "Frederick gets to marry her"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Jerusalem",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 67,
+     "evidence": "gains the title of king of Jerusalem"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "took the crown from",
+     "category": "conflict",
+     "target": "John of Brienne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 68,
+     "evidence": "The relationship between the two kings soured rapidly"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "disputed with the pope over",
+     "category": "conflict",
+     "target": "Duchy of Spoleto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "One of Frederick’s vassals had begun a slow land grab in Spoleto"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "disputed with the pope over",
+     "category": "conflict",
+     "target": "March of Ancona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "recognising their ownership of the March of Ancona and the duchy of Spoleto"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "blocked the passes against",
+     "category": "conflict",
+     "target": "Henry (VII) of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "a newly founded Lombard League blocked the passes"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "recruited for",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1225,
+     "end_year": 1227,
+     "paragraph": 71,
+     "evidence": "Hermann von Salza had been promoting the crusade in Germany"
+    },
+    {
+     "source": "Ludwig IV of Thuringia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Crusading camp at Brindisi",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 71,
+     "evidence": "the landgrave Ludwig of Thuringia, did come of his own volition with a large army"
+    },
+    {
+     "source": "Ludwig IV of Thuringia",
+     "predicate": "was friend of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 71,
+     "evidence": "Only his friend, the landgrave Ludwig of Thuringia"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "fell ill at",
+     "category": "participation",
+     "target": "Crusading camp at Brindisi",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 74,
+     "evidence": "Frederick and his friend the landgrave of Thuringia caught the fever too"
+    },
+    {
+     "source": "Crusading camp at Brindisi",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Brindisi",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 72,
+     "evidence": "All of these people were heading to Brindisi in the summer of 1227"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "landed ill in",
+     "category": "place",
+     "target": "Otranto",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 80,
+     "evidence": "Frederick II had disembarked in Otranto half dead on September 12th"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "recovered in",
+     "category": "place",
+     "target": "Pozzuoli",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 74,
+     "evidence": "Frederick was brought to Pozzuoli where he recovered"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Honorius III",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 75,
+     "evidence": "Honorius III had died and his successor Gregory IX"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "issued",
+     "category": "church",
+     "target": "Excommunication of Frederick II (1227)",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 80,
+     "evidence": "10 days later pope Gregory IX excommunicated him"
+    },
+    {
+     "source": "Excommunication of Frederick II (1227)",
+     "predicate": "was directed against",
+     "category": "church",
+     "target": "Emperor Frederick II",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 80,
+     "evidence": "10 days later pope Gregory IX excommunicated him"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Pope Gregory IX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "here is Ernst Kantorowicz talking about Gregory IX"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1228,
+     "end_year": 1228,
+     "paragraph": 86,
+     "evidence": "Mostly they are personal vassals, Teutonic Knights and mercenaries"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "launched",
+     "category": "participation",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1228,
+     "end_year": 1228,
+     "paragraph": 87,
+     "evidence": "he musters his own mercenary army to invade Sicily"
+    },
+    {
+     "source": "Papal invasion of Sicily",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 87,
+     "evidence": "he musters his own mercenary army to invade Sicily"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "quarrelled with",
+     "category": "conflict",
+     "target": "Al-Mu'azzam Isa",
+     "start_year": null,
+     "end_year": 1227,
+     "paragraph": 89,
+     "evidence": "an alliance against his brother, the emir of Damascus"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Al-Mu'azzam Isa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "an alliance against his brother, the emir of Damascus"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "An-Nasir Dawud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "further confrontations with his nephew an-Nasir"
+    },
+    {
+     "source": "Hubert Houben",
+     "predicate": "explained the motives of",
+     "category": "creation",
+     "target": "Al-Kamil",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "Modern historians like Hubert Houben claim that Al Kamil was preparing further confrontations"
+    },
+    {
+     "source": "Olaf Rader",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Crusade of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "Others like Olaf Rader do not talk about Al Kamil’s motives at all"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Crusade of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 96,
+     "evidence": "again in the inimitable words of Ernst Kantorowicz"
+    },
+    {
+     "source": "Fakhr al-Din",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 97,
+     "evidence": "Frederick treated with Fakhru’d Din"
+    },
+    {
+     "source": "Fakhr al-Din",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Al-Kamil",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 98,
+     "evidence": "Fakhru’d Din must have had much to tell his master about the emperor"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "made",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Jaffa (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 102,
+     "evidence": "All that in exchange for a 10-year peace agreement"
+    },
+    {
+     "source": "Al-Kamil",
+     "predicate": "made",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Jaffa (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 93,
+     "evidence": "Al Kamil agrees to give Frederick Jerusalem, Bethlehem and Nazareth for 10 years"
+    },
+    {
+     "source": "Treaty of Jaffa (1229)",
+     "predicate": "returned to the Christians",
+     "category": "alliance_and_politics",
+     "target": "Jerusalem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 102,
+     "evidence": "the return of the cities of Jerusalem, Bethlehem and Nazareth"
+    },
+    {
+     "source": "Treaty of Jaffa (1229)",
+     "predicate": "returned to the Christians",
+     "category": "alliance_and_politics",
+     "target": "Bethlehem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 102,
+     "evidence": "the return of the cities of Jerusalem, Bethlehem and Nazareth"
+    },
+    {
+     "source": "Treaty of Jaffa (1229)",
+     "predicate": "returned to the Christians",
+     "category": "alliance_and_politics",
+     "target": "Nazareth",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 102,
+     "evidence": "the return of the cities of Jerusalem, Bethlehem and Nazareth"
+    },
+    {
+     "source": "Treaty of Jaffa (1229)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 102,
+     "evidence": "that fruit was the return of the cities of Jerusalem, Bethlehem and Nazareth"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "wore the crown at",
+     "category": "participation",
+     "target": "Frederick II's crown-wearing in Jerusalem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 104,
+     "evidence": "proceeded to the Church of the Holy Sepulchre where he walks under the crown"
+    },
+    {
+     "source": "Frederick II's crown-wearing in Jerusalem",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Church of the Holy Sepulchre",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 104,
+     "evidence": "proceeded to the Church of the Holy Sepulchre where he walks under the crown"
+    },
+    {
+     "source": "Church of the Holy Sepulchre",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 104,
+     "evidence": "proceeded to the Church of the Holy Sepulchre"
+    },
+    {
+     "source": "Frederick II's crown-wearing in Jerusalem",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 104,
+     "evidence": "Frederick II entered Jerusalem on March 17th , 1229"
+    },
+    {
+     "source": "Gerold of Lausanne",
+     "predicate": "laid under interdict",
+     "category": "church",
+     "target": "Jerusalem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 104,
+     "evidence": "The patriarch of Jerusalem has put the whole city under interdict"
+    },
+    {
+     "source": "Gerold of Lausanne",
+     "predicate": "opposed",
+     "category": "church",
+     "target": "Emperor Frederick II",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 105,
+     "evidence": "the patriarch and the clergy of the kingdom, instructed by Gregory, refuse to release him"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Treaty of Jaffa (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 105,
+     "evidence": "the Templars are outraged that the Temple Mount and the Al Aqsa Mosque had remained out of bounds"
+    },
+    {
+     "source": "Al-Aqsa Mosque",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "protect the pilgrim route to the Al Aqsa Mosque and the Temple Mount"
+    },
+    {
+     "source": "Treaty of Jaffa (1229)",
+     "predicate": "left to the Muslims",
+     "category": "alliance_and_politics",
+     "target": "Al-Aqsa Mosque",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 105,
+     "evidence": "the Temple Mount and the Al Aqsa Mosque had remained out of bounds for Christian pilgrims"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "created a Muslim community in",
+     "category": "place",
+     "target": "Lucera",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 108,
+     "evidence": "creates the famous community of Muslims in Lucera"
+    }
+   ]
+  }
+ ]
+}

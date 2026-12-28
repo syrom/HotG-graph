@@ -1,0 +1,1436 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 81,
+ "title": "Episode 81 - The King in Brackets",
+ "url": "https://historyofthegermans.com/2026/01/episode-81-the-king-in-brackets/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry (VII) of Germany",
+     "aliases": [
+      "Henry",
+      "young Henry",
+      "Henry VII (in brackets)",
+      "Henry (VII)",
+      "Henry der Klammersiebte"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Frederick II, king of the Romans, who tried to restore royal power in Germany, rebelled and died a prisoner.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1211,
+       "end_year": 1211
+      },
+      {
+       "kind": "death",
+       "start_year": 1242,
+       "end_year": 1242
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1220,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who put Italy first and crushed his own son's rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Constance of Aragon",
+     "aliases": [
+      "Constance of Aragon",
+      "Constance"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Frederick and mother of Henry (VII).",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1211,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Kingdom of Sicily",
+      "kingdom of Sicily",
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Stable and rich kingdom, basis of Frederick's power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1211,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Constitutions of Melfi",
+     "aliases": [
+      "Constitutions of Melfi"
+     ],
+     "type": "ARTIFACT",
+     "description": "Great lawbook of Frederick II.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "Pope Gregory IX"
+     ],
+     "type": "PERSON",
+     "description": "Enemy of Frederick who described his tight rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Engelbert of Cologne",
+     "aliases": [
+      "bishop Engelbert of Cologne",
+      "Engelbert"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Cologne, regent and guardian of young Henry, killed by a vassal and revered as a saint.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1225
+      },
+      {
+       "kind": "death",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "the archbishop"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric extending its territorial power in the Rhineland and Westphalia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne",
+      "city of Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City often at odds with its archbishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "House of Berg",
+     "aliases": [
+      "counts of Berg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Archbishop Engelbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Schloss Burg",
+     "aliases": [
+      "Schloss Burg",
+      "Castle Castle"
+     ],
+     "type": "ARTIFACT",
+     "description": "Main residence of the counts of Berg, rebuilt in the 19th century.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Westphalia",
+     "aliases": [
+      "duchy of Westphalia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the archbishops of Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most famous of the city leagues.",
+     "dates": []
+    },
+    {
+     "name": "Duke of Limburg",
+     "aliases": [
+      "duke of Limburg"
+     ],
+     "type": "PERSON",
+     "description": "Rival of Engelbert who fought two feuds over an inheritance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Murder of Engelbert of Cologne",
+     "aliases": [
+      "cut down the archbishop"
+     ],
+     "type": "EVENT",
+     "description": "Kidnapping gone wrong between Soest and Cologne, with more than 50 blows.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Frederick of Isenberg",
+     "aliases": [
+      "count of Isenburg"
+     ],
+     "type": "PERSON",
+     "description": "Vassal who ambushed the archbishop and was beheaded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1226
+      }
+     ]
+    },
+    {
+     "name": "Ludwig I of Bavaria",
+     "aliases": [
+      "Ludwig, duke of Bavaria",
+      "Ludwig of Bavaria",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Second guardian of Henry, defeated by him in 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the duke of Austria and wife of Henry, seven years his senior.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Leopold VI of Austria",
+     "aliases": [
+      "duke of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Father of Margaret.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Henry's campaign against Bavaria (1229)",
+     "aliases": [
+      "Henry defeated Ludwig of Bavaria in 1229"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that strengthened Frederick against the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Henry (VII).",
+     "dates": []
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Settlement giving emperors some influence on bishops.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1122,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who concluded the Concordat of Worms.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who brought the fragmented kingdom together, a model for Henry.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "duchy of Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Main resource of King Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Walther von der Vogelweide",
+     "aliases": [
+      "Walther von der Vogelweide"
+     ],
+     "type": "PERSON",
+     "description": "Poet of Under the linden tree.",
+     "dates": []
+    },
+    {
+     "name": "Under the linden tree",
+     "aliases": [
+      "Under the linden tree"
+     ],
+     "type": "ARTIFACT",
+     "description": "Love poem by Walther von der Vogelweide.",
+     "dates": []
+    },
+    {
+     "name": "Italian bankers",
+     "aliases": [
+      "money men from the Italian cities",
+      "bankers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Lenders to princes and bishops at extortionate interest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy",
+      "the popes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that claimed to stand above temporal rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [
+      "Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "City league of the days of Henry VI.",
+     "dates": []
+    },
+    {
+     "name": "Second Lombard League",
+     "aliases": [
+      "alliance with the Lombard League",
+      "its Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League with which Henry made a treasonable alliance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibellines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Landowning city aristocracy in favour of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelphs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchants and bankers loyal to the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Bohemia",
+     "aliases": [
+      "Agnes of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Princess whom Henry wanted to marry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of no use for Frederick's plans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Royal assembly of January 1231",
+     "aliases": [
+      "In January 1231 at a royal assembly"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which princes annulled the freedoms of the cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Statute in favour of the princes",
+     "aliases": [
+      "a charter that transfers all remaining regalia",
+      "ordinance from 1231"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal charter of 1231 that handed the remaining royal rights to the princes.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Treaty with the ecclesiastical princes (1220)",
+     "aliases": [
+      "golden bull from 1220"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter that had already given such rights to the bishops.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1220,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Imperial assembly in Ravenna",
+     "aliases": [
+      "imperial assembly in Ravenna"
+     ],
+     "type": "EVENT",
+     "description": "Assembly called for December 1231 that Henry did not attend.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Ravenna",
+     "aliases": [
+      "Ravenna"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "type": "LOCATION",
+     "description": "City that closed the Brenner Pass.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Meeting of Frederick II and Henry (VII) at Aquileia",
+     "aliases": [
+      "this time in Aquileia"
+     ],
+     "type": "EVENT",
+     "description": "Meeting at which Henry had to beg forgiveness and swear obedience.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1232,
+       "end_year": 1232
+      }
+     ]
+    },
+    {
+     "name": "Aquileia",
+     "aliases": [
+      "Aquileia",
+      "city of Aquileia"
+     ],
+     "type": "LOCATION",
+     "description": "City in northern Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1232,
+       "end_year": 1232
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "City to which Henry granted a council and where he was judged.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1232,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Henry (VII)",
+     "aliases": [
+      "outright rebellion",
+      "Henry’s rebellion"
+     ],
+     "type": "EVENT",
+     "description": "Rebellion against Frederick that collapsed in days in 1235.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1234,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Frederick II's journey to Germany (1235)",
+     "aliases": [
+      "In 1235 Frederick II comes to Germany"
+     ],
+     "type": "EVENT",
+     "description": "Pompous progress with camels, apes and leopards instead of an army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Wimpfen",
+     "aliases": [
+      "Pfalz in Wimpfen",
+      "Wimpfen"
+     ],
+     "type": "LOCATION",
+     "description": "Palace where Frederick refused to see his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Trial of Henry (VII)",
+     "aliases": [
+      "The verdict was high treason"
+     ],
+     "type": "EVENT",
+     "description": "Submission and verdict at Worms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who forgave his rebellious brother.",
+     "dates": []
+    },
+    {
+     "name": "Melfi",
+     "aliases": [
+      "castle near Melfi"
+     ],
+     "type": "LOCATION",
+     "description": "First place of Henry's imprisonment.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Nicastro",
+     "aliases": [
+      "Nicastro"
+     ],
+     "type": "LOCATION",
+     "description": "Later place of Henry's imprisonment.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Cosenza Cathedral",
+     "aliases": [
+      "church of Cosenza"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church with the marble sarcophagus of Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1242,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Death of Henry (VII)",
+     "aliases": [
+      "rode his horse over a cliff"
+     ],
+     "type": "EVENT",
+     "description": "Fatal fall during a transfer in 1242.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1242,
+       "end_year": 1242
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1211,
+     "end_year": 1211,
+     "paragraph": 7,
+     "evidence": "had left his eldest son and heir, Henry, in charge"
+    },
+    {
+     "source": "Constance of Aragon",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1211,
+     "end_year": 1211,
+     "paragraph": 8,
+     "evidence": "His mother was Constance of Aragon, the first wife of Frederick II"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Constance of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Constance of Aragon, the first wife of Frederick II"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 8,
+     "evidence": "He was just a year old when he was crowned king of Sicily"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "criticised the rule of",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 6,
+     "evidence": "no man can raise a hand or a foot without imperial consent"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "was guardian of",
+     "category": "rule_and_office",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1220,
+     "end_year": 1225,
+     "paragraph": 11,
+     "evidence": "The first of those was bishop Engelbert of Cologne"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "appointed as guardian of his son",
+     "category": "rule_and_office",
+     "target": "Engelbert of Cologne",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 11,
+     "evidence": "he left Henry behind to be brought up by imperial princes loyal to the Hohenstaufen cause"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Berg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "He was a member of the family of the counts of Berg"
+    },
+    {
+     "source": "House of Berg",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Schloss Burg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "the counts of Berg whose main residence was confusingly called Schloss Burg"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": 1225,
+     "paragraph": 18,
+     "evidence": "kidnap the archbishop, presumably to force him to concede"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "expanded its power in",
+     "category": "rule_and_office",
+     "target": "Duchy of Westphalia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "His policy to consolidate power in the Rhineland as well as in the duchy of Westphalia"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Duke of Limburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "He fought two feuds with the duke of Limburg over his family’s inheritance"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "was at odds with",
+     "category": "conflict",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the city of Cologne occasionally pursuing its own political objectives"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Engelbert of Cologne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 18,
+     "evidence": "his ministeriales cut down the archbishop"
+    },
+    {
+     "source": "Frederick of Isenberg",
+     "predicate": "committed",
+     "category": "participation",
+     "target": "Murder of Engelbert of Cologne",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 18,
+     "evidence": "one of Engelbert’s vassals, the count of Isenburg, had decided to kidnap the archbishop"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "appointed as guardian of his son",
+     "category": "rule_and_office",
+     "target": "Ludwig I of Bavaria",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 20,
+     "evidence": "his father appointed Ludwig, duke of Bavaria as the new guardian and regent"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "was guardian of",
+     "category": "rule_and_office",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1225,
+     "end_year": 1228,
+     "paragraph": 20,
+     "evidence": "his father appointed Ludwig, duke of Bavaria as the new guardian and regent"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 21,
+     "evidence": "his father arranged for him to marry Margaret, a daughter of the duke of Austria"
+    },
+    {
+     "source": "Leopold VI of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Margaret, a daughter of the duke of Austria"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Henry's campaign against Bavaria (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 22,
+     "evidence": "Henry defeated Ludwig of Bavaria in 1229"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Henry's campaign against Bavaria (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 22,
+     "evidence": "Henry defeated Ludwig of Bavaria in 1229"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Henry (VII) of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "his grandfather Henry VI who had set off for Sicily"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "concluded",
+     "category": "church",
+     "target": "Concordat of Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Henry V who had concluded the Concordat of Worms"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "took as his model",
+     "category": "other",
+     "target": "Henry the Fowler",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "become a new Henry the Fowler or Barbarossa"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Henry had resources of his own, the duchy of Swabia"
+    },
+    {
+     "source": "Walther von der Vogelweide",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Under the linden tree",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "here are some verses from Walther von der Vogelweide"
+    },
+    {
+     "source": "Italian bankers",
+     "predicate": "lent money to",
+     "category": "other",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Lending to the spiritual lords, the bishops and abbots was particularly attractive"
+    },
+    {
+     "source": "Italian bankers",
+     "predicate": "strengthened the hold of",
+     "category": "other",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the bishops and archbishops became more and more dependent upon the pope"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "had cordial relations with",
+     "category": "alliance_and_politics",
+     "target": "Lombard League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "the relationship between the empire and the Lombard League had been almost cordial"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "They were broadly supportive of the emperor"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "They were loyal to the pope, not for particular religious reasons"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "were rivals of",
+     "category": "conflict",
+     "target": "Guelphs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "the Italian cities were riven with factions, the Ghibellines and the Guelphs"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "wanted to marry",
+     "category": "family",
+     "target": "Agnes of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "divorce his wife, the daughter of the Austrian duke in order to marry Agnes of Bohemia"
+    },
+    {
+     "source": "Agnes of Bohemia",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "in order to marry Agnes of Bohemia"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was overruled at",
+     "category": "participation",
+     "target": "Royal assembly of January 1231",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 77,
+     "evidence": "issued a verdict, rendering Henry’s previous grant null and void"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was forced to issue",
+     "category": "rule_and_office",
+     "target": "Statute in favour of the princes",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 79,
+     "evidence": "they made Henry (VII) issue a royal charter"
+    },
+    {
+     "source": "Statute in favour of the princes",
+     "predicate": "extended",
+     "category": "rule_and_office",
+     "target": "Treaty with the ecclesiastical princes (1220)",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 79,
+     "evidence": "The ecclesiastical princes already enjoyed such rights thanks to Frederick’s golden bull from 1220"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Treaty with the ecclesiastical princes (1220)",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 79,
+     "evidence": "Frederick’s golden bull from 1220"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Imperial assembly in Ravenna",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 81,
+     "evidence": "For December 1231 Frederick calls an imperial assembly in Ravenna"
+    },
+    {
+     "source": "Imperial assembly in Ravenna",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Ravenna",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 81,
+     "evidence": "For December 1231 Frederick calls an imperial assembly in Ravenna"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Imperial assembly in Ravenna",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 81,
+     "evidence": "his son did not come, indeed did not even make an effort to come down"
+    },
+    {
+     "source": "Verona",
+     "predicate": "hindered",
+     "category": "conflict",
+     "target": "Imperial assembly in Ravenna",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 81,
+     "evidence": "Only a few princes show up since Verona had closed the Brenner Pass"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "submitted at",
+     "category": "participation",
+     "target": "Meeting of Frederick II and Henry (VII) at Aquileia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "before he has publicly asked his father for forgiveness"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Meeting of Frederick II and Henry (VII) at Aquileia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "Frederick has to set a new date for the royal assembly, this time in Aquileia"
+    },
+    {
+     "source": "Meeting of Frederick II and Henry (VII) at Aquileia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aquileia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "this time in Aquileia, much closer to Germany"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "confirmed",
+     "category": "rule_and_office",
+     "target": "Statute in favour of the princes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Frederick renews the ordinance from 1231"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "granted a city council to",
+     "category": "rule_and_office",
+     "target": "Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 85,
+     "evidence": "grants the citizens of Worms the right to form a city council"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Henry (VII)",
+     "start_year": null,
+     "end_year": 1235,
+     "paragraph": 86,
+     "evidence": "In turn, Henry goes into outright rebellion"
+    },
+    {
+     "source": "Rebellion of Henry (VII)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": 1235,
+     "paragraph": 86,
+     "evidence": "as a message to his father that his treatment is unacceptable"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Second Lombard League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "he forms an alliance with the Lombard League"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Frederick II's journey to Germany (1235)",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 88,
+     "evidence": "In 1235 Frederick II comes to Germany to sort this out"
+    },
+    {
+     "source": "Frederick II's journey to Germany (1235)",
+     "predicate": "ended",
+     "category": "participation",
+     "target": "Rebellion of Henry (VII)",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 90,
+     "evidence": "Henry’s rebellion collapsed within days"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was refused an audience in",
+     "category": "place",
+     "target": "Wimpfen",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 91,
+     "evidence": "Henry attempted to throw himself at his father’s feet at the Pfalz in Wimpfen"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was condemned at",
+     "category": "participation",
+     "target": "Trial of Henry (VII)",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 93,
+     "evidence": "The verdict was high treason"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "judged",
+     "category": "participation",
+     "target": "Trial of Henry (VII)",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 93,
+     "evidence": "Frederick was prepared to commute his sentence from death to life imprisonment"
+    },
+    {
+     "source": "Trial of Henry (VII)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 91,
+     "evidence": "he was carried along to Worms as a prisoner"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 91,
+     "evidence": "renounce the crown for now and for ever"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1235,
+     "end_year": 1242,
+     "paragraph": 93,
+     "evidence": "commute his sentence from death to life imprisonment"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Melfi",
+     "start_year": 1235,
+     "end_year": 1241,
+     "paragraph": 93,
+     "evidence": "first to a castle near Melfi; 6 years later he was moved to Nicastro"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Nicastro",
+     "start_year": 1241,
+     "end_year": 1242,
+     "paragraph": 93,
+     "evidence": "first to a castle near Melfi; 6 years later he was moved to Nicastro"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "died in",
+     "category": "participation",
+     "target": "Death of Henry (VII)",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 93,
+     "evidence": "In 1242 during another transfer Henry rode his horse over a cliff"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Cosenza Cathedral",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 93,
+     "evidence": "He was buried in the church of Cosenza in a marble sarcophagus"
+    },
+    {
+     "source": "Otto the Great",
+     "predicate": "is contrasted with",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 90,
+     "evidence": "You remember Otto the Great not just forgiving his brother Henry two rebellions"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Constitutions of Melfi",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 5,
+     "evidence": "the Constitutions of Melfi, Frederick II’s great lawbook"
+    }
+   ]
+  }
+ ]
+}

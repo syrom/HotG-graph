@@ -1,0 +1,1371 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 80,
+ "title": "Episode 80 - A Different Kind of Emperor",
+ "url": "https://historyofthegermans.com/2026/01/episode-80-a-different-kind-of-emperor/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick",
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who drove out the papal army in two months and gave Sicily a new, comprehensive law.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Constitutions of Melfi",
+     "aliases": [
+      "Constitutions of Melfi",
+      "Liber Augustalis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law code of 1231, an act of legislation rather than a compilation, meant to secure peace and justice.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Crusade of Frederick II",
+     "aliases": [
+      "unauthorised crusade",
+      "his crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that won Jerusalem against the wishes of the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "Gregory IX",
+      "Pope Gregory",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Pope who attacked Frederick in Germany and Sicily and had to make peace.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution that claimed to stand above all secular rulers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope with whom the claim to stand above rulers began.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [
+      "Innocent III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who planned to lead a crusade himself and took charge of the Sicilian church.",
+     "dates": []
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem",
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City Frederick had to leave after two days.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Gerold of Lausanne",
+     "aliases": [
+      "the patriarch"
+     ],
+     "type": "PERSON",
+     "description": "Patriarch who laid Jerusalem under interdict and gathered troops in Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Acre",
+     "aliases": [
+      "Akkon"
+     ],
+     "type": "LOCATION",
+     "description": "City whose people pelted Frederick with filth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that gathered troops against Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Henry (VII) of Germany",
+     "aliases": [
+      "son Henry",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King in Germany who took over from the regency in 1228 and defeated the duke of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Kingdom of Sicily",
+      "Sicily",
+      "Southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom invaded by the pope and then given one law.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Papal invasion of Sicily",
+     "aliases": [
+      "sent them off to invade the Kingdom of Sicily"
+     ],
+     "type": "EVENT",
+     "description": "War by a mercenary army under the keys of St. Peter.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "John of Brienne",
+     "aliases": [
+      "John of Brienne"
+     ],
+     "type": "PERSON",
+     "description": "Former king of Jerusalem and father-in-law of Frederick who led the papal army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Brindisi",
+     "aliases": [
+      "Brindisi"
+     ],
+     "type": "LOCATION",
+     "description": "Port where Frederick landed on 10 June 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Order",
+     "aliases": [
+      "Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Knights blown into Brindisi by a storm who joined Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Capua",
+     "aliases": [
+      "Capua"
+     ],
+     "type": "LOCATION",
+     "description": "City Frederick reached in August 1229.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Montecassino",
+     "aliases": [
+      "Montecassino"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery whose treasures were melted down for papal pay.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Destruction of Sora",
+     "aliases": [
+      "besieged, conquered and flattened"
+     ],
+     "type": "EVENT",
+     "description": "Punishment of a city that resisted.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Sora",
+     "aliases": [
+      "Sora"
+     ],
+     "type": "LOCATION",
+     "description": "City wiped out by Frederick, its men hanged and women and children sold.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Ludwig I of Bavaria",
+     "aliases": [
+      "Duke Ludwig of Bavaria",
+      "Ludwig",
+      "Ludwig of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke who sided with the pope, was defeated in 1229 and murdered by an unknown man in 1231.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1214,
+       "end_year": 1231
+      },
+      {
+       "kind": "death",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Land given to the duke of Bavaria in 1214.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1214,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "LOCATION",
+     "description": "Town to which the Bavarian duke moved.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1214,
+       "end_year": 1214
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "House of Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that held Bavaria and the Palatinate until 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1214,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Henry's campaign against Bavaria (1229)",
+     "aliases": [
+      "Henry led a large army against Ludwig"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that ended the papal schemes in Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Murder of Ludwig of Bavaria",
+     "aliases": [
+      "Ludwig of Bavaria is murdered"
+     ],
+     "type": "EVENT",
+     "description": "Killing by a man who never named his client.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Order of the Assassins",
+     "aliases": [
+      "Assassins",
+      "the assassins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Radical Islamic sect in Syria known for its trained killers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Lucera",
+     "aliases": [
+      "Lucera"
+     ],
+     "type": "LOCATION",
+     "description": "Saracen city where Frederick was rumoured to train assassins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Anagni",
+     "aliases": [
+      "Anagni"
+     ],
+     "type": "LOCATION",
+     "description": "Papal residence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [
+      "Hermann von Salza"
+     ],
+     "type": "PERSON",
+     "description": "Grand Master of the Teutonic Knights and go-between who achieved a truce.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1239
+      },
+      {
+       "kind": "death",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Peace between Frederick II and Gregory IX (1230)",
+     "aliases": [
+      "sued for peace",
+      "he achieved a truce"
+     ],
+     "type": "EVENT",
+     "description": "Peace that lifted the ban in exchange for papal influence on the Sicilian church.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Lecce",
+     "aliases": [
+      "usurper Tancred"
+     ],
+     "type": "PERSON",
+     "description": "Ruler under whom papal influence in Sicily grew.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who tried to turn back papal influence.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Morra",
+     "aliases": [
+      "Henry of Morra"
+     ],
+     "type": "PERSON",
+     "description": "Lord Chief Justice of Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Peter of Vinea",
+     "aliases": [
+      "Peter of Vinea"
+     ],
+     "type": "PERSON",
+     "description": "Future chancellor who oversaw the law commission.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Commission for the laws of Sicily",
+     "aliases": [
+      "This commission"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Lawyers from nine provinces who compiled the law in a year.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Laws of Roncaglia",
+     "aliases": [
+      "Laws of Roncaglia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Laws of 1158 reaffirming Roman law.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who promulgated the Laws of Roncaglia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [
+      "Sachsenspiegel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Compilation of the laws practised among the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Eike von Repgow",
+     "aliases": [
+      "Eike von Repgow"
+     ],
+     "type": "PERSON",
+     "description": "Compiler of the Sachsenspiegel.",
+     "dates": []
+    },
+    {
+     "name": "Code of Justinian",
+     "aliases": [
+      "Code of Justinian"
+     ],
+     "type": "ARTIFACT",
+     "description": "Roman law of the 6th century.",
+     "dates": []
+    },
+    {
+     "name": "University of Bologna",
+     "aliases": [
+      "University of Bologna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University whose statutes were the only new law of Roncaglia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Aristotle",
+     "aliases": [
+      "Aristotle"
+     ],
+     "type": "PERSON",
+     "description": "Ancient authority of the scholastic method.",
+     "dates": []
+    },
+    {
+     "name": "Albertus Magnus",
+     "aliases": [
+      "Albertus Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who also observed the real world.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Hobbes",
+     "aliases": [
+      "Hobbes"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher whose view of man and state Frederick anticipated.",
+     "dates": []
+    },
+    {
+     "name": "Royal court of Sicily",
+     "aliases": [
+      "royal court"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Highest court of appeal under the Lord Chief Justice.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowicz",
+      "Kantorowicz"
+     ],
+     "type": "PERSON",
+     "description": "Biographer who saw a modern state in Frederick's Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Kantorowicz's biography of Frederick II",
+     "aliases": [
+      "famous biography of Frederick II"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book that started the debate on Frederick's state.",
+     "dates": []
+    },
+    {
+     "name": "Louis XIV of France",
+     "aliases": [
+      "Louis XIV"
+     ],
+     "type": "PERSON",
+     "description": "Absolutist ruler with whom Frederick is compared.",
+     "dates": []
+    },
+    {
+     "name": "Second Lombard League",
+     "aliases": [
+      "Second Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New league of Lombard cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Constitutions of Melfi",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 29,
+     "evidence": "in August 1231 Frederick promulgated a new and comprehensive collection of the law"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Gregory IX, had lost his rag and excommunicated him"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Crusade of Frederick II",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 5,
+     "evidence": "Frederick had finally set off on crusade in June 1228"
+    },
+    {
+     "source": "Crusade of Frederick II",
+     "predicate": "gained",
+     "category": "conflict",
+     "target": "Jerusalem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 6,
+     "evidence": "he managed to acquire Jerusalem, minus the Temple of Solomon for Christendom"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "raised the claims of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Since Gregory VII the papacy had grown to believe it stood above all secular rulers"
+    },
+    {
+     "source": "Gerold of Lausanne",
+     "predicate": "laid under interdict",
+     "category": "church",
+     "target": "Jerusalem",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 7,
+     "evidence": "the patriarch put the entire city under the interdict"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "put under house arrest",
+     "category": "conflict",
+     "target": "Gerold of Lausanne",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 8,
+     "evidence": "Frederick had the patriarch and some leaders of the crusader orders put under house arrest"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "gathered troops against",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 8,
+     "evidence": "The patriarch and the Templars had gathered troops in the city"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was driven from",
+     "category": "conflict",
+     "target": "Acre",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 8,
+     "evidence": "pelted him and his men with filth as they went down towards their waiting ships"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry (VII) of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "his now 17-year-old son Henry who had become king of the Romans"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "launched",
+     "category": "participation",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1228,
+     "end_year": 1228,
+     "paragraph": 10,
+     "evidence": "He hired an army of mercenaries"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 11,
+     "evidence": "The leader of the papal army was none other than John of Brienne"
+    },
+    {
+     "source": "John of Brienne",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "erstwhile king of Jerusalem and Frederick’s father-in-law"
+    },
+    {
+     "source": "Papal invasion of Sicily",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": 1228,
+     "end_year": 1229,
+     "paragraph": 10,
+     "evidence": "sent them off to invade the Kingdom of Sicily"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "landed in",
+     "category": "place",
+     "target": "Brindisi",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 11,
+     "evidence": "By the time Frederick’s galley landed in Brindisi on June 10th , 1229"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "defeated",
+     "category": "participation",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 13,
+     "evidence": "In just 2 months Frederick had cleansed his kingdom of the invaders"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "fought for Frederick against",
+     "category": "participation",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 12,
+     "evidence": "the Teutonic Knights were blown into Brindisi by a storm and joined his forces"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "advanced to",
+     "category": "place",
+     "target": "Capua",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 13,
+     "evidence": "By August Frederick was in Capua"
+    },
+    {
+     "source": "Montecassino",
+     "predicate": "lost its treasures to",
+     "category": "other",
+     "target": "Papal invasion of Sicily",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 13,
+     "evidence": "melted down the treasures of the ancient monastery of Montecassino"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Destruction of Sora",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 14,
+     "evidence": "It was besieged, conquered and flattened, never to rise again"
+    },
+    {
+     "source": "Destruction of Sora",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Sora",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 14,
+     "evidence": "The city of Sora was one of the few places that resisted"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "enfeoffed",
+     "category": "rule_and_office",
+     "target": "Ludwig I of Bavaria",
+     "start_year": 1214,
+     "end_year": 1214,
+     "paragraph": 15,
+     "evidence": "Frederick II enfeoffed him with this rich land in 1214"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1214,
+     "end_year": 1214,
+     "paragraph": 15,
+     "evidence": "Frederick II enfeoffed him with this rich land in 1214"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "moved to",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": 1214,
+     "end_year": 1214,
+     "paragraph": 15,
+     "evidence": "the Bavarian duke decamped immediately to lovely Heidelberg"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1214,
+     "end_year": 1918,
+     "paragraph": 15,
+     "evidence": "until 1918 the Palatinate and Bavaria remained in the House of Wittelsbach"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "until 1918 the Palatinate and Bavaria remained in the House of Wittelsbach"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "had been guardian of",
+     "category": "rule_and_office",
+     "target": "Henry (VII) of Germany",
+     "start_year": null,
+     "end_year": 1228,
+     "paragraph": 15,
+     "evidence": "made him a member of the regency council during his son Henry’s minority"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory IX",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 15,
+     "evidence": "Only Duke Ludwig of Bavaria fell for the lure of papal promises"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Henry's campaign against Bavaria (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 15,
+     "evidence": "In 1229 Henry led a large army against Ludwig and defeated him"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Henry's campaign against Bavaria (1229)",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 15,
+     "evidence": "In 1229 Henry led a large army against Ludwig and defeated him"
+    },
+    {
+     "source": "Ludwig I of Bavaria",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Ludwig of Bavaria",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 16,
+     "evidence": "In 1231 Ludwig of Bavaria is murdered by a man nobody can identify"
+    },
+    {
+     "source": "Order of the Assassins",
+     "predicate": "was suspected of",
+     "category": "participation",
+     "target": "Murder of Ludwig of Bavaria",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 16,
+     "evidence": "there was only one organisation everybody knew about"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was suspected of",
+     "category": "participation",
+     "target": "Murder of Ludwig of Bavaria",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 18,
+     "evidence": "That doesn’t mean that Frederick or Henry are off the hook"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was suspected of",
+     "category": "participation",
+     "target": "Murder of Ludwig of Bavaria",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 18,
+     "evidence": "Henry in particular wanted to be shot of the duke"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was rumoured to train killers in",
+     "category": "other",
+     "target": "Lucera",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "trained in the mysterious Saracen city of Lucera"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": 1229,
+     "end_year": 1229,
+     "paragraph": 19,
+     "evidence": "The road to the papal residence in Anagni is wide open"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Peace between Frederick II and Gregory IX (1230)",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 21,
+     "evidence": "was sent to the curia, where he achieved a truce"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "was Grand Master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Order",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 21,
+     "evidence": "Hermann von Salza, grand master of the Teutonic Knights"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "made",
+     "category": "alliance_and_politics",
+     "target": "Peace between Frederick II and Gregory IX (1230)",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 20,
+     "evidence": "the conqueror and ultimately injured party, sued for peace"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "made",
+     "category": "alliance_and_politics",
+     "target": "Peace between Frederick II and Gregory IX (1230)",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 21,
+     "evidence": "Gregory ran out of arguments"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "gained influence in",
+     "category": "church",
+     "target": "Kingdom of Sicily",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 23,
+     "evidence": "he accepts wide-ranging papal influence in Sicily"
+    },
+    {
+     "source": "Tancred of Lecce",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "When the usurper Tancred needed the pope in his fight with Henry VI"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "took charge of the clergy in",
+     "category": "church",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Innocent III took direct charge of Sicilian bishops and abbots"
+    },
+    {
+     "source": "Commission for the laws of Sicily",
+     "predicate": "compiled",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": 1230,
+     "end_year": 1231,
+     "paragraph": 28,
+     "evidence": "These men were called upon to compile the entirety of the law"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "called together",
+     "category": "rule_and_office",
+     "target": "Commission for the laws of Sicily",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 28,
+     "evidence": "In the late summer of 1230 Frederick ordered his justices"
+    },
+    {
+     "source": "Henry of Morra",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Commission for the laws of Sicily",
+     "start_year": 1230,
+     "end_year": 1231,
+     "paragraph": 28,
+     "evidence": "under the auspices of the Lord Chief Justice, Henry of Morra"
+    },
+    {
+     "source": "Peter of Vinea",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Commission for the laws of Sicily",
+     "start_year": 1230,
+     "end_year": 1231,
+     "paragraph": 28,
+     "evidence": "the Lord Chief Justice, Henry of Morra and the future chancellor Peter of Vinea"
+    },
+    {
+     "source": "Henry of Morra",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1230,
+     "end_year": 1231,
+     "paragraph": 28,
+     "evidence": "the Lord Chief Justice, Henry of Morra"
+    },
+    {
+     "source": "Peter of Vinea",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1230,
+     "end_year": 1231,
+     "paragraph": 28,
+     "evidence": "the future chancellor Peter of Vinea"
+    },
+    {
+     "source": "Constitutions of Melfi",
+     "predicate": "applied in",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 29,
+     "evidence": "only the present laws under our name should be in force in the Kingdom of Sicily"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Laws of Roncaglia",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 31,
+     "evidence": "the Laws of Roncaglia that Barbarossa had promulgated in 1158"
+    },
+    {
+     "source": "Laws of Roncaglia",
+     "predicate": "reaffirmed",
+     "category": "rule_and_office",
+     "target": "Code of Justinian",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 34,
+     "evidence": "a reaffirmation that the Roman law as laid down in the Code of Justinian"
+    },
+    {
+     "source": "Laws of Roncaglia",
+     "predicate": "gave statutes to",
+     "category": "rule_and_office",
+     "target": "University of Bologna",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 34,
+     "evidence": "the statutes of the University of Bologna"
+    },
+    {
+     "source": "Eike von Repgow",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sachsenspiegel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Eike von Repgow’s Sachsenspiegel"
+    },
+    {
+     "source": "Constitutions of Melfi",
+     "predicate": "differed from",
+     "category": "other",
+     "target": "Sachsenspiegel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Like the Sachsenspiegel they are based on the law as it was practised"
+    },
+    {
+     "source": "Constitutions of Melfi",
+     "predicate": "differed from",
+     "category": "other",
+     "target": "Laws of Roncaglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "are something quite fundamentally different"
+    },
+    {
+     "source": "Thomas Hobbes",
+     "predicate": "held ideas like those in",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "this is pure Hobbes"
+    },
+    {
+     "source": "Constitutions of Melfi",
+     "predicate": "established",
+     "category": "rule_and_office",
+     "target": "Royal court of Sicily",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 56,
+     "evidence": "there is an appeal to the royal court, presided over not by the king"
+    },
+    {
+     "source": "Henry of Morra",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Royal court of Sicily",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 56,
+     "evidence": "not by the king, but by the Lord Chief Justice"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Kantorowicz's biography of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Ernst Kantorowicz’ famous biography of Frederick II"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "saw a modern state in",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the creation of a modern state in the 13th century as Kantorowicz had believed"
+    },
+    {
+     "source": "Kantorowicz's biography of Frederick II",
+     "predicate": "describes",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Ernst Kantorowicz’ famous biography of Frederick II"
+    },
+    {
+     "source": "Louis XIV of France",
+     "predicate": "is compared with",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "an absolutist ruler 400 years before Louis XIV"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "his gaze turns to Lombardy, where a Second Lombard League had formed"
+    }
+   ]
+  }
+ ]
+}
