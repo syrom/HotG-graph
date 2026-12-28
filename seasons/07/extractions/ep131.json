@@ -111,13 +111,7 @@
      ],
      "type": "PERSON",
      "description": "Duke who supported the first Prussian revolt to protect the trade of Gdansk.",
-     "dates": [
-      {
-       "kind": "death",
-       "start_year": 1269,
-       "end_year": 1269
-      }
-     ]
+     "dates": []
     },
     {
      "name": "Gdansk",
@@ -669,6 +663,15 @@
      ],
      "type": "PERSON",
      "description": "Sultan who attacked what was left of the crusader states in the 1260s.",
+     "dates": []
+    },
+    {
+     "name": "Mamluks",
+     "aliases": [
+      "Mamluk"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Egypt who attacked the crusader states in the 1260s.",
      "dates": []
     },
     {
@@ -1584,16 +1587,6 @@
      "evidence": "they could count on the support from Mindaugas"
     },
     {
-     "source": "Mamluk Sultan Baibars",
-     "predicate": "attacked",
-     "category": "conflict",
-     "target": "Montfort",
-     "start_year": null,
-     "end_year": null,
-     "paragraph": 29,
-     "evidence": "The order’s main fortress in the Holy Land, the Starkenburg needed reinforcements"
-    },
-    {
      "source": "Teutonic Knights",
      "predicate": "had its main fortress at",
      "category": "place",
@@ -1602,6 +1595,16 @@
      "end_year": null,
      "paragraph": 29,
      "evidence": "The order’s main fortress in the Holy Land, the Starkenburg"
+    },
+    {
+     "source": "Mamluk Sultan Baibars",
+     "predicate": "was sultan of",
+     "category": "rule_and_office",
+     "target": "Mamluks",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "by the 1260s the Mamluk Sultan Baibars was rampaging through what was left of the crusader states"
     },
     {
      "source": "Natangians",

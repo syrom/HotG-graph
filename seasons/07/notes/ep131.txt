@@ -4,7 +4,7 @@ E|Prussia|LOCATION||Land of the Old Prussians, under undisputed control of the o
 E|Conquest of Prussia|EVENT|conquest of Prussia|Conquest of the Prussian lands, completed with the defeat of the Nadrovians, Scalovians and Sudovians.|event:1226-1283
 E|Treaty of Christburg|EVENT|peace of Christburg|Peace of 1249 that ended the first Prussian revolt and gave converted Prussians civil rights.|event:1249
 E|First Prussian revolt|EVENT|first Prussian revolt|Revolt of seven years supported by Swantopolk of Pomerelia.|event:1242-1249
-E|Swantopolk of Pomerelia|PERSON|duke Swantopolk of Pomerelia;Duke Swantopolk of Pomerelia|Duke who supported the first Prussian revolt to protect the trade of Gdansk.|death:1269
+E|Swantopolk of Pomerelia|PERSON|duke Swantopolk of Pomerelia;Duke Swantopolk of Pomerelia|Duke who supported the first Prussian revolt to protect the trade of Gdansk.|
 E|Gdansk|LOCATION|Danzig/Gdansk|Main city of duke Swantopolk.|
 E|Vistula Lagoon|LOCATION|Frisches Haff|Lagoon whose entrance was controlled from the Samland.|
 E|Curonian Lagoon|LOCATION|Kurische Haff|Lagoon divided from the Vistula Lagoon by the Samland.|
@@ -52,6 +52,7 @@ E|Lenzenburg|LOCATION||Castle where Volrad Mirabilis burned the leaders of the n
 E|Second Prussian uprising|EVENT|second Prussian uprising;second Prussian rebellion|Uprising of thirteen years in which the Prussian tribes chose their own military leaders.|event:1260-1273
 E|Henry Monte|PERSON||Leader of the Natangians, famous for the second Prussian uprising.|activity:1260-1272
 E|Mamluk Sultan Baibars|PERSON|Baibars|Sultan who attacked what was left of the crusader states in the 1260s.|
+E|Mamluks|ORGANIZATION|Mamluk|Rulers of Egypt who attacked the crusader states in the 1260s.|
 E|Jerusalem|LOCATION||Holy city that fell in 1244.|activity:1244
 E|Montfort|LOCATION|Starkenburg|Main fortress of the order in the Holy Land.|
 E|Battle of Pokarwen|EVENT|at Pokarwen|Defeat of the order by the Natangians.|event:1261
@@ -142,8 +143,8 @@ R|Natangians|took part in|participation|Second Prussian uprising|1260-1273|27|th
 R|Natangians|chose as leader|rule_and_office|Henry Monte|1260|27|The Natangians chose Henry Monte, who became famous throughout this campaign
 R|Henry Monte|took part in|participation|Second Prussian uprising||27|The Natangians chose Henry Monte, who became famous throughout this campaign
 R|Mindaugas|supported|alliance_and_politics|Second Prussian uprising||28|they could count on the support from Mindaugas
-R|Mamluk Sultan Baibars|attacked|conflict|Montfort||29|The order’s main fortress in the Holy Land, the Starkenburg needed reinforcements
 R|Teutonic Knights|had its main fortress at|place|Montfort||29|The order’s main fortress in the Holy Land, the Starkenburg
+R|Mamluk Sultan Baibars|was sultan of|rule_and_office|Mamluks||29|by the 1260s the Mamluk Sultan Baibars was rampaging through what was left of the crusader states
 R|Natangians|won|conflict|Battle of Pokarwen|1261|31|inflicted a serious defeat on the order at Pokarwen in 1261
 R|Teutonic Knights|was defeated in|conflict|Battle of Pokarwen|1261|31|inflicted a serious defeat on the order at Pokarwen in 1261
 R|Battle of Pokarwen|was part of|participation|Second Prussian uprising|1261|31|inflicted a serious defeat on the order at Pokarwen in 1261

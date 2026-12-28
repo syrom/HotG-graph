@@ -24,6 +24,7 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 20. **Clear slips in the podcast are corrected.** The quotes stay as spoken. See the lists below.
 21. **Season 6 was made like season 9.** The model service again refused calls for lack of credit, so Perplexity Computer read all 19 episodes. Points 18 and 19 apply, with the notes in `seasons/06/notes/`.
 22. **Very long paragraphs are split.** Episode 113 has a paragraph of 3,343 words that also thanks supporters, so point 12 would have removed most of the episode. `corpus.py` cuts paragraphs over 500 words at sentence ends before it filters. Seasons 8 and 9 have no paragraph that long.
+23. **Season 7 was made like seasons 6 and 9.** The model service refused a test call for lack of credit, so Perplexity Computer read all 10 episodes. Points 18 to 20 apply, with the notes in `seasons/07/notes/`.
 
 ## Judgements in season 6
 
@@ -45,6 +46,39 @@ Conflicts and open points:
 Assumed to be the same: "Eric Ploughpenny" (110) and Eric IV of Denmark (115), "Hans Benecke" (127) and Paul Beneke (118), Livonian Sword Brothers and Livonian Brothers of the Sword, "Council of the Realm" (124) and the Danish royal council, "St. Mary of the Germans" (109) and St. Mary's Church in Visby (118). "Hartwich" (110) and "Hartwig" (126) of Stade are one entry, because the podcast treats them as one man. Historically, two archbishops of that name are mixed.
 
 Some names and years are not in the transcripts and were supplied from general knowledge: Louis II of Flanders (117), Count's Feud (124), Buddenbrook House (124), Altarpiece of Kalanti (127), the start of the Danish-Hanseatic War in 1426 (the podcast gives its length and end), and descriptive names for other events. The Wendish Monetary Union is dated 1370, because it was formed "immediately after" the Peace of Stralsund. The coup in Bremen is dated 1366, because it followed the uprising of September 1365.
+
+## Judgements in season 7
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 129 | Honorius III, for the reconciliation with Frederick II | Gregory IX; Honorius died in 1227 |
+| 132 | Honorius III, for the takeover of the Sword Brothers after 1236 | Gregory IX |
+| 137 | Charles V withdrew his support in 1515 | Maximilian I; Charles was not yet emperor |
+
+Conflicts and open points:
+
+| Subject | In the podcast | In the graph |
+|---|---|---|
+| Crusade of Frederick II | cancelled 1225, departure 1226 (129); given up 1226, successful 1227 to 1228 (130); historically 1228 to 1229 | no year |
+| Golden Bull of Rimini | 1226, perhaps 1234 or 1235 (129), issued again in 1235 (130) | 1226 to 1235 |
+| Crusade of Henry VI | 1195 to 1198 (128), 1197 (129) | 1195 to 1198 |
+| Term of Hermann Balk | 12 years from 1230 (130), retired in 1238 (132) | 1230 to 1238 |
+| Conversion of Mindaugas | 1250 (131), with his coronation in 1252 (132) | coronation 1252 |
+| Merger offer of the Sword Brothers | 1231 (132), 1230 in episode 110 | 1231 |
+| Sale of Estonia to the order | 1365 (132), historically 1346 | 1365 |
+| Paul von Rusdorf | 1422 to 1441, but "13 years" in office (135) | 1422 to 1441 |
+| Start of the papal schism | 1387 (135), historically 1378 | 1387 |
+| Battle on the Ice | size and meaning disputed (132) | 1242, described as disputed |
+
+Legends and doubtful reports are worded as such: the castle in the oak tree at Thorn, the high priest Criwe, the penance of Konrad of Thuringia, the Danish flag from heaven, the slap of Anagni.
+
+Assumed to be the same: the defeat of 1249 in Natangia (131) and the Battle of Krücken (130), Mestwin (131) and Mestwin II (134), the bishopric and the later archbishopric of Riga, the rivers Memel and Neman, the battles of Legnica and Liegnitz. The town of Memel and the river are separate entries, and so are Prussia, East Prussia, Royal Prussia and the Duchy of Prussia.
+
+Some names and years were supplied from general knowledge: the end of the conquest of Prussia in 1283 (the podcast gives "almost 60 years"), the start of the first revolt in 1242 (seven years before its end), and descriptive names for events, such as Crusade into the Samland, Settlement of 1343, War over Ermland, War of Albrecht against Poland and Prussian Homage.
+
+Episode 132 also corrects episode 110: the bishop of Riga was Albrecht von Buxhoeveden, not von Buxtehude. Season 6 still has the old name.
 
 ## Judgements in season 9
 
@@ -82,6 +116,16 @@ Some names are not in the transcripts and were supplied from general knowledge: 
 An AI assistant labelled the test set, before seeing the model output for those sections, and read the 60 relations. Two sections are a small sample, and no historian has reviewed the results.
 
 ## Quality checks for season 6
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| 60 random relations read against the transcripts | all supported, a few loosely worded |
+| Entities and relations missed | not measured, no test set |
+
+As for season 9, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 7
 
 | Check | Result |
 |---|---|

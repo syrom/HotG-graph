@@ -1,1 +1,129 @@
-{}
+{
+ "merge": [
+  {
+   "into": "Battle of Legnica",
+   "names": [
+    "Battle of Liegnitz"
+   ]
+  },
+  {
+   "into": "Boleslaw the Brave",
+   "names": [
+    "Boleslav the Brave"
+   ]
+  },
+  {
+   "into": "Boleslav III of Poland",
+   "names": [
+    "Boleslaw III Wrymouth"
+   ]
+  },
+  {
+   "into": "Battle of Krücken",
+   "names": [
+    "Defeat in Natangia (1249)"
+   ]
+  },
+  {
+   "into": "Neman River",
+   "names": [
+    "Memel River"
+   ]
+  },
+  {
+   "into": "Plock",
+   "names": [
+    "Płock"
+   ]
+  },
+  {
+   "into": "Silesia",
+   "names": [
+    "Duchy of Silesia"
+   ]
+  },
+  {
+   "into": "Mestwin II of Pomerelia",
+   "names": [
+    "Mestwin of Pomerelia"
+   ]
+  },
+  {
+   "into": "Archbishopric of Riga",
+   "names": [
+    "Bishopric of Riga"
+   ]
+  }
+ ],
+ "rename": {
+  "War of 1519": "War of Albrecht against Poland"
+ },
+ "same_relation": [
+  {
+   "source": "Fourth Crusade",
+   "predicate": "conquered",
+   "target": "Constantinople",
+   "also": [
+    "attacked"
+   ]
+  },
+  {
+   "source": "Kulmerland",
+   "predicate": "had knights who joined",
+   "target": "Prussian League",
+   "also": [
+    "had gentry who co-founded"
+   ]
+  },
+  {
+   "source": "Teutonic Knights",
+   "predicate": "lost",
+   "target": "Elbing",
+   "also": [
+    "gave up claims to"
+   ]
+  },
+  {
+   "source": "Teutonic Knights",
+   "predicate": "had its headquarters in",
+   "target": "Mergentheim",
+   "also": [
+    "had its German centre in"
+   ]
+  },
+  {
+   "source": "Teutonic Knights",
+   "predicate": "had its headquarters at",
+   "target": "Montfort",
+   "also": [
+    "had its main fortress at"
+   ]
+  },
+  {
+   "source": "Ludwig von Erlichshausen",
+   "predicate": "signed",
+   "target": "Second Peace of Thorn",
+   "also": [
+    "concluded"
+   ]
+  },
+  {
+   "source": "Swantopolk of Pomerelia",
+   "predicate": "had his capital at",
+   "target": "Gdansk",
+   "also": [
+    "had his main city at"
+   ]
+  }
+ ],
+ "dates": {
+  "First Prussian revolt": {
+   "start": 1242,
+   "end": 1249
+  },
+  "Western Schism": {
+   "start": 1387,
+   "end": 1418
+  }
+ }
+}

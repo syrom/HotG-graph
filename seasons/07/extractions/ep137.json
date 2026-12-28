@@ -1,0 +1,1804 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 137,
+ "title": "Episode 137 – Conversion",
+ "url": "https://historyofthegermans.com/2024/02/episode-137-conversion/",
+ "published": "2024-02-08",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose rule in Prussia ended in 1525 but which still exists as a religious order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1929
+      }
+     ]
+    },
+    {
+     "name": "Ludwig von Erlichshausen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who signed the Second Peace of Thorn and swore an oath to the Polish king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Second Peace of Thorn",
+     "aliases": [
+      "peace of Thorn"
+     ],
+     "type": "EVENT",
+     "description": "Peace that divided Prussia and made the grand master a vassal of Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Thirteen Years' War",
+     "aliases": [
+      "13 Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War that ended in 1466 and brought a new nobility of mercenary commanders to Prussia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land divided into Royal Prussia and the state of the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Royal Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Part of Prussia ruled by the king of Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "East Prussia",
+     "aliases": [
+      "Eastern Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "Poorer part of Prussia left to the order with its capital at Königsberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [
+      "Kaliningrad",
+      "Königsberg palace"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the order's Prussia, besieged in vain by the Poles; modern-day Kaliningrad.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1701
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trade centre lost to the order in 1466.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Elbing",
+     "aliases": [
+      "Elbląg"
+     ],
+     "type": "LOCATION",
+     "description": "Trade centre lost to the order in 1466.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Thorn",
+     "aliases": [
+      "Toruń"
+     ],
+     "type": "LOCATION",
+     "description": "Trade centre lost to the order in 1466.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of Rimini",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Charter on which the grand master based his rank as an imperial prince.",
+     "dates": []
+    },
+    {
+     "name": "Konrad of Masovia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke who had given the Kulmerland to the order on disputed terms.",
+     "dates": []
+    },
+    {
+     "name": "Kulmerland",
+     "aliases": [
+      "Kulmer Land"
+     ],
+     "type": "LOCATION",
+     "description": "Land whose terms of transfer were disputed between the order and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland",
+      "Poles"
+     ],
+     "type": "LOCATION",
+     "description": "Overlord of the order from 1466.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1561
+      }
+     ]
+    },
+    {
+     "name": "Prussian Junkers",
+     "aliases": [
+      "Junkers",
+      "Junker"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Class of landowners formed by mercenary commanders and former knight brothers.",
+     "dates": []
+    },
+    {
+     "name": "Landräte of Prussia",
+     "aliases": [
+      "Landrat"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Representation of the estates of Prussia, whose consent the grand master needed.",
+     "dates": []
+    },
+    {
+     "name": "Memel",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle of a commander who became a pirate and was stormed by the grand master.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Ermland",
+     "aliases": [
+      "bishopric of Ermland",
+      "Ermland"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric in the middle of East Prussia that belonged to Royal Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "War over Ermland",
+     "aliases": [
+      "the conflict between the order and Poland resumes with Ermland"
+     ],
+     "type": "EVENT",
+     "description": "Conflict over the bishop of Ermland that the order joined in 1477 and lost.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1467,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Nikolaus von Thungen",
+     "aliases": [
+      "von Thungen",
+      "Von Thungen"
+     ],
+     "type": "PERSON",
+     "description": "Elected bishop of Ermland who was rejected by the king of Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1467,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Casimir IV of Poland",
+     "aliases": [
+      "King Casimir of Poland"
+     ],
+     "type": "PERSON",
+     "description": "King who rejected the elected bishop of Ermland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1467,
+       "end_year": 1467
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "king of Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose king paid for an army for the bishop of Ermland.",
+     "dates": []
+    },
+    {
+     "name": "Riga",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Refuge of Nikolaus von Thungen.",
+     "dates": []
+    },
+    {
+     "name": "Johann von Tiefen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who proposed to give his office to the son of a great magnate.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich von Sachsen",
+     "aliases": [
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Son of the duke of Saxony who reformed the state of the order as grand master.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1497,
+       "end_year": 1510
+      },
+      {
+       "kind": "death",
+       "start_year": 1510,
+       "end_year": 1510
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duke of Saxony",
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Home of the grand master Friedrich.",
+     "dates": []
+    },
+    {
+     "name": "Rochlitz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place in Saxony to which Friedrich moved from Königsberg.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "emperor Maximilian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who first encouraged resistance to Poland and withdrew his support in 1515.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1515
+      }
+     ]
+    },
+    {
+     "name": "Albrecht of Prussia",
+     "aliases": [
+      "Albrecht von Brandenburg",
+      "duke Albrecht of Prussia",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Last grand master in Prussia, who became a secular duke and a Lutheran in 1525.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1510,
+       "end_year": 1525
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1525,
+       "end_year": 1568
+      },
+      {
+       "kind": "death",
+       "start_year": 1568,
+       "end_year": 1568
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenzollern",
+     "aliases": [
+      "Hohenzollern family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Albrecht and of the later rulers of Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich von Brandenburg-Ansbach",
+     "aliases": [
+      "margrave Friedrich von Brandenburg-Ansbach"
+     ],
+     "type": "PERSON",
+     "description": "Over-indebted margrave of Ansbach with 10 sons, father of Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "County of Ansbach",
+     "aliases": [
+      "county of Ansbach"
+     ],
+     "type": "LOCATION",
+     "description": "Small territory of the father of Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Pomesania",
+     "aliases": [
+      "bishop of Pomesania"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose bishop was a close associate of Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Reichstag of Augsburg (1512)",
+     "aliases": [
+      "The Reichstag in Augsburg in 1512"
+     ],
+     "type": "EVENT",
+     "description": "Imperial diet that declared the Second Peace of Thorn invalid.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1512,
+       "end_year": 1512
+      }
+     ]
+    },
+    {
+     "name": "Sigismund I of Poland",
+     "aliases": [
+      "king Sigismund of Poland",
+      "king Sigismund",
+      "King Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland and uncle of Albrecht who accepted him as duke and vassal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1512,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "emperor Charles V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who supported the creation of the duchy of Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Vasili III of Moscow",
+     "aliases": [
+      "grand duke Vasili III of Moscow"
+     ],
+     "type": "PERSON",
+     "description": "Grand duke who supported Albrecht against Poland-Lithuania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1519,
+       "end_year": 1519
+      }
+     ]
+    },
+    {
+     "name": "Grand Duchy of Moscow",
+     "aliases": [
+      "grand duchy of Moscow",
+      "Muscovy"
+     ],
+     "type": "LOCATION",
+     "description": "Orthodox grand duchy that supported Albrecht and later invaded Livonia.",
+     "dates": []
+    },
+    {
+     "name": "War of 1519",
+     "aliases": [
+      "Albrecht kicked off hostilities in 1519"
+     ],
+     "type": "EVENT",
+     "description": "War of 18 months between Albrecht and Poland that ended in a truce of four years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1519,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who advised Albrecht to turn the order's state into a duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Ninety-five Theses",
+     "aliases": [
+      "a list of 95 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses of Martin Luther, posted on the door of All Saints' Church.",
+     "dates": []
+    },
+    {
+     "name": "University of Wittenberg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University at which Martin Luther was a professor.",
+     "dates": []
+    },
+    {
+     "name": "Wittenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where Albrecht met Luther and Melanchthon in November 1523.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Reichstag of Worms (1521)",
+     "aliases": [
+      "the Reichstag in Worms"
+     ],
+     "type": "EVENT",
+     "description": "Imperial diet before which Luther defended his demands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Wartburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle where the elector of Saxony protected Luther.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Philipp Melanchthon",
+     "aliases": [
+      "Melanchthon"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who met Albrecht together with Luther.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Meeting of Albrecht and Luther",
+     "aliases": [
+      "In November Albrecht himself goes to Wittenberg"
+     ],
+     "type": "EVENT",
+     "description": "Meeting at which Luther advised Albrecht to dissolve the order.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Prussian Homage",
+     "aliases": [
+      "puts his hand in the hands of the Polish monarch"
+     ],
+     "type": "EVENT",
+     "description": "Act on April 10, 1525 by which Albrecht became duke and vassal of the Polish king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Prussia",
+     "aliases": [
+      "ducal Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "Secular duchy under Polish overlordship that replaced the state of the order.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who supported the creation of the duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "University of Königsberg",
+     "aliases": [
+      "university of Königsberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded by duke Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Immanuel Kant",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Later alumnus of the university of Königsberg.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht Friedrich of Prussia",
+     "aliases": [
+      "Albrecht Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Son and successor of Albrecht, deposed due to mental illness.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1568,
+       "end_year": 1568
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "elector of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate to whose states the duchy of Prussia was joined.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of the king in Prussia",
+     "aliases": [
+      "crowned himself and his wife as king in Prussia"
+     ],
+     "type": "EVENT",
+     "description": "Coronation of a descendant of the electors of Brandenburg in Königsberg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1701,
+       "end_year": 1701
+      }
+     ]
+    },
+    {
+     "name": "Livonian Order",
+     "aliases": [
+      "Livonian master",
+      "Livonian Master"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Livonian branch of the order, dissolved in 1561.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1561
+      },
+      {
+       "kind": "ended",
+       "start_year": 1561,
+       "end_year": 1561
+      }
+     ]
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land of the Livonian branch, invaded by Ivan the Terrible.",
+     "dates": []
+    },
+    {
+     "name": "Wolter von Plettenberg",
+     "aliases": [
+      "Plettenberg"
+     ],
+     "type": "PERSON",
+     "description": "Livonian master who had to allow Protestant preachers into the land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Ivan the Terrible",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler of Muscovy who invaded Livonia.",
+     "dates": []
+    },
+    {
+     "name": "Gotthard Kettler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last Livonian master, who dissolved the order in Livonia and became duke of Courland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1561,
+       "end_year": 1561
+      }
+     ]
+    },
+    {
+     "name": "Sigismund II of Poland",
+     "aliases": [
+      "King Sigismund II of Poland"
+     ],
+     "type": "PERSON",
+     "description": "King to whom the last Livonian master swore allegiance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1561,
+       "end_year": 1561
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Courland",
+     "aliases": [
+      "duke of Courland"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the last Livonian master.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1561,
+       "end_year": 1561
+      }
+     ]
+    },
+    {
+     "name": "Mergentheim",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the German master from 1527 until its secularisation under Napoleon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Maximilian of Habsburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Member of the Habsburg family elected German and grand master.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1590,
+       "end_year": 1590
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg family",
+      "Habsburgs",
+      "Habsburg monarchy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that provided all grand masters from 1641 until its fall in 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1641,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Early grand master named as the predecessor of the later child grand master.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Enemy against whom members of the order had to serve for three years.",
+     "dates": []
+    },
+    {
+     "name": "Napoleon",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler who secularised the last properties of the order.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Present headquarters of the order.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Second Peace of Thorn",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 4,
+     "evidence": "grand master Ludwig von Erlichshausen signed the Second Peace of Thorn"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 4,
+     "evidence": "grand master Ludwig von Erlichshausen signed the Second Peace of Thorn"
+    },
+    {
+     "source": "Second Peace of Thorn",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "Thirteen Years' War",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 4,
+     "evidence": "signed the Second Peace of Thorn bringing an end to the devastating 13 Years’ War"
+    },
+    {
+     "source": "Second Peace of Thorn",
+     "predicate": "divided",
+     "category": "alliance_and_politics",
+     "target": "Prussia",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 4,
+     "evidence": "At the end of the conflict Prussia was divided into two parts"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Royal Prussia",
+     "start_year": 1466,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Royal Prussia, as the name indicates was ruled by the king of Poland"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "East Prussia",
+     "start_year": 1466,
+     "end_year": 1525,
+     "paragraph": 4,
+     "evidence": "East Prussia was all that was left of the order’s territory in Prussia"
+    },
+    {
+     "source": "Königsberg",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "East Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the order’s state of East Prussia with its capital at Königsberg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Gdansk",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 5,
+     "evidence": "The great centres of Gdansk, Elbląg and Toruń were lost to the order"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Elbing",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 5,
+     "evidence": "The great centres of Gdansk, Elbląg and Toruń were lost to the order"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Thorn",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 5,
+     "evidence": "The great centres of Gdansk, Elbląg and Toruń were lost to the order"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "based its rights on",
+     "category": "other",
+     "target": "Golden Bull of Rimini",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Based on the Golden Bull of Rimini and the papal letter from 1234"
+    },
+    {
+     "source": "Konrad of Masovia",
+     "predicate": "gave to the Teutonic Knights",
+     "category": "alliance_and_politics",
+     "target": "Kulmerland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Konrad of Masovia had given them the Kulmer Land"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 8,
+     "evidence": "Ludwig von Erlichshausen was forced to swear an oath of allegiance to the king of Poland"
+    },
+    {
+     "source": "Prussian Junkers",
+     "predicate": "held land in",
+     "category": "rule_and_office",
+     "target": "East Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "East Prussian nobility like the von Dohna, von Eulenburg, von Schlieben, von Lehndorff"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "stormed",
+     "category": "conflict",
+     "target": "Memel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "when the Grand Master raised an army and stormed his castle at Memel"
+    },
+    {
+     "source": "Landräte of Prussia",
+     "predicate": "limited the power of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "required the consent of the various estates represented in the Landrat"
+    },
+    {
+     "source": "Bishopric of Ermland",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Royal Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his diocese was made part of Royal Prussia rather than East Prussia"
+    },
+    {
+     "source": "Bishopric of Ermland",
+     "predicate": "became a vassal of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 12,
+     "evidence": "the bishop too had accepted vassalage to the king of Poland"
+    },
+    {
+     "source": "Nikolaus von Thungen",
+     "predicate": "was elected bishop of",
+     "category": "church",
+     "target": "Bishopric of Ermland",
+     "start_year": 1467,
+     "end_year": 1467,
+     "paragraph": 13,
+     "evidence": "the chapter elects Nikolaus von Thungen as bishop"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "rejected as bishop",
+     "category": "conflict",
+     "target": "Nikolaus von Thungen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "King Casimir of Poland does not like von Thungen, rejects his appointment"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "King Casimir of Poland does not like von Thungen"
+    },
+    {
+     "source": "Nikolaus von Thungen",
+     "predicate": "took refuge in",
+     "category": "place",
+     "target": "Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Von Thungen cannot get to Ermland and has to take refuge in Riga"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Nikolaus von Thungen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the king of Hungary who pays for an army that captures some of Ermland"
+    },
+    {
+     "source": "Nikolaus von Thungen",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "War over Ermland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "captures some of Ermland on the bishop’s behalf"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "War over Ermland",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 13,
+     "evidence": "So, another war ends with a defeat for the order"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "War over Ermland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Ermland returns under Polish control and the grand master is made to bend the knee again"
+    },
+    {
+     "source": "Johann von Tiefen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": 1497,
+     "paragraph": 14,
+     "evidence": "until the Grand Master Johann von Tiefen suggests a way out"
+    },
+    {
+     "source": "Friedrich von Sachsen",
+     "predicate": "came from",
+     "category": "family",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Friedrich von Sachsen, youngest son of the duke of Saxony"
+    },
+    {
+     "source": "Friedrich von Sachsen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1497,
+     "end_year": 1510,
+     "paragraph": 15,
+     "evidence": "In 1497 he was admitted to the order and immediately elevated to grand master"
+    },
+    {
+     "source": "Friedrich von Sachsen",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Johann von Tiefen",
+     "start_year": 1497,
+     "end_year": 1497,
+     "paragraph": 15,
+     "evidence": "In 1497 he was admitted to the order and immediately elevated to grand master"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Friedrich von Sachsen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The emperor Maximilian encouraged him to refuse the oath of vassalage"
+    },
+    {
+     "source": "Friedrich von Sachsen",
+     "predicate": "moved to",
+     "category": "place",
+     "target": "Rochlitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Friedrich felt unsafe in Königsberg and relocated back home to Rochlitz in Saxony"
+    },
+    {
+     "source": "Rochlitz",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "relocated back home to Rochlitz in Saxony"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Friedrich von Sachsen",
+     "start_year": 1510,
+     "end_year": 1510,
+     "paragraph": 18,
+     "evidence": "sought another high aristocrat as Grand Master when Friedrich died in 1510"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1510,
+     "end_year": 1525,
+     "paragraph": 18,
+     "evidence": "sought another high aristocrat as Grand Master when Friedrich died in 1510"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the very first member of the House of Hohenzollern making an appearance"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Friedrich von Brandenburg-Ansbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "only one of the 10 sons of margrave Friedrich von Brandenburg-Ansbach"
+    },
+    {
+     "source": "Friedrich von Brandenburg-Ansbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Ansbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "incompetent ruler of the small county of Ansbach"
+    },
+    {
+     "source": "Friedrich von Brandenburg-Ansbach",
+     "predicate": "was son of the elector of",
+     "category": "family",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "himself was only the second son of the elector of Brandenburg"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "relied on",
+     "category": "alliance_and_politics",
+     "target": "Bishopric of Pomesania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Albrecht relied mainly on close associates like the bishop of Pomesania"
+    },
+    {
+     "source": "Reichstag of Augsburg (1512)",
+     "predicate": "declared invalid",
+     "category": "alliance_and_politics",
+     "target": "Second Peace of Thorn",
+     "start_year": 1512,
+     "end_year": 1512,
+     "paragraph": 22,
+     "evidence": "The Reichstag in Augsburg in 1512 declared the Second Peace of Thorn invalid"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Sigismund I of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "swear allegiance to his uncle, king Sigismund of Poland"
+    },
+    {
+     "source": "Sigismund I of Poland",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "swear allegiance to his uncle, king Sigismund of Poland"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "withdrew support from",
+     "category": "alliance_and_politics",
+     "target": "Albrecht of Prussia",
+     "start_year": 1515,
+     "end_year": 1515,
+     "paragraph": 22,
+     "evidence": "In 1515 emperor Charles V changed his mind and withdrew his support"
+    },
+    {
+     "source": "Vasili III of Moscow",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Albrecht of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Albrecht found a new supporter though, grand duke Vasili III of Moscow"
+    },
+    {
+     "source": "Vasili III of Moscow",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Grand Duchy of Moscow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "grand duke Vasili III of Moscow who had been at war with Poland-Lithuania"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "began",
+     "category": "conflict",
+     "target": "War of 1519",
+     "start_year": 1519,
+     "end_year": 1519,
+     "paragraph": 22,
+     "evidence": "when Albrecht kicked off hostilities in 1519"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "War of 1519",
+     "start_year": 1519,
+     "end_year": 1521,
+     "paragraph": 22,
+     "evidence": "the Polish army that inevitably showed up failed to take any of the major strongholds"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "in particular failed in its siege of Königsberg"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "was professor at",
+     "category": "other",
+     "target": "University of Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "a professor at the University of Wittenberg had printed a list of 95 theses"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Ninety-five Theses",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "a professor at the University of Wittenberg had printed a list of 95 theses"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "spoke at",
+     "category": "participation",
+     "target": "Reichstag of Worms (1521)",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 25,
+     "evidence": "In 1521 he had defended them before the Reichstag in Worms"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "found protection at",
+     "category": "place",
+     "target": "Wartburg",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 25,
+     "evidence": "the elector of Saxony, who protected Luther on the Wartburg"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting of Albrecht and Luther",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 26,
+     "evidence": "In November Albrecht himself goes to Wittenberg and meets with Luther and Melanchthon"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting of Albrecht and Luther",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 26,
+     "evidence": "In November Albrecht himself goes to Wittenberg and meets with Luther and Melanchthon"
+    },
+    {
+     "source": "Philipp Melanchthon",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting of Albrecht and Luther",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 26,
+     "evidence": "In November Albrecht himself goes to Wittenberg and meets with Luther and Melanchthon"
+    },
+    {
+     "source": "Meeting of Albrecht and Luther",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Wittenberg",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 26,
+     "evidence": "In November Albrecht himself goes to Wittenberg and meets with Luther and Melanchthon"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "urged to give up monastic vows",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "“lords of the Teutonic Order, give up false chastity and seek the true chastity"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "swore homage at",
+     "category": "alliance_and_politics",
+     "target": "Prussian Homage",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 31,
+     "evidence": "puts his hand in the hands of the Polish monarch and rises again as duke Albrecht of Prussia"
+    },
+    {
+     "source": "Sigismund I of Poland",
+     "predicate": "received homage at",
+     "category": "alliance_and_politics",
+     "target": "Prussian Homage",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 31,
+     "evidence": "puts his hand in the hands of the Polish monarch and rises again as duke Albrecht of Prussia"
+    },
+    {
+     "source": "Prussian Homage",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Duchy of Prussia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 33,
+     "evidence": "the creation of ducal Prussia and the conversion to Protestantism"
+    },
+    {
+     "source": "Prussian Homage",
+     "predicate": "ended the rule in Prussia of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 33,
+     "evidence": "supported the creation of the duchy and dissolution of the order"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Prussia",
+     "start_year": 1525,
+     "end_year": 1568,
+     "paragraph": 35,
+     "evidence": "He reigned a solid 43 years as duke and passed away in 1568 from the plague"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "supported the creation of",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Prussia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 33,
+     "evidence": "Pope Clement VII and King Sigismund supported the creation of the duchy"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "supported the creation of",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Prussia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 33,
+     "evidence": "The emperor Charles V, Pope Clement VII and King Sigismund supported the creation of the duchy"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "founded schools in the major cities and the university of Königsberg"
+    },
+    {
+     "source": "University of Königsberg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the university of Königsberg, the future alma mater of Immanuel Kant"
+    },
+    {
+     "source": "Immanuel Kant",
+     "predicate": "studied at",
+     "category": "other",
+     "target": "University of Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the university of Königsberg, the future alma mater of Immanuel Kant"
+    },
+    {
+     "source": "Albrecht Friedrich of Prussia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Albrecht of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "He was succeeded by his son, Albrecht Friedrich"
+    },
+    {
+     "source": "Albrecht Friedrich of Prussia",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Albrecht of Prussia",
+     "start_year": 1568,
+     "end_year": 1568,
+     "paragraph": 35,
+     "evidence": "He was succeeded by his son, Albrecht Friedrich"
+    },
+    {
+     "source": "Albrecht Friedrich of Prussia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Prussia",
+     "start_year": 1568,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Albrecht Friedrich who was deposed due to severe mental illness"
+    },
+    {
+     "source": "Duchy of Prussia",
+     "predicate": "became part of the lands of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Prussia became part of the states of the elector of Brandenburg"
+    },
+    {
+     "source": "House of Hohenzollern",
+     "predicate": "provided regents for",
+     "category": "rule_and_office",
+     "target": "Duchy of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the duchy went through a number of regents from the Hohenzollern family"
+    },
+    {
+     "source": "Coronation of the king in Prussia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": 1701,
+     "end_year": 1701,
+     "paragraph": 35,
+     "evidence": "crowned himself and his wife as king in Prussia in Königsberg in 1701"
+    },
+    {
+     "source": "Wolter von Plettenberg",
+     "predicate": "was master of",
+     "category": "rule_and_office",
+     "target": "Livonian Order",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 39,
+     "evidence": "The Livonian Master, Wolter von Plettenberg saw himself as a bulwark"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "dissolved the order in Livonia and became duke of Courland"
+    },
+    {
+     "source": "Ivan the Terrible",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "When Muscovy under Ivan the Terrible invaded the order sought help from abroad"
+    },
+    {
+     "source": "Ivan the Terrible",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Grand Duchy of Moscow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "When Muscovy under Ivan the Terrible invaded the order sought help from abroad"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "was the last master of",
+     "category": "rule_and_office",
+     "target": "Livonian Order",
+     "start_year": 1561,
+     "end_year": 1561,
+     "paragraph": 39,
+     "evidence": "The last Livonian Master, Gotthard Kettler swore allegiance"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "dissolved",
+     "category": "rule_and_office",
+     "target": "Livonian Order",
+     "start_year": 1561,
+     "end_year": 1561,
+     "paragraph": 39,
+     "evidence": "dissolved the order in Livonia and became duke of Courland"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Sigismund II of Poland",
+     "start_year": 1561,
+     "end_year": 1561,
+     "paragraph": 39,
+     "evidence": "Gotthard Kettler swore allegiance to King Sigismund II of Poland in 1561"
+    },
+    {
+     "source": "Sigismund II of Poland",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1561,
+     "end_year": 1561,
+     "paragraph": 39,
+     "evidence": "Gotthard Kettler swore allegiance to King Sigismund II of Poland in 1561"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Courland",
+     "start_year": 1561,
+     "end_year": 1561,
+     "paragraph": 39,
+     "evidence": "dissolved the order in Livonia and became duke of Courland"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Mergentheim",
+     "start_year": 1527,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The German Master moved his seat to Mergentheim in 1527"
+    },
+    {
+     "source": "Maximilian of Habsburg",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1590,
+     "end_year": 1590,
+     "paragraph": 41,
+     "evidence": "In 1590 the order elected Maximilian of Habsburg as its German and now also grand master"
+    },
+    {
+     "source": "Maximilian of Habsburg",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "In 1590 the order elected Maximilian of Habsburg as its German and now also grand master"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "provided the grand masters of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1641,
+     "end_year": 1918,
+     "paragraph": 41,
+     "evidence": "From 1641 onwards all grand masters were members of the Habsburg family"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "sent members to fight",
+     "category": "conflict",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "serve at least three years in the wars against the Ottoman Empire as officers"
+    },
+    {
+     "source": "Napoleon",
+     "predicate": "secularised",
+     "category": "rule_and_office",
+     "target": "Mergentheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the last remaining properties of the Teutonic Knights, including Mergentheim were secularised"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "instantly elected as a successor to Hermann von Salza"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The order has its headquarters in Vienna and has about 200 priests and 100 nuns today"
+    }
+   ]
+  }
+ ]
+}
