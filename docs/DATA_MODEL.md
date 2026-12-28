@@ -18,7 +18,7 @@ The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same wh
 | `aliases` | Other names used in the podcast |
 | `dates` | See below |
 | `appearances` | List of `season`, `episode` and `source`: `extracted` (found while reading the episode, by the model or in the notes) or `text_match` (an unambiguous name found in the transcript) |
-| `mentions` | Number of sections in which the entity was extracted. Seasons 6, 7, 9 and 10 were read by whole episode, except 164, so their numbers are lower |
+| `mentions` | Number of sections in which the entity was extracted. Seasons 6, 7, 9, 10 and 11 were read by whole episode, except 164, so their numbers are lower |
 | `connections` | Number of distinct linked entities |
 | `x`, `y` | Layout position |
 

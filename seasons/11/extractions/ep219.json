@@ -1,0 +1,1278 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 219,
+ "title": "Episode 219 – The Fall of Ghent",
+ "url": "https://historyofthegermans.com/2025/12/219/",
+ "published": "2025-12-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian",
+      "Maximilian of Habsburg",
+      "archduke",
+      "Duke of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Regent who won back his son and subdued Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Mary of Burgundy",
+     "aliases": [
+      "Marie of Burgundy"
+     ],
+     "type": "PERSON",
+     "description": "Last duchess of Burgundy, whose mother was Isabella of Bourbon.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of York",
+     "aliases": [
+      "Margaret of York"
+     ],
+     "type": "PERSON",
+     "description": "Stepmother of Mary, who brought up Philip in Mechelen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Isabella of Bourbon",
+     "aliases": [
+      "Isabella of Bourbon"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Charles the Bold and mother of Mary.",
+     "dates": []
+    },
+    {
+     "name": "Charles the Bold",
+     "aliases": [
+      "Charles the Bold"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose policy of one central state Maximilian continued.",
+     "dates": []
+    },
+    {
+     "name": "Philip the Handsome",
+     "aliases": [
+      "Philip",
+      "Philipp",
+      "little Philipp"
+     ],
+     "type": "PERSON",
+     "description": "Heir of the Low Countries, held in Ghent by the estates.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1478,
+       "end_year": 1478
+      },
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "2-year-old daughter"
+     ],
+     "type": "PERSON",
+     "description": "Daughter taken to France as a future queen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Estates General of the Netherlands",
+     "aliases": [
+      "Estates General"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly dominated by the cities of Flanders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Olivier de la Marche",
+     "aliases": [
+      "Olivier de la Marche"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the Burgundian court.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III",
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Cautious father of Maximilian, homeless after the loss of Vienna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "House of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty in whose destiny father and son believed.",
+     "dates": []
+    },
+    {
+     "name": "Treaty of Arras (1482)",
+     "aliases": [
+      "Treaty of Arras"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace forced on Maximilian, renewed by the cities of Flanders.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1482,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Ghent",
+     "aliases": [
+      "Ghent",
+      "city of Ghent"
+     ],
+     "type": "LOCATION",
+     "description": "Largest Flemish city, subdued by force in 1485.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [
+      "Bruges"
+     ],
+     "type": "LOCATION",
+     "description": "Rich trading city that opened its gates to Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Ypres",
+     "aliases": [
+      "Ypres"
+     ],
+     "type": "LOCATION",
+     "description": "Third of the leading cities of Flanders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of resistance to Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "Brabant"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that took the side of Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Hainault",
+     "aliases": [
+      "Hainault"
+     ],
+     "type": "LOCATION",
+     "description": "County on the side of Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Golden Spurs",
+     "aliases": [
+      "Battle of the Golden Spurs"
+     ],
+     "type": "EVENT",
+     "description": "Battle that showed the bravery of the Flemish militia.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Guinegate",
+     "aliases": [
+      "Guinegate"
+     ],
+     "type": "EVENT",
+     "description": "Victory that had protected Brabant and Hainault.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1479,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "Liège",
+     "aliases": [
+      "Liège"
+     ],
+     "type": "LOCATION",
+     "description": "City where a battle turned into a massacre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "William de la Marck",
+     "aliases": [
+      "William de la Marck",
+      "William"
+     ],
+     "type": "PERSON",
+     "description": "Murderer of the bishop of Liège, hired by Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [
+      "Antwerp"
+     ],
+     "type": "LOCATION",
+     "description": "City that drew merchants away from Ghent and Bruges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Mechelen",
+     "aliases": [
+      "Mechelen"
+     ],
+     "type": "LOCATION",
+     "description": "Dower town of Margaret of York.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Flemish regency council",
+     "aliases": [
+      "regency council"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Council of cities and nobles that ruled for young Philip.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Order of the Golden Fleece",
+     "aliases": [
+      "Order of the Golden Fleece",
+      "Golden Fleece"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order with members on both sides.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Utrecht",
+     "aliases": [
+      "Utrecht"
+     ],
+     "type": "LOCATION",
+     "description": "City shelled for two months and robbed of its freedom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "David of Burgundy",
+     "aliases": [
+      "David"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Utrecht, carted through the city in manure.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Philip the Good",
+     "aliases": [
+      "Philip the Good"
+     ],
+     "type": "PERSON",
+     "description": "Father of David of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Louis XI of France",
+     "aliases": [
+      "Louis XI"
+     ],
+     "type": "PERSON",
+     "description": "Adversary of Maximilian.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Charles VIII of France",
+     "aliases": [
+      "Charles VIII"
+     ],
+     "type": "PERSON",
+     "description": "King of France at the age of 13.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1483,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Anne de Beaujeu",
+     "aliases": [
+      "Anne de Beaujeu",
+      "Madame la Grande"
+     ],
+     "type": "PERSON",
+     "description": "Regent of France and able daughter of Louis XI.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Adam Smith",
+     "aliases": [
+      "Adam Smith"
+     ],
+     "type": "PERSON",
+     "description": "Economist quoted on property and security.",
+     "dates": []
+    },
+    {
+     "name": "Montesquieu",
+     "aliases": [
+      "Montesquieu"
+     ],
+     "type": "PERSON",
+     "description": "Thinker quoted on trade in republics.",
+     "dates": []
+    },
+    {
+     "name": "Princes and Merchants",
+     "aliases": [
+      "Princes and Merchants"
+     ],
+     "type": "ARTIFACT",
+     "description": "Paper by DeLong and Shleifer on absolutism and city growth.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1991,
+       "end_year": 1991
+      }
+     ]
+    },
+    {
+     "name": "Jacques of Savoy, Count of Romont",
+     "aliases": [
+      "Jacob of Romont",
+      "Romont"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the Flemish army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Jan van Coppenhole",
+     "aliases": [
+      "Jan van Coppenhole",
+      "Coppenhole"
+     ],
+     "type": "PERSON",
+     "description": "Sock maker who led the radicals of Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Rijm",
+     "aliases": [
+      "Rijm"
+     ],
+     "type": "PERSON",
+     "description": "Radical leader in Ghent, beheaded with Onrede.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Onrede",
+     "aliases": [
+      "Onrede"
+     ],
+     "type": "PERSON",
+     "description": "Radical leader in Ghent, beheaded with Rijm.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Dendermonde",
+     "aliases": [
+      "Dendermonde"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by soldiers dressed as monks.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1484,
+       "end_year": 1484
+      }
+     ]
+    },
+    {
+     "name": "Oudenaarde",
+     "aliases": [
+      "Oudenaarde"
+     ],
+     "type": "LOCATION",
+     "description": "City opened to Maximilian by his supporters.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1484,
+       "end_year": 1484
+      }
+     ]
+    },
+    {
+     "name": "Philippe de Crèvecœur",
+     "aliases": [
+      "M. de Crèvecœur"
+     ],
+     "type": "PERSON",
+     "description": "Marshal of France who sent troops into Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Sluis",
+     "aliases": [
+      "Sluis"
+     ],
+     "type": "LOCATION",
+     "description": "Harbour of Bruges taken by Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Fall of Ghent (1485)",
+     "aliases": [
+      "Fall of Ghent"
+     ],
+     "type": "EVENT",
+     "description": "Submission of Ghent to Maximilian.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Riot of Ghent (1485)",
+     "aliases": [
+      "this armed uprising and mutiny"
+     ],
+     "type": "EVENT",
+     "description": "Riot over German soldiers in the prison.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Jean Molinet",
+     "aliases": [
+      "Jean Molinet"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the reunion of father and son and of the riot.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Philip of Ravenstein",
+     "aliases": [
+      "Philippe of Ravenstein"
+     ],
+     "type": "PERSON",
+     "description": "Nobleman who begged Maximilian to spare Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Matthias Corvinus",
+     "aliases": [
+      "Matthias Hunyadi"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary who entered Vienna in triumph.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "City lost to the Hungarians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Fall of Vienna (1485)",
+     "aliases": [
+      "did the same in Vienna"
+     ],
+     "type": "EVENT",
+     "description": "Entry of Matthias Corvinus into Vienna.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Tyrol",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Feckless ruler of Tyrol.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Isabella of Bourbon",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Mary of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Her mother was Isabella of Bourbon"
+    },
+    {
+     "source": "Isabella of Bourbon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Charles the Bold",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "the first wife of Charles the Bold"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his 4-year-old son and heir Philip"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "he saw his 2-year-old daughter taken away to France"
+    },
+    {
+     "source": "Estates General of the Netherlands",
+     "predicate": "was guardian of",
+     "category": "rule_and_office",
+     "target": "Philip the Handsome",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 12,
+     "evidence": "put under the tutelage of the Estates General"
+    },
+    {
+     "source": "Olivier de la Marche",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "According to the chronicler Olivier de la Marche"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "But they are still father and son"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Arras (1482)",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 15,
+     "evidence": "forced to sign the Treaty of Arras in spring 1483"
+    },
+    {
+     "source": "Duchy of Brabant",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Brabant and Hainault took a more favourable view of Maximilian"
+    },
+    {
+     "source": "Hainault",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Brabant and Hainault took a more favourable view of Maximilian"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Guinegate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "whose victory at Guinegate had protected these provinces"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Liège",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 19,
+     "evidence": "threw the French out and let Maximilian in"
+    },
+    {
+     "source": "William de la Marck",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "instead of punishing the murderous partman hired William into his army"
+    },
+    {
+     "source": "Flemish regency council",
+     "predicate": "opposed",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 20,
+     "evidence": "the estates established a regency council"
+    },
+    {
+     "source": "Ghent",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Flemish regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Led by Ghent, Bruges and Ypres"
+    },
+    {
+     "source": "Bruges",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Flemish regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Led by Ghent, Bruges and Ypres"
+    },
+    {
+     "source": "Ypres",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Flemish regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Led by Ghent, Bruges and Ypres"
+    },
+    {
+     "source": "David of Burgundy",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Utrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "David’s position as bishop of Utrecht had been precarious"
+    },
+    {
+     "source": "Philip the Good",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "David of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "David, an illegitimate son of Philip the Good"
+    },
+    {
+     "source": "Utrecht",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "David of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Hooks in Utrecht captured their bishop"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Utrecht",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 22,
+     "evidence": "Maximilian brought his heavy artillery before Utrecht"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Louis XI of France",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 26,
+     "evidence": "the new king of France, the 13-year-old Charles VIII"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "dissolved",
+     "category": "rule_and_office",
+     "target": "Flemish regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Then he declared the regency council dissolved"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "continued the policy of",
+     "category": "rule_and_office",
+     "target": "Charles the Bold",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "continuing the policies of Philip the Good and Charles the Bold"
+    },
+    {
+     "source": "Anne de Beaujeu",
+     "predicate": "was regent for",
+     "category": "rule_and_office",
+     "target": "Charles VIII of France",
+     "start_year": 1483,
+     "end_year": 1485,
+     "paragraph": 39,
+     "evidence": "his elder sister and the current regent of France, Anne de Beaujeu"
+    },
+    {
+     "source": "Anne de Beaujeu",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Charles VIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "his elder sister and the current regent of France, Anne de Beaujeu"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Anne de Beaujeu",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Her father called her"
+    },
+    {
+     "source": "Anne de Beaujeu",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "French support for the Flemings, and in particular the Gentenaars"
+    },
+    {
+     "source": "Jacques of Savoy, Count of Romont",
+     "predicate": "led the army of",
+     "category": "conflict",
+     "target": "Ghent",
+     "start_year": 1484,
+     "end_year": 1485,
+     "paragraph": 41,
+     "evidence": "recruited a suitable commander, Jacob of Romont"
+    },
+    {
+     "source": "Jan van Coppenhole",
+     "predicate": "led the radicals of",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "led by a sock maker, Jan van Coppenhole"
+    },
+    {
+     "source": "Rijm",
+     "predicate": "led the radicals of",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "two other men, called Rijm and Onrede"
+    },
+    {
+     "source": "Onrede",
+     "predicate": "led the radicals of",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "two other men, called Rijm and Onrede"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Dendermonde",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Maximilian rode into the city with a large detachment"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Oudenaarde",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "He took the city of Oudenaarde"
+    },
+    {
+     "source": "Philippe de Crèvecœur",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "slipped 4,500 top-notch French troops into the city of Ghent"
+    },
+    {
+     "source": "Philippe de Crèvecœur",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Guinegate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "extremely poor management of the battle of Guinegate"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Sluis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "went for Sluis, the commercial harbour of the great trading city"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "They opened their gates and Maximilian entered under great jubilation"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Fall of Ghent (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 74,
+     "evidence": "He had subdued the rebellious city of Ghent by military force"
+    },
+    {
+     "source": "Fall of Ghent (1485)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Ghent",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 59,
+     "evidence": "paid reparations of 360,000 écus and opened their gates"
+    },
+    {
+     "source": "Fall of Ghent (1485)",
+     "predicate": "brought the return of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 60,
+     "evidence": "his son Philipp was awaiting him"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "brought up",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "under the guidance of his grandmother, Margaret of York"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Mechelen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "in her dowager town of Mechelen"
+    },
+    {
+     "source": "Jean Molinet",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Fall of Ghent (1485)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "The chronicler Jean Molinet described the scene as such"
+    },
+    {
+     "source": "Jean Molinet",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Riot of Ghent (1485)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Here is what Jean Molinet tells us happened next"
+    },
+    {
+     "source": "Riot of Ghent (1485)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Ghent",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 69,
+     "evidence": "the cause of this armed uprising and mutiny"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "crushed",
+     "category": "conflict",
+     "target": "Riot of Ghent (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 73,
+     "evidence": "The mutineers who started this dispute were tortured"
+    },
+    {
+     "source": "Philip of Ravenstein",
+     "predicate": "spoke for",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 67,
+     "evidence": "fell to their knees before the duke"
+    },
+    {
+     "source": "Antwerp",
+     "predicate": "took over the trade of",
+     "category": "other",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "A slow exodus to Antwerp and Brussels began"
+    },
+    {
+     "source": "Antwerp",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "Antwerp, not far away in Brabant"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Fall of Vienna (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 83,
+     "evidence": "Matthias Hunyadi, the king of Hungary, did the same in Vienna"
+    },
+    {
+     "source": "Fall of Vienna (1485)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 83,
+     "evidence": "Matthias Hunyadi, the king of Hungary, did the same in Vienna"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "lost his lands after",
+     "category": "conflict",
+     "target": "Fall of Vienna (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 83,
+     "evidence": "His father, the emperor Friedrich III had become homeless"
+    }
+   ]
+  }
+ ]
+}

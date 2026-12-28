@@ -1,0 +1,1042 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 224,
+ "title": "Episode 224 – The Reichstag of the Holy Roman Empire",
+ "url": "https://historyofthegermans.com/2026/02/reichstag/",
+ "published": "2026-02-05",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Reichstag",
+     "aliases": [
+      "Reichstag",
+      "Imperial Diet"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly of the imperial estates in three colleges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Diet of Worms (1495)",
+     "aliases": [
+      "diet of Worms in 1495",
+      "Reichstag of 1495"
+     ],
+     "type": "EVENT",
+     "description": "First real Reichstag, with 147 estates present.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Hoftag",
+     "aliases": [
+      "Hoftag",
+      "Royal Assembly"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Older royal assembly, led by the king himself.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "City of several imperial assemblies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1069,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Pippin the Short",
+     "aliases": [
+      "Pippin the Short"
+     ],
+     "type": "PERSON",
+     "description": "Father of Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Son of Pippin the Short.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian",
+      "Maximilian I"
+     ],
+     "type": "PERSON",
+     "description": "Emperor kept outside the doors of the debates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Trebur",
+     "aliases": [
+      "the one in Trebur"
+     ],
+     "type": "EVENT",
+     "description": "Assembly from which the excommunicated king was banned.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Excommunicated ruler banned from the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Charles I of England",
+     "aliases": [
+      "Charles I"
+     ],
+     "type": "PERSON",
+     "description": "Last king to set foot in the Commons chamber.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1642,
+       "end_year": 1642
+      }
+     ]
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Emperor often absent from his own assemblies.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor often absent from his own assemblies.",
+     "dates": []
+    },
+    {
+     "name": "English Parliament",
+     "aliases": [
+      "English parliament"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Parliament of lords and commoners, which controlled the money.",
+     "dates": []
+    },
+    {
+     "name": "Estates General of France",
+     "aliases": [
+      "Estates General in France"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly of clergy, nobility and commoners.",
+     "dates": []
+    },
+    {
+     "name": "Landtag of Württemberg",
+     "aliases": [
+      "Landtag of Württemberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the most lasting assemblies of a principality.",
+     "dates": []
+    },
+    {
+     "name": "College of Electors",
+     "aliases": [
+      "that of the 7 electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most senior college of the Reichstag.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "College of Princes",
+     "aliases": [
+      "College of Princes",
+      "college of the princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "College of princes, prelates and counts.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1792
+      }
+     ]
+    },
+    {
+     "name": "College of Cities",
+     "aliases": [
+      "formed the third college"
+     ],
+     "type": "ORGANIZATION",
+     "description": "College of the free imperial cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Imperial Register",
+     "aliases": [
+      "Imperial Matrikel",
+      "Imperial register",
+      "Matrikel"
+     ],
+     "type": "ARTIFACT",
+     "description": "List of the troops or money owed by each estate.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1420,
+       "end_year": 1420
+      },
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1742
+      }
+     ]
+    },
+    {
+     "name": "Common Penny",
+     "aliases": [
+      "common penny"
+     ],
+     "type": "ARTIFACT",
+     "description": "Failed tax on every household.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Peter Wilson",
+     "aliases": [
+      "Peter Wilson"
+     ],
+     "type": "PERSON",
+     "description": "Historian who calls the empire a mixed monarchy.",
+     "dates": []
+    },
+    {
+     "name": "The Holy Roman Empire (book by Peter Wilson)",
+     "aliases": [
+      "The Heart of Europe"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book on how the empire worked.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire held together by the status it gave its members.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "House of Liechtenstein",
+     "aliases": [
+      "Liechtensteins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Large landowners who bought Vaduz to get a seat.",
+     "dates": []
+    },
+    {
+     "name": "Vaduz and Schellenberg",
+     "aliases": [
+      "Vaduz and Schellenberg"
+     ],
+     "type": "LOCATION",
+     "description": "Tiny fiefs that are today the country of Liechtenstein.",
+     "dates": []
+    },
+    {
+     "name": "Thirty Years' War",
+     "aliases": [
+      "Thirty Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War during which the Liechtensteins became princes.",
+     "dates": []
+    },
+    {
+     "name": "Trier",
+     "aliases": [
+      "Trier",
+      "city of Trier"
+     ],
+     "type": "LOCATION",
+     "description": "Free city that lost its status because it did not pay.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1580
+      }
+     ]
+    },
+    {
+     "name": "Diet of Trier (1512)",
+     "aliases": [
+      "hosted a Reichstag in 1512"
+     ],
+     "type": "EVENT",
+     "description": "Reichstag hosted by the city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1512,
+       "end_year": 1512
+      }
+     ]
+    },
+    {
+     "name": "Kammergericht",
+     "aliases": [
+      "Reichskammergericht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial court that decided against Trier.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1580,
+       "end_year": 1580
+      }
+     ]
+    },
+    {
+     "name": "Koblenz",
+     "aliases": [
+      "Koblenz"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the archbishops of Trier.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "City that paid four times more to stay in the Reichstag.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1937,
+       "end_year": 1937
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Permanent seat of the Reichstag after 1663.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1663,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Jakob Wimpfeling",
+     "aliases": [
+      "Jakob Wimpfeling"
+     ],
+     "type": "PERSON",
+     "description": "Humanist who mocked the slow Reichstag.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1500,
+       "end_year": 1500
+      }
+     ]
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "State with one electoral, three princely and two comital votes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1792,
+       "end_year": 1792
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [
+      "Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "State with more princely votes than Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1792,
+       "end_year": 1792
+      }
+     ]
+    },
+    {
+     "name": "Electorate of Hannover",
+     "aliases": [
+      "Hannover"
+     ],
+     "type": "LOCATION",
+     "description": "Only electorate added before 1803 that lasted.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Hohenlohe-Weikersheim",
+     "aliases": [
+      "counts of Hohenlohe-Weikersheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Example of a tiny principality with six villages.",
+     "dates": []
+    },
+    {
+     "name": "Imperial circles",
+     "aliases": [
+      "10 imperial circles"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Regional bodies that mattered to the small states.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that sometimes went to war without the Reichstag.",
+     "dates": []
+    },
+    {
+     "name": "Corpus Recessum Imperii",
+     "aliases": [
+      "Corpus Recessum Imperii"
+     ],
+     "type": "ARTIFACT",
+     "description": "Printed record of the decisions of the Reichstag.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1501,
+       "end_year": 1501
+      }
+     ]
+    },
+    {
+     "name": "Thurn and Taxis family",
+     "aliases": [
+      "Thurn and Taxis family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that ran the imperial post.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1516,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Imperial postal service",
+     "aliases": [
+      "imperial postal service"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Post open to private users since 1516.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1516,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Martin Rady",
+     "aliases": [
+      "Martin Rady"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Land first visited by an emperor in 1712.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1712,
+       "end_year": 1712
+      }
+     ]
+    },
+    {
+     "name": "Hanse",
+     "aliases": [
+      "Hanseatic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League from the northern part of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order in the lands far from the king.",
+     "dates": []
+    },
+    {
+     "name": "Huguenots",
+     "aliases": [
+      "French Huguenots"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Refugees welcomed by several states.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Reichstag",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Hoftag",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 6,
+     "evidence": "those that came after Maximilian’s imperial reforms were to be called Reichstage"
+    },
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "was the first session of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 6,
+     "evidence": "all imperial assemblies that took place before 1495 were Hoftage"
+    },
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 13,
+     "evidence": "The diet in Worms was, however, not the first time"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Diet of Worms (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 10,
+     "evidence": "His role was limited to opening the assembly"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "called an assembly in",
+     "category": "rule_and_office",
+     "target": "Worms",
+     "start_year": 770,
+     "end_year": 770,
+     "paragraph": 5,
+     "evidence": "it was called by Charlemagne’s father, Pippin the Short"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "it was called by Charlemagne’s father, Pippin the Short"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was banned from",
+     "category": "rule_and_office",
+     "target": "Assembly of Trebur",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 13,
+     "evidence": "the excommunicated emperor Henry IV was banned from taking part"
+    },
+    {
+     "source": "Charles I of England",
+     "predicate": "entered",
+     "category": "conflict",
+     "target": "English Parliament",
+     "start_year": 1642,
+     "end_year": 1642,
+     "paragraph": 12,
+     "evidence": "The last king to set foot in there had been Charles I in 1642"
+    },
+    {
+     "source": "College of Electors",
+     "predicate": "was part of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 23,
+     "evidence": "The most senior college was that of the 7 electors"
+    },
+    {
+     "source": "College of Princes",
+     "predicate": "was part of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 23,
+     "evidence": "The college of the princes comprised 51 ecclesiastical princes"
+    },
+    {
+     "source": "College of Cities",
+     "predicate": "was part of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 23,
+     "evidence": "the 86 free imperial cities formed the third college"
+    },
+    {
+     "source": "English Parliament",
+     "predicate": "was compared with",
+     "category": "other",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "In England, parliament had the lords and the commoners"
+    },
+    {
+     "source": "Estates General of France",
+     "predicate": "was compared with",
+     "category": "other",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the Estates General comprised the three orders of clergy, nobility and commoners"
+    },
+    {
+     "source": "Landtag of Württemberg",
+     "predicate": "was compared with",
+     "category": "other",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The Landtag of Württemberg was one of the most prominent and lasting"
+    },
+    {
+     "source": "Peter Wilson",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "The Holy Roman Empire (book by Peter Wilson)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "get his brilliant book alternatively called “The Heart of Europe”"
+    },
+    {
+     "source": "Peter Wilson",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "describes this unusual structure of the empire as a “mixed monarchy”"
+    },
+    {
+     "source": "House of Liechtenstein",
+     "predicate": "rose in",
+     "category": "rule_and_office",
+     "target": "Thirty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "were elevated to imperial princes during the Thirty Years’ War"
+    },
+    {
+     "source": "House of Liechtenstein",
+     "predicate": "bought",
+     "category": "rule_and_office",
+     "target": "Vaduz and Schellenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "before they could purchase the tiny fiefs of Vaduz and Schellenberg"
+    },
+    {
+     "source": "House of Liechtenstein",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "that gave them access to the Reichstag"
+    },
+    {
+     "source": "Electorate of Hannover",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "College of Electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "only one elector was added before 1803, the elector of Hannover"
+    },
+    {
+     "source": "Reichstag",
+     "predicate": "approved",
+     "category": "rule_and_office",
+     "target": "Common Penny",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 43,
+     "evidence": "In 1495 the Reichstag approved the “common penny”"
+    },
+    {
+     "source": "Imperial Register",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Common Penny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "the empire reverted back to the system of the Imperial register"
+    },
+    {
+     "source": "Reichstag",
+     "predicate": "used",
+     "category": "rule_and_office",
+     "target": "Imperial Register",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the Reichstag would regularly express their commitment as x times the Matrikel"
+    },
+    {
+     "source": "Reichstag",
+     "predicate": "held together",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "it ensured the empire remained together as an entity"
+    },
+    {
+     "source": "Trier",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 58,
+     "evidence": "they were invited to come to the Reichstag in 1495"
+    },
+    {
+     "source": "Diet of Trier (1512)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Trier",
+     "start_year": 1512,
+     "end_year": 1512,
+     "paragraph": 58,
+     "evidence": "They even hosted a Reichstag in 1512"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "decided against",
+     "category": "rule_and_office",
+     "target": "Trier",
+     "start_year": 1580,
+     "end_year": 1580,
+     "paragraph": 58,
+     "evidence": "decided in 1580 that, if you did not pay, you had no right to play"
+    },
+    {
+     "source": "Trier",
+     "predicate": "was dropped from",
+     "category": "rule_and_office",
+     "target": "Imperial Register",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 58,
+     "evidence": "the city was unceremoniously dropped from the 1521 register"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "decided to pay 4x what they used to"
+    },
+    {
+     "source": "Jakob Wimpfeling",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Reichstag",
+     "start_year": 1500,
+     "end_year": 1500,
+     "paragraph": 61,
+     "evidence": "The Reichstag is a body where the emperor proposes"
+    },
+    {
+     "source": "Reichstag",
+     "predicate": "met in",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 1663,
+     "end_year": 1803,
+     "paragraph": 61,
+     "evidence": "Regensburg, where the Reichstag would sit permanently after 1663"
+    },
+    {
+     "source": "Austria",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "College of Princes",
+     "start_year": 1792,
+     "end_year": 1792,
+     "paragraph": 66,
+     "evidence": "Austria held 1 electoral vote, 3 princely votes"
+    },
+    {
+     "source": "Austria",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "College of Electors",
+     "start_year": 1792,
+     "end_year": 1792,
+     "paragraph": 66,
+     "evidence": "Austria held 1 electoral vote, 3 princely votes"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "College of Princes",
+     "start_year": 1792,
+     "end_year": 1792,
+     "paragraph": 66,
+     "evidence": "Prussia, though smaller in territory, had 1 electoral, but 8 princely"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "College of Electors",
+     "start_year": 1792,
+     "end_year": 1792,
+     "paragraph": 66,
+     "evidence": "Prussia, though smaller in territory, had 1 electoral, but 8 princely"
+    },
+    {
+     "source": "Counts of Hohenlohe-Weikersheim",
+     "predicate": "was a member of",
+     "category": "rule_and_office",
+     "target": "Imperial circles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "Such micro-principalities were much more involved in the 10 imperial circles"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "went to war without",
+     "category": "conflict",
+     "target": "Reichstag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "the Habsburgs occasionally did go without Reichstag approval"
+    },
+    {
+     "source": "Reichstag",
+     "predicate": "protected the free movement of",
+     "category": "rule_and_office",
+     "target": "Huguenots",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "the states competed for immigrants, like the French Huguenots"
+    },
+    {
+     "source": "Corpus Recessum Imperii",
+     "predicate": "recorded the decisions of",
+     "category": "creation",
+     "target": "Reichstag",
+     "start_year": 1501,
+     "end_year": 1501,
+     "paragraph": 85,
+     "evidence": "that recorded all the Reichstag decisions was first published in 1501"
+    },
+    {
+     "source": "Thurn and Taxis family",
+     "predicate": "ran",
+     "category": "rule_and_office",
+     "target": "Imperial postal service",
+     "start_year": 1516,
+     "end_year": 1516,
+     "paragraph": 85,
+     "evidence": "the Thurn and Taxis family opened the imperial postal service"
+    },
+    {
+     "source": "Martin Rady",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the very first time an emperor came to Pomerania was in 1712"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "was absent from",
+     "category": "rule_and_office",
+     "target": "Hoftag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "far too busy to come to the assemblies they had called"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was absent from",
+     "category": "rule_and_office",
+     "target": "Hoftag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "far too busy to come to the assemblies they had called"
+    }
+   ]
+  }
+ ]
+}

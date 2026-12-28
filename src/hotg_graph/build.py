@@ -81,7 +81,7 @@ def infer_from_events(G):
     """Give undated entries the years of dated events they are directly linked to, marked as inferred."""
     found = {}
     for n, d in G.nodes(data=True):
-        if d["dates"]["basis"] != "unknown" or d["type"] == "EVENT":
+        if d["dates"]["basis"] != "unknown" or d["dates"].get("corrected") or d["type"] == "EVENT":
             continue
         ys = []
         for m in set(G.successors(n)) | set(G.predecessors(n)):

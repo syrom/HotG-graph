@@ -1,0 +1,923 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 225,
+ "title": "Episode 225 – The Ewige Landfrieden (Public Peace) of 1495",
+ "url": "https://historyofthegermans.com/2026/02/landfrieden/",
+ "published": "2026-02-12",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Ewiger Landfrieden",
+     "aliases": [
+      "Der Ewige Landfrieden",
+      "Ewige Landfrieden",
+      "1495 Landfrieden"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace of 1495 that banned private war for ever.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Kammergericht",
+     "aliases": [
+      "Reichskammergericht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Independent court of the empire, set up in August 1495.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1495,
+       "end_year": 1495
+      },
+      {
+       "kind": "ended",
+       "start_year": 1806,
+       "end_year": 1806
+      },
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Reichshofrat",
+     "aliases": [
+      "Reichshofrat"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Court of the emperor, founded by Maximilian two years later.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1497,
+       "end_year": 1497
+      },
+      {
+       "kind": "ended",
+       "start_year": 1806,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Imperial circles",
+     "aliases": [
+      "imperial circles",
+      "Kreise"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Regional bodies for taxes, troops and court orders.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1512,
+       "end_year": 1512
+      }
+     ]
+    },
+    {
+     "name": "Imperial Reform",
+     "aliases": [
+      "imperial reform of 1495"
+     ],
+     "type": "EVENT",
+     "description": "Reform that created courts, peace and circles.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Diet of Worms (1495)",
+     "aliases": [
+      "Diet of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Diet that set up the imperial court.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire without one coherent law.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Johann Wolfgang von Goethe",
+     "aliases": [
+      "Johann Wolfgang von Goethe",
+      "Goethe"
+     ],
+     "type": "PERSON",
+     "description": "Poet who ridiculed the court where he had worked.",
+     "dates": []
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [
+      "Sachsenspiegel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Collection of legal customs.",
+     "dates": []
+    },
+    {
+     "name": "Eike von Repgow",
+     "aliases": [
+      "Eike von Repgow"
+     ],
+     "type": "PERSON",
+     "description": "Scholar who compiled the Sachsenspiegel.",
+     "dates": []
+    },
+    {
+     "name": "Codex Juris of Justinian",
+     "aliases": [
+      "Codex Juris of Justinian"
+     ],
+     "type": "ARTIFACT",
+     "description": "Roman law recovered by scholars in Bologna.",
+     "dates": []
+    },
+    {
+     "name": "Laws of Roncaglia",
+     "aliases": [
+      "Laws of Roncaglia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Laws based on Roman law.",
+     "dates": []
+    },
+    {
+     "name": "Bologna",
+     "aliases": [
+      "Bologna"
+     ],
+     "type": "LOCATION",
+     "description": "City of the scholars of Roman law.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who issued the Laws of Roncaglia.",
+     "dates": []
+    },
+    {
+     "name": "Allgemeines Landrecht of Prussia",
+     "aliases": [
+      "Preußische Allgemeine Landrecht"
+     ],
+     "type": "ARTIFACT",
+     "description": "First comprehensive law code of Prussia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1794,
+       "end_year": 1794
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [
+      "Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "First German state with a comprehensive law code.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1794,
+       "end_year": 1794
+      }
+     ]
+    },
+    {
+     "name": "Code Napoléon",
+     "aliases": [
+      "Code Napoléon"
+     ],
+     "type": "ARTIFACT",
+     "description": "French law code adopted by several German states.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1804,
+       "end_year": 1804
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "King who humiliated Duke Eberhard.",
+     "dates": []
+    },
+    {
+     "name": "Eberhard of Franconia",
+     "aliases": [
+      "duke Eberhard of Franconia",
+      "Eberhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke condemned to carry dogs, who rebelled.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave the princes jurisdiction in their lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "Mother city and court of appeal for many Hanse cities.",
+     "dates": []
+    },
+    {
+     "name": "Hanse",
+     "aliases": [
+      "Hanse cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities that brought cases to Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Swabian League",
+     "aliases": [
+      "Swabian League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League with its own court, later replaced by the circles.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of the great pacification of 1043.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1043,
+       "end_year": 1043
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who issued the first Landfrieden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1103,
+       "end_year": 1103
+      }
+     ]
+    },
+    {
+     "name": "Landfrieden of 1103",
+     "aliases": [
+      "first Landfrieden",
+      "first Landfrieden of 1103"
+     ],
+     "type": "ARTIFACT",
+     "description": "First general peace, which did not ban feuds.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1103,
+       "end_year": 1103
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Poitou",
+     "aliases": [
+      "Agnes of Poitou"
+     ],
+     "type": "PERSON",
+     "description": "Regent under whom the peace fell apart.",
+     "dates": []
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Conflict between pope and emperor.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who banned all feuds for ten years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1467,
+       "end_year": 1467
+      }
+     ]
+    },
+    {
+     "name": "Landfrieden of 1467",
+     "aliases": [
+      "his Landfrieden"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ban on feuds limited to ten years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1467,
+       "end_year": 1467
+      }
+     ]
+    },
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Reichshofrat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1497
+      }
+     ]
+    },
+    {
+     "name": "Speyer",
+     "aliases": [
+      "Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the imperial court from 1527 to 1689.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1689
+      }
+     ]
+    },
+    {
+     "name": "Wetzlar",
+     "aliases": [
+      "Wetzlar"
+     ],
+     "type": "LOCATION",
+     "description": "Last seat of the imperial court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1689,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Imperial Register",
+     "aliases": [
+      "Matrikel system"
+     ],
+     "type": "ARTIFACT",
+     "description": "Basis on which the circles collected taxes.",
+     "dates": []
+    },
+    {
+     "name": "Imperial criminal code of 1532",
+     "aliases": [
+      "imperial criminal code of 1532"
+     ],
+     "type": "ARTIFACT",
+     "description": "Code that introduced a public prosecutor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1532,
+       "end_year": 1532
+      }
+     ]
+    },
+    {
+     "name": "Witch craze",
+     "aliases": [
+      "witch craze"
+     ],
+     "type": "EVENT",
+     "description": "Persecution with 22,500 people executed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1532,
+       "end_year": 1630
+      }
+     ]
+    },
+    {
+     "name": "Peasants' War",
+     "aliases": [
+      "peasants’ revolt of 1525"
+     ],
+     "type": "EVENT",
+     "description": "Largest uprising in Europe before the French Revolution.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Karl Leopold of Mecklenburg",
+     "aliases": [
+      "Duke Karl Leopold of Mecklenburg"
+     ],
+     "type": "PERSON",
+     "description": "Duke deposed for excessive taxes.",
+     "dates": []
+    },
+    {
+     "name": "Peter Wilson",
+     "aliases": [
+      "Peter Wilson"
+     ],
+     "type": "PERSON",
+     "description": "Historian who describes how conflicts moved into the courts.",
+     "dates": []
+    },
+    {
+     "name": "French Revolution",
+     "aliases": [
+      "French Revolution"
+     ],
+     "type": "EVENT",
+     "description": "Revolution that found little enthusiasm in Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1789,
+       "end_year": 1789
+      }
+     ]
+    },
+    {
+     "name": "Joseph Haas",
+     "aliases": [
+      "Joseph Haas"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg official who mourned the end of the courts.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1806,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Duncan Hardy",
+     "aliases": [
+      "Duncan Hardy"
+     ],
+     "type": "PERSON",
+     "description": "Professor and expert interviewed for the podcast.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "passed",
+     "category": "creation",
+     "target": "Ewiger Landfrieden",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 47,
+     "evidence": "The 1495 Landfrieden brought this sorry saga to an end"
+    },
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "set up",
+     "category": "creation",
+     "target": "Kammergericht",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 53,
+     "evidence": "was established at the Diet of Worms in August 1495"
+    },
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Imperial Reform",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 85,
+     "evidence": "our mini-series about the imperial reform of 1495"
+    },
+    {
+     "source": "Ewiger Landfrieden",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Landfrieden of 1467",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 46,
+     "evidence": "though this arrangement still remained time-limited to 10 years"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "enforced",
+     "category": "rule_and_office",
+     "target": "Ewiger Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "ban anyone who broke the public peace for any reason"
+    },
+    {
+     "source": "Johann Wolfgang von Goethe",
+     "predicate": "worked at",
+     "category": "other",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "saw fit to ridicule his former place of work"
+    },
+    {
+     "source": "Eike von Repgow",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sachsenspiegel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "compiled by a scholar, Eike von Repgow"
+    },
+    {
+     "source": "Codex Juris of Justinian",
+     "predicate": "was recovered in",
+     "category": "place",
+     "target": "Bologna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "when scholars in Bologna recovered the original text"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Laws of Roncaglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Barbarossa re-issued it as the Laws of Roncaglia"
+    },
+    {
+     "source": "Laws of Roncaglia",
+     "predicate": "was based on",
+     "category": "creation",
+     "target": "Codex Juris of Justinian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Barbarossa re-issued it as the Laws of Roncaglia"
+    },
+    {
+     "source": "Allgemeines Landrecht of Prussia",
+     "predicate": "was the law of",
+     "category": "rule_and_office",
+     "target": "Prussia",
+     "start_year": 1794,
+     "end_year": 1794,
+     "paragraph": 10,
+     "evidence": "Prussia passed the first comprehensive law code"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "punished",
+     "category": "conflict",
+     "target": "Eberhard of Franconia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "convicted duke Eberhard of Franconia to the humiliation of having to carry dogs"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "causing a civil war that nearly wiped out Otto"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "was court of appeal for",
+     "category": "rule_and_office",
+     "target": "Hanse",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the City Council of Lübeck the appellate court for many Hanse cities"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Landfrieden of 1103",
+     "start_year": 1103,
+     "end_year": 1103,
+     "paragraph": 36,
+     "evidence": "the first Landfrieden was promulgated by Henry IV in 1103"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "His father, Henry III, had forced a great pacification"
+    },
+    {
+     "source": "Investiture Controversy",
+     "predicate": "weakened",
+     "category": "conflict",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the conflict between pope and emperor known as the Investiture Controversy"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "during the regency of Agnes of Poitou"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "granted rights to the princes of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1230,
+     "end_year": 1239,
+     "paragraph": 21,
+     "evidence": "Frederick II’s privileges for the bishops and princes in the 1230s"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Landfrieden of 1467",
+     "start_year": 1467,
+     "end_year": 1467,
+     "paragraph": 46,
+     "evidence": "Friedrich III could issue his Landfrieden that banned all feuding outright"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Reichshofrat",
+     "start_year": 1497,
+     "end_year": 1497,
+     "paragraph": 61,
+     "evidence": "Maximilian established another court, the Reichshofrat"
+    },
+    {
+     "source": "Reichshofrat",
+     "predicate": "shared cases with",
+     "category": "rule_and_office",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The two courts did have quite a bit of overlap"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": 1527,
+     "end_year": 1689,
+     "paragraph": 58,
+     "evidence": "then from 1527 until 1689 in Speyer"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Wetzlar",
+     "start_year": 1689,
+     "end_year": 1689,
+     "paragraph": 58,
+     "evidence": "in Speyer and after that in Wetzlar"
+    },
+    {
+     "source": "Imperial circles",
+     "predicate": "was part of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1512,
+     "end_year": 1512,
+     "paragraph": 65,
+     "evidence": "The Kreise became the closest thing the empire developed in terms of administration"
+    },
+    {
+     "source": "Imperial circles",
+     "predicate": "carried out the orders of",
+     "category": "rule_and_office",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "executed imperial and court orders and maintained the peace"
+    },
+    {
+     "source": "Imperial circles",
+     "predicate": "used",
+     "category": "rule_and_office",
+     "target": "Imperial Register",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "collected the taxes based on the Matrikel system"
+    },
+    {
+     "source": "Imperial circles",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Swabian League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "like the Swabian League, were ultimately replaced by these imperial circles"
+    },
+    {
+     "source": "Imperial criminal code of 1532",
+     "predicate": "made possible",
+     "category": "other",
+     "target": "Witch craze",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "shifted the responsibility to prove guilt from the accuser to a public prosecutor"
+    },
+    {
+     "source": "Kammergericht",
+     "predicate": "failed to stop",
+     "category": "rule_and_office",
+     "target": "Witch craze",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "had tools to intervene, since criminal law"
+    },
+    {
+     "source": "Peasants' War",
+     "predicate": "led to new powers for",
+     "category": "rule_and_office",
+     "target": "Kammergericht",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 78,
+     "evidence": "in the immediate aftermath of the peasants’ revolt of 1525"
+    },
+    {
+     "source": "Karl Leopold of Mecklenburg",
+     "predicate": "was deposed after a case at",
+     "category": "rule_and_office",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "was deposed for putting excessive taxes on his subjects"
+    },
+    {
+     "source": "Peter Wilson",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Kammergericht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "Here is what Peter Wilson said about the consequences"
+    },
+    {
+     "source": "Joseph Haas",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Kammergericht",
+     "start_year": 1806,
+     "end_year": 1806,
+     "paragraph": 83,
+     "evidence": "bemoaning the dissolution of the Reichskammergericht and the Reichshofrat in 1806"
+    },
+    {
+     "source": "Joseph Haas",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Reichshofrat",
+     "start_year": 1806,
+     "end_year": 1806,
+     "paragraph": 83,
+     "evidence": "bemoaning the dissolution of the Reichskammergericht and the Reichshofrat in 1806"
+    },
+    {
+     "source": "Swabian League",
+     "predicate": "kept a court for its members in",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "the Swabian League maintained its own court system"
+    }
+   ]
+  }
+ ]
+}

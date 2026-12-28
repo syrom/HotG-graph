@@ -1,0 +1,1395 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 203,
+ "title": "Episode 203 – From Rudolf I to Albrecht the Wise (1273-1358)",
+ "url": "https://historyofthegermans.com/2025/08/early-habsburgs/",
+ "published": "2025-08-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Muri Abbey",
+     "aliases": [
+      "abbey of Muri",
+      "great abbey at Muri",
+      "Muri"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey in Switzerland founded by the first Habsburgs; it holds the hearts of the last imperial couple.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1698,
+       "end_year": 1750
+      }
+     ]
+    },
+    {
+     "name": "Loreto Chapel at Muri",
+     "aliases": [
+      "Holy House",
+      "small chapel dedicated to Our Lady of Loreto"
+     ],
+     "type": "ARTIFACT",
+     "description": "Replica of the Holy House of Loreto with the hearts of Charles I and Zita.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1698,
+       "end_year": 1698
+      }
+     ]
+    },
+    {
+     "name": "Radbot of Habsburg",
+     "aliases": [
+      "Radbot",
+      "count Radbot"
+     ],
+     "type": "PERSON",
+     "description": "First count of Habsburg and oldest known ancestor of the dynasty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1030
+      }
+     ]
+    },
+    {
+     "name": "Ita of Lorraine",
+     "aliases": [
+      "Ita"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Radbot, named as founder of Muri Abbey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1030
+      }
+     ]
+    },
+    {
+     "name": "Habsburg Castle",
+     "aliases": [
+      "castle of the Hawk",
+      "Castle of the Hawk",
+      "Habichtsburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle above Brugg that gave the family its name.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1030,
+       "end_year": 1030
+      }
+     ]
+    },
+    {
+     "name": "Brugg",
+     "aliases": [
+      "Brugg"
+     ],
+     "type": "LOCATION",
+     "description": "Swiss city below Habsburg Castle.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "House of Habsburg",
+      "the Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that rose from Swabian counts to rulers of Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Charles I of Austria",
+     "aliases": [
+      "Charles I",
+      "Charles, Emperor of Austria and King of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "Last reigning Habsburg emperor, who abdicated in 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1918,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Zita of Bourbon-Parma",
+     "aliases": [
+      "Zita"
+     ],
+     "type": "PERSON",
+     "description": "Last empress of Austria, wife of Charles I.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Crypt in Vienna",
+     "aliases": [
+      "Imperial Crypt in Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "Burial place of the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of Habsburg",
+     "aliases": [
+      "Rudolf von Habsburg",
+      "Rudolf of Habsburg",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Count from Swabia elected king of the Romans in 1273, who won Austria and Styria for his family.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1218,
+       "end_year": 1218
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Hohenstaufen emperor Frederick II",
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor backed by the Habsburgs in 1212.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1246
+      }
+     ]
+    },
+    {
+     "name": "Schöllenen Bridge",
+     "aliases": [
+      "bridge across the Schöllenen Gorge"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bridge that opened the Gotthard Pass and made the Habsburgs rich.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Gotthard Pass",
+     "aliases": [
+      "Gotthard Pass"
+     ],
+     "type": "LOCATION",
+     "description": "Short Alpine crossing controlled by the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Lucerne",
+     "aliases": [
+      "Lucerne"
+     ],
+     "type": "LOCATION",
+     "description": "City at the foot of the Gotthard under Habsburg control.",
+     "dates": []
+    },
+    {
+     "name": "Uri",
+     "aliases": [
+      "Uri"
+     ],
+     "type": "LOCATION",
+     "description": "Swiss canton on the north side of the Gotthard.",
+     "dates": []
+    },
+    {
+     "name": "Schwyz",
+     "aliases": [
+      "Schwyz"
+     ],
+     "type": "LOCATION",
+     "description": "Swiss canton on the north side of the Gotthard.",
+     "dates": []
+    },
+    {
+     "name": "Nidwalden",
+     "aliases": [
+      "Nidwalden"
+     ],
+     "type": "LOCATION",
+     "description": "Swiss canton on the north side of the Gotthard.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia",
+      "duchy of Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Former duchy in the south-west of the empire, homeland of the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Interregnum",
+     "aliases": [
+      "Interregnum"
+     ],
+     "type": "EVENT",
+     "description": "Time without an effective king of the Romans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1246,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "dukes of Zähringen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Extinct ducal family whose inheritance Rudolf claimed in part.",
+     "dates": []
+    },
+    {
+     "name": "House of Kiburg",
+     "aliases": [
+      "Kiburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Extinct family whose inheritance Rudolf claimed in part.",
+     "dates": []
+    },
+    {
+     "name": "House of Lenzburg",
+     "aliases": [
+      "Lenzburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Extinct family whose inheritance Rudolf claimed in part.",
+     "dates": []
+    },
+    {
+     "name": "Basel",
+     "aliases": [
+      "city of Basel",
+      "Basel"
+     ],
+     "type": "LOCATION",
+     "description": "City on the Rhine besieged by Rudolf in 1270.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1270,
+       "end_year": 1270
+      }
+     ]
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [
+      "Freiburg"
+     ],
+     "type": "LOCATION",
+     "description": "City in the Breisgau whose surroundings Rudolf destroyed in 1272.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1272,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Strasbourg",
+     "aliases": [
+      "bishop of Strasbourg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric that lost a feud over an inheritance against Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "king Ottokar II",
+      "king Ottokar of Bohemia",
+      "Ottokar",
+      "Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "Golden King of Bohemia and rival of Rudolf, driven out of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich of Hohenzollern",
+     "aliases": [
+      "Friedrich of Hohenzollern"
+     ],
+     "type": "PERSON",
+     "description": "Broker of the election of Rudolf I and ancestor of the kings of Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Royal election of 1273",
+     "aliases": [
+      "elected king of the Romans in 1273"
+     ],
+     "type": "EVENT",
+     "description": "Election of Rudolf of Habsburg as king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria",
+      "duchies of Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Habsburgs for about 650 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy won by the Habsburgs together with Austria.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy added to the Habsburg lands in 1335.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carniola",
+     "aliases": [
+      "Carniola"
+     ],
+     "type": "LOCATION",
+     "description": "Land added to the Habsburg possessions in 1335.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Adolf of Nassau",
+     "aliases": [
+      "Adolf von Nassau",
+      "Nassau"
+     ],
+     "type": "PERSON",
+     "description": "King elected after Rudolf, deposed and killed in battle.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I of Habsburg",
+     "aliases": [
+      "Albrecht von Habsburg",
+      "Albrecht I",
+      "King Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "Son of Rudolf I and king, murdered by his nephew.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "landgraviate of Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Land that Adolf of Nassau tried to gain for himself.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that lost its royal family in 1306.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1306,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that lost its royal family in 1301.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1301,
+       "end_year": 1301
+      }
+     ]
+    },
+    {
+     "name": "John Parricida",
+     "aliases": [
+      "John",
+      "John Parricida",
+      "John the Murderer"
+     ],
+     "type": "PERSON",
+     "description": "Nephew and murderer of Albrecht I.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Murder of Albrecht I",
+     "aliases": [
+      "first of May 1308"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the king by his nephew John.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry VII",
+     "aliases": [
+      "Henry of Luxemburg",
+      "Henry VII",
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg elected king instead of a Habsburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1308,
+       "end_year": 1313
+      },
+      {
+       "kind": "death",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Friedrich the Handsome",
+     "aliases": [
+      "Friedrich the Handsome",
+      "King Friedrich the Handsome"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht I and co-king of Ludwig the Bavarian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1330
+      },
+      {
+       "kind": "death",
+       "start_year": 1330,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ludwig the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "emperor Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor who beat the Habsburgs in the war of succession.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Wise",
+     "aliases": [
+      "Albrecht",
+      "Albrecht II"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria who gained Carinthia and Carniola and saved the dynasty from extinction.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1330,
+       "end_year": 1351
+      }
+     ]
+    },
+    {
+     "name": "Otto of Austria",
+     "aliases": [
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Younger brother of Albrecht the Wise.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [
+      "Margarete Maultasch"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Carinthia and Tyrol whose claim to Carinthia was set aside.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1335,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "county of Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "Rich county that Albrecht the Wise tried to take from Margarete.",
+     "dates": []
+    },
+    {
+     "name": "Hofburg",
+     "aliases": [
+      "Hofburg in Vienna"
+     ],
+     "type": "ARTIFACT",
+     "description": "Residence of the Habsburgs in Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Habsburg lands.",
+     "dates": []
+    },
+    {
+     "name": "Joan of Pfirt",
+     "aliases": [
+      "Joan"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Albrecht the Wise who bore four sons late in life.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1338,
+       "end_year": 1351
+      }
+     ]
+    },
+    {
+     "name": "Rudolf IV the Founder",
+     "aliases": [
+      "Rudolf, the eldest"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Albrecht the Wise.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1339,
+       "end_year": 1339
+      }
+     ]
+    },
+    {
+     "name": "Leopold III of Austria",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Youngest son of Albrecht the Wise.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1351,
+       "end_year": 1351
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Austria",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Albrecht the Wise.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Pilgrimage of Albrecht the Wise to Aachen",
+     "aliases": [
+      "pilgrimage to Aachen"
+     ],
+     "type": "EVENT",
+     "description": "Pilgrimage credited with the late birth of heirs.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Place of pilgrimage with the swaddling clothes of Christ.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Radbot of Habsburg",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Habsburg Castle",
+     "start_year": 1030,
+     "end_year": 1030,
+     "paragraph": 3,
+     "evidence": "Radbot built a castle, known as the castle of the Hawk"
+    },
+    {
+     "source": "Radbot of Habsburg",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Ita of Lorraine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Radbot, the first count of Habsburg and his wife Ita"
+    },
+    {
+     "source": "Ita of Lorraine",
+     "predicate": "founded, by tradition",
+     "category": "creation",
+     "target": "Muri Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "duchess of Lorraine and founder of this monastery"
+    },
+    {
+     "source": "Radbot of Habsburg",
+     "predicate": "was the oldest known ancestor of",
+     "category": "family",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "making him the oldest known ancestor of Europe’s most enduring dynasty"
+    },
+    {
+     "source": "Habsburg Castle",
+     "predicate": "is located near",
+     "category": "place",
+     "target": "Brugg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "above the nearby city of Brugg"
+    },
+    {
+     "source": "Habsburg Castle",
+     "predicate": "gave its name to",
+     "category": "other",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Habichtsburg became abbreviated to Habsburg"
+    },
+    {
+     "source": "Muri Abbey",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Loreto Chapel at Muri",
+     "start_year": 1698,
+     "end_year": 1698,
+     "paragraph": 4,
+     "evidence": "In 1698 the monks built their own Holy House"
+    },
+    {
+     "source": "Charles I of Austria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Zita of Bourbon-Parma",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "One heart belongs to Charles I, the last of the reigning Habsburg monarchs"
+    },
+    {
+     "source": "Charles I of Austria",
+     "predicate": "has his heart buried in",
+     "category": "place",
+     "target": "Loreto Chapel at Muri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "The heart of Charles, Emperor of Austria and King of Hungary"
+    },
+    {
+     "source": "Zita of Bourbon-Parma",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Imperial Crypt in Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "put to rest in the Imperial Crypt in Vienna"
+    },
+    {
+     "source": "Charles I of Austria",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the last of the reigning Habsburg monarchs, who abdicated in 1918"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "One of their descendants, Rudolf von Habsburg"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Royal election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 7,
+     "evidence": "Rudolf von Habsburg was elected king of the Romans in 1273"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 8,
+     "evidence": "most significant backers of the Hohenstaufen emperor Frederick II"
+    },
+    {
+     "source": "Schöllenen Bridge",
+     "predicate": "opened up",
+     "category": "other",
+     "target": "Gotthard Pass",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 8,
+     "evidence": "built around 1230 and opened up the Gotthard Pass"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Lucerne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "controlled several of the cities at the foot of the mountain, including Lucerne"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "acted as vicars over",
+     "category": "rule_and_office",
+     "target": "Uri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "acted as vicars over the Swiss cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "acted as vicars over",
+     "category": "rule_and_office",
+     "target": "Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "acted as vicars over the Swiss cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "acted as vicars over",
+     "category": "rule_and_office",
+     "target": "Nidwalden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "acted as vicars over the Swiss cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "finally the mighty dukes of Zähringen disappeared from natural causes"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Kiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The Lenzburgs, then the Kiburgs"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Lenzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The Lenzburgs, then the Kiburgs"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was the most powerful lord in",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "he had become the most powerful lord in Swabia"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Basel",
+     "start_year": 1270,
+     "end_year": 1270,
+     "paragraph": 11,
+     "evidence": "in 1270 he besieges the city of Basel for 3 days"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Freiburg",
+     "start_year": 1272,
+     "end_year": 1272,
+     "paragraph": 11,
+     "evidence": "in 1272 he goes after Freiburg"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "won a feud against",
+     "category": "conflict",
+     "target": "Bishopric of Strasbourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "He made his name in a feud against the bishop of Strasbourg"
+    },
+    {
+     "source": "Royal election of 1273",
+     "predicate": "ended",
+     "category": "other",
+     "target": "Interregnum",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 17,
+     "evidence": "For 23 years there had been no effective King of the Romans"
+    },
+    {
+     "source": "Friedrich of Hohenzollern",
+     "predicate": "brokered",
+     "category": "alliance_and_politics",
+     "target": "Royal election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 22,
+     "evidence": "the man who brokered the deal that led to Rudolf’s elevation was Friedrich of Hohenzollern"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "drove out of Austria",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "threw Ottokar out of Austria"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "king Ottokar II, the Golden King of Bohemia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "held for over 20 years",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "these duchies had been held by king Ottokar of Bohemia for over 20 years"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "gained for his family",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "managed to secure the duchies of Austria and Styria for his family"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "gained for his family",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "managed to secure the duchies of Austria and Styria for his family"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "650-year-long rule of the Habsburgs in Austria"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Rudolf I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "when Rudolf died, they elected another “minor count”, Adolf von Nassau"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "tried to take",
+     "category": "conflict",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "made a play for the landgraviate of Thuringia"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Albrecht von Habsburg, Rudolf’s son and heir"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "killed in battle",
+     "category": "conflict",
+     "target": "Adolf of Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "did the honours and killed Adolf"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "made a bid for",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht I made a bid for both Bohemia and Hungary"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "made a bid for",
+     "category": "conflict",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht I made a bid for both Bohemia and Hungary"
+    },
+    {
+     "source": "John Parricida",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Albrecht I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "At a dinner his nephew John"
+    },
+    {
+     "source": "John Parricida",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Murder of Albrecht I",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 36,
+     "evidence": "John raised his sword and brought it down on the royal skull"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Murder of Albrecht I",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 36,
+     "evidence": "The next day, the first of May 1308, the king was riding back"
+    },
+    {
+     "source": "Emperor Henry VII",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Albrecht I of Habsburg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 37,
+     "evidence": "they sought out another poor count, Henry of Luxemburg as king"
+    },
+    {
+     "source": "Friedrich the Handsome",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Albrecht I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Friedrich the Handsome, the son of Albrecht I"
+    },
+    {
+     "source": "Friedrich the Handsome",
+     "predicate": "was the rival and later co-king of",
+     "category": "rule_and_office",
+     "target": "Emperor Ludwig the Bavarian",
+     "start_year": 1313,
+     "end_year": 1330,
+     "paragraph": 38,
+     "evidence": "Ludwig elevated his cousin Friedrich the Handsome to co-king"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Friedrich the Handsome",
+     "start_year": 1330,
+     "end_year": 1330,
+     "paragraph": 39,
+     "evidence": "Friedrich’s successor as head of the House of Habsburg was his brother Albrecht"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Friedrich the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "was his brother Albrecht, called “the Wise”"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht the Wise",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Albrecht was the fifth son of King Albrecht I"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Otto of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he had a younger brother, Otto"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "enfeoffed with Carinthia and Carniola",
+     "category": "rule_and_office",
+     "target": "Albrecht the Wise",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 42,
+     "evidence": "Ludwig the Bavarian enfeoffed Albrecht with Carinthia and Carniola"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 42,
+     "evidence": "enfeoffed Albrecht with Carinthia and Carniola"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Duchy of Carniola",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 42,
+     "evidence": "enfeoffed Albrecht with Carinthia and Carniola"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "set aside the claims of",
+     "category": "conflict",
+     "target": "Margarete Maultasch",
+     "start_year": 1335,
+     "end_year": 1335,
+     "paragraph": 42,
+     "evidence": "setting aside the claims of the previous duke’s daughter"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "her other, much richer possession, the county of Tyrol"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "moved into",
+     "category": "place",
+     "target": "Hofburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "The Habsburgs moved into the Hofburg in Vienna and became Austrian"
+    },
+    {
+     "source": "Hofburg",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "moved into the Hofburg in Vienna"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Joan of Pfirt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Albrecht and his wife Joan had five sons in 15 years"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Pilgrimage of Albrecht the Wise to Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "if Albrecht II had not undertaken a pilgrimage to Aachen"
+    },
+    {
+     "source": "Pilgrimage of Albrecht the Wise to Aachen",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "undertaken a pilgrimage to Aachen"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf IV the Founder",
+     "start_year": 1339,
+     "end_year": 1339,
+     "paragraph": 46,
+     "evidence": "Joan gave birth to a son, Rudolf in November 1339"
+    },
+    {
+     "source": "Joan of Pfirt",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Rudolf IV the Founder",
+     "start_year": 1339,
+     "end_year": 1339,
+     "paragraph": 46,
+     "evidence": "Joan gave birth to a son, Rudolf in November 1339"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht III of Austria",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 46,
+     "evidence": "Albrecht in 1349 and Leopold in 1351"
+    },
+    {
+     "source": "Albrecht the Wise",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Leopold III of Austria",
+     "start_year": 1351,
+     "end_year": 1351,
+     "paragraph": 46,
+     "evidence": "Albrecht in 1349 and Leopold in 1351"
+    }
+   ]
+  }
+ ]
+}

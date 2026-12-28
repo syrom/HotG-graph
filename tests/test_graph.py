@@ -212,3 +212,16 @@ def test_overlong_paragraph_is_split_at_sentence_ends():
     assert " ".join(parts) == text.strip() and len(parts) > 3
     assert all(p[-1] == "." for p in parts)
     assert split_long("One short line. Another one.") == ["One short line. Another one."]
+
+
+def test_dates_cleared_by_hand_are_not_inferred():
+    import networkx as nx
+    none = {"birth": None, "death": None, "start": None, "end": None, "basis": "unknown", "display": ""}
+    G = nx.MultiDiGraph()
+    G.add_node("war", type="EVENT", dates={**none, "start": 1474, "end": 1475, "basis": "event"})
+    G.add_node("witness", type="PERSON", dates=dict(none))
+    G.add_node("historian", type="PERSON", dates={**none, "corrected": True})
+    G.add_edges_from([("witness", "war"), ("historian", "war")])
+    assert build.infer_from_events(G) == 1
+    assert G.nodes["witness"]["dates"]["start"] == 1474
+    assert G.nodes["historian"]["dates"]["basis"] == "unknown"

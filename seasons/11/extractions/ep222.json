@@ -1,0 +1,1319 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 222,
+ "title": "Episode 222 – Italian Wars and Spanish Marriages",
+ "url": "https://historyofthegermans.com/2026/01/italian_wars/",
+ "published": "2026-01-22",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian",
+      "Maximilian I",
+      "Maximilian of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Sole ruler of the empire who joined the Holy League and agreed to the Spanish marriages.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1493,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who died after 53 years on the throne.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1415,
+       "end_year": 1415
+      },
+      {
+       "kind": "death",
+       "start_year": 1493,
+       "end_year": 1493
+      }
+     ]
+    },
+    {
+     "name": "Charles VIII of France",
+     "aliases": [
+      "Charles VIII",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "King of France who married Anne of Brittany and marched to Naples, which started the Italian Wars.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1498,
+       "end_year": 1498
+      },
+      {
+       "kind": "activity",
+       "start_year": 1493,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Italian War of 1494-1495",
+     "aliases": [
+      "The Italian war",
+      "Italian war of Charles VIII"
+     ],
+     "type": "EVENT",
+     "description": "French campaign to Naples that opened fifty years of war in Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1494,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "Naples",
+      "kingdom of Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom conquered and lost by Charles VIII.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Holy League (1495)",
+     "aliases": [
+      "Holy League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of Venice, in which the emperor was one member among equals.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Battle of Fornovo",
+     "aliases": [
+      "battle at Fornovo"
+     ],
+     "type": "EVENT",
+     "description": "Drawn battle that let Charles VIII go home.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Diet of Worms (1495)",
+     "aliases": [
+      "Diet of Worms",
+      "Council of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Imperial diet that delayed the raising of an army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "City of the imperial diet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Ivan III of Moscow",
+     "aliases": [
+      "Ivan III"
+     ],
+     "type": "PERSON",
+     "description": "Grand Prince who refused to be made a king by Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "Ivan the Terrible",
+     "aliases": [
+      "Ivan the Terrible"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Ivan III.",
+     "dates": []
+    },
+    {
+     "name": "Moscow",
+     "aliases": [
+      "Moscow",
+      "principality of Muscovy"
+     ],
+     "type": "LOCATION",
+     "description": "Principality that opened relations with Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled by Ludovico Sforza.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1493,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Ludovico Sforza",
+     "aliases": [
+      "Ludovico Sforza",
+      "Ludovico il Moro",
+      "Ludovico"
+     ],
+     "type": "PERSON",
+     "description": "De facto ruler of Milan, who called the French to Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1493,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Francesco Sforza",
+     "aliases": [
+      "Francesco Sforza"
+     ],
+     "type": "PERSON",
+     "description": "Condottiere who took over Milan from the Visconti.",
+     "dates": []
+    },
+    {
+     "name": "Gian Galeazzo Sforza",
+     "aliases": [
+      "Gian Galeazzo Maria"
+     ],
+     "type": "PERSON",
+     "description": "True heir of Milan, kept from power by his uncle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1493,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "House of Visconti",
+     "aliases": [
+      "Visconti family",
+      "Visconti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Earlier rulers of Milan.",
+     "dates": []
+    },
+    {
+     "name": "Bianca Maria Sforza",
+     "aliases": [
+      "Bianca Maria Sforza"
+     ],
+     "type": "PERSON",
+     "description": "Second wife of Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Anne of Brittany",
+     "aliases": [
+      "Anne of Bretagne",
+      "little Anne",
+      "Anne"
+     ],
+     "type": "PERSON",
+     "description": "Heiress whose loss Maximilian wanted to cover up.",
+     "dates": []
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "Naval power and one of the five big states of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1337,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Republic of Florence",
+     "aliases": [
+      "Florence",
+      "Republic of Florence"
+     ],
+     "type": "LOCATION",
+     "description": "Republic run by the Medici until 1494.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "Papal States"
+     ],
+     "type": "LOCATION",
+     "description": "Lands that the popes wanted to bring back under control.",
+     "dates": []
+    },
+    {
+     "name": "Medici family",
+     "aliases": [
+      "Medici"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Banking family with the true power in Florence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Lorenzo de Medici",
+     "aliases": [
+      "Lorenzo the Magnificent"
+     ],
+     "type": "PERSON",
+     "description": "Bad banker but gifted politician.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1492,
+       "end_year": 1492
+      },
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Piero de Medici",
+     "aliases": [
+      "Piero"
+     ],
+     "type": "PERSON",
+     "description": "Son of Lorenzo, thrown out of Florence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Girolamo Savonarola",
+     "aliases": [
+      "Girolamo Savonarola"
+     ],
+     "type": "PERSON",
+     "description": "Monk who turned Florence into a religious dictatorship.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander VI",
+     "aliases": [
+      "Alexander VI",
+      "Rodrigo Borgia"
+     ],
+     "type": "PERSON",
+     "description": "Borgia pope, father of Cesare and Lucrezia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Cesare Borgia",
+     "aliases": [
+      "Cesare"
+     ],
+     "type": "PERSON",
+     "description": "Son of the pope.",
+     "dates": []
+    },
+    {
+     "name": "Lucrezia Borgia",
+     "aliases": [
+      "Lucrezia Borgia"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the pope.",
+     "dates": []
+    },
+    {
+     "name": "Pope Sixtus IV",
+     "aliases": [
+      "Sixtus IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who encouraged the murder of the Medici.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Pazzi Conspiracy",
+     "aliases": [
+      "Pazzi conspiracy"
+     ],
+     "type": "EVENT",
+     "description": "Plot against the Medici.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Italian League",
+     "aliases": [
+      "Italian League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of the five big states that kept the peace.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Alfonso V of Aragon",
+     "aliases": [
+      "Alfonso V of Aragon",
+      "Alfonso of Aragon"
+     ],
+     "type": "PERSON",
+     "description": "King who conquered Naples from the Anjou.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1442,
+       "end_year": 1442
+      }
+     ]
+    },
+    {
+     "name": "Ferrante of Naples",
+     "aliases": [
+      "Ferrante",
+      "Ferrante of Naples"
+     ],
+     "type": "PERSON",
+     "description": "Illegitimate son of Alfonso, a cruel and capable king.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Alfonso II of Naples",
+     "aliases": [
+      "King Alfonso of Naples",
+      "Alfonso of Naples"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ferrante, who fled from the French.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "René of Anjou",
+     "aliases": [
+      "René",
+      "Good King René"
+     ],
+     "type": "PERSON",
+     "description": "Last of the Anjou kings of Naples.",
+     "dates": []
+    },
+    {
+     "name": "Louis XII of France",
+     "aliases": [
+      "Louis of Orleans"
+     ],
+     "type": "PERSON",
+     "description": "Cousin and heir of Charles VIII, with a claim to Milan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Ferdinand II of Aragon",
+     "aliases": [
+      "Ferdinand of Aragon",
+      "Ferdinand"
+     ],
+     "type": "PERSON",
+     "description": "King who pressed for the Holy League and the double wedding.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Isabella I of Castile",
+     "aliases": [
+      "Isabella of Castile",
+      "Isabella"
+     ],
+     "type": "PERSON",
+     "description": "Wife and co-ruler of Ferdinand.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Granada",
+     "aliases": [
+      "Granada"
+     ],
+     "type": "LOCATION",
+     "description": "City conquered by the Spanish monarchs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1492,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Christopher Columbus",
+     "aliases": [
+      "C. Columbus"
+     ],
+     "type": "PERSON",
+     "description": "Genoese seafarer sent west by the Spanish monarchs.",
+     "dates": []
+    },
+    {
+     "name": "Philip the Handsome",
+     "aliases": [
+      "Philip the Handsome",
+      "Philip"
+     ],
+     "type": "PERSON",
+     "description": "Son of Maximilian, chosen as husband for Juana.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Maximilian, chosen as wife for Juan.",
+     "dates": []
+    },
+    {
+     "name": "Juan of Spain",
+     "aliases": [
+      "Juan",
+      "Juan of Spain"
+     ],
+     "type": "PERSON",
+     "description": "Heir to the Spanish crown.",
+     "dates": []
+    },
+    {
+     "name": "Joanna of Castile",
+     "aliases": [
+      "Juana"
+     ],
+     "type": "PERSON",
+     "description": "Spanish princess chosen as wife for Philip.",
+     "dates": []
+    },
+    {
+     "name": "Isabella of Aragon, Queen of Portugal",
+     "aliases": [
+      "had an older sister, Isabella"
+     ],
+     "type": "PERSON",
+     "description": "Older sister of Juana, married to Manuel of Portugal.",
+     "dates": []
+    },
+    {
+     "name": "Manuel I of Portugal",
+     "aliases": [
+      "king Manuel of Portugal",
+      "Manuel"
+     ],
+     "type": "PERSON",
+     "description": "Immensely wealthy king of Portugal.",
+     "dates": []
+    },
+    {
+     "name": "Catherine of Aragon",
+     "aliases": [
+      "Catherine"
+     ],
+     "type": "PERSON",
+     "description": "Younger sister of Juana, married to two English princes.",
+     "dates": []
+    },
+    {
+     "name": "Henry VIII of England",
+     "aliases": [
+      "Henry VIII"
+     ],
+     "type": "PERSON",
+     "description": "Second husband of Catherine.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of England",
+     "aliases": [
+      "Henry VII, the first Tudor king"
+     ],
+     "type": "PERSON",
+     "description": "King who ended the civil war in England.",
+     "dates": []
+    },
+    {
+     "name": "Philippe de Commynes",
+     "aliases": [
+      "Philippe de Commines"
+     ],
+     "type": "PERSON",
+     "description": "Diplomat who judged the danger for Charles VIII.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire",
+      "Holy Roman Empire of the German Nation"
+     ],
+     "type": "LOCATION",
+     "description": "Empire that became a state like any other.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick III",
+     "start_year": 1493,
+     "end_year": 1493,
+     "paragraph": 7,
+     "evidence": "Maximilian’s father, the emperor Friedrich III, expires"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Maximilian’s father, the emperor Friedrich III, expires"
+    },
+    {
+     "source": "Ivan III of Moscow",
+     "predicate": "refused a crown from",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "But Ivan III refused, saying that he was the successor"
+    },
+    {
+     "source": "Ivan III of Moscow",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Moscow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "went by the title of Grand Prince of Moscow"
+    },
+    {
+     "source": "Ivan III of Moscow",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Ivan the Terrible",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Ivan III, the grandfather of Ivan the Terrible"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": 1493,
+     "end_year": 1493,
+     "paragraph": 19,
+     "evidence": "Its de facto ruler was Ludovico Sforza"
+    },
+    {
+     "source": "Francesco Sforza",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludovico Sforza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "the son of the great condottiere Francesco Sforza"
+    },
+    {
+     "source": "Francesco Sforza",
+     "predicate": "took Milan from",
+     "category": "rule_and_office",
+     "target": "House of Visconti",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "had taken the duchy over from the Visconti family"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "was regent for",
+     "category": "rule_and_office",
+     "target": "Gian Galeazzo Sforza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Ludovico ruled on behalf of his nephew Gian Galeazzo Maria"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Gian Galeazzo Sforza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Ludovico ruled on behalf of his nephew Gian Galeazzo Maria"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "paid",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1493,
+     "end_year": 1493,
+     "paragraph": 20,
+     "evidence": "the sum offered was 400,000 gulden"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Bianca Maria Sforza",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 22,
+     "evidence": "on March 16, 1494 Maximilian married Bianca Maria Sforza"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Bianca Maria Sforza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Bianca Maria Sforza, the niece of Ludovico il Moro"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Italian War of 1494-1495",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 32,
+     "evidence": "Charles VIII set out for Italy with an army of 1,900 lances"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "called for",
+     "category": "alliance_and_politics",
+     "target": "Italian War of 1494-1495",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "it was Ludovico il Moro who had called the French to Italy"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kingdom of Naples",
+     "start_year": 1442,
+     "end_year": 1442,
+     "paragraph": 42,
+     "evidence": "the Aragonese conquered the kingdom of Naples"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "René of Anjou",
+     "start_year": 1442,
+     "end_year": 1442,
+     "paragraph": 42,
+     "evidence": "sent the Anjou packing. The last of them, René"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ferrante of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "give this kingdom of Naples to his illegitimate son, Ferdinand"
+    },
+    {
+     "source": "Ferrante of Naples",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "give this kingdom of Naples to his illegitimate son, Ferdinand"
+    },
+    {
+     "source": "Alfonso II of Naples",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Ferrante of Naples",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 59,
+     "evidence": "the current occupant, Ferrante’s son Alfonso"
+    },
+    {
+     "source": "Ferrante of Naples",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Alfonso II of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "the current occupant, Ferrante’s son Alfonso"
+    },
+    {
+     "source": "Medici family",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Republic of Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the true power in the city lay with the Medici"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Italian League",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 52,
+     "evidence": "the big five states and several smaller ones came together"
+    },
+    {
+     "source": "Milan",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Italian League",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 52,
+     "evidence": "the big five states and several smaller ones came together"
+    },
+    {
+     "source": "Pope Sixtus IV",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pazzi Conspiracy",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 54,
+     "evidence": "pope Sixtus IV encouraged a rival Florentine banking family to murder the Medici"
+    },
+    {
+     "source": "Pazzi Conspiracy",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Medici family",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 54,
+     "evidence": "encouraged a rival Florentine banking family to murder the Medici"
+    },
+    {
+     "source": "Lorenzo de Medici",
+     "predicate": "saved",
+     "category": "alliance_and_politics",
+     "target": "Italian League",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 54,
+     "evidence": "who managed to calm things down, giving the league another lease of life"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 59,
+     "evidence": "the title of king of Naples had gone to Charles VIII of France"
+    },
+    {
+     "source": "Lorenzo de Medici",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Piero de Medici",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "when Lorenzo’s son Piero refused to shift towards the French side"
+    },
+    {
+     "source": "Republic of Florence",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Piero de Medici",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 61,
+     "evidence": "they unceremoniously threw him and all his supporters out"
+    },
+    {
+     "source": "Girolamo Savonarola",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Republic of Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "turned Florence briefly into a religious fundamentalist dictatorship"
+    },
+    {
+     "source": "Pope Alexander VI",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Cesare Borgia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "father of Cesare and Lucrezia Borgia"
+    },
+    {
+     "source": "Pope Alexander VI",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Lucrezia Borgia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "father of Cesare and Lucrezia Borgia"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kingdom of Naples",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 63,
+     "evidence": "Charles VIII was sitting in the royal palace of Naples"
+    },
+    {
+     "source": "Alfonso II of Naples",
+     "predicate": "fled from",
+     "category": "conflict",
+     "target": "Charles VIII of France",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 63,
+     "evidence": "King Alfonso of Naples fled"
+    },
+    {
+     "source": "Louis XII of France",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "his grandmother was a Visconti and hence Milan should be his"
+    },
+    {
+     "source": "Louis XII of France",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Charles VIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Louis of Orleans, the cousin of Charles VIII and his crown prince"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "sent out",
+     "category": "other",
+     "target": "Christopher Columbus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "They also had just dispatched a Genoese seafarer"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Isabella I of Castile",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 27,
+     "evidence": "the marriage of Ferdinand and Isabella in 1469"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Granada",
+     "start_year": 1492,
+     "end_year": 1492,
+     "paragraph": 27,
+     "evidence": "the conquest of Granada in 1492"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Holy League (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 70,
+     "evidence": "On March 31st , 1495 they all signed an agreement"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Holy League (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 70,
+     "evidence": "On March 31st , 1495 they all signed an agreement"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Holy League (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 70,
+     "evidence": "On March 31st , 1495 they all signed an agreement"
+    },
+    {
+     "source": "Pope Alexander VI",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Holy League (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 70,
+     "evidence": "Milan, Venice, the pope, the Spanish monarchs and Maximilian"
+    },
+    {
+     "source": "Ludovico Sforza",
+     "predicate": "was a member of",
+     "category": "alliance_and_politics",
+     "target": "Holy League (1495)",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 70,
+     "evidence": "Milan, Venice, the pope, the Spanish monarchs and Maximilian"
+    },
+    {
+     "source": "Holy League (1495)",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Charles VIII of France",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 75,
+     "evidence": "Venice and Milan gathered their forces to block Charles’ progress"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Fornovo",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 77,
+     "evidence": "The battle at Fornovo in July 1495 was a draw"
+    },
+    {
+     "source": "Battle of Fornovo",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Italian War of 1494-1495",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 77,
+     "evidence": "The battle at Fornovo in July 1495 was a draw"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Diet of Worms (1495)",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 80,
+     "evidence": "Maximilian had called an imperial diet in Worms"
+    },
+    {
+     "source": "Diet of Worms (1495)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 80,
+     "evidence": "Maximilian had called an imperial diet in Worms"
+    },
+    {
+     "source": "Philippe de Commynes",
+     "predicate": "commented on",
+     "category": "creation",
+     "target": "Charles VIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "as the diplomat Philippe de Commines noted"
+    },
+    {
+     "source": "Juan of Spain",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Margaret of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "A double wedding between Margarete and Juan"
+    },
+    {
+     "source": "Philip the Handsome",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "between Philip the Handsome and their daughter Juana"
+    },
+    {
+     "source": "Ferdinand II of Aragon",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "between Philip the Handsome and their daughter Juana"
+    },
+    {
+     "source": "Isabella I of Castile",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "between Philip the Handsome and their daughter Juana"
+    },
+    {
+     "source": "Isabella of Aragon, Queen of Portugal",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Manuel I of Portugal",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "married king Manuel of Portugal"
+    },
+    {
+     "source": "Isabella of Aragon, Queen of Portugal",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "Juana had an older sister, Isabella"
+    },
+    {
+     "source": "Catherine of Aragon",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "there was also a younger sister, Catherine"
+    },
+    {
+     "source": "Catherine of Aragon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Henry VIII of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "became the wife of, yes, our most gracious king Henry VIII"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "agreed to the marriage of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "consented to the second of the three marriages"
+    }
+   ]
+  }
+ ]
+}

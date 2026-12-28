@@ -26,6 +26,8 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 22. **Very long paragraphs are split.** Episode 113 has a paragraph of 3,343 words that also thanks supporters, so point 12 would have removed most of the episode. `corpus.py` cuts paragraphs over 500 words at sentence ends before it filters. Seasons 8 and 9 have no paragraph that long.
 23. **Season 7 was made like seasons 6 and 9.** The model service refused a test call for lack of credit, so Perplexity Computer read all 10 episodes. Points 18 to 20 apply, with the notes in `seasons/07/notes/`.
 24. **Season 10 was made like seasons 6, 7 and 9.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 18 episodes. Points 18 to 20 apply, with the notes in `seasons/10/notes/`.
+25. **Season 11 was made like seasons 6, 7, 9 and 10.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 35 episodes. Points 18 to 20 apply, with the notes in `seasons/11/notes/`.
+26. **An empty entry under `dates` in `overrides.json` means "no year".** Entries without a year borrow the years of the events they are linked to, which would date a modern historian to the war he wrote about. The empty entry now also stops that borrowing.
 
 ## Judgements in season 6
 
@@ -141,6 +143,48 @@ Many years are calculated from ages or lengths of time in the podcast, for examp
 
 Some names are not in the transcripts and were supplied from general knowledge: Barbara Gonzaga (192), the brothers of Karl I of Baden (191), Elisabeth of Bavaria-Landshut (197), Anne of Austria (200), and descriptive names for events, such as War of the Thuringian Succession (186), Princes' War in Southern Germany (197), War over Holland, Treaty of Delft and Eighty Years' War (199). The year 1519 for the election of Charles V (194) was supplied too.
 
+## Judgements in season 11
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 206 | Albrecht IV as husband of Mechthild and founder of the University of Freiburg | Albrecht VI (210 has it right) |
+| 207 | Merseburg on Lake Constance | Meersburg |
+| 208 | Sigismund's order to Ernst and Albrecht | Ernst and Leopold |
+| 217 | Margaret of York as mother of Mary of Burgundy | her stepmother (219 names Isabella of Bourbon) |
+| 221 | Duke François II of Burgundy | François II of Brittany |
+| 227 | "battle of Thérouanne" | Battle of Guinegate |
+| 233 | Ludovico Sforza as father-in-law of Maximilian | uncle of Bianca Maria Sforza |
+| 234 | "Knight, Death and the Devil" as a woodcut | described without the technique; it is an engraving |
+
+Kept as told, although history books differ:
+
+| Episode | In the graph | Usually given as |
+|---|---|---|
+| 204 | Privilegium Minus 1158 | 1156 |
+| 222 | conquest of Naples in autumn 1494 | early 1495 |
+| 223 | Reformatio Sigismundi 1437 | 1439 |
+| 226 | the Gossembrot family as bankers of Nuremberg | Augsburg |
+| 232 | siege of Rhodes 1479 | 1480 |
+
+Conflicts and open points:
+
+- Wilhelm Tell and Arnold von Winkelried are marked as legendary. The Bundesbrief is dated 1291 to 1308, because the podcast gives both.
+- The war between Ernst and Leopold IV starts in 1407 as an estimate. Episodes 206 and 208 give 1409 and 1408 for the same settlement.
+- The siege of the Hofburg is 1462 (211) or 1463 (216). The graph has 1462.
+- Georg of Podiebrad was excommunicated in 1466 (213) or 1468 (216). Both are kept.
+- Chièvres died in 1520 (235) or 1521 (236). The graph has 1521.
+- Margaret of Austria became regent in 1507 (230) or 1506 (235). The election of Charles V cost 1 million (233) or 825,000 in total (235).
+- The Great Enterprise was agreed in 1521 (237) or 1523 (236).
+- Two names use another common form than the podcast: Karl of Egmont for "Charles of Egmont" (230) and Treaty of Pressburg for "treaty of Bratislava" (231).
+- Mary Tudor, Queen of France, and Mary I of England are two people. So are Emperor Francis I and Francis I of France.
+- When episodes give different spans for an event, the longer one was set by hand for the Council of Constance (1414 to 1418), the War of the Burgundian Succession (1477 to 1492), the War of the Brothers (1462 to 1463) and the Imperial Reform (1425 to 1555).
+
+Many years are calculated from ages or lengths of time in the podcast, for example the births of Rudolf I (1218), Albrecht V (1397), Matthias Corvinus (1443), Joanna of Castile (1480), Juan of Spain (1479) and Germaine de Foix (1488).
+
+Some names and years are not in the transcripts and were supplied from general knowledge. Names of people: Joan of Pfirt, Meinhard III of Tyrol and Ludwig of Brandenburg (204), Michael Szilágyi (212), Yolande of Savoy (215), Jakob von Sierck (223), Ruprecht of the Palatinate and Elisabeth of Bavaria-Landshut (228), Frans van Busleyden (229), Georges d'Amboise (230), Richard von Greiffenklau, Albrecht of Brandenburg and Martin Luther (233), Philibert of Orange, Francesco II Sforza and Giovanni delle Bande Nere (236, 237). Names of events and treaties: Treaty of Wiener Neustadt (212), Battle of Nancy (215), Treaty of Arras (218), Peace of Olomouc (220), Treaty of Senlis and Diet of Hall (221), Battle of Frastanz (227), Battle of the Spurs (230), Battle of Bicocca (236) and Peace of Cambrai (237). Years: Concordat of Vienna 1448 (209), death of Ladislaus Postumus 1457 (210), capture of Otranto 1480 (232) and Battle of Mühlberg 1547 (234).
+
 ## Quality checks for season 8
 
 | Check | Result |
@@ -192,3 +236,14 @@ Perplexity Computer read the 60 relations, which are its own work, so this is no
 | Entities and relations missed | not measured, no test set |
 
 As for season 9, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 11
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| 60 random relations read against the transcripts | all supported, a few loosely worded |
+| Years of all relations compared with the dates of the people and events they link | 4 events had too short a span and were corrected |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
