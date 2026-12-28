@@ -1,0 +1,1327 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 220,
+ "title": "Episode 220 – The Burgundian Experience(s)",
+ "url": "https://historyofthegermans.com/2026/01/bruges/",
+ "published": "2026-01-08",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "Maximilian",
+      "Maximilian of Habsburg",
+      "Maximilian of Austria",
+      "Maximilian I"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans held prisoner in Bruges for sixteen weeks, shaped by his Burgundian years.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1459,
+       "end_year": 1459
+      },
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1492
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1486,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Friedrich III",
+      "Friedrich",
+      "emperor Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Homeless emperor who secured the election of his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1488
+      }
+     ]
+    },
+    {
+     "name": "Mary of Burgundy",
+     "aliases": [
+      "Marie of Burgundy",
+      "Marie"
+     ],
+     "type": "PERSON",
+     "description": "Late wife of Maximilian, who had granted the Great Privilege.",
+     "dates": []
+    },
+    {
+     "name": "War of the Burgundian Succession",
+     "aliases": [
+      "War of the Burgundian Succession",
+      "war over the Burgundian succession"
+     ],
+     "type": "EVENT",
+     "description": "Fifteen-year war that ended in 1492.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1477,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Louis XI of France",
+     "aliases": [
+      "Louis XI"
+     ],
+     "type": "PERSON",
+     "description": "King who had moved heaven and earth against Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "Charles VIII of France",
+     "aliases": [
+      "Charles VIII"
+     ],
+     "type": "PERSON",
+     "description": "King of France who made peace in 1489.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1489
+      }
+     ]
+    },
+    {
+     "name": "Matthias Corvinus",
+     "aliases": [
+      "Matthias Corvinus",
+      "Matthias",
+      "Matthias Hunyadi",
+      "Hunyadi"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary who took Vienna and called himself duke of Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by the Hungarians in 1485.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1482,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Fall of Vienna (1485)",
+     "aliases": [
+      "The Fall of Vienna"
+     ],
+     "type": "EVENT",
+     "description": "Loss of the capital of Austria.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Homeland lost to Matthias.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1478,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Peace of Olomouc (1478)",
+     "aliases": [
+      "a peace agreement in 1478"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace that gave Silesia and Moravia to Matthias.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Siege of Neuss",
+     "aliases": [
+      "siege of Neuss"
+     ],
+     "type": "EVENT",
+     "description": "Siege described by the scribe of the city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1474,
+       "end_year": 1475
+      }
+     ]
+    },
+    {
+     "name": "Christianus Wierstraet",
+     "aliases": [
+      "Christianus Wierstraet"
+     ],
+     "type": "PERSON",
+     "description": "City scribe of Neuss and author of its history of the siege.",
+     "dates": []
+    },
+    {
+     "name": "History of the Siege of Neuss",
+     "aliases": [
+      "History of the Siege of Neuss"
+     ],
+     "type": "ARTIFACT",
+     "description": "Early printed account of the siege.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Tyrol",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Cousin who failed to look after Kunigunde.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Kunigunde of Austria",
+     "aliases": [
+      "Kunigunde"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the emperor who ran away with an enemy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Albrecht IV of Bavaria-Munich",
+     "aliases": [
+      "duke Albrecht of Bavaria-Munich"
+     ],
+     "type": "PERSON",
+     "description": "Duke with whom Kunigunde ran away.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Election of Maximilian I",
+     "aliases": [
+      "Election of Maximilian I"
+     ],
+     "type": "EVENT",
+     "description": "Election as king of the Romans on 16 February 1486.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "type": "LOCATION",
+     "description": "City of the election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt Cathedral",
+     "aliases": [
+      "church of St. Bartholomew",
+      "Frankfurt Dom"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the royal election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Władysław II of Bohemia and Hungary",
+     "aliases": [
+      "Wladyslaw Jagiello"
+     ],
+     "type": "PERSON",
+     "description": "King who ruled Bohemia proper.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Albrecht of Saxony",
+     "aliases": [
+      "Albrecht of Saxony",
+      "Albrecht der Beherzte",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Duke and war entrepreneur who ended the war in Flanders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Albrecht Achilles of Brandenburg",
+     "aliases": [
+      "Albrecht Achilles of Brandenburg"
+     ],
+     "type": "PERSON",
+     "description": "Aged elector with doubts about Maximilian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Hermann Wiesflecker",
+     "aliases": [
+      "Hermann Wiesflecker"
+     ],
+     "type": "PERSON",
+     "description": "Historian and author of the leading biography of Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "Landfrieden of 1486",
+     "aliases": [
+      "the Landfrieden, the general peace, was extended"
+     ],
+     "type": "ARTIFACT",
+     "description": "General peace extended by ten years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Kammergericht",
+     "aliases": [
+      "Kammergericht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial court revived in 1486.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Anne de Beaujeu",
+     "aliases": [
+      "Anne of Beaujeu"
+     ],
+     "type": "PERSON",
+     "description": "French regent with the cunning of her father.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Battle of Bosworth Field",
+     "aliases": [
+      "battle of Bosworth Field"
+     ],
+     "type": "EVENT",
+     "description": "Fall of Richard III, a setback for Maximilian.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Richard III of England",
+     "aliases": [
+      "Richard III of England",
+      "Richard III"
+     ],
+     "type": "PERSON",
+     "description": "King of England and friend of Maximilian.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Henry VII of England",
+     "aliases": [
+      "Henry VII",
+      "Henry Tudor"
+     ],
+     "type": "PERSON",
+     "description": "New king of England, on the side of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "Former ally of Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of York",
+     "aliases": [
+      "Margaret of York"
+     ],
+     "type": "PERSON",
+     "description": "Sister of two English kings and pillar of Maximilian's rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Perkin Warbeck",
+     "aliases": [
+      "Perkin Warbeck"
+     ],
+     "type": "PERSON",
+     "description": "Impostor supported by Maximilian.",
+     "dates": []
+    },
+    {
+     "name": "François II of Brittany",
+     "aliases": [
+      "duke François of Brittany"
+     ],
+     "type": "PERSON",
+     "description": "Ally of Maximilian against France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Landsknechte",
+     "aliases": [
+      "Landsknechte"
+     ],
+     "type": "ORGANIZATION",
+     "description": "German mercenaries recruited for the war in the Low Countries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Swiss mercenaries",
+     "aliases": [
+      "Swiss Reisläufer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mercenaries who leaned more and more towards France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Ghent",
+     "aliases": [
+      "Ghent"
+     ],
+     "type": "LOCATION",
+     "description": "City with a revolutionary government.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [
+      "Bruges"
+     ],
+     "type": "LOCATION",
+     "description": "City that locked up its king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Jan van Coppenhole",
+     "aliases": [
+      "Jan van Coppenhole",
+      "Coppenhole"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the new rebellion in Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1487,
+       "end_year": 1487
+      }
+     ]
+    },
+    {
+     "name": "White Squires",
+     "aliases": [
+      "White Squires"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Revolutionary guard of Ghent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1487,
+       "end_year": 1487
+      }
+     ]
+    },
+    {
+     "name": "Imprisonment of Maximilian in Bruges",
+     "aliases": [
+      "Maximilian a Prisoner in Bruges",
+      "a prisoner of the city of Bruges"
+     ],
+     "type": "EVENT",
+     "description": "Sixteen weeks of captivity that shocked Europe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1488,
+       "end_year": 1488
+      }
+     ]
+    },
+    {
+     "name": "Kranenbourg",
+     "aliases": [
+      "Kranenbourg"
+     ],
+     "type": "ARTIFACT",
+     "description": "House of a spice trader used as a prison.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1488,
+       "end_year": 1488
+      }
+     ]
+    },
+    {
+     "name": "Kunz von der Rosen",
+     "aliases": [
+      "Kunz von der Rosen"
+     ],
+     "type": "PERSON",
+     "description": "Merchant's son, jester and adviser who offered to take his master's place.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1488,
+       "end_year": 1488
+      }
+     ]
+    },
+    {
+     "name": "Kaufbeuren",
+     "aliases": [
+      "Kaufbeuren"
+     ],
+     "type": "LOCATION",
+     "description": "Small free city, home of Kunz von der Rosen.",
+     "dates": []
+    },
+    {
+     "name": "Great Privilege",
+     "aliases": [
+      "Great Privilege"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter confirmed again by Maximilian.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Arras (1482)",
+     "aliases": [
+      "Peace of Arras"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace giving France a third of the Burgundian state.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1482,
+       "end_year": 1482
+      }
+     ]
+    },
+    {
+     "name": "Philip the Handsome",
+     "aliases": [
+      "Philip"
+     ],
+     "type": "PERSON",
+     "description": "Son of Maximilian, who took over in 1494.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1488,
+       "end_year": 1494
+      }
+     ]
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [
+      "Antwerp"
+     ],
+     "type": "LOCATION",
+     "description": "City that gained the trade of Ghent and Bruges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1492,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Silver mines of Schwaz",
+     "aliases": [
+      "silver mines of Schwaz"
+     ],
+     "type": "LOCATION",
+     "description": "Mines worth more than the Burgundian lands.",
+     "dates": []
+    },
+    {
+     "name": "Burgundian Netherlands",
+     "aliases": [
+      "Low Countries"
+     ],
+     "type": "LOCATION",
+     "description": "Lands ruined by war, famine and plague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1492
+      }
+     ]
+    },
+    {
+     "name": "Sigmund Prüschenk",
+     "aliases": [
+      "Prüschek"
+     ],
+     "type": "PERSON",
+     "description": "Friend who received Maximilian's letters.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Maximilian of Austria, the son of the emperor Friedrich III"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Mary of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "had married Marie of Burgundy, the heiress of the richest state"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "moved heaven and earth to crush him and break up Burgundy"
+    },
+    {
+     "source": "Louis XI of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles VIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "his son, Charles VIII was a minor"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "gained by treaty",
+     "category": "rule_and_office",
+     "target": "Peace of Olomouc (1478)",
+     "start_year": 1478,
+     "end_year": 1478,
+     "paragraph": 10,
+     "evidence": "He fought a long war with Bohemia that brought him Silesia and Moravia"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": 1482,
+     "end_year": 1482,
+     "paragraph": 10,
+     "evidence": "In 1482 Matthias marched towards Vienna"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Fall of Vienna (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 13,
+     "evidence": "Matthias Hunyadi has just taken Vienna"
+    },
+    {
+     "source": "Fall of Vienna (1485)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 13,
+     "evidence": "Matthias Hunyadi has just taken Vienna"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 13,
+     "evidence": "when Matthias assumed the title of duke of Austria"
+    },
+    {
+     "source": "Christianus Wierstraet",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "History of the Siege of Neuss",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "by the city’s scribe, Christianus Wierstraet"
+    },
+    {
+     "source": "History of the Siege of Neuss",
+     "predicate": "tells the story of",
+     "category": "creation",
+     "target": "Siege of Neuss",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "one of the earliest print products"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Kunigunde of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "left him his beloved daughter Kunigunde to look after"
+    },
+    {
+     "source": "Kunigunde of Austria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Albrecht IV of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "her running away with one of Friedrich’s many enemies, duke Albrecht"
+    },
+    {
+     "source": "Sigismund of Tyrol",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "Kunigunde of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "left him his beloved daughter Kunigunde to look after"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Election of Maximilian I",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 25,
+     "evidence": "Maximilian I was duly elected king of the Romans"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "presided over",
+     "category": "participation",
+     "target": "Election of Maximilian I",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 25,
+     "evidence": "the election was presided over by the reigning emperor, Friedrich III"
+    },
+    {
+     "source": "Election of Maximilian I",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 20,
+     "evidence": "in 1486 six prince-electors gathered in Frankfurt to elect a new king"
+    },
+    {
+     "source": "Election of Maximilian I",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt Cathedral",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 25,
+     "evidence": "gathered in the church of St. Bartholomew in Frankfurt"
+    },
+    {
+     "source": "Albrecht Achilles of Brandenburg",
+     "predicate": "had doubts about",
+     "category": "alliance_and_politics",
+     "target": "Election of Maximilian I",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 22,
+     "evidence": "had their reservations about electing Maximilian"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "tried to prevent",
+     "category": "alliance_and_politics",
+     "target": "Election of Maximilian I",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 22,
+     "evidence": "Hungarian and French agents were distributing bribes"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was crowned king in",
+     "category": "rule_and_office",
+     "target": "Aachen",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 27,
+     "evidence": "the coronation, which at that point still took place in Aachen"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Landfrieden of 1486",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 26,
+     "evidence": "the general peace, was extended by another 10 years"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "revived",
+     "category": "rule_and_office",
+     "target": "Kammergericht",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 26,
+     "evidence": "the professional imperial court, was revived to adjudicate disputes"
+    },
+    {
+     "source": "Hermann Wiesflecker",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "three-volume biography of Maximilian is the benchmark secondary source"
+    },
+    {
+     "source": "Richard III of England",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Bosworth Field",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 38,
+     "evidence": "When Richard III fell and Henry Tudor took over"
+    },
+    {
+     "source": "Henry VII of England",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Bosworth Field",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 38,
+     "evidence": "When Richard III fell and Henry Tudor took over"
+    },
+    {
+     "source": "Henry VII of England",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Richard III of England",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 38,
+     "evidence": "Henry Tudor took over as Henry VII"
+    },
+    {
+     "source": "Richard III of England",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "first with Edward IV and then Richard III of England"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "first with Edward IV and then Richard III of England"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Edward IV of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Margaret of York, the sister of these kings"
+    },
+    {
+     "source": "Margaret of York",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Richard III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Margaret of York, the sister of these kings"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Perkin Warbeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "supported the Yorkist opposition, including the impostor Perkin Warbeck"
+    },
+    {
+     "source": "François II of Brittany",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "firmed up his friendship with duke François of Brittany"
+    },
+    {
+     "source": "Anne de Beaujeu",
+     "predicate": "led France in",
+     "category": "conflict",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 37,
+     "evidence": "The French regent, Anne of Beaujeu"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "hired",
+     "category": "conflict",
+     "target": "Landsknechte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "a pool that would become known as the Landsknechte"
+    },
+    {
+     "source": "Swiss mercenaries",
+     "predicate": "left",
+     "category": "conflict",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the Swiss refused and went home"
+    },
+    {
+     "source": "Jan van Coppenhole",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Ghent",
+     "start_year": 1487,
+     "end_year": 1487,
+     "paragraph": 43,
+     "evidence": "returned to Ghent and established a revolutionary government"
+    },
+    {
+     "source": "Jan van Coppenhole",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "White Squires",
+     "start_year": 1487,
+     "end_year": 1487,
+     "paragraph": 43,
+     "evidence": "complete with a revolutionary guard called the White Squires"
+    },
+    {
+     "source": "Ghent",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Maximilian I",
+     "start_year": 1487,
+     "end_year": 1487,
+     "paragraph": 43,
+     "evidence": "The lower classes in Ghent and Bruges took over the government again"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was held captive in",
+     "category": "conflict",
+     "target": "Imprisonment of Maximilian in Bruges",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 48,
+     "evidence": "a prisoner of the city of Bruges"
+    },
+    {
+     "source": "Imprisonment of Maximilian in Bruges",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Bruges",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 48,
+     "evidence": "a prisoner of the city of Bruges"
+    },
+    {
+     "source": "Imprisonment of Maximilian in Bruges",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kranenbourg",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 48,
+     "evidence": "the house of a spice trader called the Kranenbourg"
+    },
+    {
+     "source": "Kunz von der Rosen",
+     "predicate": "was adviser to",
+     "category": "rule_and_office",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "became a hugely influential adviser"
+    },
+    {
+     "source": "Kunz von der Rosen",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Kaufbeuren",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "the son of a prosperous merchant from Kaufbeuren"
+    },
+    {
+     "source": "Kunz von der Rosen",
+     "predicate": "tried to end",
+     "category": "conflict",
+     "target": "Imprisonment of Maximilian in Bruges",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 55,
+     "evidence": "offered to take Maximilian’s place"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Great Privilege",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 57,
+     "evidence": "had granted the estates of the Low Countries in the Great Privilege"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "confirmed",
+     "category": "rule_and_office",
+     "target": "Great Privilege",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 57,
+     "evidence": "Maximilian confirmed the rights his wife Marie had granted"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "promised to keep",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Arras (1482)",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 57,
+     "evidence": "He promised to honour the Peace of Arras from 1482"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Ghent",
+     "start_year": 1488,
+     "end_year": 1488,
+     "paragraph": 59,
+     "evidence": "Friedrich III put Ghent under siege"
+    },
+    {
+     "source": "Albrecht of Saxony",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "War of the Burgundian Succession",
+     "start_year": 1488,
+     "end_year": 1492,
+     "paragraph": 61,
+     "evidence": "had the funds to raise and maintain such an army"
+    },
+    {
+     "source": "Albrecht of Saxony",
+     "predicate": "lent money to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "he was willing to work on credit"
+    },
+    {
+     "source": "Charles VIII of France",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1489,
+     "end_year": 1489,
+     "paragraph": 62,
+     "evidence": "The French king Charles VIII made peace in 1489"
+    },
+    {
+     "source": "Bruges",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Maximilian I",
+     "start_year": 1492,
+     "end_year": 1492,
+     "paragraph": 62,
+     "evidence": "the cities of Flanders finally signed on the dotted line in 1492"
+    },
+    {
+     "source": "Philip the Handsome",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Burgundian Netherlands",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 63,
+     "evidence": "When Maximilian’s son Philip took the reins in 1494"
+    },
+    {
+     "source": "Emperor Maximilian I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "When Maximilian’s son Philip took the reins in 1494"
+    },
+    {
+     "source": "Antwerp",
+     "predicate": "took over the trade of",
+     "category": "other",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "the major trading houses had had enough of war"
+    }
+   ]
+  }
+ ]
+}

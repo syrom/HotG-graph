@@ -1,0 +1,1238 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 232,
+ "title": "Episode 232 - From Mehmed the Conqueror to Selim the Grim (1444-1520)",
+ "url": "https://historyofthegermans.com/2026/04/selim/",
+ "published": "2026-04-09",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottoman Empire",
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tolerant and centralised empire with the largest army of its day.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Sultan Mehmed II",
+     "aliases": [
+      "Mehmed II",
+      "Mehmed the Conqueror",
+      "Mehmed"
+     ],
+     "type": "PERSON",
+     "description": "Conqueror of Constantinople and founder of new institutions.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1481,
+       "end_year": 1481
+      },
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Sultan Bayezid II",
+     "aliases": [
+      "Bayezid II",
+      "Bayezid"
+     ],
+     "type": "PERSON",
+     "description": "Sultan held back by his brother and by Persia.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1481,
+       "end_year": 1512
+      }
+     ]
+    },
+    {
+     "name": "Sultan Selim I",
+     "aliases": [
+      "Selim the Grim",
+      "Selim I",
+      "Selim"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who defeated the Safavids and the Mamluks.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1520,
+       "end_year": 1520
+      },
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Sultan Suleiman I",
+     "aliases": [
+      "Suleiman the Magnificent",
+      "Suleiman"
+     ],
+     "type": "PERSON",
+     "description": "Son of Selim, who turned westwards.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1520,
+       "end_year": 1520
+      },
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Cem Sultan",
+     "aliases": [
+      "Cem",
+      "Djem"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Bayezid, a threat kept by the Christians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1481,
+       "end_year": 1499
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "Capital revived by the sultans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1453,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Fall of Constantinople",
+     "aliases": [
+      "When Constantinople fell in 1453"
+     ],
+     "type": "EVENT",
+     "description": "Conquest of the ancient capital of Byzantium.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1453,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Hagia Sophia",
+     "aliases": [
+      "Hagia Sophia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Great church turned into a mosque.",
+     "dates": []
+    },
+    {
+     "name": "Topkapi Palace",
+     "aliases": [
+      "Topkapi Palace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace with a school for the leaders of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Janissaries",
+     "aliases": [
+      "Janissaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Standing army of the sultan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1453,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Devshirme",
+     "aliases": [
+      "Devshirme"
+     ],
+     "type": "EVENT",
+     "description": "Levy of Christian boys for the service of the sultan.",
+     "dates": []
+    },
+    {
+     "name": "Halil Pasha",
+     "aliases": [
+      "Halil Pasha"
+     ],
+     "type": "PERSON",
+     "description": "Grand vizier executed after the conquest.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1453,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Halil İnalcık",
+     "aliases": [
+      "Halil İnalcık"
+     ],
+     "type": "PERSON",
+     "description": "Turkish historian.",
+     "dates": []
+    },
+    {
+     "name": "Marc David Baer",
+     "aliases": [
+      "Marc David Baer"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the Ottomans.",
+     "dates": []
+    },
+    {
+     "name": "Niccolò Machiavelli",
+     "aliases": [
+      "Machiavelli"
+     ],
+     "type": "PERSON",
+     "description": "Writer who analysed the Ottoman system.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Belgrade",
+     "aliases": [
+      "first attempt to take Belgrade in 1456"
+     ],
+     "type": "EVENT",
+     "description": "Failed attack of Mehmed II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1456,
+       "end_year": 1456
+      }
+     ]
+    },
+    {
+     "name": "Matthias Corvinus",
+     "aliases": [
+      "Matthias Corvinus"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary who built fortresses on the border.",
+     "dates": []
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Knights Hospitaller",
+      "Knights of St. John"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that ruled Rhodes and held Cem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1479,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Rhodes",
+     "aliases": [
+      "Rhodes"
+     ],
+     "type": "LOCATION",
+     "description": "Island fortress of the Knights Hospitaller.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1479,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Siege of Rhodes (1479)",
+     "aliases": [
+      "this siege was repelled"
+     ],
+     "type": "EVENT",
+     "description": "Failed attack on the knights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1479,
+       "end_year": 1479
+      }
+     ]
+    },
+    {
+     "name": "Siege of Rhodes (1522)",
+     "aliases": [
+      "incredibly long and costly siege"
+     ],
+     "type": "EVENT",
+     "description": "Expulsion of the knights by Suleiman.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Capture of Otranto",
+     "aliases": [
+      "he took the city of Otranto"
+     ],
+     "type": "EVENT",
+     "description": "First step of a planned invasion of Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1480,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Bursa",
+     "aliases": [
+      "Bursa"
+     ],
+     "type": "LOCATION",
+     "description": "Old capital taken by Cem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1481,
+       "end_year": 1499
+      }
+     ]
+    },
+    {
+     "name": "Mamluk Sultanate",
+     "aliases": [
+      "Mamluks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Egypt, Syria and the holy cities.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1517,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "Cairo",
+     "aliases": [
+      "Cairo"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Mamluks.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1517,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "Aleppo",
+     "aliases": [
+      "Aleppo"
+     ],
+     "type": "LOCATION",
+     "description": "Rich trading city in Syria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1516,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Mecca and Medina",
+     "aliases": [
+      "Mecca and Medina"
+     ],
+     "type": "LOCATION",
+     "description": "Holy cities of Islam.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1517,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "Venetian-Ottoman War of 1499-1503",
+     "aliases": [
+      "Venetian–Ottoman War"
+     ],
+     "type": "EVENT",
+     "description": "War that gave the Ottomans control of their coast.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1499,
+       "end_year": 1503
+      }
+     ]
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "Venetians"
+     ],
+     "type": "LOCATION",
+     "description": "Republic that lost trading posts to the Ottomans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1499,
+       "end_year": 1503
+      }
+     ]
+    },
+    {
+     "name": "Lucrezia Borgia",
+     "aliases": [
+      "Lucrezia Borgia"
+     ],
+     "type": "PERSON",
+     "description": "Celebrity shown next to Cem in the Borgia apartments.",
+     "dates": []
+    },
+    {
+     "name": "Otman Baba",
+     "aliases": [
+      "Otman Baba"
+     ],
+     "type": "PERSON",
+     "description": "Ascetic wanderer who believed himself to be the pole.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1478,
+       "end_year": 1478
+      }
+     ]
+    },
+    {
+     "name": "Rumi",
+     "aliases": [
+      "Rumi"
+     ],
+     "type": "PERSON",
+     "description": "Poet and founder of the Mevlevi branch of Sufism.",
+     "dates": []
+    },
+    {
+     "name": "Ismail I of Persia",
+     "aliases": [
+      "Ismael I",
+      "Ismael"
+     ],
+     "type": "PERSON",
+     "description": "Shah of Persia and leader of a radical sect.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1514
+      }
+     ]
+    },
+    {
+     "name": "Safavid Empire",
+     "aliases": [
+      "Safavid dynasty",
+      "Safavids"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Shiite dynasty of Persia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1514
+      }
+     ]
+    },
+    {
+     "name": "Redheads (Qizilbash)",
+     "aliases": [
+      "Redheads"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Turkmen and Kurdish fighters of the shah.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1514,
+       "end_year": 1514
+      }
+     ]
+    },
+    {
+     "name": "White Sheep Confederation",
+     "aliases": [
+      "White Sheep Confederation"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Turkmen state taken over by Ismael.",
+     "dates": []
+    },
+    {
+     "name": "Trabzon",
+     "aliases": [
+      "Trabzon"
+     ],
+     "type": "LOCATION",
+     "description": "Governorship of Selim near the Persian border.",
+     "dates": []
+    },
+    {
+     "name": "Caffa",
+     "aliases": [
+      "Caffa"
+     ],
+     "type": "LOCATION",
+     "description": "Port in Crimea and heart of the slave trade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1511
+      }
+     ]
+    },
+    {
+     "name": "Crimean Tatars",
+     "aliases": [
+      "Crimean Tatars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders who supplied the slave trade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1500,
+       "end_year": 1700
+      }
+     ]
+    },
+    {
+     "name": "Ahmed, son of Bayezid II",
+     "aliases": [
+      "Ahmed"
+     ],
+     "type": "PERSON",
+     "description": "Favourite son of Bayezid, strangled.",
+     "dates": []
+    },
+    {
+     "name": "Korkud, son of Bayezid II",
+     "aliases": [
+      "Korkud"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Selim, strangled.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Chaldiran",
+     "aliases": [
+      "the two armies met at Caldiran"
+     ],
+     "type": "EVENT",
+     "description": "Victory of guns over the Safavids.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1514,
+       "end_year": 1514
+      }
+     ]
+    },
+    {
+     "name": "Conquest of the Mamluk empire",
+     "aliases": [
+      "Selim had taken full control of the Mamluk empire"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that doubled the Ottoman empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1516,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "Al-Ghawri",
+     "aliases": [
+      "Al Ghawri"
+     ],
+     "type": "PERSON",
+     "description": "Mamluk sultan killed at 75.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1516,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Edirne",
+     "aliases": [
+      "Edirne"
+     ],
+     "type": "LOCATION",
+     "description": "City from which Selim marched.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1511,
+       "end_year": 1514
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 18,
+     "evidence": "immediately after the conquest of Constantinople"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Fall of Constantinople",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 4,
+     "evidence": "When Mehmed II took it, he allowed his army to sack"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Mehmed II established or improved many institutions"
+    },
+    {
+     "source": "Halil İnalcık",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "The prominent Turkish historian Halil İnalcık"
+    },
+    {
+     "source": "Hagia Sophia",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the greatest building on earth at the time, the Hagia Sophia"
+    },
+    {
+     "source": "Topkapi Palace",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "sent to Constantinople. Upon arrival, they would be circumcised"
+    },
+    {
+     "source": "Devshirme",
+     "predicate": "supplied men for",
+     "category": "rule_and_office",
+     "target": "Janissaries",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "before being enrolled in the Janissaries"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the Janissaries, the sultan’s feared standing army"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "had executed",
+     "category": "conflict",
+     "target": "Halil Pasha",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 18,
+     "evidence": "Mehmed II had his grand vizier Halil Pasha executed"
+    },
+    {
+     "source": "Halil Pasha",
+     "predicate": "was grand vizier of",
+     "category": "rule_and_office",
+     "target": "Sultan Mehmed II",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 18,
+     "evidence": "Mehmed II had his grand vizier Halil Pasha executed"
+    },
+    {
+     "source": "Niccolò Machiavelli",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Machiavelli summed up the Ottoman system as follows"
+    },
+    {
+     "source": "Marc David Baer",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Marc David Baer , described the sultanate at this time"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Belgrade",
+     "start_year": 1456,
+     "end_year": 1456,
+     "paragraph": 26,
+     "evidence": "Mehmed II had made a first attempt to take Belgrade"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Matthias Corvinus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Mehmed and Matthias signed various peace agreements"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Rhodes (1479)",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 28,
+     "evidence": "Mehmed II tried his luck with the Knights of St. John"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Rhodes (1479)",
+     "start_year": 1479,
+     "end_year": 1479,
+     "paragraph": 28,
+     "evidence": "But this siege was repelled"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Rhodes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "he went to Rhodes, the home of the Knights Hospitaller"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Rhodes (1522)",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 28,
+     "evidence": "Suleiman the Magnificent could expel the knights"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Rhodes (1522)",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 28,
+     "evidence": "Suleiman the Magnificent could expel the knights"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Capture of Otranto",
+     "start_year": 1480,
+     "end_year": 1480,
+     "paragraph": 29,
+     "evidence": "when he took the city of Otranto in southern Italy"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sultan Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "his sons Bayezid and Cem, were a long way from the capital"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Cem Sultan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "his sons Bayezid and Cem, were a long way from the capital"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Sultan Mehmed II",
+     "start_year": 1481,
+     "end_year": 1481,
+     "paragraph": 34,
+     "evidence": "That race was won by Bayezid, who became sultan Bayezid II"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Cem Sultan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His brother Cem managed to take the old capital of Bursa"
+    },
+    {
+     "source": "Cem Sultan",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Bursa",
+     "start_year": 1481,
+     "end_year": 1481,
+     "paragraph": 35,
+     "evidence": "His brother Cem managed to take the old capital of Bursa"
+    },
+    {
+     "source": "Cem Sultan",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Sultan Bayezid II",
+     "start_year": 1481,
+     "end_year": 1481,
+     "paragraph": 35,
+     "evidence": "in the ensuing battle, Bayezid’s forces prevailed"
+    },
+    {
+     "source": "Cem Sultan",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Mamluk Sultanate",
+     "start_year": 1481,
+     "end_year": 1481,
+     "paragraph": 35,
+     "evidence": "and then to Mamluk Egypt"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "held captive",
+     "category": "conflict",
+     "target": "Cem Sultan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "they kept Cem as an honoured guest in Rhodes"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "paid money to",
+     "category": "alliance_and_politics",
+     "target": "Knights Hospitaller",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Bayezid paid them a generous annual subsidy"
+    },
+    {
+     "source": "Cem Sultan",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Bursa",
+     "start_year": 1499,
+     "end_year": 1499,
+     "paragraph": 40,
+     "evidence": "his body had been returned to Bursa and buried in 1499"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Venetian-Ottoman War of 1499-1503",
+     "start_year": 1499,
+     "end_year": 1503,
+     "paragraph": 40,
+     "evidence": "the Ottomans won their first naval battle against the Venetians"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Venetian-Ottoman War of 1499-1503",
+     "start_year": 1499,
+     "end_year": 1503,
+     "paragraph": 40,
+     "evidence": "cost the Venetians another set of trading posts"
+    },
+    {
+     "source": "Mamluk Sultanate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Mecca and Medina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "including the holy cities of Mecca and Medina"
+    },
+    {
+     "source": "Mamluk Sultanate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Cairo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Their capital, Cairo, was multiples larger than Constantinople"
+    },
+    {
+     "source": "Mamluk Sultanate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Aleppo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "they also ruled Aleppo, the main trading hub for silk"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "persecuted the followers of",
+     "category": "church",
+     "target": "Otman Baba",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "He had the followers of Otman Baba tortured and executed"
+    },
+    {
+     "source": "Ismail I of Persia",
+     "predicate": "founded",
+     "category": "rule_and_office",
+     "target": "Safavid Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "shah Ismael I had just established the Safavid dynasty in Tabriz"
+    },
+    {
+     "source": "Ismail I of Persia",
+     "predicate": "led",
+     "category": "church",
+     "target": "Redheads (Qizilbash)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The Redheads saw Ismael not just as their political and religious leader"
+    },
+    {
+     "source": "Ismail I of Persia",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "White Sheep Confederation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Ismael I incorporated the White Sheep Confederation"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sultan Selim I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Bayezid II’s son Selim was one of those"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "was governor of",
+     "category": "rule_and_office",
+     "target": "Trabzon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "He had been given the governorship of Trabzon"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sultan Suleiman I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "where he deposited his son Suleiman as governor"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "was governor of",
+     "category": "rule_and_office",
+     "target": "Caffa",
+     "start_year": 1511,
+     "end_year": 1511,
+     "paragraph": 51,
+     "evidence": "where he deposited his son Suleiman as governor"
+    },
+    {
+     "source": "Crimean Tatars",
+     "predicate": "sold slaves in",
+     "category": "other",
+     "target": "Caffa",
+     "start_year": 1500,
+     "end_year": 1700,
+     "paragraph": 51,
+     "evidence": "bring them to Caffa for shipment to Constantinople"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ahmed, son of Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "his brother Ahmed, Bayezid’s favourite"
+    },
+    {
+     "source": "Sultan Bayezid II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Korkud, son of Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "he hunted down his brothers, Ahmed and Korkud"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "had strangled",
+     "category": "conflict",
+     "target": "Ahmed, son of Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Ahmed and Korkud, and had them strangled"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "had strangled",
+     "category": "conflict",
+     "target": "Korkud, son of Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Ahmed and Korkud, and had them strangled"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "deposed",
+     "category": "rule_and_office",
+     "target": "Sultan Bayezid II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Selim forced his father to abdicate in his favour"
+    },
+    {
+     "source": "Janissaries",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Sultan Selim I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "he ran into opposition from the Janissaries"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Chaldiran",
+     "start_year": 1514,
+     "end_year": 1514,
+     "paragraph": 58,
+     "evidence": "wreaked havoc with the Safavids"
+    },
+    {
+     "source": "Ismail I of Persia",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Chaldiran",
+     "start_year": 1514,
+     "end_year": 1514,
+     "paragraph": 58,
+     "evidence": "Shah Ismael survived the battle and fled"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Conquest of the Mamluk empire",
+     "start_year": 1516,
+     "end_year": 1517,
+     "paragraph": 60,
+     "evidence": "Selim had taken full control of the Mamluk empire"
+    },
+    {
+     "source": "Al-Ghawri",
+     "predicate": "died in",
+     "category": "conflict",
+     "target": "Conquest of the Mamluk empire",
+     "start_year": 1516,
+     "end_year": 1516,
+     "paragraph": 59,
+     "evidence": "Mamluk sultan Al Ghawri was killed"
+    },
+    {
+     "source": "Al-Ghawri",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Mamluk Sultanate",
+     "start_year": 1516,
+     "end_year": 1516,
+     "paragraph": 59,
+     "evidence": "Mamluk sultan Al Ghawri was killed"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Aleppo",
+     "start_year": 1516,
+     "end_year": 1516,
+     "paragraph": 59,
+     "evidence": "In 1516 he advanced on Aleppo"
+    },
+    {
+     "source": "Sultan Selim I",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Mecca and Medina",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 60,
+     "evidence": "the crowning achievement, the holy cities of Mecca and Medina"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Sultan Selim I",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 61,
+     "evidence": "Suleiman the Magnificent, who took the reins in 1520"
+    }
+   ]
+  }
+ ]
+}
