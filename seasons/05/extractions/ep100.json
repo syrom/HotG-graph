@@ -1,0 +1,1533 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 100,
+ "title": "Episode 100 - The Saxon War (Take II)",
+ "url": "https://historyofthegermans.com/2026/01/second-saxon-war/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "duchy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that rose against Henry IV and lost at the Unstrut.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III",
+      "emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who began a royal territory around Goslar.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV",
+      "emperor Henry IV",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry III and king as a child, whose castles in Saxony caused a great rebellion.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1050,
+       "end_year": 1050
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1056,
+       "end_year": 1056
+      },
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Empress Agnes",
+     "aliases": [
+      "empress Agnes",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Henry IV and unlucky regent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Hermann of Reichenau",
+     "aliases": [
+      "Hermann of Reichenau"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who recorded the discontent with Henry III.",
+     "dates": []
+    },
+    {
+     "name": "Lambert of Hersfeld",
+     "aliases": [
+      "Lambert of Hersfeld",
+      "Lambert"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler hostile to Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "Bruno, chronicler of the Saxon War",
+     "aliases": [
+      "Bruno",
+      "chronicler Bruno"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler hostile to Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "William of the Northern March",
+     "aliases": [
+      "William",
+      "Margrave of the Northern March, William"
+     ],
+     "type": "PERSON",
+     "description": "Margrave defeated and killed by the Slavs.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Defeat of Margrave William",
+     "aliases": [
+      "rare defeats of the Saxons"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which the Slavs destroyed a large Saxon army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Northern March",
+     "aliases": [
+      "Northern March"
+     ],
+     "type": "LOCATION",
+     "description": "March whose margrave fell against the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Otto, half-brother of Margrave William",
+     "aliases": [
+      "count Otto",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Son of a Slavic servant whom the Saxons wanted to make king in place of the child Henry IV.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Saxon conspiracy of 1057",
+     "aliases": [
+      "botched coup of 1057",
+      "insurrection"
+     ],
+     "type": "EVENT",
+     "description": "Plan of Saxon princes to kill Henry IV and put Otto on the throne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Anno of Cologne",
+     "aliases": [
+      "archbishop Anno of Cologne",
+      "archbishop Anno"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who ruled during the regency and escaped a revolt in Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the royal lands in the Harz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Harz Mountains",
+     "aliases": [
+      "Harz Mountains"
+     ],
+     "type": "LOCATION",
+     "description": "Mountains with silver mines and the royal castles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Castle-building program of Henry IV",
+     "aliases": [
+      "castle-building projects around Goslar",
+      "castle building program"
+     ],
+     "type": "EVENT",
+     "description": "Building of castles garrisoned by ministeriales to control Saxony.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unfree men trained in war and administration who ran the royal lands.",
+     "dates": []
+    },
+    {
+     "name": "Harzburg",
+     "aliases": [
+      "Harzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Largest of the castles of Henry IV, with palace, monastery and royal graves, torn down in 1074.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crown, Holy Lance and other insignia kept on the Harzburg.",
+     "dates": []
+    },
+    {
+     "name": "Konrad, brother of Henry IV",
+     "aliases": [
+      "brother Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry IV who died very young and was buried at the Harzburg.",
+     "dates": []
+    },
+    {
+     "name": "Empress Bertha",
+     "aliases": [
+      "empress Bertha"
+     ],
+     "type": "PERSON",
+     "description": "Wife whom Henry IV tried to divorce.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto of Northeim",
+      "Otto von Northeim",
+      "Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble and duke of Bavaria, outlawed in 1070, who led the Saxon rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria",
+      "duchy of Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to Otto of Northeim in 1061 and taken from him in 1070.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1070
+      }
+     ]
+    },
+    {
+     "name": "Richeza, wife of Otto of Northeim",
+     "aliases": [
+      "Richeza"
+     ],
+     "type": "PERSON",
+     "description": "Granddaughter of Otto II who brought a huge dowry.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Richeza, wife of Otto of Northeim.",
+     "dates": []
+    },
+    {
+     "name": "Kidnapping of Kaiserswerth",
+     "aliases": [
+      "kidnapping of Henry IV at Kaiserswerth"
+     ],
+     "type": "EVENT",
+     "description": "Abduction of the young king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1062,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Kaiserswerth",
+     "aliases": [
+      "Kaiserswerth"
+     ],
+     "type": "LOCATION",
+     "description": "Place where the young Henry IV was kidnapped.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Enigo",
+     "aliases": [
+      "Enigo"
+     ],
+     "type": "PERSON",
+     "description": "Man of bad repute who accused Otto of Northeim of planning the king's murder.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1070
+      }
+     ]
+    },
+    {
+     "name": "Trial of Otto of Northeim",
+     "aliases": [
+      "judgement in default"
+     ],
+     "type": "EVENT",
+     "description": "Judgement that stripped Otto of Bavaria and made him an outlaw.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1070,
+       "end_year": 1070
+      }
+     ]
+    },
+    {
+     "name": "Magnus of Saxony",
+     "aliases": [
+      "Magnus",
+      "duke Magnus of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Son of the duke of Saxony and later duke, jailed by Henry IV as insurance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung, uncle of Magnus",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Uncle of duke Magnus who came to Goslar with the Saxon magnates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Audience of Goslar (1073)",
+     "aliases": [
+      "demanding an audience"
+     ],
+     "type": "EVENT",
+     "description": "Visit of the Saxon magnates, whom Henry IV left waiting outside.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "bishops of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder joined the Saxon protest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose holder joined the Saxon protest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Hildesheim",
+     "aliases": [
+      "Hildesheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose holder joined the Saxon protest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Trebur",
+     "aliases": [
+      "assembly in Trebur"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which princes forced Henry IV to drop archbishop Adalbert.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "archbishop Adalbert of Hamburg-Bremen",
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Adviser of Henry IV and archbishop.",
+     "dates": []
+    },
+    {
+     "name": "Assembly of Hötensleben",
+     "aliases": [
+      "assembly"
+     ],
+     "type": "EVENT",
+     "description": "Meeting at which Otto of Northeim called the Saxons to arms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Hötensleben",
+     "aliases": [
+      "Hötensleben"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the Saxon assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Speech of Otto of Northeim",
+     "aliases": [
+      "famous speech"
+     ],
+     "type": "ARTIFACT",
+     "description": "Speech for Saxon freedom against the unjust king.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Saxon Rebellion (1073-1075)",
+     "aliases": [
+      "Saxon War",
+      "great Saxon rebellion",
+      "Saxon uprising"
+     ],
+     "type": "EVENT",
+     "description": "Rising of the Saxon duchy against Henry IV and his castles.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Siege of the Harzburg",
+     "aliases": [
+      "blockaded the castle’s food supplies"
+     ],
+     "type": "EVENT",
+     "description": "Blockade of Henry IV by the Saxon army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder led princes against Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "City where Henry IV took refuge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Peace of Gerstungen",
+     "aliases": [
+      "peace of Gerstungen"
+     ],
+     "type": "EVENT",
+     "description": "Capitulation of Henry IV, who agreed to pull down his castles.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1074,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Desecration of the Harzburg",
+     "aliases": [
+      "tearing down the chapel"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of the chapel and royal graves by Saxon peasants, which turned opinion against the rebels.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1074,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Uprising in Cologne",
+     "aliases": [
+      "uprisings in major cities"
+     ],
+     "type": "EVENT",
+     "description": "Revolt from which archbishop Anno barely escaped.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1074,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City that rose against archbishop Anno.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1074,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Rheinfelden",
+     "aliases": [
+      "Rudolf of Rheinfelden"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia who sided with Henry IV against the Saxons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern duchy held by Rudolf of Rheinfelden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Unstrut",
+     "aliases": [
+      "battle on the Unstrut"
+     ],
+     "type": "EVENT",
+     "description": "Bloody victory of Henry IV over the Saxons on 9 June 1075.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Unstrut",
+     "aliases": [
+      "Unstrut River",
+      "Unstrut"
+     ],
+     "type": "LOCATION",
+     "description": "River where the Saxons were beaten.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Surrender of the Saxons (1075)",
+     "aliases": [
+      "unconditional surrender"
+     ],
+     "type": "EVENT",
+     "description": "Submission of the Saxon barons on 25 October 1075.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Gottschalk",
+     "aliases": [
+      "Gottschalk"
+     ],
+     "type": "PERSON",
+     "description": "Prince of the Abodrites, allied with archbishop Adalbert.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people led by Gottschalk.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the empire fell to his six-year-old son, Henry IV"
+    },
+    {
+     "source": "Empress Agnes",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Henry IV and his mother, the empress Agnes as regent"
+    },
+    {
+     "source": "Empress Agnes",
+     "predicate": "was regent for",
+     "category": "rule_and_office",
+     "target": "Emperor Henry IV",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 6,
+     "evidence": "Henry IV and his mother, the empress Agnes as regent"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Emperor Henry III",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 6,
+     "evidence": "When Henry III died in 1056, the empire fell to his six-year-old son"
+    },
+    {
+     "source": "Hermann of Reichenau",
+     "predicate": "reported the discontent with",
+     "category": "other",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "both the foremost men and the lesser men of the kingdom began more and more to murmur against the emperor"
+    },
+    {
+     "source": "William of the Northern March",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Defeat of Margrave William",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 7,
+     "evidence": "had taken an army “of Saxons in infinite number” who had been defeated and killed"
+    },
+    {
+     "source": "William of the Northern March",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Northern March",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 7,
+     "evidence": "The Margrave of the Northern March, William"
+    },
+    {
+     "source": "Otto, half-brother of Margrave William",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "William of the Northern March",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "a count Otto who was a half-brother of the margrave of the Northern March"
+    },
+    {
+     "source": "Otto, half-brother of Margrave William",
+     "predicate": "was the candidate for the throne of",
+     "category": "participation",
+     "target": "Saxon conspiracy of 1057",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 9,
+     "evidence": "They then lined up behind a most unlikely candidate for the throne, a count Otto"
+    },
+    {
+     "source": "Lambert of Hersfeld",
+     "predicate": "reported",
+     "category": "other",
+     "target": "Saxon conspiracy of 1057",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "the way to get compensation for their losses would be by seizing the kingship from young king Henry IV"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was the target of",
+     "category": "conflict",
+     "target": "Saxon conspiracy of 1057",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 9,
+     "evidence": "they were committed to actually killing the child"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "ruled in the minority of",
+     "category": "rule_and_office",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The years of Agnes’ regency and then the rule of archbishop Anno of Cologne were extremely chaotic"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "began",
+     "category": "creation",
+     "target": "Castle-building program of Henry IV",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 12,
+     "evidence": "1066 that Henry IV begins his major castle-building projects around Goslar"
+    },
+    {
+     "source": "Castle-building program of Henry IV",
+     "predicate": "was centred on",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 12,
+     "evidence": "Henry IV begins his major castle-building projects around Goslar"
+    },
+    {
+     "source": "Ministeriales",
+     "predicate": "served as garrisons for",
+     "category": "participation",
+     "target": "Castle-building program of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "he garrisoned them with the sons of peasants trained in war who owed everything to him"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Harzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The largest and most important of these new castles was the Harzburg"
+    },
+    {
+     "source": "Harzburg",
+     "predicate": "was located near",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "not far from the imperial residence in Goslar"
+    },
+    {
+     "source": "Konrad, brother of Henry IV",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Harzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Henry IV had his brother Konrad who had died very young"
+    },
+    {
+     "source": "Konrad, brother of Henry IV",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Henry IV had his brother Konrad who had died very young"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were kept at",
+     "category": "place",
+     "target": "Harzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "He also transferred the imperial regalia"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "tried to divorce",
+     "category": "family",
+     "target": "Empress Bertha",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Henry IV’s attempt to gain a divorce from the empress Bertha"
+    },
+    {
+     "source": "Empress Agnes",
+     "predicate": "appointed as duke of Bavaria",
+     "category": "rule_and_office",
+     "target": "Otto of Northeim",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 15,
+     "evidence": "He was put in as duke of Bavaria by Agnes in 1061"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1061,
+     "end_year": 1070,
+     "paragraph": 15,
+     "evidence": "He was put in as duke of Bavaria by Agnes in 1061"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Richeza, wife of Otto of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "he married Richeza, a granddaughter of Otto II"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Richeza, wife of Otto of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "he married Richeza, a granddaughter of Otto II"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Kidnapping of Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "a co-conspirator in the kidnapping of Henry IV at Kaiserswerth"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was abducted in",
+     "category": "participation",
+     "target": "Kidnapping of Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "a co-conspirator in the kidnapping of Henry IV at Kaiserswerth"
+    },
+    {
+     "source": "Kidnapping of Kaiserswerth",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "a co-conspirator in the kidnapping of Henry IV at Kaiserswerth"
+    },
+    {
+     "source": "Enigo",
+     "predicate": "accused of a murder plot",
+     "category": "conflict",
+     "target": "Otto of Northeim",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 18,
+     "evidence": "claims publicly that Otto of Northeim had tried to hire him to murder the king"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was outlawed in",
+     "category": "participation",
+     "target": "Trial of Otto of Northeim",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 18,
+     "evidence": "Otto of Northeim was stripped of the duchy of Bavaria"
+    },
+    {
+     "source": "Trial of Otto of Northeim",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 18,
+     "evidence": "then not appear on the set dates in Goslar to fight for his honour"
+    },
+    {
+     "source": "Bruno, chronicler of the Saxon War",
+     "predicate": "suspected a plot of the king behind",
+     "category": "other",
+     "target": "Trial of Otto of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "According to the chronicler Bruno, this was all a plot by Henry IV to strip Northeim of his title"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Otto of Northeim",
+     "start_year": 1070,
+     "end_year": 1071,
+     "paragraph": 20,
+     "evidence": "including from Magnus, son of the duke of Saxony in his fight with the king"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Otto of Northeim",
+     "start_year": 1071,
+     "end_year": 1072,
+     "paragraph": 20,
+     "evidence": "Henry IV imprisons him and Magnus. Otto of Northeim is released in 1072"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Magnus of Saxony",
+     "start_year": 1071,
+     "end_year": 1073,
+     "paragraph": 20,
+     "evidence": "Henry IV imprisons him and Magnus"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Magnus, who after his father’s death had become the duke of Saxony"
+    },
+    {
+     "source": "Castle-building program of Henry IV",
+     "predicate": "provoked",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 22,
+     "evidence": "In the summer of 1073, the Saxons had had enough of Henry’s castles"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "Otto of Northeim appear before the emperor in Goslar demanding an audience"
+    },
+    {
+     "source": "Hermann Billung, uncle of Magnus",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "Hermann Billung, uncle of the incarcerated duke Magnus of Saxony"
+    },
+    {
+     "source": "Hermann Billung, uncle of Magnus",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Magnus of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Hermann Billung, uncle of the incarcerated duke Magnus of Saxony"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "took part through its archbishop in",
+     "category": "participation",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "including the bishops of Magdeburg, Halberstadt, Hildesheim"
+    },
+    {
+     "source": "Bishopric of Halberstadt",
+     "predicate": "took part through its bishop in",
+     "category": "participation",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "including the bishops of Magdeburg, Halberstadt, Hildesheim"
+    },
+    {
+     "source": "Bishopric of Hildesheim",
+     "predicate": "took part through its bishop in",
+     "category": "participation",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "including the bishops of Magdeburg, Halberstadt, Hildesheim"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "refused to receive the Saxons at",
+     "category": "conflict",
+     "target": "Audience of Goslar (1073)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 24,
+     "evidence": "he leaves the Saxon magnates standing outside the castle"
+    },
+    {
+     "source": "Audience of Goslar (1073)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 23,
+     "evidence": "appear before the emperor in Goslar demanding an audience"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was dismissed as adviser at",
+     "category": "participation",
+     "target": "Assembly of Trebur",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "an assembly in Trebur to defend his adviser, archbishop Adalbert of Hamburg-Bremen"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "to defend his adviser, archbishop Adalbert of Hamburg-Bremen"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "spoke at",
+     "category": "participation",
+     "target": "Assembly of Hötensleben",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 25,
+     "evidence": "There Otto of Northeim gives his famous speech"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "gave",
+     "category": "creation",
+     "target": "Speech of Otto of Northeim",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 25,
+     "evidence": "There Otto of Northeim gives his famous speech"
+    },
+    {
+     "source": "Assembly of Hötensleben",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Hötensleben",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 25,
+     "evidence": "A month later they meet at Hötensleben for an assembly"
+    },
+    {
+     "source": "Speech of Otto of Northeim",
+     "predicate": "called for",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 29,
+     "evidence": "But rousing the speech is nevertheless, and the Saxons raise an army"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 27,
+     "evidence": "I take up arms, and I demand of you that you also take them up"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1075,
+     "paragraph": 39,
+     "evidence": "Henry IV prevailed in the brutal fighting"
+    },
+    {
+     "source": "Siege of the Harzburg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Harzburg",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 30,
+     "evidence": "The Harzburg was almost impregnable, so the Saxons blockaded the castle’s food supplies"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "escaped from",
+     "category": "participation",
+     "target": "Siege of the Harzburg",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 32,
+     "evidence": "Henry IV fled the Harzburg and set up camp in Worms"
+    },
+    {
+     "source": "Siege of the Harzburg",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 29,
+     "evidence": "the Saxons raise an army and head towards the Harzburg"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "took refuge in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 1073,
+     "end_year": 1074,
+     "paragraph": 32,
+     "evidence": "Henry IV fled the Harzburg and set up camp in Worms"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "was said to have offered the crown to",
+     "category": "alliance_and_politics",
+     "target": "Otto of Northeim",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 31,
+     "evidence": "led by the archbishop of Mainz go further, allegedly offering Otto von Northeim the crown"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Peace of Gerstungen",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 33,
+     "evidence": "On February 2nd , 1074 he signed the peace of Gerstungen"
+    },
+    {
+     "source": "Peace of Gerstungen",
+     "predicate": "ordered the demolition of",
+     "category": "rule_and_office",
+     "target": "Harzburg",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 34,
+     "evidence": "it was specifically stated that the demolition of the Harzburg should be gentle"
+    },
+    {
+     "source": "Desecration of the Harzburg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Harzburg",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 34,
+     "evidence": "The Saxon commanders could not stop their enraged mob from tearing down the chapel"
+    },
+    {
+     "source": "Desecration of the Harzburg",
+     "predicate": "turned the princes against",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 35,
+     "evidence": "led to one of these sudden mood swings"
+    },
+    {
+     "source": "Uprising in Cologne",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 36,
+     "evidence": "uprisings in major cities, namely Worms and Cologne"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "escaped from",
+     "category": "participation",
+     "target": "Uprising in Cologne",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 36,
+     "evidence": "Even the mighty archbishop Anno of Cologne had been attacked"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 37,
+     "evidence": "namely Rudolf of Rheinfelden, the duke of Swabia, took the side of Henry IV"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 37,
+     "evidence": "Rudolf of Rheinfelden, the duke of Swabia"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle on the Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 39,
+     "evidence": "Henry IV prevailed in the brutal fighting"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle on the Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 40,
+     "evidence": "this is the first time imperial power stands against an entire duchy"
+    },
+    {
+     "source": "Battle on the Unstrut",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 37,
+     "evidence": "The two sides met at the Unstrut River on June 9, 1075"
+    },
+    {
+     "source": "Battle on the Unstrut",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 37,
+     "evidence": "Henry IV could muster an army to bring the Saxons to heel"
+    },
+    {
+     "source": "Surrender of the Saxons (1075)",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 39,
+     "evidence": "the Saxon barons conceded an unconditional surrender"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "It is the story of Gottschalk, the prince of the Abodrites"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Adalbert of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He does that in a close alliance with Adalbert"
+    }
+   ]
+  }
+ ]
+}

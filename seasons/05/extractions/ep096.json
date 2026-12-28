@@ -1,0 +1,2335 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 96,
+ "title": "Episode 96 - Meet the Neighbours",
+ "url": "https://historyofthegermans.com/2026/01/episode-96-meet-the-neighbours/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "duchy of Saxony",
+      "stem duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy between the Rhine and the Elbe, home of the Ottonian rulers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung",
+      "Hermann"
+     ],
+     "type": "PERSON",
+     "description": "Stand-in of Otto I in Saxony who behaved more and more like the real duke.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 942,
+       "end_year": 972
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who conquered the Slavic lands up to the Oder.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 960,
+       "end_year": 960
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "Otto I",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose long absences in Italy angered the Saxon nobles.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": 973
+      },
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Magdeburg (972)",
+     "aliases": [
+      "assembly in Magdeburg"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which Hermann Billung took the emperor's place, an act of defiance.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 972,
+       "end_year": 972
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "City of the archbishop where Hermann Billung was received like an emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 972,
+       "end_year": 972
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Otto I",
+     "aliases": [
+      "coronation as emperor"
+     ],
+     "type": "EVENT",
+     "description": "Coronation of Otto I in Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishopric of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric in charge of Merseburg, Zeitz and Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Magyars",
+     "aliases": [
+      "Magyars",
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Steppe nomads who entered the Carpathian basin and raided as far as Burgundy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Country of the Magyars, ruled by the relatives of Stephen I until 1301.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 1301
+      }
+     ]
+    },
+    {
+     "name": "Arpad",
+     "aliases": [
+      "Arpad"
+     ],
+     "type": "PERSON",
+     "description": "Original leader of the Magyars.",
+     "dates": []
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "Stephen",
+      "Waik",
+      "Saint Stephen"
+     ],
+     "type": "PERSON",
+     "description": "Hungarian king born Waik, baptised as Stephen.",
+     "dates": []
+    },
+    {
+     "name": "Battle on the Lechfeld (955)",
+     "aliases": [
+      "battle on the Lechfeld",
+      "Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Hungarians by Otto I with Bohemian help.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "duchy of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Land roughly equal to today's Czech Republic, ruled by the Přemyslids until 1306.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 921,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Moravia",
+     "aliases": [
+      "Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern part of Bohemia and core of the Great Moravian Empire.",
+     "dates": []
+    },
+    {
+     "name": "Great Moravian Empire",
+     "aliases": [
+      "Great Moravian Empire",
+      "Great Moravia",
+      "Moravian empire"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic empire between southern Poland and western Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 820,
+       "end_year": 906
+      }
+     ]
+    },
+    {
+     "name": "Avars",
+     "aliases": [
+      "Avars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nomadic people defeated by Charlemagne, whose empire left a power vacuum.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 805,
+       "end_year": 805
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Frankish emperor who defeated the Avars.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 805
+      }
+     ]
+    },
+    {
+     "name": "Ratislav of Moravia",
+     "aliases": [
+      "Ratislav",
+      "Prince Ratislav"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Great Moravia who invited missionaries from Constantinople.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 846,
+       "end_year": 870
+      }
+     ]
+    },
+    {
+     "name": "Svatopluk of Moravia",
+     "aliases": [
+      "Svatopluk"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Ratislav who overthrew him with Carolingian backing.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 870,
+       "end_year": 894
+      }
+     ]
+    },
+    {
+     "name": "St. Cyril",
+     "aliases": [
+      "Constantine",
+      "St Cyril",
+      "Cyril",
+      "St. Cyril"
+     ],
+     "type": "PERSON",
+     "description": "Missionary from Constantinople and apostle to the Slavs, born Constantine, who died in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 863,
+       "end_year": 863
+      }
+     ]
+    },
+    {
+     "name": "St. Methodius",
+     "aliases": [
+      "Methodius",
+      "St. Methodius"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Cyril, apostle to the Slavs and archbishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 863,
+       "end_year": 885
+      },
+      {
+       "kind": "death",
+       "start_year": 885,
+       "end_year": 885
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "City of the emperor who sent Cyril and Methodius to Moravia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 863,
+       "end_year": 863
+      }
+     ]
+    },
+    {
+     "name": "Mission to Great Moravia",
+     "aliases": [
+      "Two brothers arrived in Moravia"
+     ],
+     "type": "EVENT",
+     "description": "Mission of Cyril and Methodius that brought the Slavic liturgy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 863,
+       "end_year": 863
+      }
+     ]
+    },
+    {
+     "name": "Church Slavonic",
+     "aliases": [
+      "Church Slavonic"
+     ],
+     "type": "ARTIFACT",
+     "description": "Slavic church language created by Cyril and Methodius for their Bible translation.",
+     "dates": []
+    },
+    {
+     "name": "Glagolitic script",
+     "aliases": [
+      "Glagolica"
+     ],
+     "type": "ARTIFACT",
+     "description": "Slavic script invented by Cyril and Methodius, later replaced by the Cyrillic alphabet.",
+     "dates": []
+    },
+    {
+     "name": "Basilica di San Clemente",
+     "aliases": [
+      "Basilica di San Clemente"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Rome with the relics of San Clemente and the original grave of Cyril.",
+     "dates": []
+    },
+    {
+     "name": "San Clemente",
+     "aliases": [
+      "San Clemente",
+      "Clemente"
+     ],
+     "type": "PERSON",
+     "description": "Martyr thrown into the Black Sea under Trajan, patron saint of seafarers.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 100,
+       "end_year": 100
+      }
+     ]
+    },
+    {
+     "name": "Emperor Trajan",
+     "aliases": [
+      "emperor Trajan"
+     ],
+     "type": "PERSON",
+     "description": "Roman emperor under whom San Clemente was martyred.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 100,
+       "end_year": 100
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City where Cyril died and brought the relics of San Clemente.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Regensburg",
+     "aliases": [
+      "bishop of Regensburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Diocese to which the East Francians wanted to subject the Moravian church.",
+     "dates": []
+    },
+    {
+     "name": "Wiching of Nitra",
+     "aliases": [
+      "Wiching"
+     ],
+     "type": "PERSON",
+     "description": "Swabian bishop of Nitra who banned the Slavic liturgy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 885,
+       "end_year": 890
+      }
+     ]
+    },
+    {
+     "name": "House of Přemyslid",
+     "aliases": [
+      "House of Přemyslid",
+      "Přemyslids"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled Bohemia until 1306.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 921,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Bořivoj I of Bohemia",
+     "aliases": [
+      "Bořivoj"
+     ],
+     "type": "PERSON",
+     "description": "First of the Přemyslids, a warlord who converted to Christianity.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague",
+      "city of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the sons of Bořivoj above the Vltava.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus I of Bohemia",
+     "aliases": [
+      "Wenceslaus",
+      "Good King Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian ruler who sided with Henry the Fowler and was murdered by his brother, later a saint.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 921,
+       "end_year": 935
+      },
+      {
+       "kind": "death",
+       "start_year": 935,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Boleslaus I of Bohemia",
+     "aliases": [
+      "Boleslaus",
+      "duke Boleslaus I of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian duke who had his brother killed, accepted vassal status and sponsored his brother's cult.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 921,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Boleslaus II of Bohemia",
+     "aliases": [
+      "duke Boleslaus II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Boleslaus I.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Wenceslaus",
+     "aliases": [
+      "martyrdom of the holy king of Bohemia"
+     ],
+     "type": "EVENT",
+     "description": "Killing of Wenceslaus by order of his brother.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 935,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Henry I the Fowler",
+     "aliases": [
+      "Henry the Fowler",
+      "King Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King of East Francia who won over Wenceslaus and fought the Danes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 921,
+       "end_year": 935
+      },
+      {
+       "kind": "death",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Legion of thieves",
+     "aliases": [
+      "legion of thieves"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Army unit of convicts from Merseburg, destroyed in Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Home of the legion of thieves.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Bohemian campaign of 950",
+     "aliases": [
+      "another attempt at bringing Boleslaus to heel"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of Otto I that made Boleslaus a vassal.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 950,
+       "end_year": 950
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Prague",
+     "aliases": [
+      "bishop of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian bishopric under the archbishop of Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric in charge of the bishop of Prague.",
+     "dates": []
+    },
+    {
+     "name": "East Francia",
+     "aliases": [
+      "East Francia",
+      "kingdom of East Francia",
+      "Kingdom of East Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern Frankish kingdom, overlord of Bohemia.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland",
+      "duchy of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic state that formed around Gniezno and Poznan in the 10th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Gniezno",
+     "aliases": [
+      "Gniezno"
+     ],
+     "type": "LOCATION",
+     "description": "Early centre of power in Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 950
+      }
+     ]
+    },
+    {
+     "name": "Poznan",
+     "aliases": [
+      "Poznan"
+     ],
+     "type": "LOCATION",
+     "description": "Early centre of power in Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 950
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "Mieszko",
+      "Mieszko I"
+     ],
+     "type": "PERSON",
+     "description": "First Polish ruler known from written sources, who converted and became a vassal of Otto I.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 960,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Dobrawa of Bohemia",
+     "aliases": [
+      "Dobrawa"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Boleslaus I and wife of Mieszko, credited with his conversion.",
+     "dates": []
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who credited Dobrawa with the conversion of Mieszko.",
+     "dates": []
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind",
+      "Widukind of Corvey",
+      "Widukind von Corvey"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who wrote on Poland and the conversion of Harald Bluetooth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 970,
+       "end_year": 970
+      }
+     ]
+    },
+    {
+     "name": "St. Ansgar",
+     "aliases": [
+      "Ansgar",
+      "Saint Ansgar",
+      "St. Ansgar"
+     ],
+     "type": "PERSON",
+     "description": "Missionary to Denmark and Sweden and first archbishop of Hamburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 822,
+       "end_year": 840
+      }
+     ]
+    },
+    {
+     "name": "Corbie Abbey",
+     "aliases": [
+      "Corbie",
+      "monastery in Corbie"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Frankish monastery with a famed school, mother house of Corvey.",
+     "dates": []
+    },
+    {
+     "name": "Corvey Abbey",
+     "aliases": [
+      "Corvey",
+      "abbey of New Corbie"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon abbey founded by monks from Corbie.",
+     "dates": []
+    },
+    {
+     "name": "Jutland",
+     "aliases": [
+      "Jutland",
+      "Jutland peninsula"
+     ],
+     "type": "LOCATION",
+     "description": "Danish peninsula where Ansgar preached.",
+     "dates": []
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Country where Ansgar set up a lasting mission.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 829,
+       "end_year": 829
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishopric of Hamburg",
+      "Hamburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric created for Ansgar to convert Scandinavia.",
+     "dates": []
+    },
+    {
+     "name": "Scandinavia",
+     "aliases": [
+      "Scandinavia"
+     ],
+     "type": "LOCATION",
+     "description": "Missionary area of the archbishopric of Hamburg.",
+     "dates": []
+    },
+    {
+     "name": "Danish raid on Hamburg",
+     "aliases": [
+      "burned down the whole new city"
+     ],
+     "type": "EVENT",
+     "description": "Attack in which the Danes burned Hamburg with its churches and library.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 839,
+       "end_year": 840
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "New city on the Elbe burned down by the Danes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 839,
+       "end_year": 840
+      }
+     ]
+    },
+    {
+     "name": "Adam of Bremen",
+     "aliases": [
+      "Adam of Bremen",
+      "Adam von Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the archbishopric of Hamburg-Bremen.",
+     "dates": []
+    },
+    {
+     "name": "Treaty of Verdun",
+     "aliases": [
+      "Treaty of Verdun"
+     ],
+     "type": "EVENT",
+     "description": "Division of the Frankish empire among the sons of Louis the Pious.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Emperor Louis the Pious",
+     "aliases": [
+      "Louis the Pious"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose three sons fought over the empire.",
+     "dates": []
+    },
+    {
+     "name": "Carolingian Empire",
+     "aliases": [
+      "Carolingian empire"
+     ],
+     "type": "LOCATION",
+     "description": "Frankish empire, formal overlord of the Moravians.",
+     "dates": []
+    },
+    {
+     "name": "West Francia",
+     "aliases": [
+      "West Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Western part of the divided empire.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Lotharingia",
+     "aliases": [
+      "Lotharingia"
+     ],
+     "type": "LOCATION",
+     "description": "Middle part of the divided empire.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Horik the Elder",
+     "aliases": [
+      "Horik the Elder"
+     ],
+     "type": "PERSON",
+     "description": "Danish king who allowed a mission in Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Schleswig",
+     "aliases": [
+      "bishopric in Schleswig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Missionary bishopric set up by Ansgar.",
+     "dates": []
+    },
+    {
+     "name": "Rollo",
+     "aliases": [
+      "Rollo"
+     ],
+     "type": "PERSON",
+     "description": "Viking leader who received Normandy in return for baptism and fealty.",
+     "dates": []
+    },
+    {
+     "name": "Normandy",
+     "aliases": [
+      "Normandy"
+     ],
+     "type": "LOCATION",
+     "description": "Land given to the Viking leader Rollo.",
+     "dates": []
+    },
+    {
+     "name": "William the Conqueror",
+     "aliases": [
+      "William the Conqueror"
+     ],
+     "type": "PERSON",
+     "description": "Descendant of Rollo.",
+     "dates": []
+    },
+    {
+     "name": "Vikings",
+     "aliases": [
+      "Vikings",
+      "Great Heathen Army"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Scandinavian raiders and traders active on the Rhine and in England.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 839,
+       "end_year": 884
+      }
+     ]
+    },
+    {
+     "name": "Alfred of Wessex",
+     "aliases": [
+      "king Alfred of Wessex"
+     ],
+     "type": "PERSON",
+     "description": "English king who beat the Great Heathen Army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 878,
+       "end_year": 878
+      }
+     ]
+    },
+    {
+     "name": "Battle of Edington (878)",
+     "aliases": [
+      "battle of Edington"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Great Heathen Army, after which some Vikings turned to the Rhine.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 878,
+       "end_year": 878
+      }
+     ]
+    },
+    {
+     "name": "Viking raids on the Rhine",
+     "aliases": [
+      "multiple raids down the Rhine River"
+     ],
+     "type": "EVENT",
+     "description": "Raids that reached Trier.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 881,
+       "end_year": 884
+      }
+     ]
+    },
+    {
+     "name": "Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "LOCATION",
+     "description": "City reached by the Viking raids.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 881,
+       "end_year": 884
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom north of Saxony, united under Gorm the Old and Harald Bluetooth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Gorm the Old",
+     "aliases": [
+      "Gorm the Old",
+      "Gorm"
+     ],
+     "type": "PERSON",
+     "description": "First real king of Denmark.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": 958
+      }
+     ]
+    },
+    {
+     "name": "Harald Bluetooth",
+     "aliases": [
+      "Harald Bluetooth",
+      "King Harald",
+      "Harald"
+     ],
+     "type": "PERSON",
+     "description": "Danish king who completed the unification of Denmark and converted to Christianity.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 958,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Danish campaign of 935",
+     "aliases": [
+      "against the Danes in 935"
+     ],
+     "type": "EVENT",
+     "description": "One of the last wars of Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 935,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Conversion of Harald Bluetooth",
+     "aliases": [
+      "converts to Christianity"
+     ],
+     "type": "EVENT",
+     "description": "Baptism of the Danish king, by a miracle or after a defeat, depending on the chronicler.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 960,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Poppo",
+     "aliases": [
+      "Poppo"
+     ],
+     "type": "PERSON",
+     "description": "Cleric said to have carried a glowing iron to prove his faith to Harald Bluetooth.",
+     "dates": []
+    },
+    {
+     "name": "Danevirk",
+     "aliases": [
+      "Danevirk"
+     ],
+     "type": "ARTIFACT",
+     "description": "Line of defences across the Jutland peninsula, reinforced by Harald Bluetooth and overrun in 1864.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 1864
+      }
+     ]
+    },
+    {
+     "name": "Danish war of Otto II",
+     "aliases": [
+      "Harald attacked Saxony"
+     ],
+     "type": "EVENT",
+     "description": "Failed attack of Harald Bluetooth on Saxony after the death of Otto I.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II",
+      "emperor Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto I who defeated Harald Bluetooth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Schleswig-Holstein",
+     "aliases": [
+      "Schleswig-Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "Territory added to the empire after the defeat of Harald Bluetooth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Wends",
+     "aliases": [
+      "Slavic pagan people"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan Slavic peoples between Elbe and Oder, encircled by Christian powers.",
+     "dates": []
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "March of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March filled with Saxon castles, bordering Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "March of Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "March filled with Saxon castles.",
+     "dates": []
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "March of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "March barely penetrated by Saxon forces, whose rulers paid tribute.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hermann Billung",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Assembly of Magdeburg (972)",
+     "start_year": 972,
+     "end_year": 972,
+     "paragraph": 9,
+     "evidence": "In 972 Hermann called an assembly in Magdeburg"
+    },
+    {
+     "source": "Assembly of Magdeburg (972)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 972,
+     "end_year": 972,
+     "paragraph": 9,
+     "evidence": "In 972 Hermann called an assembly in Magdeburg"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "defied the authority of",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": 972,
+     "end_year": 972,
+     "paragraph": 9,
+     "evidence": "This was a clear act of defiance against imperial prestige"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "represented in Saxony",
+     "category": "rule_and_office",
+     "target": "Emperor Otto I",
+     "start_year": 962,
+     "end_year": 972,
+     "paragraph": 8,
+     "evidence": "his Saxon vassals had to make do with his stand-in, Hermann Billung"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Otto I",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 8,
+     "evidence": "When Otto I disappears to Italy for his coronation as emperor in 962"
+    },
+    {
+     "source": "Magyars",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Kingdom of Hungary",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 13,
+     "evidence": "They appear in Western records for the first time in 895 when they are moving into the Carpathian basin"
+    },
+    {
+     "source": "Arpad",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Magyars",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "a grandson of Arpad, the original leader of the Magyars"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle on the Lechfeld (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 13,
+     "evidence": "Otto I defeated them on the Lechfeld and had their three leaders executed"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "their king Waik is baptised and takes the name of Stephen"
+    },
+    {
+     "source": "Moravia",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "its southern part is known as Moravia"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Avars",
+     "start_year": 805,
+     "end_year": 805,
+     "paragraph": 15,
+     "evidence": "In 805 Charlemagne had defeated the Avars"
+    },
+    {
+     "source": "Great Moravian Empire",
+     "predicate": "replaced the power of",
+     "category": "other",
+     "target": "Avars",
+     "start_year": 820,
+     "end_year": 820,
+     "paragraph": 15,
+     "evidence": "Into the power vacuum that had been created by their demise stepped the Moravians"
+    },
+    {
+     "source": "Great Moravian Empire",
+     "predicate": "was centred on",
+     "category": "place",
+     "target": "Moravia",
+     "start_year": 820,
+     "end_year": 906,
+     "paragraph": 15,
+     "evidence": "Into the power vacuum that had been created by their demise stepped the Moravians, a Slavic people"
+    },
+    {
+     "source": "Ratislav of Moravia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Great Moravian Empire",
+     "start_year": 846,
+     "end_year": 870,
+     "paragraph": 15,
+     "evidence": "reached its peak under Ratislav (846-870) and Svatopluk (870-894)"
+    },
+    {
+     "source": "Svatopluk of Moravia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Great Moravian Empire",
+     "start_year": 870,
+     "end_year": 894,
+     "paragraph": 15,
+     "evidence": "reached its peak under Ratislav (846-870) and Svatopluk (870-894)"
+    },
+    {
+     "source": "Great Moravian Empire",
+     "predicate": "was a formal vassal of",
+     "category": "rule_and_office",
+     "target": "Carolingian Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The Moravians were formally vassals of the Carolingian empire"
+    },
+    {
+     "source": "Ratislav of Moravia",
+     "predicate": "asked for missionaries from",
+     "category": "church",
+     "target": "Constantinople",
+     "start_year": 863,
+     "end_year": 863,
+     "paragraph": 17,
+     "evidence": "So the Moravians turned to the emperor in faraway Constantinople, asking him to send missionaries"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Mission to Great Moravia",
+     "start_year": 863,
+     "end_year": 863,
+     "paragraph": 17,
+     "evidence": "Two brothers arrived in Moravia in 863, Constantine and Methodius"
+    },
+    {
+     "source": "St. Methodius",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Mission to Great Moravia",
+     "start_year": 863,
+     "end_year": 863,
+     "paragraph": 17,
+     "evidence": "Two brothers arrived in Moravia in 863, Constantine and Methodius"
+    },
+    {
+     "source": "Mission to Great Moravia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Great Moravian Empire",
+     "start_year": 863,
+     "end_year": 863,
+     "paragraph": 17,
+     "evidence": "Two brothers arrived in Moravia in 863, Constantine and Methodius"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "St. Methodius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Two brothers arrived in Moravia in 863, Constantine and Methodius"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "created with his brother",
+     "category": "creation",
+     "target": "Church Slavonic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the two brothers translated the most significant parts of the Bible and the church fathers into the Slavic language"
+    },
+    {
+     "source": "St. Methodius",
+     "predicate": "created with his brother",
+     "category": "creation",
+     "target": "Church Slavonic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the two brothers translated the most significant parts of the Bible and the church fathers into the Slavic language"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "invented with his brother",
+     "category": "creation",
+     "target": "Glagolitic script",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the brothers invented a Slavic script called Glagolica"
+    },
+    {
+     "source": "St. Methodius",
+     "predicate": "invented with his brother",
+     "category": "creation",
+     "target": "Glagolitic script",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the brothers invented a Slavic script called Glagolica"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Basilica di San Clemente",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "He was buried in one of my all-time favourite Roman churches, the Basilica di San Clemente"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Shortly after this great diplomatic success, Constantine died in Rome"
+    },
+    {
+     "source": "Basilica di San Clemente",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "one of my all-time favourite Roman churches, the Basilica di San Clemente"
+    },
+    {
+     "source": "St. Cyril",
+     "predicate": "was said to have recovered the relics of",
+     "category": "church",
+     "target": "San Clemente",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "on a beach in Crimea where Cyril found him"
+    },
+    {
+     "source": "Emperor Trajan",
+     "predicate": "was said to have martyred",
+     "category": "conflict",
+     "target": "San Clemente",
+     "start_year": 100,
+     "end_year": 100,
+     "paragraph": 19,
+     "evidence": "Clemente had somehow irritated the emperor Trajan and was martyred"
+    },
+    {
+     "source": "San Clemente",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Basilica di San Clemente",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "the aforementioned basilica was dedicated to be his final resting place"
+    },
+    {
+     "source": "Bishopric of Regensburg",
+     "predicate": "claimed authority over the church of",
+     "category": "church",
+     "target": "Great Moravian Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "They wanted the Moravian church to report to the bishop of Regensburg"
+    },
+    {
+     "source": "Svatopluk of Moravia",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Ratislav of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Svatopluk, the nephew of Ratislav"
+    },
+    {
+     "source": "Svatopluk of Moravia",
+     "predicate": "overthrew",
+     "category": "conflict",
+     "target": "Ratislav of Moravia",
+     "start_year": 870,
+     "end_year": 870,
+     "paragraph": 21,
+     "evidence": "to rebel, a rebellion that was successful"
+    },
+    {
+     "source": "Svatopluk of Moravia",
+     "predicate": "handed over to the Bavarian church",
+     "category": "church",
+     "target": "St. Methodius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he handed St. Methodius over to the Bavarian church"
+    },
+    {
+     "source": "Wiching of Nitra",
+     "predicate": "succeeded in the Moravian church",
+     "category": "church",
+     "target": "St. Methodius",
+     "start_year": 885,
+     "end_year": 885,
+     "paragraph": 22,
+     "evidence": "replaced him not with one of his pupils but with a Swabian who became bishop of Nitra"
+    },
+    {
+     "source": "Wiching of Nitra",
+     "predicate": "banned from services",
+     "category": "church",
+     "target": "Church Slavonic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "banned the use of the Slavic language in Moravian church services"
+    },
+    {
+     "source": "Magyars",
+     "predicate": "helped to destroy",
+     "category": "conflict",
+     "target": "Great Moravian Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the Moravian empire disappeared in a fireball of civil war and Hungarian attacks"
+    },
+    {
+     "source": "Bořivoj I of Bohemia",
+     "predicate": "founded the rule of",
+     "category": "family",
+     "target": "House of Přemyslid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "He is the first of the House of Přemyslid who will rule Bohemia until 1306"
+    },
+    {
+     "source": "House of Přemyslid",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": 1306,
+     "paragraph": 24,
+     "evidence": "the House of Přemyslid who will rule Bohemia until 1306"
+    },
+    {
+     "source": "House of Přemyslid",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "founded the city of Prague in a near-perfect position on a rock"
+    },
+    {
+     "source": "Wenceslaus I of Bohemia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Boleslaus I of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "These brothers are known to us as Wenceslaus and Boleslaus"
+    },
+    {
+     "source": "Wenceslaus I of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": 921,
+     "end_year": 935,
+     "paragraph": 26,
+     "evidence": "we are now in the year 921, we have again two brothers sharing the rule"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": 921,
+     "end_year": 921,
+     "paragraph": 26,
+     "evidence": "we are now in the year 921, we have again two brothers sharing the rule"
+    },
+    {
+     "source": "Wenceslaus I of Bohemia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Přemyslid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the Přemyslids have wiped out the last of the competing warlords and gained control of most of Bohemia. These brothers"
+    },
+    {
+     "source": "Wenceslaus I of Bohemia",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Henry I the Fowler",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Wenceslaus tilted towards Henry the Fowler and the Latin rite"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Murder of Wenceslaus",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 28,
+     "evidence": "changing the vital status of his brother from living to dead"
+    },
+    {
+     "source": "Wenceslaus I of Bohemia",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Wenceslaus",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 28,
+     "evidence": "changing the vital status of his brother from living to dead"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "sent into Bohemia",
+     "category": "conflict",
+     "target": "Legion of thieves",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 29,
+     "evidence": "He sent the famous legion of thieves from Merseburg into Bohemia"
+    },
+    {
+     "source": "Legion of thieves",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 29,
+     "evidence": "He sent the famous legion of thieves from Merseburg into Bohemia"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Legion of thieves",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 29,
+     "evidence": "their discipline crumbled and the Bohemians retaliated"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Bohemian campaign of 950",
+     "start_year": 950,
+     "end_year": 950,
+     "paragraph": 30,
+     "evidence": "It took him until 950 before he could make another attempt at bringing Boleslaus to heel"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "became a vassal of",
+     "category": "rule_and_office",
+     "target": "Emperor Otto I",
+     "start_year": 950,
+     "end_year": 950,
+     "paragraph": 30,
+     "evidence": "Boleslaus accepted vassal status in the East Francian kingdom"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "submitted in",
+     "category": "participation",
+     "target": "Bohemian campaign of 950",
+     "start_year": 950,
+     "end_year": 950,
+     "paragraph": 30,
+     "evidence": "Boleslaus accepted vassal status in the East Francian kingdom"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "fought for Otto at",
+     "category": "participation",
+     "target": "Battle on the Lechfeld (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 30,
+     "evidence": "he would come to Otto’s aid in the battle on the Lechfeld in 955"
+    },
+    {
+     "source": "Duchy of Bohemia",
+     "predicate": "was a vassal of",
+     "category": "rule_and_office",
+     "target": "East Francia",
+     "start_year": 950,
+     "end_year": 950,
+     "paragraph": 30,
+     "evidence": "Boleslaus accepted vassal status in the East Francian kingdom"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the bishop of Prague became a direct report to the archbishop of Mainz"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "sponsored the cult of",
+     "category": "church",
+     "target": "Wenceslaus I of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "sponsored the cult of his murdered brother, who we now know as Good King Wenceslaus"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Boleslaus II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "under Boleslaus’ son, duke Boleslaus II"
+    },
+    {
+     "source": "Gniezno",
+     "predicate": "was a centre of power in",
+     "category": "place",
+     "target": "Duchy of Poland",
+     "start_year": 920,
+     "end_year": 950,
+     "paragraph": 35,
+     "evidence": "In particular Gniezno and Poznan became centres of power"
+    },
+    {
+     "source": "Poznan",
+     "predicate": "was a centre of power in",
+     "category": "place",
+     "target": "Duchy of Poland",
+     "start_year": 920,
+     "end_year": 950,
+     "paragraph": 35,
+     "evidence": "In particular Gniezno and Poznan became centres of power"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 960,
+     "end_year": 960,
+     "paragraph": 35,
+     "evidence": "The first Polish ruler we hear about is Mieszko"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "clashed with",
+     "category": "conflict",
+     "target": "Margrave Gero",
+     "start_year": 960,
+     "end_year": 960,
+     "paragraph": 35,
+     "evidence": "he hit upon our old friend Margrave Gero in around 960"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "concluded a treaty of friendship with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "He concluded a treaty of friendship with Otto the Great"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Dobrawa of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "He also married Dobrawa, a daughter of duke Boleslaus I of Bohemia"
+    },
+    {
+     "source": "Boleslaus I of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Dobrawa of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "He also married Dobrawa, a daughter of duke Boleslaus I of Bohemia"
+    },
+    {
+     "source": "Dobrawa of Bohemia",
+     "predicate": "was said to have converted",
+     "category": "church",
+     "target": "Mieszko I of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "According to Thietmar it was Dobrawa who converted Mieszko to Christianity"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "became a vassal of",
+     "category": "rule_and_office",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "had just accepted baptism and become a vassal of emperor Otto the Great"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Corbie Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "joined the Benedictine monastery in Corbie as a child"
+    },
+    {
+     "source": "Corbie Abbey",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Corvey Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Monks from Corbie founded the abbey of New Corbie or, as it is now called, Corvey"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Corvey Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Corvey, home to our favourite chronicler, Widukind of Corvey"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "preached in",
+     "category": "church",
+     "target": "Jutland",
+     "start_year": 822,
+     "end_year": 822,
+     "paragraph": 39,
+     "evidence": "began preaching on the Jutland peninsula"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "led a mission to",
+     "category": "church",
+     "target": "Sweden",
+     "start_year": 829,
+     "end_year": 829,
+     "paragraph": 39,
+     "evidence": "In 829 he led a missionary effort into Sweden"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Ansgar was elevated to the newly created archbishopric of Hamburg"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "was responsible for the mission in",
+     "category": "church",
+     "target": "Scandinavia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "he was given the task of converting all of Scandinavia"
+    },
+    {
+     "source": "Danish raid on Hamburg",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": 839,
+     "end_year": 840,
+     "paragraph": 41,
+     "evidence": "the Danes came to Hamburg and burned down the whole new city"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "escaped from",
+     "category": "participation",
+     "target": "Danish raid on Hamburg",
+     "start_year": 839,
+     "end_year": 840,
+     "paragraph": 41,
+     "evidence": "St. Ansgar manages to escape with his life and the precious relics"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "divided",
+     "category": "rule_and_office",
+     "target": "Carolingian Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the fateful Treaty of Verdun that split the empire into three parts, West Francia, Lotharingia and East Francia"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "created",
+     "category": "creation",
+     "target": "East Francia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the fateful Treaty of Verdun that split the empire into three parts, West Francia, Lotharingia and East Francia"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "created",
+     "category": "creation",
+     "target": "West Francia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the fateful Treaty of Verdun that split the empire into three parts, West Francia, Lotharingia and East Francia"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Lotharingia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the fateful Treaty of Verdun that split the empire into three parts, West Francia, Lotharingia and East Francia"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "settled the inheritance of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Louis the Pious",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the empire was riven by conflict between the three sons of Louis the Pious"
+    },
+    {
+     "source": "Horik the Elder",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Another Danish king, Horik the Elder"
+    },
+    {
+     "source": "Horik the Elder",
+     "predicate": "allowed the mission of",
+     "category": "church",
+     "target": "St. Ansgar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Horik the Elder, allowed Ansgar to set up a missionary bishopric in Schleswig"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Bishopric of Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "allowed Ansgar to set up a missionary bishopric in Schleswig"
+    },
+    {
+     "source": "Rollo",
+     "predicate": "received in return for baptism",
+     "category": "rule_and_office",
+     "target": "Normandy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "a Viking leader who was given Normandy or parts of Normandy in exchange for baptism"
+    },
+    {
+     "source": "Rollo",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "William the Conqueror",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Rollo’s descendant William the Conqueror"
+    },
+    {
+     "source": "Alfred of Wessex",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Edington (878)",
+     "start_year": 878,
+     "end_year": 878,
+     "paragraph": 45,
+     "evidence": "king Alfred of Wessex beat the Great Heathen Army at the battle of Edington"
+    },
+    {
+     "source": "Vikings",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Edington (878)",
+     "start_year": 878,
+     "end_year": 878,
+     "paragraph": 45,
+     "evidence": "king Alfred of Wessex beat the Great Heathen Army at the battle of Edington"
+    },
+    {
+     "source": "Vikings",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Viking raids on the Rhine",
+     "start_year": 881,
+     "end_year": 884,
+     "paragraph": 45,
+     "evidence": "in 881-884 we hear of multiple raids down the Rhine River as far as Trier"
+    },
+    {
+     "source": "Viking raids on the Rhine",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Trier",
+     "start_year": 881,
+     "end_year": 884,
+     "paragraph": 45,
+     "evidence": "in 881-884 we hear of multiple raids down the Rhine River as far as Trier"
+    },
+    {
+     "source": "Gorm the Old",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 936,
+     "end_year": 958,
+     "paragraph": 47,
+     "evidence": "the first real king of Denmark, Gorm the Old, who is believed to have reigned from 936 to 958"
+    },
+    {
+     "source": "Gorm the Old",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "His son, Harald Bluetooth (958-986)"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 958,
+     "end_year": 986,
+     "paragraph": 47,
+     "evidence": "Harald Bluetooth (958-986) is understood to have completed the conquest of all of Denmark"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Danish campaign of 935",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 48,
+     "evidence": "One of the last wars Henry the Fowler fought was against the Danes in 935"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "was held prisoner in",
+     "category": "conflict",
+     "target": "Denmark",
+     "start_year": 942,
+     "end_year": 942,
+     "paragraph": 48,
+     "evidence": "in 942 Hermann Billung was captured by the Danes"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was baptised at",
+     "category": "participation",
+     "target": "Conversion of Harald Bluetooth",
+     "start_year": 960,
+     "end_year": 969,
+     "paragraph": 49,
+     "evidence": "At some point in the 960s Harald Bluetooth converts to Christianity"
+    },
+    {
+     "source": "Poppo",
+     "predicate": "was said to have brought about",
+     "category": "church",
+     "target": "Conversion of Harald Bluetooth",
+     "start_year": 960,
+     "end_year": 969,
+     "paragraph": 50,
+     "evidence": "The Confessor of Christ seized the iron without any fear at all"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "reported",
+     "category": "other",
+     "target": "Conversion of Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Here is Widukind von Corvey’s version"
+    },
+    {
+     "source": "Adam of Bremen",
+     "predicate": "reported",
+     "category": "other",
+     "target": "Conversion of Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "There is an alternative version in Adam von Bremen, who wrote 100 years later"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was said to have defeated",
+     "category": "conflict",
+     "target": "Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Harald Bluetooth had suffered a terrible defeat at the hands of Otto the Great"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "reinforced",
+     "category": "creation",
+     "target": "Danevirk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "spent vast amounts of money and effort in reinforcing the Danevirk"
+    },
+    {
+     "source": "Danevirk",
+     "predicate": "stretched across",
+     "category": "place",
+     "target": "Jutland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the line of defences that stretches across the Jutland peninsula"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "started",
+     "category": "conflict",
+     "target": "Danish war of Otto II",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 53,
+     "evidence": "When Otto I died in 973 Harald attacked Saxony"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Danish war of Otto II",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 53,
+     "evidence": "Harald was defeated at the Danevirk and sued for peace"
+    },
+    {
+     "source": "Danish war of Otto II",
+     "predicate": "was decided at",
+     "category": "place",
+     "target": "Danevirk",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 53,
+     "evidence": "Harald was defeated at the Danevirk and sued for peace"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "added to the empire",
+     "category": "rule_and_office",
+     "target": "Schleswig-Holstein",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 53,
+     "evidence": "All of what is today Schleswig-Holstein was added to the empire"
+    },
+    {
+     "source": "March of Meissen",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "bordering the March of Meissen in the south is the duchy of Bohemia"
+    }
+   ]
+  }
+ ]
+}

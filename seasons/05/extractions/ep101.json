@@ -1,0 +1,2143 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 101,
+ "title": "Episode 101 - Gottschalk & Adalbert",
+ "url": "https://historyofthegermans.com/2026/01/mecklenburg/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Gottschalk",
+     "aliases": [
+      "Gottschalk"
+     ],
+     "type": "PERSON",
+     "description": "Prince of the Abodrites who first raided Holstein, then became a Christian ruler allied with archbishop Adalbert and was murdered in a pagan revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1028,
+       "end_year": 1066
+      },
+      {
+       "kind": "death",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "Adalbert",
+      "archbishop of Hamburg-Bremen, Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who wanted to convert Scandinavia and the Baltic, dominated the young Henry IV and fell in 1066.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Federation of Slavic tribes in modern Holstein and Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1127
+      }
+     ]
+    },
+    {
+     "name": "Liutzi",
+     "aliases": [
+      "Liutzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan federation of the Redarii, Tollensi, Kessini and Circipani with its shrine at Rethra.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Wends",
+     "aliases": [
+      "Wends"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic peoples between the Elbe and Oder.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billungs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dukes of Saxony, whose tributes provoked the Slavs and who took most of the assets of Hamburg-Bremen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "March of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "March across modern Holstein and Mecklenburg where the Abodrites lived.",
+     "dates": []
+    },
+    {
+     "name": "Holstein",
+     "aliases": [
+      "Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "Land devastated for years by Gottschalk.",
+     "dates": []
+    },
+    {
+     "name": "Mecklenburg",
+     "aliases": [
+      "Mecklenburg",
+      "town of Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Land and main town of the Abodrites, seat of a new bishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Mistivoj",
+     "aliases": [
+      "Mistivoj"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Abodrites in the uprising of 983 who later returned to nominal Christianity.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Slavic rebellion of 983",
+     "aliases": [
+      "great Slav uprising",
+      "uprising of 983"
+     ],
+     "type": "EVENT",
+     "description": "Uprising in which the Abodrites burned Hamburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "City burned by Mistivoj.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Helmold von Bosau",
+     "aliases": [
+      "Helmold of Bosau",
+      "Helmold von Bosau",
+      "Helmold"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Adam of Bremen",
+     "aliases": [
+      "Adam von Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the archbishops of Hamburg, critical of Saxon greed.",
+     "dates": []
+    },
+    {
+     "name": "Udo of the Abodrites",
+     "aliases": [
+      "Udo"
+     ],
+     "type": "PERSON",
+     "description": "Son of Mistivoj and father of Gottschalk, a lax Christian stabbed by a Saxon.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1028,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Monastery in Lüneburg",
+     "aliases": [
+      "monastery in Lüneburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery where Gottschalk was brought up.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [
+      "Lüneburg"
+     ],
+     "type": "LOCATION",
+     "description": "Hometown of the dukes of Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Itzehoe",
+     "aliases": [
+      "Itzehoe"
+     ],
+     "type": "LOCATION",
+     "description": "Garrison that withstood the raids of Gottschalk.",
+     "dates": []
+    },
+    {
+     "name": "Boeckelnburg",
+     "aliases": [
+      "Boeckelnburg"
+     ],
+     "type": "LOCATION",
+     "description": "Garrison that withstood the raids of Gottschalk.",
+     "dates": []
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom where Gottschalk and later his son Henry found refuge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose crown was sought by king Knut.",
+     "dates": []
+    },
+    {
+     "name": "King Knut",
+     "aliases": [
+      "king Knut",
+      "Knut",
+      "Canute"
+     ],
+     "type": "PERSON",
+     "description": "King whom Gottschalk served in the fight for England.",
+     "dates": []
+    },
+    {
+     "name": "Danish wars of succession",
+     "aliases": [
+      "wars of succession"
+     ],
+     "type": "EVENT",
+     "description": "Wars after the death of king Knut.",
+     "dates": []
+    },
+    {
+     "name": "Ratibor of the Abodrites",
+     "aliases": [
+      "Ratibor"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Abodrites who fell in battle against Magnus.",
+     "dates": []
+    },
+    {
+     "name": "Battle against Magnus on the Danish border",
+     "aliases": [
+      "exceptionally brutal battle"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which allegedly 15,000 Abodrites died.",
+     "dates": []
+    },
+    {
+     "name": "Magnus of Norway and Denmark",
+     "aliases": [
+      "King Magnus of Norway and Denmark",
+      "Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Son of Saint Olaf and victor over the Abodrites.",
+     "dates": []
+    },
+    {
+     "name": "St. Olaf of Norway",
+     "aliases": [
+      "Saint Olaf"
+     ],
+     "type": "PERSON",
+     "description": "Father of king Magnus and owner of the battle axe Hel.",
+     "dates": []
+    },
+    {
+     "name": "Hel, the battle axe",
+     "aliases": [
+      "battle axe",
+      "battle-axe Hel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Axe of Saint Olaf, named after the Nordic goddess of death.",
+     "dates": []
+    },
+    {
+     "name": "Sweyn Estridsson",
+     "aliases": [
+      "Sweyn Estridsson",
+      "king of the Danes"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark and father-in-law of Gottschalk.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Wife of Gottschalk",
+     "aliases": [
+      "Gottschalk’s wife"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Sweyn Estridsson, dragged through the town of Mecklenburg in 1066.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Mecklenburg",
+     "aliases": [
+      "bishoprics in Mecklenburg and Ratzeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New bishopric founded with the leave of Gottschalk.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Ratzeburg",
+     "aliases": [
+      "bishoprics in Ratzeburg and Mecklenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New bishopric founded with the leave of Gottschalk.",
+     "dates": []
+    },
+    {
+     "name": "Ratzeburg",
+     "aliases": [
+      "Ratzeburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place where two monks were stoned in the revolt of 1066.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archdiocese of Hamburg",
+      "archbishopric"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that oversaw the northern church and lost almost two thirds of its assets.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "John, bishop of Oldenburg",
+     "aliases": [
+      "bishop John of Oldenburg",
+      "John",
+      "bishop John Scotus"
+     ],
+     "type": "PERSON",
+     "description": "Bishop from Scotland who was mutilated and sacrificed at Rethra.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Oldenburg",
+     "aliases": [
+      "bishop of Oldenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric held by John the Scotsman.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III",
+      "emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Sponsor of archbishop Adalbert.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Council of Sutri"
+     ],
+     "type": "EVENT",
+     "description": "Council at which the emperor deposed three popes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement II",
+     "aliases": [
+      "Suitger, bishop of Bamberg",
+      "Suitger"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Bamberg who became pope after Adalbert refused and died within months.",
+     "dates": []
+    },
+    {
+     "name": "William of the Northern March",
+     "aliases": [
+      "William, margrave of the Northern March"
+     ],
+     "type": "PERSON",
+     "description": "Margrave whose army was destroyed by the Liutzi.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Defeat of Margrave William",
+     "aliases": [
+      "destroying the army of William"
+     ],
+     "type": "EVENT",
+     "description": "Major success of the Liutzi.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Civil war of the Liutzi",
+     "aliases": [
+      "begin to fight amongst themselves"
+     ],
+     "type": "EVENT",
+     "description": "War of the Circipani and Kessini against the Redarii and Tollensi.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Redarii",
+     "aliases": [
+      "Redarii"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Leading tribe of the Liutzi, defeated by the Circipani and Kessini.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Tollensi",
+     "aliases": [
+      "Tollensi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tribe of the Liutzi on the side of the Redarii.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Kessini",
+     "aliases": [
+      "Kessini"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tribe of the Liutzi that fell out with the Redarii.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Circipani",
+     "aliases": [
+      "Circipani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tribe of the Liutzi crushed by a coalition and fined 15,000 pounds of silver.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Bernhard II of Saxony",
+     "aliases": [
+      "duke Bernhard of Saxony",
+      "Bernhard Billung"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony who helped to crush the Circipani.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Empress Agnes",
+     "aliases": [
+      "empress Agnes",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Regent who sided with the opponents of church reform.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Pope Victor II",
+     "aliases": [
+      "Victor II",
+      "Victor"
+     ],
+     "type": "PERSON",
+     "description": "Pope loyal to the imperial family.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Antipope Honorius II",
+     "aliases": [
+      "pope Honorius II",
+      "Honorius",
+      "bishop of Parma"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Parma backed by empress Agnes against the reformers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "Peter Damian"
+     ],
+     "type": "PERSON",
+     "description": "Church reformer.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV",
+      "young Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Boy king kidnapped by Anno and later under the sway of Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Anno of Cologne",
+     "aliases": [
+      "Anno",
+      "archbishop of Cologne, Anno"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who had the young king kidnapped and took over the government.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Kidnapping of Kaiserswerth",
+     "aliases": [
+      "kidnapping"
+     ],
+     "type": "EVENT",
+     "description": "Abduction of Henry IV on a ship in the Rhine.",
+     "dates": []
+    },
+    {
+     "name": "Regency council",
+     "aliases": [
+      "regency council"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Government of Anno and Adalbert for the young king.",
+     "dates": []
+    },
+    {
+     "name": "Empress Bertha",
+     "aliases": [
+      "Bertha"
+     ],
+     "type": "PERSON",
+     "description": "Wife whom Henry IV planned to divorce.",
+     "dates": []
+    },
+    {
+     "name": "Bruno, chronicler of the Saxon War",
+     "aliases": [
+      "chronicler Bruno"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler with tales of the vices of Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "Assembly of Trebur",
+     "aliases": [
+      "assembly at Trebur"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which the princes forced the king to sack Adalbert.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Trebur",
+     "aliases": [
+      "Trebur"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly of 1066.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Residence of Henry IV and refuge of Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Magnus of Saxony",
+     "aliases": [
+      "Magnus Billung",
+      "duke Magnus of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Son of the duke and later duke of Saxony, who besieged Bremen and backed the sons of Gottschalk.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Siege of Bremen",
+     "aliases": [
+      "laid siege to the city of Bremen"
+     ],
+     "type": "EVENT",
+     "description": "Siege by Magnus Billung that forced Adalbert to give up most of his church's assets.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "type": "LOCATION",
+     "description": "City where Adalbert sought refuge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Pagan revolt of the Abodrites",
+     "aliases": [
+      "the Abodrites rose up",
+      "pagan revolt"
+     ],
+     "type": "EVENT",
+     "description": "Revolt led by Kruto in which Gottschalk, monks and priests were killed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Kruto",
+     "aliases": [
+      "Kruto"
+     ],
+     "type": "PERSON",
+     "description": "Pagan leader of the Abodrites who held off the dukes of Saxony and was killed at a feast.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1093
+      },
+      {
+       "kind": "death",
+       "start_year": 1093,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Rethra",
+     "aliases": [
+      "Rethra",
+      "temple at Rethra"
+     ],
+     "type": "LOCATION",
+     "description": "Most sacred temple of the Wends, where the head of bishop John was sacrificed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Radogast",
+     "aliases": [
+      "Radogast",
+      "Radegast",
+      "Swarozyc"
+     ],
+     "type": "PERSON",
+     "description": "God of Rethra, called Swarozyc by Thietmar.",
+     "dates": []
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar von Merseburg",
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who described Rethra.",
+     "dates": []
+    },
+    {
+     "name": "Sacred horse of Rethra",
+     "aliases": [
+      "sacred enormous horse"
+     ],
+     "type": "ARTIFACT",
+     "description": "Horse used by the priests to read the omens.",
+     "dates": []
+    },
+    {
+     "name": "Butivoj",
+     "aliases": [
+      "Butivoj"
+     ],
+     "type": "PERSON",
+     "description": "Older son of Gottschalk, trapped and killed at Plön.",
+     "dates": []
+    },
+    {
+     "name": "Plön",
+     "aliases": [
+      "Plön"
+     ],
+     "type": "LOCATION",
+     "description": "Town between lakes where Butivoj was trapped.",
+     "dates": []
+    },
+    {
+     "name": "Trap of Plön",
+     "aliases": [
+      "this could be a trap"
+     ],
+     "type": "EVENT",
+     "description": "Encirclement and killing of Butivoj and his men.",
+     "dates": []
+    },
+    {
+     "name": "Henry of the Abodrites",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Gottschalk, Christian prince of the Abodrites at Liubice under whom the land flourished.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1093,
+       "end_year": 1127
+      }
+     ]
+    },
+    {
+     "name": "Slavina",
+     "aliases": [
+      "Slavina"
+     ],
+     "type": "PERSON",
+     "description": "Young wife of Kruto who warned and then married Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1093,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Murder of Kruto",
+     "aliases": [
+      "split his head with an axe"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the drunken Kruto by one of Henry's Danes.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Schmillau",
+     "aliases": [
+      "battle of Schmillau"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Henry and Magnus Billung over the other Slavic tribes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1093,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Schmillau",
+     "aliases": [
+      "Schmillau"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the battle of 1093.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1093,
+       "end_year": 1093
+      }
+     ]
+    },
+    {
+     "name": "Liubice",
+     "aliases": [
+      "Liubice"
+     ],
+     "type": "LOCATION",
+     "description": "Main residence of Henry, forerunner of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1093,
+       "end_year": 1127
+      }
+     ]
+    },
+    {
+     "name": "Cap Arcona",
+     "aliases": [
+      "Cap Arcona"
+     ],
+     "type": "LOCATION",
+     "description": "Sanctuary on Rügen, centre of the pagan faith after the end of Rethra.",
+     "dates": []
+    },
+    {
+     "name": "Rügen",
+     "aliases": [
+      "Rügen"
+     ],
+     "type": "LOCATION",
+     "description": "Island with the sanctuary of Cap Arcona.",
+     "dates": []
+    },
+    {
+     "name": "Dietrich of Haldensleben",
+     "aliases": [
+      "margrave Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who called Mistivoj a dog.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Mistivoj",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 5,
+     "evidence": "their leader Mistivoj brought his troops up to and then through the gates of Hamburg"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 5,
+     "evidence": "They had played a leading role in the great Slav uprising"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "burned",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 5,
+     "evidence": "burning the city and all its wooden churches"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "extorted tribute from",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "provoked into revolt by the oppressive tributes the Billungs extracted"
+    },
+    {
+     "source": "Helmold von Bosau",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "According to the chronicles of Helmold of Bosau"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "insulted",
+     "category": "conflict",
+     "target": "Mistivoj",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "grandpa Mistivoj, who was called a dog by margrave Dietrich"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "March of the Billungs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "several Slavic tribes who live in the March of the Billungs"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Wends",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the fate of the Wends, the Slavic peoples"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Wends",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "specifically their federations, the Abodrites and the Liutzi"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Udo of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "his son and successor, Udo, was officially Christian"
+    },
+    {
+     "source": "Udo of the Abodrites",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "his son and successor, Udo, was officially Christian"
+    },
+    {
+     "source": "Udo of the Abodrites",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gottschalk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Udo’s son was Gottschalk, born sometime between the year 1000 and 1015"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was educated at",
+     "category": "membership",
+     "target": "Monastery in Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Young Gottschalk was brought up in a monastery in Lüneburg"
+    },
+    {
+     "source": "Monastery in Lüneburg",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "brought up in a monastery in Lüneburg"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "For years he devastates what is today Holstein"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "failed to take",
+     "category": "conflict",
+     "target": "Itzehoe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "only the garrisons in Itzehoe and Boeckelnburg remain standing"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "failed to take",
+     "category": "conflict",
+     "target": "Boeckelnburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "only the garrisons in Itzehoe and Boeckelnburg remain standing"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "lived in exile in",
+     "category": "place",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "He stayed in Denmark for almost 15 years"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "served",
+     "category": "alliance_and_politics",
+     "target": "King Knut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "joined king Knut in his endeavour to gain the crown of England"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "fought for the crown of",
+     "category": "conflict",
+     "target": "England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "joined king Knut in his endeavour to gain the crown of England"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "got involved in",
+     "category": "participation",
+     "target": "Danish wars of succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "got involved in the various wars of succession that followed the death of the great Knut"
+    },
+    {
+     "source": "Ratibor of the Abodrites",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Their leader, Ratibor, fell in battle"
+    },
+    {
+     "source": "Ratibor of the Abodrites",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle against Magnus on the Danish border",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Their leader, Ratibor, fell in battle"
+    },
+    {
+     "source": "Magnus of Norway and Denmark",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle against Magnus on the Danish border",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "King Magnus of Norway and Denmark, son of Saint Olaf, wielded his father’s battle axe"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "were defeated in",
+     "category": "participation",
+     "target": "Battle against Magnus on the Danish border",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the Slavs are beaten and allegedly 15,000 Abodrites lay dead on the field"
+    },
+    {
+     "source": "St. Olaf of Norway",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Magnus of Norway and Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "King Magnus of Norway and Denmark, son of Saint Olaf"
+    },
+    {
+     "source": "Magnus of Norway and Denmark",
+     "predicate": "fought with",
+     "category": "other",
+     "target": "Hel, the battle axe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "wielded his father’s battle axe, curiously named Hel"
+    },
+    {
+     "source": "Sweyn Estridsson",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Nominally the Abodrites had been allied with Sweyn Estridsson"
+    },
+    {
+     "source": "Sweyn Estridsson",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "a daughter of Sweyn Estridsson, by now king of Denmark"
+    },
+    {
+     "source": "Sweyn Estridsson",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wife of Gottschalk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "he married a daughter of Sweyn Estridsson"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Wife of Gottschalk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "he married a daughter of Sweyn Estridsson"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": 1047,
+     "end_year": 1066,
+     "paragraph": 10,
+     "evidence": "he had regained his position as the leader of the federation"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "allowed the founding of",
+     "category": "church",
+     "target": "Bishopric of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "allowed new bishoprics in Mecklenburg and Ratzeburg to be erected"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "allowed the founding of",
+     "category": "church",
+     "target": "Bishopric of Ratzeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "allowed new bishoprics in Mecklenburg and Ratzeburg to be erected"
+    },
+    {
+     "source": "Bishopric of Mecklenburg",
+     "predicate": "was subordinate to",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "became part of the archdiocese of Hamburg"
+    },
+    {
+     "source": "Bishopric of Ratzeburg",
+     "predicate": "was subordinate to",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "became part of the archdiocese of Hamburg"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Adalbert of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Adalbert and Gottschalk worked closely together"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the almighty archbishop of Hamburg-Bremen, Adalbert"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was a close ally of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Adalbert, you may remember, was a close ally of Henry III"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "appointed",
+     "category": "church",
+     "target": "John, bishop of Oldenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Adalbert put competent men into those positions, including a man called John"
+    },
+    {
+     "source": "John, bishop of Oldenburg",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Oldenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the Scotsman who had come down to be bishop of Oldenburg"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "accompanied the emperor to",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "on his journey to Rome, which included the famous Council of Sutri"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed three popes at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "where the emperor deposed three popes and replaced them with German bishops"
+    },
+    {
+     "source": "Pope Clement II",
+     "predicate": "became pope in place of",
+     "category": "church",
+     "target": "Adalbert of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the man who took the job, Suitger, bishop of Bamberg, died within months"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Defeat of Margrave William",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 23,
+     "evidence": "the Liutzi achieve a major success, destroying the army of William"
+    },
+    {
+     "source": "William of the Northern March",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Defeat of Margrave William",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 23,
+     "evidence": "destroying the army of William, margrave of the Northern March"
+    },
+    {
+     "source": "Redarii",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "namely the Redarii, Tollensi, Kessini and Circipani"
+    },
+    {
+     "source": "Tollensi",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "namely the Redarii, Tollensi, Kessini and Circipani"
+    },
+    {
+     "source": "Kessini",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "namely the Redarii, Tollensi, Kessini and Circipani"
+    },
+    {
+     "source": "Circipani",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "namely the Redarii, Tollensi, Kessini and Circipani"
+    },
+    {
+     "source": "Redarii",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 24,
+     "evidence": "The Kessini and Circipani fell out with the Redarii and Tollensi"
+    },
+    {
+     "source": "Tollensi",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 24,
+     "evidence": "The Kessini and Circipani fell out with the Redarii and Tollensi"
+    },
+    {
+     "source": "Kessini",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 24,
+     "evidence": "The Kessini and Circipani fell out with the Redarii and Tollensi"
+    },
+    {
+     "source": "Circipani",
+     "predicate": "were defeated in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the slaughter only ends when the defeated Circipani pay a fine"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "fought for the Redarii in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "They first ask Gottschalk, prince of the Abodrites"
+    },
+    {
+     "source": "Sweyn Estridsson",
+     "predicate": "fought for the Redarii in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "then they ask Sweyn Estridsson, king of the Danes"
+    },
+    {
+     "source": "Bernhard II of Saxony",
+     "predicate": "fought for the Redarii in",
+     "category": "participation",
+     "target": "Civil war of the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "and then duke Bernhard of Saxony. All three of them are happy to help"
+    },
+    {
+     "source": "Adam of Bremen",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Civil war of the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Adam von Bremen tells us of three separate campaigns"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Empress Agnes",
+     "start_year": 1056,
+     "end_year": 1057,
+     "paragraph": 28,
+     "evidence": "The first year Agnes could rely on the pope, Victor II"
+    },
+    {
+     "source": "Empress Agnes",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Antipope Honorius II",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 28,
+     "evidence": "In 1061 she backed the bishop of Parma as pope Honorius II"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "opposed",
+     "category": "church",
+     "target": "Antipope Honorius II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "the lifestyle restrictions proposed by the reformers around Peter Damian"
+    },
+    {
+     "source": "Empress Agnes",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "one of the reasons her son Henry IV ended up in the snow"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Kidnapping of Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "He had the boy king Henry IV kidnapped by luring him on to a ship"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was abducted in",
+     "category": "participation",
+     "target": "Kidnapping of Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "He had the boy king Henry IV kidnapped"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Anno took over the government and formed a regency council"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Regency council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "on which Adalbert of Hamburg-Bremen was the other prominent member"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Anno of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Adalbert and Anno did not like each other one bit"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Adalbert gained an ever-stronger hold over the young king"
+    },
+    {
+     "source": "Bruno, chronicler of the Saxon War",
+     "predicate": "accused of corrupting the king",
+     "category": "other",
+     "target": "Adalbert of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Adalbert had encouraged the young king to give in to all his most base instincts"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Bertha",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the empress he had planned to divorce"
+    },
+    {
+     "source": "Assembly of Trebur",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Trebur",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 33,
+     "evidence": "they called an assembly at Trebur"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was forced to dismiss Adalbert at",
+     "category": "participation",
+     "target": "Assembly of Trebur",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 35,
+     "evidence": "Sack Adalbert or resign the throne"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was dismissed as adviser at",
+     "category": "participation",
+     "target": "Assembly of Trebur",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 36,
+     "evidence": "That was the end of Adalbert’s time in the limelight"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "took his soldiers and laid siege to the city of Bremen"
+    },
+    {
+     "source": "Siege of Bremen",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "laid siege to the city of Bremen, where Adalbert had sought refuge"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was besieged in",
+     "category": "participation",
+     "target": "Siege of Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the city of Bremen, where Adalbert had sought refuge"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "took most of the assets of",
+     "category": "conflict",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "handed over almost 2/3rds of the assets of the archbishopric to the Billungs"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Adalbert was allowed to leave Bremen and fled to Goslar"
+    },
+    {
+     "source": "Kruto",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Pagan revolt of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Led by a man called Kruto, the Abodrites rose up against the Christian Gottschalk"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Pagan revolt of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the Abodrites rose up against the Christian Gottschalk and had him murdered"
+    },
+    {
+     "source": "Pagan revolt of the Abodrites",
+     "predicate": "spread to",
+     "category": "place",
+     "target": "Ratzeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "In Ratzeburg two monks were stoned"
+    },
+    {
+     "source": "Wife of Gottschalk",
+     "predicate": "was dragged through",
+     "category": "place",
+     "target": "Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "dragged naked through the town of Mecklenburg"
+    },
+    {
+     "source": "John, bishop of Oldenburg",
+     "predicate": "was killed at",
+     "category": "place",
+     "target": "Rethra",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "until he arrived at the religious centre of the Wends, a place called Rethra"
+    },
+    {
+     "source": "John, bishop of Oldenburg",
+     "predicate": "was sacrificed to",
+     "category": "church",
+     "target": "Radogast",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The head was planted on a spike and then sacrificed to Radegast"
+    },
+    {
+     "source": "Radogast",
+     "predicate": "was worshipped at",
+     "category": "church",
+     "target": "Rethra",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "other sources call him Radogast, the same as the name of the place"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "worshipped at",
+     "category": "church",
+     "target": "Rethra",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "The temple at Rethra was not the only one, but it was the most sacred"
+    },
+    {
+     "source": "Thietmar of Merseburg",
+     "predicate": "described",
+     "category": "other",
+     "target": "Rethra",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Thietmar von Merseburg describes the place as follows"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "read omens with",
+     "category": "church",
+     "target": "Sacred horse of Rethra",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "they would bring in the sacred enormous horse that would walk over the lots"
+    },
+    {
+     "source": "Kruto",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": 1066,
+     "end_year": 1093,
+     "paragraph": 46,
+     "evidence": "the Abodrites consolidated again, this time under the leadership of Kruto"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Butivoj",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Gottschalk’s sons and his wife survived the carnage. The older one called Butivoj"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Butivoj",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "an army of auxiliaries provided by duke Magnus of Saxony"
+    },
+    {
+     "source": "Butivoj",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Trap of Plön",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "they murdered the defenceless Butivoj and his men before Kruto could stop them"
+    },
+    {
+     "source": "Kruto",
+     "predicate": "led the besiegers in",
+     "category": "participation",
+     "target": "Trap of Plön",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He negotiated terms with Kruto, who allowed him and his men to go"
+    },
+    {
+     "source": "Trap of Plön",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Plön",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he stayed the night in Plön"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Gottschalk’s wife and younger son, Henry"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Gottschalk’s wife and younger son, Henry, had fled to Denmark"
+    },
+    {
+     "source": "Kruto",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Slavina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He had recently married a young lady called Slavina"
+    },
+    {
+     "source": "Slavina",
+     "predicate": "warned",
+     "category": "alliance_and_politics",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "when Slavina heard that Kruto planned to kill Henry, she warned him"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Murder of Kruto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "invited Kruto to a feast, plied him with immense amounts of drink"
+    },
+    {
+     "source": "Kruto",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Kruto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "one of Henry’s Danes split his head with an axe"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Slavina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "That elevated Henry to prince of the Abodrites and he married Slavina"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": 1093,
+     "end_year": 1127,
+     "paragraph": 50,
+     "evidence": "That elevated Henry to prince of the Abodrites"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Schmillau",
+     "start_year": 1093,
+     "end_year": 1093,
+     "paragraph": 50,
+     "evidence": "Henry prevailed with the help of Magnus Billung at the battle of Schmillau in 1093"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Schmillau",
+     "start_year": 1093,
+     "end_year": 1093,
+     "paragraph": 50,
+     "evidence": "Henry prevailed with the help of Magnus Billung at the battle of Schmillau in 1093"
+    },
+    {
+     "source": "Battle of Schmillau",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Schmillau",
+     "start_year": 1093,
+     "end_year": 1093,
+     "paragraph": 50,
+     "evidence": "at the battle of Schmillau in 1093"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "became a vassal of",
+     "category": "rule_and_office",
+     "target": "Magnus of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Henry became a vassal of duke Magnus of Saxony"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Liubice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "He chose Liubice as his main residence"
+    },
+    {
+     "source": "Cap Arcona",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Rügen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the sanctuary of Cap Arcona on the island of Rügen"
+    }
+   ]
+  }
+ ]
+}

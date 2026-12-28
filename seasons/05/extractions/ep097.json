@@ -1,0 +1,2347 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 97,
+ "title": "Episode 97 - Rebellion",
+ "url": "https://historyofthegermans.com/2026/01/episode-97-rebellion/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Wends",
+     "aliases": [
+      "Wends"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan Slavic peoples east of the Elbe who threw off Saxon rule in 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Slavic rebellion of 983",
+     "aliases": [
+      "The rebellion began on July 29, 983",
+      "uprising"
+     ],
+     "type": "EVENT",
+     "description": "Uprising of the Wends that destroyed Saxon rule in the two northern marches.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "emperor Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death in 973 set off a wave of rebellions.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who beat the Danes and his cousin but lost his army in southern Italy.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 973,
+       "end_year": 983
+      },
+      {
+       "kind": "death",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III",
+      "emperor Otto III",
+      "little Otto"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto II, crowned king as a small child, who travelled to Gniezno in 1000.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 980,
+       "end_year": 980
+      },
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Harald Bluetooth",
+     "aliases": [
+      "Harald Bluetooth",
+      "king Harald Bluetooth"
+     ],
+     "type": "PERSON",
+     "description": "Danish king who rebelled in 973 and again in 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Danevirk",
+     "aliases": [
+      "Danevirke"
+     ],
+     "type": "ARTIFACT",
+     "description": "30 km long earthen wall from Haithabu to the Treene that blocked access to Jutland.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 650,
+       "end_year": 650
+      },
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Haithabu",
+     "aliases": [
+      "Haithabu",
+      "old Danish trading port of Haithabu"
+     ],
+     "type": "LOCATION",
+     "description": "Old Danish trading port near modern Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Jutland",
+     "aliases": [
+      "Jutland peninsula",
+      "Jutland"
+     ],
+     "type": "LOCATION",
+     "description": "Danish peninsula protected by the Danevirk.",
+     "dates": []
+    },
+    {
+     "name": "Henry I the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who upgraded the army of East Francia and entered Denmark.",
+     "dates": []
+    },
+    {
+     "name": "Danish war of Otto II",
+     "aliases": [
+      "Harald Bluetooth’s rebellion"
+     ],
+     "type": "EVENT",
+     "description": "War in which Otto II drove back Harald Bluetooth and took Schleswig.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Jarl Haakon of Norway",
+     "aliases": [
+      "Jarl Haakon"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Norway and vassal of Harald Bluetooth who left him during the fighting.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Country ruled by Jarl Haakon as a vassal of the Danish king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [
+      "Schleswig"
+     ],
+     "type": "LOCATION",
+     "description": "Danish border area won by Otto II and lost again after 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "Henry the Quarrelsome",
+      "the Quarrelsome",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and cousin of Otto II who claimed the throne twice.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Henry the Quarrelsome",
+     "aliases": [
+      "cousin’s rebellion"
+     ],
+     "type": "EVENT",
+     "description": "First bid of the duke of Bavaria for the throne, backed by Poland and Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 973,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry the Quarrelsome.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose ruler backed Henry the Quarrelsome and occupied Meissen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that moved out of imperial control under Mieszko and Boleslav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Lothair of West Francia",
+     "aliases": [
+      "king Lothair of West Francia",
+      "Lothair"
+     ],
+     "type": "PERSON",
+     "description": "King who attacked Aachen and later backed Henry the Quarrelsome for Lotharingia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 980,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Attack on Aachen (980)",
+     "aliases": [
+      "suddenly attacked Aachen"
+     ],
+     "type": "EVENT",
+     "description": "Surprise attack that nearly captured the imperial family.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 980,
+       "end_year": 980
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City of Charlemagne's throne and of the coronation of Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 980,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "Theophanu",
+      "empress Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Otto II and regent for Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 980,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Battle of Capo Colonna",
+     "aliases": [
+      "battle of Capo Colonna",
+      "battle of Stilo"
+     ],
+     "type": "EVENT",
+     "description": "Defeat in southern Italy that wiped out the imperial army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Henry of Augsburg",
+     "aliases": [
+      "bishop Henry of Augsburg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop killed at Capo Colonna.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Gunther of Merseburg",
+     "aliases": [
+      "margrave Gunther of Merseburg"
+     ],
+     "type": "PERSON",
+     "description": "Margrave killed at Capo Colonna.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Havelberg",
+     "aliases": [
+      "Havelberg",
+      "cathedral of Havelberg"
+     ],
+     "type": "LOCATION",
+     "description": "Bishop's seat in the Northern March destroyed at the start of the rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Brandenburg Castle",
+     "aliases": [
+      "cathedral of Brandenburg",
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Bishop's seat burned three days after Havelberg, briefly retaken in 986.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Northern March",
+     "aliases": [
+      "Northern March"
+     ],
+     "type": "LOCATION",
+     "description": "March lost to the Saxons in 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "March of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "March lost to the Saxons in 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Helmold von Bosau",
+     "aliases": [
+      "Helmold von Bosau"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who blamed the rebellion on the mistreatment of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Federation of Slavic tribes in Holstein and Mecklenburg, led by Mistivoj.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Raxa",
+     "aliases": [
+      "battle at the Raxa River"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Abodrites, followed by the beheading of their leader and 700 prisoners.",
+     "dates": []
+    },
+    {
+     "name": "Mistivoj",
+     "aliases": [
+      "Mistivoj"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Abodrites who turned against the Saxons after he was insulted.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Bernhard I of Saxony",
+     "aliases": [
+      "duke Bernhard Billung",
+      "duke Bernhard of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony, son of Hermann Billung.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Father of duke Bernhard.",
+     "dates": []
+    },
+    {
+     "name": "Dietrich of Haldensleben",
+     "aliases": [
+      "Dietrich von Haldensleben",
+      "margrave Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of the Northern March whose insult and harsh rule helped to cause the rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who accused Dietrich of brutal oppression.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "City burned to the ground by Mistivoj.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "City reached by the Slavic raiders and place of the election assembly of 984.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Battle near Stendal",
+     "aliases": [
+      "Battle is joined near Stendal"
+     ],
+     "type": "EVENT",
+     "description": "Battle that stopped the Slavs, though the Saxons withdrew behind the Elbe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Stendal",
+     "aliases": [
+      "Stendal"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the battle against the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Verona (983)",
+     "aliases": [
+      "assembly in Verona"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that elected the three-year-old Otto III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly of 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Otto III",
+     "aliases": [
+      "coronation as king"
+     ],
+     "type": "EVENT",
+     "description": "Coronation at Christmas in Aachen, just before news of his father's death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Aachen Cathedral",
+     "aliases": [
+      "Aachen Cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church with the throne of Charlemagne, where Otto III was crowned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City where Otto II died and Adalbert took refuge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Reconquest of the Danevirk",
+     "aliases": [
+      "retook the Danevirke"
+     ],
+     "type": "EVENT",
+     "description": "Harald Bluetooth's recovery of the Danevirk and Schleswig after the death of Otto II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "empress Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Grandmother of Otto III who defended his claim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Pope Sylvester II",
+     "aliases": [
+      "pope Sylvester II"
+     ],
+     "type": "PERSON",
+     "description": "Future pope who helped the empresses against Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Lotharingia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy promised to the king of West Francia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Boleslaus II of Bohemia",
+     "aliases": [
+      "Boleslaus II",
+      "duke Boleslaus of Bohemia",
+      "Boleslaus"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian duke who occupied Meissen and allied with the Liutzi against Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "Mieszko",
+      "Mieszko I"
+     ],
+     "type": "PERSON",
+     "description": "Polish duke who became the main ally of the Saxons and gave Poland to the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 992
+      }
+     ]
+    },
+    {
+     "name": "Election assembly of Magdeburg (984)",
+     "aliases": [
+      "election assembly in Magdeburg"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which Saxon magnates walked out on Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "March of Meissen",
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March occupied by the Bohemians and won back by Ekkehard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard I of Meissen",
+     "aliases": [
+      "Count Ekkehard",
+      "Eckhart I",
+      "Margrave Ekkehard of Meissen",
+      "Eckhart"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen from 985 who drove out the Bohemians.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 985,
+       "end_year": 985
+      },
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Bernward of Hildesheim",
+     "aliases": [
+      "Bernward"
+     ],
+     "type": "PERSON",
+     "description": "Future bishop of Hildesheim who opposed Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Bio of Merseburg",
+     "aliases": [
+      "Bio"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who opposed Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Esiko of Merseburg",
+     "aliases": [
+      "Esiko of Merseburg"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who opposed Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Campaign against Brandenburg (986)",
+     "aliases": [
+      "one of these campaigns"
+     ],
+     "type": "EVENT",
+     "description": "Campaign with the child king Otto III that briefly captured Brandenburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Liutzi",
+     "aliases": [
+      "Liutzi",
+      "Liutzi or Lutici federation"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Federation of smaller Wendish tribes in the Northern March.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Hevellers",
+     "aliases": [
+      "Hevellers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic tribe that returned to its old religion after 983.",
+     "dates": []
+    },
+    {
+     "name": "Redarii",
+     "aliases": [
+      "Redarii"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Member tribe of the Liutzi, in whose land Rethra lay.",
+     "dates": []
+    },
+    {
+     "name": "Rethra",
+     "aliases": [
+      "Rethra",
+      "Riedegost",
+      "Radegast"
+     ],
+     "type": "LOCATION",
+     "description": "Most important religious centre of the pagan Slavs, never located.",
+     "dates": []
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern march that the Saxons kept.",
+     "dates": []
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave whose methods secured the southern marches.",
+     "dates": []
+    },
+    {
+     "name": "Hodo of Lusatia",
+     "aliases": [
+      "Margrave Hodo of Lusatia"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who attacked the Liutzi from the south.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Silesia",
+     "aliases": [
+      "Silesia"
+     ],
+     "type": "LOCATION",
+     "description": "Region contested between Bohemia and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Oda of Haldensleben",
+     "aliases": [
+      "Oda von Haldensleben"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of margrave Dietrich and wife of Mieszko I.",
+     "dates": []
+    },
+    {
+     "name": "Gunzelin of Meissen",
+     "aliases": [
+      "Gunzelin"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Ekkehard, married to a daughter of Mieszko I.",
+     "dates": []
+    },
+    {
+     "name": "Donation of Poland to the pope",
+     "aliases": [
+      "gave the whole of Poland to the pope"
+     ],
+     "type": "EVENT",
+     "description": "Act of Mieszko that weakened the hold of Magdeburg on Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 991,
+       "end_year": 992
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishopric of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that lost its authority over the Polish church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Otto III's journey to Gniezno",
+     "aliases": [
+      "famous journey Otto III undertakes to Gniezno"
+     ],
+     "type": "EVENT",
+     "description": "Pilgrimage to the grave of Adalbert, where Otto III honoured Boleslav and raised Gniezno to an archbishopric.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Gniezno",
+     "aliases": [
+      "Gniezno",
+      "Gnesen"
+     ],
+     "type": "LOCATION",
+     "description": "Polish city with the grave of Saint Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "St. Adalbert of Prague",
+     "aliases": [
+      "Saint Adalbert of Prague",
+      "Vojtech",
+      "Adalbert",
+      "Saint Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Prague and ascetic, friend of Otto III, killed as a missionary by the Pruzzi.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Prague",
+     "aliases": [
+      "bishop of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian bishopric that Adalbert abandoned.",
+     "dates": []
+    },
+    {
+     "name": "Willigis of Mainz",
+     "aliases": [
+      "archbishop Willigis of Mainz",
+      "Willigis"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who insisted on Adalbert's return to Prague.",
+     "dates": []
+    },
+    {
+     "name": "Pruzzi",
+     "aliases": [
+      "Pruzzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan Baltic people north-east of Poland who killed Adalbert.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Adalbert",
+     "aliases": [
+      "death of the emperor’s friend and mentor"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the missionary Adalbert by a mob led by a pagan priest.",
+     "dates": []
+    },
+    {
+     "name": "Boleslav the Brave",
+     "aliases": [
+      "Boleslav the Brave",
+      "Boleslav Chrobry",
+      "Boleslav"
+     ],
+     "type": "PERSON",
+     "description": "Son of Mieszko and duke of Poland, received by Otto III as friend and ally.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Gaudentius of Gniezno",
+     "aliases": [
+      "brother of Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Adalbert, ransomed from the Pruzzi, and first archbishop of Gniezno.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Replica of the Holy Lance",
+     "aliases": [
+      "replica of the Holy Lance"
+     ],
+     "type": "ARTIFACT",
+     "description": "Gift of Otto III to Boleslav with a shard of a nail of the cross.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Poznan",
+     "aliases": [
+      "bishop of Poznan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose bishop received Otto III in Gniezno.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Gniezno",
+     "aliases": [
+      "archbishopric of Gniezno"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Polish archbishopric created in 1000, subject only to the pope.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "emperor Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry the Quarrelsome and successor of Otto III.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Wends",
+     "predicate": "started",
+     "category": "conflict",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 14,
+     "evidence": "none more so than the Wends. The rebellion began on July 29, 983"
+    },
+    {
+     "source": "Slavic rebellion of 983",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Havelberg",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 14,
+     "evidence": "the murder of the garrison and the destruction of the cathedral of Havelberg"
+    },
+    {
+     "source": "Slavic rebellion of 983",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Brandenburg Castle",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 18,
+     "evidence": "First, they attack Havelberg and 3 days later the cathedral of Brandenburg goes up in flames"
+    },
+    {
+     "source": "Battle of Capo Colonna",
+     "predicate": "opened the way for",
+     "category": "conflict",
+     "target": "Slavic rebellion of 983",
+     "start_year": 982,
+     "end_year": 983,
+     "paragraph": 14,
+     "evidence": "This defeat and the loss of his army was the moment so many had waited for"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 18,
+     "evidence": "He meets up with the leaders of other Slavic tribes and they decide to strike"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "insulted",
+     "category": "conflict",
+     "target": "Mistivoj",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the daughter of a duke should not be given to a dog"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "asked for a daughter in marriage of",
+     "category": "family",
+     "target": "Bernhard I of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "he had asked the duke Bernhard Billung for the hand of his daughter in marriage"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 32,
+     "evidence": "Mistivoj, the deeply offended leader of the Abodrites"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "burned",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 19,
+     "evidence": "His troops burn Hamburg to the ground"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "defeated near Magdeburg",
+     "category": "conflict",
+     "target": "Mistivoj",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 19,
+     "evidence": "though the margrave Dietrich, the same who had caused so much anger, was able to put them to flight"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Northern March",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 16,
+     "evidence": "Dietrich von Haldensleben, the margrave of the Northern March"
+    },
+    {
+     "source": "Thietmar of Merseburg",
+     "predicate": "accused of brutal oppression",
+     "category": "other",
+     "target": "Dietrich of Haldensleben",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "even Thietmar accuses him of having brutally oppressed the populace in the Northern March"
+    },
+    {
+     "source": "Helmold von Bosau",
+     "predicate": "explained the causes of",
+     "category": "other",
+     "target": "Slavic rebellion of 983",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "According to the chronicler Helmold von Bosau, the trigger for that rebellion was the unwarranted mistreatment of the Slavs"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "March of the Billungs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "who live in the March of the Billungs, across Holstein and Mecklenburg"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle on the Raxa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the leader of the Abodrites had his head put on a spike"
+    },
+    {
+     "source": "Battle near Stendal",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 20,
+     "evidence": "Battle is joined near Stendal and the Slavs are allegedly beaten comprehensively"
+    },
+    {
+     "source": "Battle near Stendal",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Stendal",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 20,
+     "evidence": "Battle is joined near Stendal and the Slavs are allegedly beaten comprehensively"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "started",
+     "category": "conflict",
+     "target": "Danish war of Otto II",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 5,
+     "evidence": "When Otto the Great died in 973, he believed the moment had come"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Danish war of Otto II",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 10,
+     "evidence": "The Danevirke was broken, and Otto II stood inside the now defenceless kingdom"
+    },
+    {
+     "source": "Jarl Haakon of Norway",
+     "predicate": "was a vassal of",
+     "category": "rule_and_office",
+     "target": "Harald Bluetooth",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 8,
+     "evidence": "Jarl Haakon, the ruler of Norway who had become Harald Bluetooth’s vassal"
+    },
+    {
+     "source": "Jarl Haakon of Norway",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Norway",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 8,
+     "evidence": "Jarl Haakon, the ruler of Norway"
+    },
+    {
+     "source": "Jarl Haakon of Norway",
+     "predicate": "was said to have betrayed",
+     "category": "conflict",
+     "target": "Harald Bluetooth",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 10,
+     "evidence": "it was the betrayal by Jarl Haakon, who left in the midst of the fighting"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "added to the empire",
+     "category": "rule_and_office",
+     "target": "Schleswig",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 10,
+     "evidence": "it also brought Schleswig into the empire"
+    },
+    {
+     "source": "Danish war of Otto II",
+     "predicate": "was decided at",
+     "category": "place",
+     "target": "Danevirk",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 10,
+     "evidence": "The Danevirke was broken, and Otto II stood inside the now defenceless kingdom"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "reinforced",
+     "category": "creation",
+     "target": "Danevirk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "he spent much fine gold on reinforcing the defences"
+    },
+    {
+     "source": "Danevirk",
+     "predicate": "began at",
+     "category": "place",
+     "target": "Haithabu",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "goes from the old Danish trading port of Haithabu"
+    },
+    {
+     "source": "Danevirk",
+     "predicate": "blocked access to",
+     "category": "place",
+     "target": "Jutland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "effectively blocking access to the Jutland peninsula"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "aptly named “the Quarrelsome”, duke of Bavaria"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Otto’s cousin, Henry, aptly named “the Quarrelsome”"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Henry the Quarrelsome",
+     "start_year": 973,
+     "end_year": 978,
+     "paragraph": 6,
+     "evidence": "duke of Bavaria, laid claim to the throne"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "put down",
+     "category": "conflict",
+     "target": "Rebellion of Henry the Quarrelsome",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 11,
+     "evidence": "Otto II was able to put down his cousin’s rebellion"
+    },
+    {
+     "source": "Duchy of Bohemia",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "Rebellion of Henry the Quarrelsome",
+     "start_year": 973,
+     "end_year": 978,
+     "paragraph": 7,
+     "evidence": "the dukes of Poland and Bohemia openly supported Henry’s claim to replace Otto II"
+    },
+    {
+     "source": "Duchy of Poland",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "Rebellion of Henry the Quarrelsome",
+     "start_year": 973,
+     "end_year": 978,
+     "paragraph": 7,
+     "evidence": "the dukes of Poland and Bohemia openly supported Henry’s claim to replace Otto II"
+    },
+    {
+     "source": "Lothair of West Francia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Attack on Aachen (980)",
+     "start_year": 980,
+     "end_year": 980,
+     "paragraph": 12,
+     "evidence": "king Lothair of West Francia suddenly attacked Aachen"
+    },
+    {
+     "source": "Attack on Aachen (980)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 980,
+     "end_year": 980,
+     "paragraph": 12,
+     "evidence": "king Lothair of West Francia suddenly attacked Aachen"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "escaped from",
+     "category": "participation",
+     "target": "Attack on Aachen (980)",
+     "start_year": 980,
+     "end_year": 980,
+     "paragraph": 12,
+     "evidence": "Otto II and his glamorous wife, the empress Theophanu, escaped by a hair’s breadth"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Theophanu",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Otto II and his glamorous wife, the empress Theophanu"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Capo Colonna",
+     "start_year": 982,
+     "end_year": 982,
+     "paragraph": 13,
+     "evidence": "At the battle of Capo Colonna or battle of Stilo as some called it, the imperial forces were practically wiped"
+    },
+    {
+     "source": "Henry of Augsburg",
+     "predicate": "was killed at",
+     "category": "participation",
+     "target": "Battle of Capo Colonna",
+     "start_year": 982,
+     "end_year": 982,
+     "paragraph": 13,
+     "evidence": "the bishop Henry of Augsburg, the margrave Gunther of Merseburg"
+    },
+    {
+     "source": "Gunther of Merseburg",
+     "predicate": "was killed at",
+     "category": "participation",
+     "target": "Battle of Capo Colonna",
+     "start_year": 982,
+     "end_year": 982,
+     "paragraph": 13,
+     "evidence": "the bishop Henry of Augsburg, the margrave Gunther of Merseburg"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Assembly of Verona (983)",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 22,
+     "evidence": "In 983 he held an assembly in Verona where the Saxon leaders attended"
+    },
+    {
+     "source": "Assembly of Verona (983)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Verona",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 22,
+     "evidence": "In 983 he held an assembly in Verona where the Saxon leaders attended"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Assembly of Verona (983)",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 22,
+     "evidence": "elect the 3-year-old son of Otto II as king and successor"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "elect the 3-year-old son of Otto II as king and successor"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Otto III",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 23,
+     "evidence": "Otto III travelled north to Aachen for his coronation as king"
+    },
+    {
+     "source": "Coronation of Otto III",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen Cathedral",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 23,
+     "evidence": "If you go to Aachen Cathedral you can still see a railing"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 24,
+     "evidence": "He had died in Rome in mid-December"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Reconquest of the Danevirk",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 25,
+     "evidence": "He saddled up again, retook the Danevirke"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "won back",
+     "category": "conflict",
+     "target": "Schleswig",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 25,
+     "evidence": "Schleswig, too, was lost"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Emperor Otto III",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 26,
+     "evidence": "He gallops down and seizes the royal child"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The child’s mother, the empress Theophanu, and his grandmother, the empress Adelheid"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was grandmother of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The child’s mother, the empress Theophanu, and his grandmother, the empress Adelheid"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "worked against Henry with",
+     "category": "alliance_and_politics",
+     "target": "Empress Theophanu",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 28,
+     "evidence": "were working together with the future pope Sylvester II to build up opposition against Henry’s plans"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Henry the Quarrelsome",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 28,
+     "evidence": "to build up opposition against Henry’s plans"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "promised Lotharingia to",
+     "category": "alliance_and_politics",
+     "target": "Lothair of West Francia",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 29,
+     "evidence": "So Henry promises him the whole duchy in exchange for support"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry the Quarrelsome",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 29,
+     "evidence": "the duke of Bohemia, Boleslaus II and the duke of Poland, Mieszko I"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry the Quarrelsome",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 29,
+     "evidence": "the duke of Bohemia, Boleslaus II and the duke of Poland, Mieszko I"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 32,
+     "evidence": "to his election assembly in Magdeburg"
+    },
+    {
+     "source": "Election assembly of Magdeburg (984)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 32,
+     "evidence": "to his election assembly in Magdeburg"
+    },
+    {
+     "source": "Mistivoj",
+     "predicate": "was invited to",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 32,
+     "evidence": "but also Mistivoj, the deeply offended leader of the Abodrites"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "March of Meissen",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 32,
+     "evidence": "duke Boleslaus of Bohemia had taken possession of the March of Meissen"
+    },
+    {
+     "source": "Bernhard I of Saxony",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Bernward of Hildesheim",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Bio of Merseburg",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Esiko of Merseburg",
+     "predicate": "left in protest",
+     "category": "participation",
+     "target": "Election assembly of Magdeburg (984)",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 33,
+     "evidence": "left the assembly and swore to oppose Henry’s claim to kingship"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bernhard I of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the duke Bernhard of Saxony, son of Hermann Billung"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "became regent for",
+     "category": "rule_and_office",
+     "target": "Emperor Otto III",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 34,
+     "evidence": "in the end Henry gives in and Theophanu becomes regent"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Campaign against Brandenburg (986)",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 37,
+     "evidence": "In 986, little Otto comes along for one of these campaigns and allegedly captured Brandenburg"
+    },
+    {
+     "source": "Campaign against Brandenburg (986)",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Brandenburg Castle",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 37,
+     "evidence": "In 986, little Otto comes along for one of these campaigns and allegedly captured Brandenburg"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Northern March",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "They inhabited the Northern March as well as the eastern part of the March of the Billungs"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "were often allied with",
+     "category": "alliance_and_politics",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "They often ally with Mistivoj’s Abodrites"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "were often allied with",
+     "category": "alliance_and_politics",
+     "target": "Hevellers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "and the Hevellers based around Havelberg"
+    },
+    {
+     "source": "Redarii",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the Redarii, one of the federated members of the Liutzi"
+    },
+    {
+     "source": "Rethra",
+     "predicate": "was located in the land of",
+     "category": "place",
+     "target": "Redarii",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "We know that Rethra was located within the territory of the Redarii"
+    },
+    {
+     "source": "Hodo of Lusatia",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Margrave Hodo of Lusatia seems to have had enough spare capacity to attack the Liutzi"
+    },
+    {
+     "source": "Hodo of Lusatia",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Margrave Hodo of Lusatia"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 41,
+     "evidence": "In Meissen the new margrave, Eckhart I, had taken over in 985"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "drove from Meissen",
+     "category": "conflict",
+     "target": "Boleslaus II of Bohemia",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 41,
+     "evidence": "he had thrown out the Bohemians who had captured Meissen"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Mieszko I of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "a falling out between duke Mieszko of Poland and duke Boleslaus II of Bohemia"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Silesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "regular raids into enemy territory, which included Silesia"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "entering into an alliance with the rebellious pagan Liutzi"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Oda of Haldensleben",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Duke Mieszko I marries Oda von Haldensleben, the daughter of margrave Dietrich"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Oda of Haldensleben",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Oda von Haldensleben, the daughter of margrave Dietrich"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Gunzelin of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "In turn the Polish duke’s daughter marries Gunzelin"
+    },
+    {
+     "source": "Gunzelin of Meissen",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ekkehard I of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Gunzelin, the brother of Margrave Ekkehard of Meissen"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Donation of Poland to the pope",
+     "start_year": 991,
+     "end_year": 992,
+     "paragraph": 45,
+     "evidence": "Mieszko gave the whole of Poland to the pope in 991 or 992"
+    },
+    {
+     "source": "Donation of Poland to the pope",
+     "predicate": "weakened the authority of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 991,
+     "end_year": 992,
+     "paragraph": 45,
+     "evidence": "Mieszko weakens the religious oversight of the archbishopric of Magdeburg"
+    },
+    {
+     "source": "St. Adalbert of Prague",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "became bishop of Prague at a very young age"
+    },
+    {
+     "source": "Boleslaus II of Bohemia",
+     "predicate": "was opposed by the family of",
+     "category": "conflict",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Adalbert’s powerful family was opposing duke Boleslaus of Bohemia"
+    },
+    {
+     "source": "St. Adalbert of Prague",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Adalbert fled to Rome"
+    },
+    {
+     "source": "Willigis of Mainz",
+     "predicate": "insisted on the return of",
+     "category": "church",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the archbishop Willigis of Mainz insisted on Adalbert going back to Prague"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "formed a close bond with",
+     "category": "alliance_and_politics",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Otto III met Adalbert at the synod and almost immediately formed a close bond"
+    },
+    {
+     "source": "St. Adalbert of Prague",
+     "predicate": "was sent as a missionary to",
+     "category": "church",
+     "target": "Pruzzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Adalbert’s condemnation was commuted into a missionary assignment with the Pruzzi"
+    },
+    {
+     "source": "St. Adalbert of Prague",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Adalbert",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "a local mob led by a pagan priest attacked Adalbert"
+    },
+    {
+     "source": "Pruzzi",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Murder of Adalbert",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "a local mob led by a pagan priest attacked Adalbert"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Boleslav the Brave",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the duchy had gone to his son, Boleslav, known in Poland as Boleslav Chrobry"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 50,
+     "evidence": "the duchy had gone to his son, Boleslav, known in Poland as Boleslav Chrobry"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "ransomed the body of",
+     "category": "church",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "He promptly ransoms the body of Adalbert"
+    },
+    {
+     "source": "St. Adalbert of Prague",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Gniezno",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "He brings the body of Adalbert to Gniezno"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Otto III's journey to Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 46,
+     "evidence": "the famous journey Otto III undertakes to Gniezno in the year 1000"
+    },
+    {
+     "source": "Otto III's journey to Gniezno",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 46,
+     "evidence": "the famous journey Otto III undertakes to Gniezno in the year 1000"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "received Otto III on",
+     "category": "participation",
+     "target": "Otto III's journey to Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 54,
+     "evidence": "is welcomed by Boleslav the Brave, duke of Poland"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was said by Polish chronicles to have crowned",
+     "category": "rule_and_office",
+     "target": "Boleslav the Brave",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 55,
+     "evidence": "Otto placed it on Boleslav’s head in a bond of friendship"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "gave to Boleslav",
+     "category": "creation",
+     "target": "Replica of the Holy Lance",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 55,
+     "evidence": "he gives Boleslav a replica of the Holy Lance"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "received",
+     "category": "other",
+     "target": "Replica of the Holy Lance",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 55,
+     "evidence": "he gives Boleslav a replica of the Holy Lance"
+    },
+    {
+     "source": "Bishopric of Poznan",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Otto III's journey to Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 59,
+     "evidence": "At the church he is received by the bishop of Poznan"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Archbishopric of Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 60,
+     "evidence": "Otto declared the elevation of the church of Gniezno to an archbishopric"
+    },
+    {
+     "source": "Archbishopric of Gniezno",
+     "predicate": "removed Poland from the authority of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 60,
+     "evidence": "Otto III removed Poland from the control of the archbishopric of Magdeburg for good"
+    },
+    {
+     "source": "Gaudentius of Gniezno",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 61,
+     "evidence": "is made the first archbishop of Gniezno and thereby the first primate of the Polish church"
+    },
+    {
+     "source": "Gaudentius of Gniezno",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "The brother of Adalbert who had been ransomed by Boleslav"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "none other than the son of Henry the Quarrelsome, and he, the emperor Henry II"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2143 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 99,
+ "title": "Episode 99 - Follow the Money",
+ "url": "https://historyofthegermans.com/2026/01/episode-99-follow-the-money/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that stayed away from the election of 1024 and resented the policy of Konrad II and Henry III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Henry II",
+      "emperor Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Last Ottonian ruler, who died without children.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1024,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Boleslav the Brave",
+     "aliases": [
+      "Boleslav the Brave"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who enlarged Poland, conquered Kiev and crowned himself king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Peace of Bautzen",
+     "aliases": [
+      "Peace of Bautzen"
+     ],
+     "type": "EVENT",
+     "description": "Peace that confirmed Boleslav's control of Lusatia, Moravia and Silesia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1018,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Kiev",
+     "aliases": [
+      "Kiev"
+     ],
+     "type": "LOCATION",
+     "description": "City conquered by Boleslav for his son-in-law and refuge of Bezprym.",
+     "dates": []
+    },
+    {
+     "name": "Kievan Rus",
+     "aliases": [
+      "Kievan Rus"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of the Grand Prince of Kiev, who put Bezprym on the Polish throne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Sviatopolk the Accursed",
+     "aliases": [
+      "Sviatopolk the Accursed"
+     ],
+     "type": "PERSON",
+     "description": "Son-in-law of Boleslav the Brave, for whom Kiev was conquered.",
+     "dates": []
+    },
+    {
+     "name": "Royal election of 1024",
+     "aliases": [
+      "election took place in Kamba"
+     ],
+     "type": "EVENT",
+     "description": "Free election at Kamba that made Konrad II king, without the Saxons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1024,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Kamba",
+     "aliases": [
+      "Kamba"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the royal election of 1024.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Wipo",
+     "aliases": [
+      "Wipo",
+      "chronicler Wipo"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of Konrad II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Emperor Konrad II",
+     "aliases": [
+      "Konrad II",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "First Salian emperor, a warrior who broke Polish power and gave Schleswig to king Knut.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1024,
+       "end_year": 1024
+      },
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Bernhard II of Saxony",
+     "aliases": [
+      "Bernhard Billung",
+      "Duke Bernhard",
+      "duke Bernhard II",
+      "Bernhard II"
+     ],
+     "type": "PERSON",
+     "description": "Billung duke of Saxony, grandson of Hermann, at odds with the archbishop and the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billungs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal family of Saxony that lost Lesum to Konrad II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Mieszko II of Poland",
+     "aliases": [
+      "Mieszko II",
+      "Mieszko"
+     ],
+     "type": "PERSON",
+     "description": "Son of Boleslav, king of Poland who was driven out and later submitted as a duke.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1025,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Mieszko II",
+     "aliases": [
+      "had himself crowned in December 1025"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Gniezno without imperial leave.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1025,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Gniezno",
+     "aliases": [
+      "Gniezno"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the coronation of 1025 and of the relics of Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1025,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "War of Konrad II against Poland",
+     "aliases": [
+      "attack-and-retreat strategy"
+     ],
+     "type": "EVENT",
+     "description": "War that ended with the fall of Mieszko II and the return of Lusatia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1028,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm that broke down after 1031.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Bezprym of Poland",
+     "aliases": [
+      "Bezprym"
+     ],
+     "type": "PERSON",
+     "description": "Half-brother of Mieszko II, put on the throne by Kiev and murdered after a year.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "Royal insignia of Poland",
+     "aliases": [
+      "royal insignia of Poland"
+     ],
+     "type": "ARTIFACT",
+     "description": "Insignia sent to the emperor by Bezprym to give up the royal title.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Merseburg (1033)",
+     "aliases": [
+      "royal assembly in Merseburg"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which Mieszko II submitted to Konrad II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1033,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the royal assembly of 1033.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1033,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Piast dynasty",
+     "aliases": [
+      "Piast dynasty"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Poland, among whose members Konrad II divided the country.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1033,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Casimir I of Poland",
+     "aliases": [
+      "Casimir"
+     ],
+     "type": "PERSON",
+     "description": "Little son of Mieszko II who fled to Konrad II.",
+     "dates": []
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lusatia",
+      "margraviate of Lusatia",
+      "county of Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "March won back by the emperor and united with Meissen under Ekkehard II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Meissen",
+      "margraviate of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March of Ekkehard II that later passed to the Wettins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1032,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard II of Meissen",
+     "aliases": [
+      "Ekkehard II of Meissen",
+      "Eckard",
+      "Ekkehard II"
+     ],
+     "type": "PERSON",
+     "description": "Last margrave of his family, commander on the Polish border, who murdered his brother-in-law for Lusatia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1032,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard I of Meissen",
+     "aliases": [
+      "Margrave Eckard of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of Ekkehard II.",
+     "dates": []
+    },
+    {
+     "name": "Uta of Naumburg",
+     "aliases": [
+      "Uta von Ballenstedt",
+      "Uta",
+      "Uta of Naumburg"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Ekkehard II, famous for her statue in Naumburg.",
+     "dates": []
+    },
+    {
+     "name": "Statue of Uta",
+     "aliases": [
+      "sculpture on the cathedral of Naumburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "One of the most recognisable works of medieval art.",
+     "dates": []
+    },
+    {
+     "name": "Naumburg Cathedral",
+     "aliases": [
+      "cathedral of Naumburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral with the statue of Uta.",
+     "dates": []
+    },
+    {
+     "name": "Dietrich I of Wettin",
+     "aliases": [
+      "Dietrich, count of Wettin",
+      "Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Count of Wettin and margrave of Lusatia, killed by his brother-in-law Ekkehard II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1032,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "Murder of Dietrich of Wettin",
+     "aliases": [
+      "simply killed his brother-in-law"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the new margrave of Lusatia by Ekkehard II.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "House of Wettin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Dietrich that later held Meissen and ruled Saxony as kings until 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1032,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that rose as Poland fell.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Moravia",
+     "aliases": [
+      "Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Land won back by Bohemia from Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Bohemia",
+     "aliases": [
+      "Udalrich"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bohemia, deposed and restored by Konrad II, who blinded his brother Jaromir.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Jaromir of Bohemia",
+     "aliases": [
+      "Jaromir"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Udalrich, made duke by Konrad II and then blinded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1033,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Bretislav I of Bohemia",
+     "aliases": [
+      "Bretislav"
+     ],
+     "type": "PERSON",
+     "description": "Son of Udalrich and one of Bohemia's most powerful rulers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1033,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Bohemian campaign of 1033",
+     "aliases": [
+      "sent an army under the nominal command of his son"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that led to the removal of Udalrich.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1033,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Theft of the relics of St. Adalbert",
+     "aliases": [
+      "steal the relics of St. Adalbert"
+     ],
+     "type": "EVENT",
+     "description": "Removal of the relics from Gniezno by Bretislav.",
+     "dates": []
+    },
+    {
+     "name": "St. Adalbert of Prague",
+     "aliases": [
+      "St. Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Saint whose relics lay in Gniezno.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III",
+      "emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Son of Konrad II, who expanded Goslar and the imperial church and quarrelled with the Saxons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1033,
+       "end_year": 1056
+      },
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Peace of 1047 with Bohemia",
+     "aliases": [
+      "In 1047 Bretislav was forced to make peace with the Poles"
+     ],
+     "type": "EVENT",
+     "description": "Peace between Bohemia and Poland imposed by Henry III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Sweyn Forkbeard",
+     "aliases": [
+      "Sweyn Forkbeard"
+     ],
+     "type": "PERSON",
+     "description": "Father of king Knut.",
+     "dates": []
+    },
+    {
+     "name": "King Knut",
+     "aliases": [
+      "Canute",
+      "king Canute"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of a Viking empire of Denmark, England and Norway and ally of Konrad II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Part of the Viking empire of Knut.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Konrad II",
+     "aliases": [
+      "coronation in Rome in 1027"
+     ],
+     "type": "EVENT",
+     "description": "Coronation at which Konrad II met king Knut.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1027,
+       "end_year": 1027
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the imperial coronation of 1027.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1027
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishop of Hamburg-Bremen",
+      "archbishopric"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that regained control of the Danish bishoprics.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Marriage of Henry III and Gunhilda",
+     "aliases": [
+      "marriage of Konrad II’s son"
+     ],
+     "type": "EVENT",
+     "description": "Marriage that sealed the alliance of Konrad II and Knut.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Gunhilda of Denmark",
+     "aliases": [
+      "Gunhilda",
+      "Kunigunde"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of king Knut and wife of Henry III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [
+      "county of Schleswig"
+     ],
+     "type": "LOCATION",
+     "description": "County given to king Knut by Konrad II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "City with Europe's largest silver mine, close to an imperial capital under Henry III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1005,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Goslar silver mine",
+     "aliases": [
+      "largest silver mine in Europe"
+     ],
+     "type": "LOCATION",
+     "description": "Mine that made Goslar vital for the emperors.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Palace of Goslar",
+     "aliases": [
+      "imperial palace",
+      "The Pfalz"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace built by Henry II and hugely expanded by Henry III.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1005,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "St. Simon and St. Jude in Goslar",
+     "aliases": [
+      "convent of St. Simon and St. Jude"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Convent that was the permanent seat of the imperial chancery under Henry III.",
+     "dates": []
+    },
+    {
+     "name": "Imperial chancery",
+     "aliases": [
+      "imperial chancery",
+      "chancery"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office that got a permanent seat and reliable archives in Goslar.",
+     "dates": []
+    },
+    {
+     "name": "Werla",
+     "aliases": [
+      "Werla",
+      "palace at Werla"
+     ],
+     "type": "LOCATION",
+     "description": "Traditional Saxon palace, sidelined by Goslar and gone by the 15th century.",
+     "dates": []
+    },
+    {
+     "name": "Peace of God (1043)",
+     "aliases": [
+      "Peace of God"
+     ],
+     "type": "EVENT",
+     "description": "Ban on feuds declared by Henry III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1043,
+       "end_year": 1043
+      }
+     ]
+    },
+    {
+     "name": "Adam of Bremen",
+     "aliases": [
+      "Adam von Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who blamed the duke's greed for the failed conversion of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavs pressed for money by duke Bernhard II until they left Christianity.",
+     "dates": []
+    },
+    {
+     "name": "Liutzi",
+     "aliases": [
+      "Liutzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan Slavic federation that proved its innocence in a trial by combat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Pruzzi",
+     "aliases": [
+      "Pruzzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan people who killed two missionary saints.",
+     "dates": []
+    },
+    {
+     "name": "Brun of Querfurt",
+     "aliases": [
+      "Bruno of Querfurth"
+     ],
+     "type": "PERSON",
+     "description": "Missionary killed by the Pruzzi.",
+     "dates": []
+    },
+    {
+     "name": "Liudger, Saxon count",
+     "aliases": [
+      "Liudger"
+     ],
+     "type": "PERSON",
+     "description": "Count killed with 40 comrades by the Liutzi.",
+     "dates": []
+    },
+    {
+     "name": "Trial by combat with the Liutzi",
+     "aliases": [
+      "trial by combat"
+     ],
+     "type": "EVENT",
+     "description": "Judicial duel won by the champion of the pagan Liutzi.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1033,
+       "end_year": 1033
+      }
+     ]
+    },
+    {
+     "name": "Werben Castle",
+     "aliases": [
+      "Werben",
+      "castle of Werben"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress on the Elbe built by Konrad II and taken by the Liutzi.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1033,
+       "end_year": 1033
+      },
+      {
+       "kind": "activity",
+       "start_year": 1034,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "War of Konrad II against the Liutzi",
+     "aliases": [
+      "war with the Liutzi"
+     ],
+     "type": "EVENT",
+     "description": "War in which the imperial army laid waste the land of the Liutzi.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1033,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "Adalbert, archbishop of Hamburg-Bremen",
+      "Adalbert",
+      "archbishop Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop from 1043 who wanted to be patriarch of the north, close to Henry III.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1043,
+       "end_year": 1043
+      },
+      {
+       "kind": "activity",
+       "start_year": 1043,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Counts of Goseck",
+     "aliases": [
+      "counts of Goseck"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Major Saxon clan and counts palatine of Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Lesum",
+     "aliases": [
+      "Lesum"
+     ],
+     "type": "LOCATION",
+     "description": "Royal estate taken from the Billungs by Konrad II, scene of the plot of 1047.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1037,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Plot of Lesum",
+     "aliases": [
+      "Thietmar plans to kill the emperor"
+     ],
+     "type": "EVENT",
+     "description": "Alleged plan of Thietmar Billung to murder Henry III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Thietmar Billung",
+     "aliases": [
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "Brother of duke Bernhard II, accused of planning to kill Henry III and killed in a trial by combat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1047
+      },
+      {
+       "kind": "death",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Arnold, vassal of Thietmar",
+     "aliases": [
+      "Arnold"
+     ],
+     "type": "PERSON",
+     "description": "Vassal who denounced the plot, won the duel and was later killed by Thietmar's son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Trial by combat between Arnold and Thietmar",
+     "aliases": [
+      "another trial by combat"
+     ],
+     "type": "EVENT",
+     "description": "Judicial duel in which Thietmar Billung died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "bishop of Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric that received the lands of Thietmar's son.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kiev",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Boleslav the Brave then turned east and conquered Kiev"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Sviatopolk the Accursed",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "on behalf of his son-in-law, Sviatopolk the Accursed"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Bautzen",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 3,
+     "evidence": "in 1018 he had to conclude the Peace of Bautzen"
+    },
+    {
+     "source": "Peace of Bautzen",
+     "predicate": "confirmed Polish control of",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 3,
+     "evidence": "confirmed Boleslav’s control of Lusatia, Moravia and Silesia"
+    },
+    {
+     "source": "Peace of Bautzen",
+     "predicate": "confirmed Polish control of",
+     "category": "rule_and_office",
+     "target": "Moravia",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 3,
+     "evidence": "confirmed Boleslav’s control of Lusatia, Moravia and Silesia"
+    },
+    {
+     "source": "Royal election of 1024",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kamba",
+     "start_year": 1024,
+     "end_year": 1024,
+     "paragraph": 7,
+     "evidence": "This election took place in Kamba on September 4, 1024"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Royal election of 1024",
+     "start_year": 1024,
+     "end_year": 1024,
+     "paragraph": 14,
+     "evidence": "The new guy, Konrad II, was the diametrical opposite of his predecessor"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Emperor Henry II",
+     "start_year": 1024,
+     "end_year": 1024,
+     "paragraph": 14,
+     "evidence": "The new guy, Konrad II, was the diametrical opposite of his predecessor"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Royal election of 1024",
+     "start_year": 1024,
+     "end_year": 1024,
+     "paragraph": 7,
+     "evidence": "The Saxons do not show up for the election"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "confirmed the special status of",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Saxony was confirmed in its special status"
+    },
+    {
+     "source": "Wipo",
+     "predicate": "reported on",
+     "category": "other",
+     "target": "Royal election of 1024",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Wipo, the usually best-informed of them even says the Saxons had been at Kamba"
+    },
+    {
+     "source": "Bernhard II of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1024,
+     "end_year": 1024,
+     "paragraph": 12,
+     "evidence": "Their duke, Bernhard Billung, was the most powerful"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Mieszko II of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "was succeeded by his son Mieszko II"
+    },
+    {
+     "source": "Mieszko II of Poland",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Mieszko II",
+     "start_year": 1025,
+     "end_year": 1025,
+     "paragraph": 15,
+     "evidence": "Mieszko II, who had himself crowned in December 1025 in Gniezno"
+    },
+    {
+     "source": "Coronation of Mieszko II",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Gniezno",
+     "start_year": 1025,
+     "end_year": 1025,
+     "paragraph": 15,
+     "evidence": "Mieszko II, who had himself crowned in December 1025 in Gniezno"
+    },
+    {
+     "source": "Mieszko II of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1025,
+     "end_year": 1031,
+     "paragraph": 15,
+     "evidence": "was succeeded by his son Mieszko II"
+    },
+    {
+     "source": "Mieszko II of Poland",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of Konrad II against Poland",
+     "start_year": 1028,
+     "end_year": 1028,
+     "paragraph": 16,
+     "evidence": "In 1028 Mieszko II resumes the attack-and-retreat strategy"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of Konrad II against Poland",
+     "start_year": 1028,
+     "end_year": 1028,
+     "paragraph": 16,
+     "evidence": "Mieszko’s modest forces run back home as soon as Konrad II appears"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bezprym of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "he was not the only son of Boleslav"
+    },
+    {
+     "source": "Bezprym of Poland",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Kiev",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "called Bezprym had contested his father’s will and fled to Kiev"
+    },
+    {
+     "source": "Kievan Rus",
+     "predicate": "put on the throne",
+     "category": "rule_and_office",
+     "target": "Bezprym of Poland",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 19,
+     "evidence": "Bezprym was put on the throne by the Grand Prince of Kiev"
+    },
+    {
+     "source": "Bezprym of Poland",
+     "predicate": "was half-brother and rival of",
+     "category": "family",
+     "target": "Mieszko II of Poland",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 19,
+     "evidence": "his half-brother Bezprym was put on the throne"
+    },
+    {
+     "source": "Bezprym of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1031,
+     "end_year": 1032,
+     "paragraph": 19,
+     "evidence": "he was murdered after just a year"
+    },
+    {
+     "source": "Bezprym of Poland",
+     "predicate": "sent to the emperor",
+     "category": "other",
+     "target": "Royal insignia of Poland",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 19,
+     "evidence": "sending him the royal insignia of Poland"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "received",
+     "category": "other",
+     "target": "Royal insignia of Poland",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 19,
+     "evidence": "sending him the royal insignia of Poland"
+    },
+    {
+     "source": "Mieszko II of Poland",
+     "predicate": "submitted to Konrad at",
+     "category": "participation",
+     "target": "Assembly of Merseburg (1033)",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 19,
+     "evidence": "He submitted to Konrad at a royal assembly in Merseburg"
+    },
+    {
+     "source": "Assembly of Merseburg (1033)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 19,
+     "evidence": "He submitted to Konrad at a royal assembly in Merseburg"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "divided among the Piasts",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 20,
+     "evidence": "Konrad ordered Poland to be split up amongst the three surviving members of the Piast dynasty"
+    },
+    {
+     "source": "Piast dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the three surviving members of the Piast dynasty"
+    },
+    {
+     "source": "Mieszko II of Poland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Casimir I of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "his wife and little son, Casimir, fled to the court of Konrad II"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "gave refuge to",
+     "category": "alliance_and_politics",
+     "target": "Casimir I of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "his wife and little son, Casimir, fled to the court of Konrad II"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Ekkehard II of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the last descendant of Margrave Eckard of Meissen, also called Eckard"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Uta of Naumburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "He is most famous for being married to Uta von Ballenstedt"
+    },
+    {
+     "source": "Statue of Uta",
+     "predicate": "depicted",
+     "category": "creation",
+     "target": "Uta of Naumburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Uta von Ballenstedt, whose sculpture on the cathedral of Naumburg"
+    },
+    {
+     "source": "Statue of Uta",
+     "predicate": "was placed in",
+     "category": "place",
+     "target": "Naumburg Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "whose sculpture on the cathedral of Naumburg"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "was a close associate of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Konrad II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "a close associate of Konrad II and later his son Henry III"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Ekkehard II of Meissen. He was one of the most important military commanders on the border"
+    },
+    {
+     "source": "Dietrich I of Wettin",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1032,
+     "end_year": 1032,
+     "paragraph": 22,
+     "evidence": "Dietrich, count of Wettin, had taken over the margraviate of Lusatia"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "committed",
+     "category": "conflict",
+     "target": "Murder of Dietrich of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "and so simply killed his brother-in-law"
+    },
+    {
+     "source": "Dietrich I of Wettin",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Dietrich of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "and so simply killed his brother-in-law"
+    },
+    {
+     "source": "Dietrich I of Wettin",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Ekkehard II of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "In 1032 his brother-in-law, Dietrich, count of Wettin"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Meissen and Lusatia were united under the murderous Ekkehard II"
+    },
+    {
+     "source": "Dietrich I of Wettin",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "in the hands of Dietrich’s descendants, the House of Wettin"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": 1918,
+     "paragraph": 22,
+     "evidence": "in the hands of Dietrich’s descendants, the House of Wettin"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "The duke of Bohemia, Udalrich, had benefited materially from Mieszko’s weakness"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "recaptured",
+     "category": "conflict",
+     "target": "Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "recaptured Moravia, which had been lost to Boleslav the Brave"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Mieszko II of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "He even managed to capture Mieszko"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "led in name",
+     "category": "participation",
+     "target": "Bohemian campaign of 1033",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 25,
+     "evidence": "under the nominal command of his son Henry III to Bohemia"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "deposed",
+     "category": "rule_and_office",
+     "target": "Ulrich of Bohemia",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 25,
+     "evidence": "Udalrich had to submit to Konrad who deposed him"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Jaromir of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Udalrich was replaced by his brother, another Jaromir"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "installed as duke",
+     "category": "rule_and_office",
+     "target": "Jaromir of Bohemia",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 25,
+     "evidence": "Udalrich was replaced by his brother, another Jaromir"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "blinded",
+     "category": "conflict",
+     "target": "Jaromir of Bohemia",
+     "start_year": 1034,
+     "end_year": 1034,
+     "paragraph": 25,
+     "evidence": "Udalrich takes over the whole of the duchy and blinds his brother Jaromir"
+    },
+    {
+     "source": "Ulrich of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bretislav I of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Moravia was given to Udalrich’s son, Bretislav"
+    },
+    {
+     "source": "Bretislav I of Bohemia",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Moravia",
+     "start_year": 1033,
+     "end_year": 1033,
+     "paragraph": 25,
+     "evidence": "Moravia was given to Udalrich’s son, Bretislav"
+    },
+    {
+     "source": "Bretislav I of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Bretislav, was made duke of a now reunified Bohemia"
+    },
+    {
+     "source": "Bretislav I of Bohemia",
+     "predicate": "paid homage to",
+     "category": "rule_and_office",
+     "target": "Emperor Konrad II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "He paid homage to Konrad, provided hostages"
+    },
+    {
+     "source": "Bretislav I of Bohemia",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Theft of the relics of St. Adalbert",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "attack the divided Poland and steal the relics of St. Adalbert from Gniezno"
+    },
+    {
+     "source": "Theft of the relics of St. Adalbert",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Gniezno",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "steal the relics of St. Adalbert from Gniezno"
+    },
+    {
+     "source": "Theft of the relics of St. Adalbert",
+     "predicate": "concerned the remains of",
+     "category": "church",
+     "target": "St. Adalbert of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "steal the relics of St. Adalbert from Gniezno"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "forced on Bohemia",
+     "category": "participation",
+     "target": "Peace of 1047 with Bohemia",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 26,
+     "evidence": "the next emperor Henry III intervened. In 1047 Bretislav was forced to make peace with the Poles"
+    },
+    {
+     "source": "Bretislav I of Bohemia",
+     "predicate": "had to accept",
+     "category": "participation",
+     "target": "Peace of 1047 with Bohemia",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 26,
+     "evidence": "In 1047 Bretislav was forced to make peace with the Poles"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "King Knut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Sweyn Forkbeard and his son Canute created a Viking empire"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Konrad II",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 28,
+     "evidence": "when the two met at his, i.e., Konrad II’s, coronation in Rome in 1027"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial coronation of Konrad II",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 28,
+     "evidence": "when the two met at his, i.e., Konrad II’s, coronation in Rome in 1027"
+    },
+    {
+     "source": "Imperial coronation of Konrad II",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 28,
+     "evidence": "Konrad II’s, coronation in Rome in 1027"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "King Knut",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 28,
+     "evidence": "As part of that alliance, Canute accepted"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "returned the Danish bishoprics to",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 28,
+     "evidence": "the Danish bishoprics returned under the effective control of the archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "married Gunhilda at",
+     "category": "participation",
+     "target": "Marriage of Henry III and Gunhilda",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 29,
+     "evidence": "the marriage of Konrad II’s son, Henry III, to Canute’s daughter Gunhilda"
+    },
+    {
+     "source": "Gunhilda of Denmark",
+     "predicate": "married Henry III at",
+     "category": "participation",
+     "target": "Marriage of Henry III and Gunhilda",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 29,
+     "evidence": "the marriage of Konrad II’s son, Henry III, to Canute’s daughter Gunhilda"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gunhilda of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Canute’s daughter Gunhilda, who was called Kunigunde in Germany"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gunhilda of Denmark",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 29,
+     "evidence": "the marriage of Konrad II’s son, Henry III, to Canute’s daughter Gunhilda"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "gave to Knut",
+     "category": "rule_and_office",
+     "target": "Schleswig",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 29,
+     "evidence": "he offered a truly royal present to king Canute, the county of Schleswig"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the marriage of Konrad II’s son, Henry III"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Imperial Palace of Goslar",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 32,
+     "evidence": "Henry II had already built an imperial palace there in 1005"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "expanded",
+     "category": "creation",
+     "target": "Imperial Palace of Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Henry III hugely expanded the structure"
+    },
+    {
+     "source": "Imperial Palace of Goslar",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 32,
+     "evidence": "Henry II had already built an imperial palace there in 1005"
+    },
+    {
+     "source": "Goslar silver mine",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "it held the largest silver mine in Europe at the time"
+    },
+    {
+     "source": "Imperial chancery",
+     "predicate": "had its permanent seat at",
+     "category": "place",
+     "target": "St. Simon and St. Jude in Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "under Henry III was the permanent seat of the imperial chancery"
+    },
+    {
+     "source": "St. Simon and St. Jude in Goslar",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "next to it stood the convent of St. Simon and St. Jude"
+    },
+    {
+     "source": "Goslar",
+     "predicate": "displaced",
+     "category": "other",
+     "target": "Werla",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "By building out Goslar, the Salians cut Werla out of the equation"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "snubbed the Saxons by avoiding",
+     "category": "conflict",
+     "target": "Werla",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Henry III never came to Werla to pay his respects"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Peace of God (1043)",
+     "start_year": 1043,
+     "end_year": 1043,
+     "paragraph": 39,
+     "evidence": "Henry III had declared a Peace of God in 1043"
+    },
+    {
+     "source": "Bernhard II of Saxony",
+     "predicate": "was in constant conflict with",
+     "category": "conflict",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the animosity between the duke of Saxony, Bernhard Billung, and the archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "Bernhard II of Saxony",
+     "predicate": "extorted money from",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "pressed the Abodrites so hard for money"
+    },
+    {
+     "source": "Adam of Bremen",
+     "predicate": "accused of greed",
+     "category": "other",
+     "target": "Bernhard II of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the avarice of the duke that prevented the conversion of the people"
+    },
+    {
+     "source": "Pruzzi",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Brun of Querfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The Pruzzi had recently killed their second missionary saint, Bruno of Querfurth"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Liudger, Saxon count",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "a Saxon count named Liudger was killed by the Slavs together with 40 of his comrades"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "ordered",
+     "category": "rule_and_office",
+     "target": "Trial by combat with the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "proposed to determine the veracity of the respective claims through a trial by combat"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Trial by combat with the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the Liutzi had not given any reason for the Saxons to attack them"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Werben Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Konrad built a strong fortification at Werben on the Elbe River"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Werben Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the Liutzi had taken the castle of Werben by treachery"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "War of Konrad II against the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Konrad mobilises his army and enters the territory east of the Elbe River"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "were attacked in",
+     "category": "participation",
+     "target": "War of Konrad II against the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "As his army marches around in the lands of the Liutzi, they burn and devastate the lands"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": 1043,
+     "end_year": 1043,
+     "paragraph": 52,
+     "evidence": "The dominant church figure in Saxony after 1043 is Adalbert, archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Goseck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Adalbert was from one of the major Saxon clans, the counts of Goseck"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was a close ally of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Adalbert had a very close relationship with Henry III"
+    },
+    {
+     "source": "Emperor Konrad II",
+     "predicate": "took from the Billungs",
+     "category": "conflict",
+     "target": "Lesum",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 56,
+     "evidence": "Konrad II had taken it off the Billungs under some legal pretext 10 years earlier"
+    },
+    {
+     "source": "Plot of Lesum",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Lesum",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 56,
+     "evidence": "Henry III had gone to a royal estate in Saxony called Lesum"
+    },
+    {
+     "source": "Thietmar Billung",
+     "predicate": "was accused of planning",
+     "category": "conflict",
+     "target": "Plot of Lesum",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 56,
+     "evidence": "Arnold confides in the archbishop that Thietmar plans to kill the emperor"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was the target of",
+     "category": "conflict",
+     "target": "Plot of Lesum",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 56,
+     "evidence": "Arnold confides in the archbishop that Thietmar plans to kill the emperor"
+    },
+    {
+     "source": "Arnold, vassal of Thietmar",
+     "predicate": "revealed",
+     "category": "conflict",
+     "target": "Plot of Lesum",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 56,
+     "evidence": "Arnold confides in the archbishop that Thietmar plans to kill the emperor"
+    },
+    {
+     "source": "Bernhard II of Saxony",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Thietmar Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "duke Bernhard II and his brother Thietmar come around with a large retinue"
+    },
+    {
+     "source": "Arnold, vassal of Thietmar",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Trial by combat between Arnold and Thietmar",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 57,
+     "evidence": "Arnold’s sword sticking out of his back"
+    },
+    {
+     "source": "Thietmar Billung",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Trial by combat between Arnold and Thietmar",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 57,
+     "evidence": "Arnold’s sword sticking out of his back"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "gave the lands of Thietmar's son to",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "his lands are given to the bishop of Halberstadt"
+    }
+   ]
+  }
+ ]
+}

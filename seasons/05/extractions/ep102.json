@@ -1,0 +1,2254 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 102,
+ "title": "Episode 102 - The Great Divide",
+ "url": "https://historyofthegermans.com/2026/01/episode-102-the-great-divide/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King and emperor who failed to subdue the Saxons in fifteen incursions and left the duchy for good.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "the duchy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that broke away from direct imperial rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Conflict between emperor and pope that merged with the Saxon opposition.",
+     "dates": []
+    },
+    {
+     "name": "Surrender of the Saxons (1075)",
+     "aliases": [
+      "surrendered to Henry IV on October 25th"
+     ],
+     "type": "EVENT",
+     "description": "Surrender of the Saxon leaders on 25 October 1075.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Unstrut",
+     "aliases": [
+      "battle on the Unstrut"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Henry IV over the Saxons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto of Northeim",
+      "Otto von Northeim",
+      "Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Greatest general of his time, who led the Saxon army against Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1083
+      },
+      {
+       "kind": "death",
+       "start_year": 1083,
+       "end_year": 1083
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII",
+      "pope Gregory VII",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Pope who excommunicated Henry IV and died in Salerno.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Trebur (1076)",
+     "aliases": [
+      "assembly at Trebur"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that threatened Henry IV with deposition.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Penance at Canossa",
+     "aliases": [
+      "the penance Henry IV did"
+     ],
+     "type": "EVENT",
+     "description": "Penance of Henry IV before Gregory VII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Canossa",
+     "aliases": [
+      "castle of Canossa"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where Henry IV did penance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Harzburg",
+     "aliases": [
+      "Harzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle handed over to the rebels by Otto of Northeim.",
+     "dates": []
+    },
+    {
+     "name": "Assembly of Forchheim",
+     "aliases": [
+      "assembly of Forchheim"
+     ],
+     "type": "EVENT",
+     "description": "Diet that deposed Henry IV, chose Rudolf as anti-king and made the empire an elective monarchy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Forchheim",
+     "aliases": [
+      "Forchheim"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly of 1077.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Rheinfelden",
+     "aliases": [
+      "Rudolf von Rheinfelden",
+      "Rudolf of Rheinfelden",
+      "Rheinfelden",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia and anti-king, who lost his right hand and his life on the Elster.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1077,
+       "end_year": 1080
+      },
+      {
+       "kind": "death",
+       "start_year": 1080,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern duchy whose nobles joined the uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duchy of Bavaria",
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy claimed by both Welf IV and Otto of Northeim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Civil war against Henry IV",
+     "aliases": [
+      "civil war"
+     ],
+     "type": "EVENT",
+     "description": "War of the Saxons and Swabians against Henry IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Elster",
+     "aliases": [
+      "15 October"
+     ],
+     "type": "EVENT",
+     "description": "Battle of 15 October 1080, won by Otto of Northeim, in which Rudolf was mortally wounded.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1080,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Elster",
+     "aliases": [
+      "Elster river",
+      "Elster"
+     ],
+     "type": "LOCATION",
+     "description": "River in Saxony near Leipzig.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1080,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "cathedral of Speyer",
+      "church of Speyer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Shrine of the Salian family, enriched by Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "I. S. Robinson",
+     "aliases": [
+      "I.S. Robinson"
+     ],
+     "type": "PERSON",
+     "description": "Historian quoted on the battle of 1080.",
+     "dates": []
+    },
+    {
+     "name": "Rapoto IV of Cham",
+     "aliases": [
+      "count Rapoto IV of Cham",
+      "Count Rapoto IV of Cham"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the Bavarians, killed on the Elster.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1080,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Henry of Laach",
+     "aliases": [
+      "Count Henry of Laach",
+      "Henry von Laach"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the Lotharingians and later count palatine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1080,
+       "end_year": 1080
+      }
+     ]
+    },
+    {
+     "name": "Vratislav of Bohemia",
+     "aliases": [
+      "Vratislav",
+      "duke of Bohemia, Vratislav"
+     ],
+     "type": "PERSON",
+     "description": "Duke and later king of Bohemia, main ally of Henry IV against the Saxons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1080,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose ruler was raised to king by Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Welf IV of Bavaria",
+     "aliases": [
+      "Welf IV"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and enemy of Otto of Northeim, leader of the Swabian rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1086
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that joined the uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Konrad, son of Henry IV",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Son whom Henry IV offered to the Saxons as king.",
+     "dates": []
+    },
+    {
+     "name": "Hermann of Salm",
+     "aliases": [
+      "Hermann von Salm",
+      "Hermann"
+     ],
+     "type": "PERSON",
+     "description": "Little-known count elected anti-king, ignored by the pope.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1081,
+       "end_year": 1081
+      },
+      {
+       "kind": "activity",
+       "start_year": 1081,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Swabia",
+     "aliases": [
+      "Frederick of Hohenstaufen",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Closest ally and son-in-law of Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1081,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Henry IV",
+     "aliases": [
+      "imperial coronation"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome",
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Magnus of Saxony",
+     "aliases": [
+      "Magnus",
+      "Magnus Billung"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony, lukewarm in the uprising, who joined Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "Siegfried of Northeim",
+     "aliases": [
+      "Siegfried"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto of Northeim.",
+     "dates": []
+    },
+    {
+     "name": "Kuno of Northeim",
+     "aliases": [
+      "Kuno"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto of Northeim who met the bishops in Goslar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1088,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Henry the Fat",
+     "aliases": [
+      "Henry the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto of Northeim and heir of Ekbert, the most important noble in Saxony.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1101,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "House of Wettin",
+      "Wettins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rising family that received Meissen after Ekbert II and held it until 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Eilenburg",
+     "aliases": [
+      "Henry of Eilenburg"
+     ],
+     "type": "PERSON",
+     "description": "Head of the House of Wettin who beat Ekbert II and received Meissen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard II of Meissen",
+     "aliases": [
+      "Ekkehard II"
+     ],
+     "type": "PERSON",
+     "description": "Ruthless margrave who died childless.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Weimar",
+     "aliases": [
+      "counts of Weimar"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that held Meissen for about twenty years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1067,
+       "end_year": 1067
+      }
+     ]
+    },
+    {
+     "name": "Ekbert I of Meissen",
+     "aliases": [
+      "Ekbert I"
+     ],
+     "type": "PERSON",
+     "description": "Count of Brunswick who saved Henry IV from drowning and received Meissen.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1067,
+       "end_year": 1068
+      }
+     ]
+    },
+    {
+     "name": "Ekbert II of Meissen",
+     "aliases": [
+      "Ekbert II",
+      "Ekbert",
+      "Ekbert of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen and count of Brunswick who changed sides again and again and was killed in a mill.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1068,
+       "end_year": 1089
+      },
+      {
+       "kind": "death",
+       "start_year": 1089,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Meissen",
+      "margraviate of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March disputed between Ekbert II and the duke of Bohemia, later given to the Wettins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1067,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [
+      "Brunswick"
+     ],
+     "type": "LOCATION",
+     "description": "County of the Brunones and later capital of the duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1067,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Brunones",
+     "aliases": [
+      "Brunones"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old Saxon family linked to the Salians.",
+     "dates": []
+    },
+    {
+     "name": "Kidnapping of Kaiserswerth",
+     "aliases": [
+      "coup of Kaiserswerth"
+     ],
+     "type": "EVENT",
+     "description": "Coup in which Ekbert I saved the young Henry IV from drowning.",
+     "dates": []
+    },
+    {
+     "name": "Frisia",
+     "aliases": [
+      "Frisia"
+     ],
+     "type": "LOCATION",
+     "description": "County of Ekbert II, given for a time to the bishop of Utrecht.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Utrecht",
+     "aliases": [
+      "bishop of Utrecht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric that received Frisia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Saxon Rebellion (1073-1075)",
+     "aliases": [
+      "Saxon uprising in 1073"
+     ],
+     "type": "EVENT",
+     "description": "Uprising joined by Ekbert II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Hartwig of Magdeburg",
+     "aliases": [
+      "Hartwig",
+      "Hartwig of Magdeburg"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop and leader of the Saxon church party, later the emperor's representative in Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Burchard II of Halberstadt",
+     "aliases": [
+      "Burchard of Halberstadt",
+      "Burchard"
+     ],
+     "type": "PERSON",
+     "description": "Bishop and leader of the Gregorian party, killed at Goslar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishop of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric of Hartwig.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "diocese of Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Diocese attacked by Ekbert II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1088,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Hildesheim",
+     "aliases": [
+      "bishop of Hildesheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Diocese that Udo had to hand over to Ekbert II.",
+     "dates": []
+    },
+    {
+     "name": "Udo of Hildesheim",
+     "aliases": [
+      "Udo of Hildesheim",
+      "bishop Udo of Hildesheim"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who went over to Henry IV and won defectors for him.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Dietrich of Katlenburg",
+     "aliases": [
+      "count Dietrich of Katlenburg",
+      "Count Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Saxon rebel since 1073, killed on suspicion of betrayal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Frederick of Putelendorf",
+     "aliases": [
+      "Frederick of Putelendorf"
+     ],
+     "type": "PERSON",
+     "description": "Count palatine of Saxony, killed on suspicion of defecting.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1085,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Louis the Leaper",
+     "aliases": [
+      "Louis “the Leaper” of Thuringia",
+      "Louis"
+     ],
+     "type": "PERSON",
+     "description": "Count who killed Frederick of Putelendorf, leapt from Giebichenstein and founded the landgraviate of Thuringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "Adalbert, archbishop of Hamburg-Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Uncle of Frederick of Putelendorf.",
+     "dates": []
+    },
+    {
+     "name": "Giebichenstein Castle",
+     "aliases": [
+      "castle of Giebichenstein"
+     ],
+     "type": "LOCATION",
+     "description": "Castle on the Saale from which Louis leapt.",
+     "dates": []
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "landgraviate of Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Princely territory founded by Louis the Leaper.",
+     "dates": []
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "City where Henry IV was received with all honours.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Settlement of Magdeburg (1085)",
+     "aliases": [
+      "received with all the honours"
+     ],
+     "type": "EVENT",
+     "description": "Peace in which the Saxons dropped their anti-king, over after two months.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1085,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Battle of Pleichfeld",
+     "aliases": [
+      "march out to the Pleichfeld"
+     ],
+     "type": "EVENT",
+     "description": "Rout of the imperial army by the Saxons and Swabians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1086,
+       "end_year": 1086
+      }
+     ]
+    },
+    {
+     "name": "Siege of Würzburg",
+     "aliases": [
+      "5 weeks into the siege"
+     ],
+     "type": "EVENT",
+     "description": "Siege by which the rebels tried to join their territories.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1086,
+       "end_year": 1086
+      }
+     ]
+    },
+    {
+     "name": "Würzburg",
+     "aliases": [
+      "Würzburg"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by the rebels and regained by Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1086,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Offer of the Saxon crown to Ekbert II",
+     "aliases": [
+      "king of the Saxons"
+     ],
+     "type": "EVENT",
+     "description": "Promise of the bishops that made the rebellion collapse.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1087,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Killing of Burchard of Halberstadt",
+     "aliases": [
+      "the Gregorian party is another bishop short"
+     ],
+     "type": "EVENT",
+     "description": "Fight in Goslar in which bishop Burchard died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1088,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "City where bishop Burchard was killed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1088,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Eupraxia",
+     "aliases": [
+      "Eupraxia"
+     ],
+     "type": "PERSON",
+     "description": "Widow of the count of Stade and wife of Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Stade",
+     "aliases": [
+      "count of Stade"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Important Saxon family.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Gleichen",
+     "aliases": [
+      "battle at Gleichen"
+     ],
+     "type": "EVENT",
+     "description": "Last victory of Ekbert II over an imperial army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1088,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Killing of Ekbert II",
+     "aliases": [
+      "hid in a mill on the River Selke"
+     ],
+     "type": "EVENT",
+     "description": "Killing of Ekbert II by soldiers of the abbess of Quedlinburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1089,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Adelaide of Quedlinburg",
+     "aliases": [
+      "abbess Adelaide of Quedlinburg"
+     ],
+     "type": "PERSON",
+     "description": "Abbess whose soldiers killed Ekbert II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1089,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg Abbey",
+     "aliases": [
+      "abbess Adelaide of Quedlinburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey headed by Adelaide.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1089,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Gertrude of Brunswick",
+     "aliases": [
+      "Gertrude"
+     ],
+     "type": "PERSON",
+     "description": "Daughter and heir of Ekbert II and wife of Henry the Fat.",
+     "dates": []
+    },
+    {
+     "name": "Richenza of Northeim",
+     "aliases": [
+      "Richenza"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Henry the Fat, who brought great lands to Lothar.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar von Supplinburg"
+     ],
+     "type": "PERSON",
+     "description": "Husband of Richenza, later duke of Saxony and emperor.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle on the Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 4,
+     "evidence": "After the battle on the Unstrut Henry IV had the opportunity to show mercy"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "accepted",
+     "category": "participation",
+     "target": "Surrender of the Saxons (1075)",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 3,
+     "evidence": "The Saxon leaders had surrendered to Henry IV on October 25th"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "administered for Henry IV",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1075,
+     "end_year": 1076,
+     "paragraph": 4,
+     "evidence": "had swapped sides and was now his administrator in Saxony"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the conflict between Henry IV and pope Gregory VII explodes"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Gregory VII responded by first excommunicating and then deposing him"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was a party to",
+     "category": "participation",
+     "target": "Investiture Controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Gregory and Henry had got into a disagreement over who could appoint the archbishop of Milan"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was a party to",
+     "category": "participation",
+     "target": "Investiture Controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Gregory and Henry had got into a disagreement over who could appoint the archbishop of Milan"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was threatened with deposition at",
+     "category": "participation",
+     "target": "Assembly of Trebur (1076)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "At an assembly at Trebur the German magnates ordered him deposed"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "did",
+     "category": "participation",
+     "target": "Penance at Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the penance Henry IV did before Gregory VII at the castle of Canossa"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "received",
+     "category": "participation",
+     "target": "Penance at Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the penance Henry IV did before Gregory VII at the castle of Canossa"
+    },
+    {
+     "source": "Penance at Canossa",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "before Gregory VII at the castle of Canossa"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "handed over to the rebels",
+     "category": "conflict",
+     "target": "Harzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Otto von Northeim changed sides again and handed the Harzburg over to the rebels"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Assembly of Forchheim",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 7,
+     "evidence": "in March 1077 the princes declare Henry IV formally deposed at the assembly of Forchheim"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "was elected anti-king at",
+     "category": "participation",
+     "target": "Assembly of Forchheim",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 7,
+     "evidence": "the election of Rudolf von Rheinfelden, the duke of Swabia, as anti-king"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Assembly of Forchheim",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 7,
+     "evidence": "we do know that Otto von Northeim was an important voice"
+    },
+    {
+     "source": "Assembly of Forchheim",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Forchheim",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 7,
+     "evidence": "at the assembly of Forchheim"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Rudolf von Rheinfelden, the duke of Swabia"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Civil war against Henry IV",
+     "start_year": 1077,
+     "end_year": 1080,
+     "paragraph": 8,
+     "evidence": "The supporters of Rudolf of Rheinfelden are the Saxons"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war against Henry IV",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 8,
+     "evidence": "the support for Henry IV sits mainly in the south"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "was the main rebel base in",
+     "category": "participation",
+     "target": "Civil war against Henry IV",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 8,
+     "evidence": "The supporters of Rudolf of Rheinfelden are the Saxons"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "commanded the army of",
+     "category": "alliance_and_politics",
+     "target": "Rudolf of Rheinfelden",
+     "start_year": 1077,
+     "end_year": 1080,
+     "paragraph": 9,
+     "evidence": "Rheinfelden had the greatest general of the time, Otto von Northeim"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle on the Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 16,
+     "evidence": "the foot soldiers of Otto von Northeim sent the enemy fleeing across the Elster"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle on the Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 16,
+     "evidence": "This sudden reversal was the work of the resourceful Otto von Northeim"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "was mortally wounded in",
+     "category": "participation",
+     "target": "Battle on the Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 17,
+     "evidence": "he found his king mortally wounded, his right hand cut off"
+    },
+    {
+     "source": "Rapoto IV of Cham",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle on the Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 16,
+     "evidence": "the arrival of men bearing the body of Count Rapoto IV of Cham"
+    },
+    {
+     "source": "Henry of Laach",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle on the Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 15,
+     "evidence": "Lothringians commanded by Count Henry of Laach"
+    },
+    {
+     "source": "Battle on the Elster",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Elster",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 13,
+     "evidence": "the two armies met again on the Elster river in Saxony"
+    },
+    {
+     "source": "Battle on the Elster",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Civil war against Henry IV",
+     "start_year": 1080,
+     "end_year": 1080,
+     "paragraph": 13,
+     "evidence": "On October 15th , 1080, the two armies met again"
+    },
+    {
+     "source": "I. S. Robinson",
+     "predicate": "described",
+     "category": "other",
+     "target": "Battle on the Elster",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Here is how the historian I.S. Robinson describes the battle"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made donations to",
+     "category": "church",
+     "target": "Speyer Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he drew up another donation to the cathedral of Speyer"
+    },
+    {
+     "source": "Vratislav of Bohemia",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Henry’s most significant ally in the war with the Saxons was the duke of Bohemia, Vratislav"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "raised to king",
+     "category": "rule_and_office",
+     "target": "Vratislav of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he elevated him to be king of Bohemia"
+    },
+    {
+     "source": "Vratislav of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the duke of Bohemia, Vratislav"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Otto of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "These two men hated each other"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "appointed as duke of Bavaria",
+     "category": "rule_and_office",
+     "target": "Welf IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Henry IV had replaced Otto as duke of Bavaria with Welf IV"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "in case of victory they would get the duchy of Bavaria"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "joined the Saxon uprising as did the House of Welf"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war against Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "his vassals in the south joined the Saxon uprising as did the House of Welf"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konrad, son of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "They could elevate his son Konrad as Saxon king"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "offered as Saxon king",
+     "category": "alliance_and_politics",
+     "target": "Konrad, son of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "They could elevate his son Konrad as Saxon king"
+    },
+    {
+     "source": "Hermann of Salm",
+     "predicate": "succeeded as anti-king",
+     "category": "rule_and_office",
+     "target": "Rudolf of Rheinfelden",
+     "start_year": 1081,
+     "end_year": 1081,
+     "paragraph": 21,
+     "evidence": "an assembly of opposition leaders elected Hermann von Salm"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "refused to endorse",
+     "category": "church",
+     "target": "Hermann of Salm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Gregory did not endorse the new king"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "recognised",
+     "category": "alliance_and_politics",
+     "target": "Hermann of Salm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he would never be king and finally recognised Hermann"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "was son-in-law and ally of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "his closest ally and son-in-law, Frederick of Hohenstaufen"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Henry had taken Rome and managed to effect an imperial coronation"
+    },
+    {
+     "source": "Imperial coronation of Henry IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Henry had taken Rome and managed to effect an imperial coronation"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "There is Magnus, the duke of Saxony"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Siegfried of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the sons of Otto von Northeim, of which there are at least three, Siegfried, Kuno and Henry the Fat"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Kuno of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the sons of Otto von Northeim, of which there are at least three, Siegfried, Kuno and Henry the Fat"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Fat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the sons of Otto von Northeim, of which there are at least three, Siegfried, Kuno and Henry the Fat"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Henry of Eilenburg, head of the House of Wettin"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the man in charge was the ruthless Ekkehard II, who died childless"
+    },
+    {
+     "source": "Counts of Weimar",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": 1067,
+     "paragraph": 25,
+     "evidence": "The county then went to the counts of Weimar, who only lasted about 20 years"
+    },
+    {
+     "source": "Ekbert I of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1067,
+     "end_year": 1068,
+     "paragraph": 25,
+     "evidence": "Meissen is given to Ekbert I when the previous margrave died without male descendants in 1067"
+    },
+    {
+     "source": "Ekbert I of Meissen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Brunones",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "seat of the Brunones, one of the ancient Saxon families"
+    },
+    {
+     "source": "Ekbert I of Meissen",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "it went to Ekbert I, count of Brunswick"
+    },
+    {
+     "source": "Brunones",
+     "predicate": "had their seat at",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "one of several important counties and seat of the Brunones"
+    },
+    {
+     "source": "Ekbert I of Meissen",
+     "predicate": "rescued the king in",
+     "category": "participation",
+     "target": "Kidnapping of Kaiserswerth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "he rescued little Henry IV from drowning at the coup of Kaiserswerth"
+    },
+    {
+     "source": "Ekbert I of Meissen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ekbert II of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "in 1068 his son, Ekbert II takes over"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1068,
+     "end_year": 1068,
+     "paragraph": 26,
+     "evidence": "Not only did he hold the margraviate of Meissen"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "he was also count of Brunswick and count of Frisia"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Frisia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "he was also count of Brunswick and count of Frisia"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Saxon Rebellion (1073-1075)",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 27,
+     "evidence": "So he joined the Saxon uprising in 1073 and fought alongside Otto of Northeim"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "outlawed",
+     "category": "conflict",
+     "target": "Ekbert II of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Ekbert “ shall have no part in the kingdom"
+    },
+    {
+     "source": "Bishopric of Utrecht",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Frisia",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 27,
+     "evidence": "Meissen goes to the duke of Bohemia, Frisia to the bishop of Utrecht"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Rudolf of Rheinfelden",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 28,
+     "evidence": "He regains Meissen and Brunswick and puts his weight behind Rudolf von Rheinfelden"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": null,
+     "end_year": 1104,
+     "paragraph": 30,
+     "evidence": "The main church leaders are Hartwig, archbishop of Magdeburg and Burchard of Halberstadt"
+    },
+    {
+     "source": "Burchard II of Halberstadt",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": 1088,
+     "paragraph": 30,
+     "evidence": "The main church leaders are Hartwig, archbishop of Magdeburg and Burchard of Halberstadt"
+    },
+    {
+     "source": "Udo of Hildesheim",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Hildesheim",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 34,
+     "evidence": "the bishop Udo of Hildesheim, his brother and count Dietrich of Katlenburg were accused"
+    },
+    {
+     "source": "Udo of Hildesheim",
+     "predicate": "went over to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 35,
+     "evidence": "bishop Udo of Hildesheim now definitely supported Henry"
+    },
+    {
+     "source": "Dietrich of Katlenburg",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Ekbert II of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "married to Ekbert of Meissen’s sister"
+    },
+    {
+     "source": "Dietrich of Katlenburg",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "were accused of having opened negotiations with Henry"
+    },
+    {
+     "source": "Louis the Leaper",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Frederick of Putelendorf",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 36,
+     "evidence": "was killed by the count Louis “the Leaper” of Thuringia"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Frederick of Putelendorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Frederick of Putelendorf, a nephew of our old friend Adalbert"
+    },
+    {
+     "source": "Louis the Leaper",
+     "predicate": "succeeded as count palatine",
+     "category": "rule_and_office",
+     "target": "Frederick of Putelendorf",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 36,
+     "evidence": "brought Louis the victim’s job, making him count palatine of Saxony"
+    },
+    {
+     "source": "Louis the Leaper",
+     "predicate": "escaped from",
+     "category": "place",
+     "target": "Giebichenstein Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "jumping into the Saale River from one of the towers of the castle of Giebichenstein"
+    },
+    {
+     "source": "Louis the Leaper",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "He was also the founder of the landgraviate of Thuringia"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was received at",
+     "category": "participation",
+     "target": "Settlement of Magdeburg (1085)",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 38,
+     "evidence": "take a large army to Magdeburg, where he was received with all the honours"
+    },
+    {
+     "source": "Settlement of Magdeburg (1085)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 38,
+     "evidence": "take a large army to Magdeburg, where he was received with all the honours"
+    },
+    {
+     "source": "Hermann of Salm",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Settlement of Magdeburg (1085)",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 38,
+     "evidence": "assembled to depose their useless anti-king Hermann von Salm"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "broke",
+     "category": "conflict",
+     "target": "Settlement of Magdeburg (1085)",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 39,
+     "evidence": "His peace, however, lasted barely two months"
+    },
+    {
+     "source": "Siege of Würzburg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Würzburg",
+     "start_year": 1086,
+     "end_year": 1086,
+     "paragraph": 41,
+     "evidence": "agree to jointly take Würzburg"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "led the Swabians in",
+     "category": "participation",
+     "target": "Siege of Würzburg",
+     "start_year": 1086,
+     "end_year": 1086,
+     "paragraph": 41,
+     "evidence": "They revive their old alliance with the Swabians around Welf IV and agree to jointly take Würzburg"
+    },
+    {
+     "source": "Battle of Pleichfeld",
+     "predicate": "was fought during",
+     "category": "conflict",
+     "target": "Siege of Würzburg",
+     "start_year": 1086,
+     "end_year": 1086,
+     "paragraph": 41,
+     "evidence": "5 weeks into the siege an imperial army appears"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Pleichfeld",
+     "start_year": 1086,
+     "end_year": 1086,
+     "paragraph": 41,
+     "evidence": "the imperials are defeated; not just defeated, but the battle turned into a rout"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "recaptured",
+     "category": "conflict",
+     "target": "Würzburg",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 42,
+     "evidence": "a year later Henry IV is back, Würzburg returned to imperial control"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "went over to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Duke Magnus Billung, after all nominally the leader of the duchy, joins Henry IV"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "swore fealty to",
+     "category": "rule_and_office",
+     "target": "Emperor Henry IV",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 44,
+     "evidence": "Ekbert II goes to the imperial tent, surrenders and swears fealty"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Offer of the Saxon crown to Ekbert II",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 46,
+     "evidence": "promised him they would make him “king of the Saxons”"
+    },
+    {
+     "source": "Burchard II of Halberstadt",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Offer of the Saxon crown to Ekbert II",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 46,
+     "evidence": "promised him they would make him “king of the Saxons”"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "received",
+     "category": "participation",
+     "target": "Offer of the Saxon crown to Ekbert II",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 46,
+     "evidence": "promised him they would make him “king of the Saxons”"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Bishopric of Halberstadt",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 49,
+     "evidence": "swearing eternal fealty and attacked the diocese of Halberstadt"
+    },
+    {
+     "source": "Burchard II of Halberstadt",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Killing of Burchard of Halberstadt",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 49,
+     "evidence": "the Gregorian party is another bishop short"
+    },
+    {
+     "source": "Killing of Burchard of Halberstadt",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 49,
+     "evidence": "somehow the citizens of Goslar and the Halberstadt ministeriales get into a fight"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "was suspected of",
+     "category": "conflict",
+     "target": "Killing of Burchard of Halberstadt",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 49,
+     "evidence": "All fingers point at Ekbert II"
+    },
+    {
+     "source": "Kuno of Northeim",
+     "predicate": "was present in Goslar at",
+     "category": "participation",
+     "target": "Killing of Burchard of Halberstadt",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 49,
+     "evidence": "one of Otto von Northeim’s sons, Kuno, in Goslar"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eupraxia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Henry IV then marries Eupraxia, the widow of the count of Stade"
+    },
+    {
+     "source": "Eupraxia",
+     "predicate": "was widow of a member of",
+     "category": "family",
+     "target": "Counts of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Eupraxia, the widow of the count of Stade"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "represented Henry IV in",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1088,
+     "end_year": 1104,
+     "paragraph": 51,
+     "evidence": "he is made the emperor’s representative in Saxony and Thuringia"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "submitted to",
+     "category": "rule_and_office",
+     "target": "Emperor Henry IV",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 51,
+     "evidence": "Hartwig of Magdeburg is the first to submit"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Gleichen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "he won a battle at Gleichen where he again routed an imperial army"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Udo of Hildesheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "He captured the bishop of Hildesheim, the defector of 1085"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ekbert II of Meissen",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 53,
+     "evidence": "In 1089 Henry of Eilenburg caught up and defeated him"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Killing of Ekbert II",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 53,
+     "evidence": "Ekbert got away and hid in a mill on the River Selke"
+    },
+    {
+     "source": "Adelaide of Quedlinburg",
+     "predicate": "sent the soldiers for",
+     "category": "conflict",
+     "target": "Killing of Ekbert II",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 53,
+     "evidence": "soldiers in the pay of the abbess Adelaide of Quedlinburg found him and killed him"
+    },
+    {
+     "source": "Adelaide of Quedlinburg",
+     "predicate": "was abbess of",
+     "category": "church",
+     "target": "Quedlinburg Abbey",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 53,
+     "evidence": "the abbess Adelaide of Quedlinburg"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 55,
+     "evidence": "That was given to Henry of Eilenburg, whose family, the Wettins, held it until 1918"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1089,
+     "end_year": 1918,
+     "paragraph": 55,
+     "evidence": "whose family, the Wettins, held it until 1918"
+    },
+    {
+     "source": "Ekbert II of Meissen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gertrude of Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "went to his daughter Gertrude, who had married Henry the Fat"
+    },
+    {
+     "source": "Henry the Fat",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gertrude of Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "his daughter Gertrude, who had married Henry the Fat"
+    },
+    {
+     "source": "Gertrude of Brunswick",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Ekbert’s personal wealth, including Brunswick and Frisia, went to his daughter Gertrude"
+    },
+    {
+     "source": "Henry the Fat",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Richenza of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Henry’s daughter Richenza inherited most of these lands"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Richenza of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "when she married Lothar von Supplinburg"
+    }
+   ]
+  }
+ ]
+}

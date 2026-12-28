@@ -1,0 +1,2320 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 95,
+ "title": "Episode 95 - Callous Kings and Murderous Margraves",
+ "url": "https://historyofthegermans.com/2026/01/episode-95-callous-kings-and-murderous-margraves/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Saxons",
+     "aliases": [
+      "the Saxons",
+      "Saxon"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Germanic tribe between the Rhine and the Elbe without king or duke, conquered and converted by Charlemagne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 804
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "old duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy between the Rhine and the Elbe, home of the Ottonian rulers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne",
+      "king of the Franks"
+     ],
+     "type": "PERSON",
+     "description": "King of the Franks who subdued and forcibly converted the Saxons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 804
+      }
+     ]
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind of Corvey",
+      "chronicler Widukind of Corvey"
+     ],
+     "type": "PERSON",
+     "description": "Saxon chronicler of the 10th century, main source on the Saxons and their wars against the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Widukind (Saxon leader)",
+     "aliases": [
+      "child of the forest",
+      "converted rebel Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble who led almost annual rebellions against Charlemagne until his capture and baptism.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 785
+      }
+     ]
+    },
+    {
+     "name": "Saxon Wars of Charlemagne",
+     "aliases": [
+      "campaign in Saxony",
+      "campaign of 772"
+     ],
+     "type": "EVENT",
+     "description": "Conquest and conversion of the Saxons by Charlemagne, with repeated uprisings.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 772,
+       "end_year": 804
+      }
+     ]
+    },
+    {
+     "name": "Irminsul",
+     "aliases": [
+      "Irminsul",
+      "sacred Irminsul"
+     ],
+     "type": "ARTIFACT",
+     "description": "Wooden pillar or tree sacred to the Saxons, believed to hold up the sky.",
+     "dates": []
+    },
+    {
+     "name": "Blood Court of Verden",
+     "aliases": [
+      "Blood Court of Verden"
+     ],
+     "type": "EVENT",
+     "description": "Alleged execution of 4,500 Saxon rebels by Charlemagne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 782,
+       "end_year": 782
+      }
+     ]
+    },
+    {
+     "name": "Verden",
+     "aliases": [
+      "Verden"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the Blood Court and seat of a new Saxon bishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 782,
+       "end_year": 782
+      }
+     ]
+    },
+    {
+     "name": "St. Boniface",
+     "aliases": [
+      "St. Boniface",
+      "Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Anglo-Saxon Benedictine monk who shaped the church in the German lands.",
+     "dates": []
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom north of Saxony, refuge of the Saxon rebel Widukind.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 772,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Paderborn",
+     "aliases": [
+      "Paderborn"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Verden",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Münster",
+     "aliases": [
+      "Münster"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Osnabrück",
+     "aliases": [
+      "Osnabrück"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Hildesheim",
+     "aliases": [
+      "Hildesheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in Saxony after the Frankish conquest.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon bishopric whose bishop had to agree to the creation of Magdeburg.",
+     "dates": []
+    },
+    {
+     "name": "Corvey Abbey",
+     "aliases": [
+      "abbey of Corvey"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great abbey in Saxony, home of the chronicler Widukind.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 815,
+       "end_year": 815
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archdiocese of Hamburg-Bremen",
+      "Hamburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric responsible for northern Saxony, Scandinavia and the Slavic lands on the Baltic.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 831,
+       "end_year": 833
+      },
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Scandinavia",
+     "aliases": [
+      "Scandinavia"
+     ],
+     "type": "LOCATION",
+     "description": "Missionary area of the archbishopric of Hamburg-Bremen.",
+     "dates": []
+    },
+    {
+     "name": "Immedinger",
+     "aliases": [
+      "Immedinger"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most august Saxon noble house, based in Westphalia, tracing its line to the rebel Widukind.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billungs",
+      "Billung family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon noble family around Lüneburg that became dukes of Saxony under Otto II.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [
+      "Lüneburg"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the Billungs in north-eastern Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Liudolfinger",
+     "aliases": [
+      "Liudolfingers",
+      "Ottonian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon family from the Harz that rose to dukes, kings and emperors, later known as Ottonians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 900,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Count Liudolf",
+     "aliases": [
+      "count Liudolf",
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Earliest known ancestor of the Liudolfinger family.",
+     "dates": []
+    },
+    {
+     "name": "Harz Mountains",
+     "aliases": [
+      "Harz Mountains"
+     ],
+     "type": "LOCATION",
+     "description": "Mountain range in Saxony, headquarters of the Liudolfinger.",
+     "dates": []
+    },
+    {
+     "name": "Quedlinburg",
+     "aliases": [
+      "Quedlinburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place on the border to the pagan lands where the Liudolfinger held possessions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 900,
+       "end_year": 900
+      }
+     ]
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "Merseburg",
+      "city of Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Border city that came to the Ottonians through Henry the Fowler's first wife and became Gero's headquarters.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 900,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Carolingian Empire",
+     "aliases": [
+      "Carolingian empire",
+      "great empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire of Charlemagne, split into three kingdoms in 843.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "East Francia",
+     "aliases": [
+      "East Francia",
+      "kingdom of East Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern kingdom that emerged from the Carolingian Empire.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "West Francia",
+     "aliases": [
+      "West Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Western kingdom that emerged from the Carolingian Empire.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Lotharingia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Middle kingdom that emerged from the Carolingian Empire.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Division of the Carolingian Empire",
+     "aliases": [
+      "split into three subkingdoms"
+     ],
+     "type": "EVENT",
+     "description": "Partition of the Frankish empire into West Francia, Lotharingia and East Francia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Wends",
+     "aliases": [
+      "Wends",
+      "Winedi",
+      "Slavic tribes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon name for the Slavic peoples who settled east of the Elbe in the 6th and 7th centuries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 660,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Chronicle of Fredegar",
+     "aliases": [
+      "chronicle of Fredegar"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle with the first western mention of the Slavs.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 660,
+       "end_year": 660
+      }
+     ]
+    },
+    {
+     "name": "Vikings",
+     "aliases": [
+      "Vikings",
+      "Danish Vikings"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Scandinavian raiders who attacked the coasts from Hamburg to Brittany.",
+     "dates": []
+    },
+    {
+     "name": "Magyars",
+     "aliases": [
+      "Magyars",
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People settled in the Hungarian plain who raided Bavaria and Italy until 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 933,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Otto the Venerable",
+     "aliases": [
+      "Otto the Venerable"
+     ],
+     "type": "PERSON",
+     "description": "Often counted as the first duke of the Saxons.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 830,
+       "end_year": 830
+      },
+      {
+       "kind": "death",
+       "start_year": 912,
+       "end_year": 912
+      }
+     ]
+    },
+    {
+     "name": "Brun of Saxony",
+     "aliases": [
+      "Brun"
+     ],
+     "type": "PERSON",
+     "description": "Older brother of Otto the Venerable who died in a battle against Danish Vikings.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Arnulf of Carinthia",
+     "aliases": [
+      "Arnulf of Kärnten"
+     ],
+     "type": "PERSON",
+     "description": "Ruler whose court had close links to the Liudolfinger.",
+     "dates": []
+    },
+    {
+     "name": "Henry I the Fowler",
+     "aliases": [
+      "Henry the Fowler",
+      "Henry I",
+      "Henry I “the Fowler”"
+     ],
+     "type": "PERSON",
+     "description": "First Ottonian king of East Francia, who reformed the army and subdued Slavic tribes.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 919,
+       "end_year": 919
+      },
+      {
+       "kind": "activity",
+       "start_year": 928,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "Otto I",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry the Fowler, king from 936 and emperor, who organised the eastern border and founded Magdeburg.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": 973
+      },
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Burgenordnung",
+     "aliases": [
+      "Burgenordnung"
+     ],
+     "type": "ARTIFACT",
+     "description": "Laws of Henry the Fowler on border castles manned by trained soldiers.",
+     "dates": []
+    },
+    {
+     "name": "Slavic campaign of Henry the Fowler",
+     "aliases": [
+      "aggressive strategy against the Wends"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that forced most Slavic tribes between Elbe and Oder to pay tribute.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 928,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Hevellers",
+     "aliases": [
+      "Hevellers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic tribe with its castle in Brandenburg, defeated in 928.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 928,
+       "end_year": 928
+      }
+     ]
+    },
+    {
+     "name": "Brandenburg Castle",
+     "aliases": [
+      "castle in Brandenburg",
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the Hevellers taken by Henry the Fowler, later a bishop's seat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 928,
+       "end_year": 948
+      }
+     ]
+    },
+    {
+     "name": "Daleminzians",
+     "aliases": [
+      "Daleminzians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic group around today's Leipzig and Dresden, defeated by Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 928,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the Bohemian ruler, reached by Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus I of Bohemia",
+     "aliases": [
+      "Good King Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of the Bohemians forced into submission by Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Redarii",
+     "aliases": [
+      "Redarii"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic tribe that rebelled against the harsh tribute.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of the Redarii",
+     "aliases": [
+      "sort out the Redarii"
+     ],
+     "type": "EVENT",
+     "description": "Revolt in which the Redarii took Walsleben and were beaten by the new armoured cavalry.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Walsleben",
+     "aliases": [
+      "Walsleben",
+      "castle at Walsleben"
+     ],
+     "type": "LOCATION",
+     "description": "Saxon castle taken by the Redarii.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Battle of Riade (933)",
+     "aliases": [
+      "battle of Riade"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Henry the Fowler over the Hungarians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 933,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Danish campaign of 935",
+     "aliases": [
+      "army against the Danes"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of Henry the Fowler that secured the northern border.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 935,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Lechfeld (955)",
+     "aliases": [
+      "battle on the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Otto I that ended the Hungarian raids.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "Stephen I",
+      "Saint Stephen of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King under whom the Hungarians converted to Christianity.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung",
+      "Hermann"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the northern Elbe border and proxy of Otto I in Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Gero",
+      "Margrave Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who conquered the lands between Elbe and Oder for Otto I with brutal methods.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Wichmann the Elder",
+     "aliases": [
+      "Wichmann"
+     ],
+     "type": "PERSON",
+     "description": "Older brother of Hermann Billung, passed over for the command on the border.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Wichmann the Younger",
+     "aliases": [
+      "Wichmann’s son"
+     ],
+     "type": "PERSON",
+     "description": "Son of Wichmann who sided with the Slavs against his uncle Hermann Billung.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic tribe under loose control of Hermann Billung.",
+     "dates": []
+    },
+    {
+     "name": "Thankmar",
+     "aliases": [
+      "Thankmar"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry the Fowler from an annulled marriage who lost Merseburg to Gero.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor under whom the Billungs became dukes of Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Gero's feast",
+     "aliases": [
+      "lavish feast"
+     ],
+     "type": "EVENT",
+     "description": "Banquet at which Gero had 30 Slavic leaders murdered.",
+     "dates": []
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lusatia",
+      "Mark Lausitz",
+      "March of Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "March around Cottbus carved out of Gero's march.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Gernrode Abbey",
+     "aliases": [
+      "abbey of Gernrode",
+      "Gernrode"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey founded by Gero, with an impressive early Ottonian church.",
+     "dates": []
+    },
+    {
+     "name": "March of Gero",
+     "aliases": [
+      "march of Gero"
+     ],
+     "type": "LOCATION",
+     "description": "Vast conquered territory east of the Elbe, divided into five parts after Gero's death.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Northern March",
+     "aliases": [
+      "Northern March"
+     ],
+     "type": "LOCATION",
+     "description": "March roughly equal to modern Brandenburg, split off from the march of Gero.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 948,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Dietrich of Haldensleben",
+     "aliases": [
+      "Count Dietrich of Haldensleben"
+     ],
+     "type": "PERSON",
+     "description": "Count who received the Northern March.",
+     "dates": []
+    },
+    {
+     "name": "Hodo of Lusatia",
+     "aliases": [
+      "Hodo"
+     ],
+     "type": "PERSON",
+     "description": "First margrave of Lusatia.",
+     "dates": []
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "margraviate of Meissen",
+      "Meissen",
+      "March of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March roughly equal to modern Saxony, which absorbed the marches of Merseburg and Zeitz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "March of Merseburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small march soon absorbed by Meissen.",
+     "dates": []
+    },
+    {
+     "name": "March of Zeitz",
+     "aliases": [
+      "Zeitz"
+     ],
+     "type": "LOCATION",
+     "description": "Small march soon absorbed by Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Thietmar of Meissen",
+     "aliases": [
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "One of the first margraves of Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Rikdag of Meissen",
+     "aliases": [
+      "Rikdag"
+     ],
+     "type": "PERSON",
+     "description": "One of the first margraves of Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Ekkehard I of Meissen",
+     "aliases": [
+      "Eckard I"
+     ],
+     "type": "PERSON",
+     "description": "Third margrave of Meissen.",
+     "dates": []
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "March of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "March equal to Mecklenburg-Vorpommern, under loose Saxon control.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 982,
+       "end_year": 982
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Brandenburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in the Northern March.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 948,
+       "end_year": 948
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Havelberg",
+     "aliases": [
+      "Havelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded in the Northern March.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 948,
+       "end_year": 948
+      }
+     ]
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar of Merseburg",
+      "chronicler Thietmar of Merseburg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Merseburg and chronicler.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishopric of Magdeburg",
+      "Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric founded by Otto I for the mission in the east.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz",
+      "Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric responsible for the east before Magdeburg was founded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Merseburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric promised by Otto I before the Lechfeld and placed under Magdeburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Meissen",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric under Magdeburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Zeitz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric under Magdeburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Schleswig",
+     "aliases": [
+      "Schleswig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Danish bishopric under Hamburg-Bremen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Ribe",
+     "aliases": [
+      "Ribe"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Danish bishopric under Hamburg-Bremen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Aarhus",
+     "aliases": [
+      "Aarhus"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Danish bishopric under Hamburg-Bremen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Oldenburg",
+     "aliases": [
+      "bishopric of Oldenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric in the March of the Billungs under Hamburg-Bremen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charlemagne",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Saxon Wars of Charlemagne",
+     "start_year": 772,
+     "end_year": 804,
+     "paragraph": 15,
+     "evidence": "the mighty king of the Franks crossed the Rhine on some trumped-up pretext in 772"
+    },
+    {
+     "source": "Saxon Wars of Charlemagne",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Saxons",
+     "start_year": 772,
+     "end_year": 804,
+     "paragraph": 19,
+     "evidence": "until by 804 all Saxon tribes had been defeated and baptised"
+    },
+    {
+     "source": "Saxon Wars of Charlemagne",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Duchy of Saxony",
+     "start_year": 772,
+     "end_year": 804,
+     "paragraph": 3,
+     "evidence": "the year when Charlemagne takes his troops into Saxony hell-bent on turning these pagan tribesmen into good Christians"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Irminsul",
+     "start_year": 772,
+     "end_year": 772,
+     "paragraph": 16,
+     "evidence": "He felled the sacred Irminsul"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "worshipped at",
+     "category": "church",
+     "target": "Irminsul",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "a wooden pillar or tree that the Saxons believe held up the sky"
+    },
+    {
+     "source": "Widukind (Saxon leader)",
+     "predicate": "led rebellions against",
+     "category": "conflict",
+     "target": "Charlemagne",
+     "start_year": 772,
+     "end_year": 785,
+     "paragraph": 18,
+     "evidence": "In the ensuing decade Widukind led almost annual rebellions against the Franks"
+    },
+    {
+     "source": "Widukind (Saxon leader)",
+     "predicate": "organised resistance from",
+     "category": "place",
+     "target": "Denmark",
+     "start_year": 772,
+     "end_year": 772,
+     "paragraph": 18,
+     "evidence": "organised resistance from across the border in Denmark"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Blood Court of Verden",
+     "start_year": 782,
+     "end_year": 782,
+     "paragraph": 18,
+     "evidence": "Charlemagne retaliated by holding what was later known as the Blood Court of Verden"
+    },
+    {
+     "source": "Blood Court of Verden",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Verden",
+     "start_year": 782,
+     "end_year": 782,
+     "paragraph": 18,
+     "evidence": "what was later known as the Blood Court of Verden"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Widukind (Saxon leader)",
+     "start_year": 785,
+     "end_year": 785,
+     "paragraph": 19,
+     "evidence": "Charlemagne managed to capture Widukind in 785"
+    },
+    {
+     "source": "St. Boniface",
+     "predicate": "founded bishoprics and monasteries among the neighbours of",
+     "category": "church",
+     "target": "Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Boniface founded bishoprics and monasteries across the German lands"
+    },
+    {
+     "source": "Bishopric of Paderborn",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Bremen",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Verden",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Münster",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Osnabrück",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Hildesheim",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Bishopric of Halberstadt",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "New bishoprics in Paderborn, Bremen, Verden, Münster, Osnabrück, Hildesheim and Halberstadt were founded"
+    },
+    {
+     "source": "Corvey Abbey",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Duchy of Saxony",
+     "start_year": 815,
+     "end_year": 815,
+     "paragraph": 20,
+     "evidence": "The great abbey of Corvey was established in 815"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "was responsible for the mission in",
+     "category": "church",
+     "target": "Scandinavia",
+     "start_year": 831,
+     "end_year": 831,
+     "paragraph": 20,
+     "evidence": "with responsibility for Northern Saxony as well as for all of Scandinavia"
+    },
+    {
+     "source": "Widukind (Saxon leader)",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Immedinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "they could trace their lineage back to the converted rebel Widukind"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "whose centre was in the north-east around what is now Lüneburg"
+    },
+    {
+     "source": "Count Liudolf",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Liudolfinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "so called after their earliest known ancestor, count Liudolf"
+    },
+    {
+     "source": "Liudolfinger",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Harz Mountains",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "They had established their headquarters in the Harz Mountains"
+    },
+    {
+     "source": "Liudolfinger",
+     "predicate": "held possessions at",
+     "category": "place",
+     "target": "Quedlinburg",
+     "start_year": 900,
+     "end_year": 900,
+     "paragraph": 25,
+     "evidence": "stretched down towards the border to the pagan lands at Quedlinburg and Merseburg"
+    },
+    {
+     "source": "Division of the Carolingian Empire",
+     "predicate": "divided",
+     "category": "rule_and_office",
+     "target": "Carolingian Empire",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 26,
+     "evidence": "in 843 the great empire had split into three subkingdoms, West Francia, Lothringia and East Francia"
+    },
+    {
+     "source": "Division of the Carolingian Empire",
+     "predicate": "created",
+     "category": "creation",
+     "target": "East Francia",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 26,
+     "evidence": "in 843 the great empire had split into three subkingdoms, West Francia, Lothringia and East Francia"
+    },
+    {
+     "source": "Division of the Carolingian Empire",
+     "predicate": "created",
+     "category": "creation",
+     "target": "West Francia",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 26,
+     "evidence": "in 843 the great empire had split into three subkingdoms, West Francia, Lothringia and East Francia"
+    },
+    {
+     "source": "Division of the Carolingian Empire",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Lotharingia",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 26,
+     "evidence": "in 843 the great empire had split into three subkingdoms, West Francia, Lothringia and East Francia"
+    },
+    {
+     "source": "Chronicle of Fredegar",
+     "predicate": "first mentioned in the west",
+     "category": "other",
+     "target": "Wends",
+     "start_year": 660,
+     "end_year": 660,
+     "paragraph": 28,
+     "evidence": "In Western sources their first mention is in the chronicle of Fredegar from 660"
+    },
+    {
+     "source": "Wends",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "For the Saxons the biggest challenge was what they called the Wends"
+    },
+    {
+     "source": "Otto the Venerable",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "is often counted as the first duke of the Saxons"
+    },
+    {
+     "source": "Otto the Venerable",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liudolfinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "it is the family of the Liudolfingers that rises to the occasion. Otto the Venerable"
+    },
+    {
+     "source": "Brun of Saxony",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Otto the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "after his older brother Brun had died in a battle against Danish Vikings"
+    },
+    {
+     "source": "Vikings",
+     "predicate": "killed in battle",
+     "category": "conflict",
+     "target": "Brun of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "his older brother Brun had died in a battle against Danish Vikings"
+    },
+    {
+     "source": "Liudolfinger",
+     "predicate": "was connected to the court of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Arnulf of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "into the imperial court of Arnulf of Kärnten"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "East Francia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 31,
+     "evidence": "the Liudolfingers rose first to king of East Francia under Henry the Fowler"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Liudolfinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the Liudolfingers rose first to king of East Francia under Henry the Fowler"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Burgenordnung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "He promulgated a set of new laws commonly known as the Burgenordnung"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Slavic campaign of Henry the Fowler",
+     "start_year": 928,
+     "end_year": 929,
+     "paragraph": 38,
+     "evidence": "he begins an aggressive strategy against the Wends in 928"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Hevellers",
+     "start_year": 928,
+     "end_year": 928,
+     "paragraph": 38,
+     "evidence": "He first defeats the Slavic tribe of the Hevellers in 928"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Brandenburg Castle",
+     "start_year": 928,
+     "end_year": 928,
+     "paragraph": 38,
+     "evidence": "He occupies their castle in Brandenburg after a long winter siege"
+    },
+    {
+     "source": "Hevellers",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Brandenburg Castle",
+     "start_year": 928,
+     "end_year": 928,
+     "paragraph": 38,
+     "evidence": "He occupies their castle in Brandenburg after a long winter siege"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Daleminzians",
+     "start_year": 928,
+     "end_year": 929,
+     "paragraph": 38,
+     "evidence": "The same happens to the Daleminzians"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "forced into submission",
+     "category": "conflict",
+     "target": "Wenceslaus I of Bohemia",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 38,
+     "evidence": "the man we know as Good King Wenceslaus, into submission"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "marched to",
+     "category": "conflict",
+     "target": "Prague",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 38,
+     "evidence": "he moves on to Prague"
+    },
+    {
+     "source": "Slavic campaign of Henry the Fowler",
+     "predicate": "imposed tribute on",
+     "category": "conflict",
+     "target": "Wends",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 38,
+     "evidence": "In 929 he has forced most of the Slavic tribes living between Elbe and Oder to pay tribute"
+    },
+    {
+     "source": "Redarii",
+     "predicate": "started",
+     "category": "conflict",
+     "target": "Rebellion of the Redarii",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 39,
+     "evidence": "that one tribe, the Redarii, immediately rebelled"
+    },
+    {
+     "source": "Redarii",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Walsleben",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 39,
+     "evidence": "attacked a Saxon castle at Walsleben, which they took over"
+    },
+    {
+     "source": "Rebellion of the Redarii",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Walsleben",
+     "start_year": 929,
+     "end_year": 929,
+     "paragraph": 39,
+     "evidence": "attacked a Saxon castle at Walsleben, which they took over"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Riade (933)",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 41,
+     "evidence": "he confronted the Hungarians and defeated them in 933 at the battle of Riade"
+    },
+    {
+     "source": "Magyars",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Riade (933)",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 41,
+     "evidence": "he confronted the Hungarians and defeated them in 933 at the battle of Riade"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Danish campaign of 935",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 41,
+     "evidence": "He finally led an army against the Danes in 935"
+    },
+    {
+     "source": "Danish campaign of 935",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Denmark",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 41,
+     "evidence": "He finally led an army against the Danes in 935, securing the northern border"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "fell to Henry’s son, Otto I, usually called the Great"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle on the Lechfeld (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 42,
+     "evidence": "Otto I defeated the Hungarians in the battle on the Lechfeld in 955"
+    },
+    {
+     "source": "Magyars",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle on the Lechfeld (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 42,
+     "evidence": "Otto I defeated the Hungarians in the battle on the Lechfeld in 955"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "ruled at the conversion of",
+     "category": "church",
+     "target": "Magyars",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 42,
+     "evidence": "converted to Christianity under their great king Stephen I"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "appointed as border commander",
+     "category": "rule_and_office",
+     "target": "Hermann Billung",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 44,
+     "evidence": "The northern section along the Elbe River from Hamburg to Dannenberg was granted to Hermann Billung"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "appointed as margrave",
+     "category": "rule_and_office",
+     "target": "Margrave Gero",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 44,
+     "evidence": "whilst the whole of the border south of there was granted to a man we only know as Margrave Gero"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Hermann Billung came from the Billung family"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "His older brother, Wichmann, was also a powerful and brave man"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wichmann the Younger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Wichmann’s son, also called Wichmann"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "was rival of",
+     "category": "conflict",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The rivalry with Wichmann and later on, Wichmann’s son, also called Wichmann, preoccupied Hermann Billung"
+    },
+    {
+     "source": "Wichmann the Younger",
+     "predicate": "fought with the Slavs against",
+     "category": "conflict",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the Wichmanns would at times go across the border and fight with the Slavs against Hermann’s forces"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "imposed tribute on",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "They did pay tribute all right but would occasionally rise up"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "imposed tribute on",
+     "category": "conflict",
+     "target": "Redarii",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "namely the Abodrites and Redarii. They did pay tribute all right"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "represented in Saxony",
+     "category": "rule_and_office",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "would make him his proxy during periods he was absent from Saxony"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "ruled as dukes",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Only under Otto II will the Billungs rise to become actual dukes of Saxony"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "raised to dukes",
+     "category": "rule_and_office",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Only under Otto II will the Billungs rise to become actual dukes of Saxony"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "described",
+     "category": "other",
+     "target": "Margrave Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Gero was again a perfect warrior in Widukind’s telling"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "described",
+     "category": "other",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Widukind describes Hermann Billung as a noble, diligent and quite prudent man"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Corvey Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the chronicler Widukind of Corvey, who lived in the 10th century"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "He was given Merseburg as his headquarters"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Thankmar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Henry the Fowler’s son from this marriage, Thankmar"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "lost to Gero",
+     "category": "conflict",
+     "target": "Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "When Otto passed it to Gero, Thankmar lost it completely"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "ordered the murders at",
+     "category": "conflict",
+     "target": "Gero's feast",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "he invited 30 Slavic leaders to a lavish feast, only to have them all murdered"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Gero and Otto had defeated an army of Abodrites and had beheaded their king"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Gero and Otto had defeated an army of Abodrites and had beheaded their king"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "In particular in Lusatia, the Lausitz in German"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Gernrode Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "upon his return founded the abbey of Gernrode"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": 936,
+     "end_year": 964,
+     "paragraph": 56,
+     "evidence": "Gero operated as margrave for 28 years"
+    },
+    {
+     "source": "Northern March",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the enormous march of Gero was divided into five separate units"
+    },
+    {
+     "source": "March of Lusatia",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the enormous march of Gero was divided into five separate units"
+    },
+    {
+     "source": "March of Meissen",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the enormous march of Gero was divided into five separate units"
+    },
+    {
+     "source": "March of Merseburg",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the enormous march of Gero was divided into five separate units"
+    },
+    {
+     "source": "March of Zeitz",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "March of Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the enormous march of Gero was divided into five separate units"
+    },
+    {
+     "source": "Dietrich of Haldensleben",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Northern March",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "went to a Count Dietrich of Haldensleben"
+    },
+    {
+     "source": "Hodo of Lusatia",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "This land was given to a certain Hodo"
+    },
+    {
+     "source": "March of Meissen",
+     "predicate": "absorbed",
+     "category": "rule_and_office",
+     "target": "March of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Zeitz and Merseburg, were relatively quickly subsumed into the margraviate of Meissen"
+    },
+    {
+     "source": "March of Meissen",
+     "predicate": "absorbed",
+     "category": "rule_and_office",
+     "target": "March of Zeitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Zeitz and Merseburg, were relatively quickly subsumed into the margraviate of Meissen"
+    },
+    {
+     "source": "Thietmar of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "The first two margraves are not particularly relevant, Thietmar and Rikdag"
+    },
+    {
+     "source": "Rikdag of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "The first two margraves are not particularly relevant, Thietmar and Rikdag"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "but the third, Eckard I, will feature quite a bit in the next few episodes"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Bishopric of Brandenburg",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 65,
+     "evidence": "specifically in Brandenburg and in Havelberg in 948"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Bishopric of Havelberg",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 65,
+     "evidence": "specifically in Brandenburg and in Havelberg in 948"
+    },
+    {
+     "source": "Bishopric of Brandenburg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Northern March",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 65,
+     "evidence": "The first set were established in the Northern March"
+    },
+    {
+     "source": "Bishopric of Havelberg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Northern March",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 65,
+     "evidence": "The first set were established in the Northern March"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded, by an oath before the Lechfeld,",
+     "category": "creation",
+     "target": "Bishopric of Merseburg",
+     "start_year": 955,
+     "end_year": 968,
+     "paragraph": 65,
+     "evidence": "he would establish a bishopric in the city of Merseburg"
+    },
+    {
+     "source": "Thietmar of Merseburg",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "the chronicler Thietmar of Merseburg, who, well, was bishop of Merseburg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "he was granted the right to erect a new archbishopric in Magdeburg"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "delayed the creation of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 955,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "It took him 13 years of hard horse-trading first with the archbishop of Mainz"
+    },
+    {
+     "source": "Bishopric of Halberstadt",
+     "predicate": "delayed the creation of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 955,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "and then with his colleague in Halberstadt"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Merseburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "a new archbishopric in Magdeburg and three smaller bishoprics in Merseburg, Meissen and Zeitz"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Meissen",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "a new archbishopric in Magdeburg and three smaller bishoprics in Merseburg, Meissen and Zeitz"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Zeitz",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "a new archbishopric in Magdeburg and three smaller bishoprics in Merseburg, Meissen and Zeitz"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Schleswig",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "Schleswig, Ribe and Aarhus were put under his control"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Ribe",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "Schleswig, Ribe and Aarhus were put under his control"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Aarhus",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "Schleswig, Ribe and Aarhus were put under his control"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "had authority over",
+     "category": "church",
+     "target": "Bishopric of Oldenburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "as was the bishopric of Oldenburg in the March of the Billungs"
+    },
+    {
+     "source": "Bishopric of Oldenburg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "March of the Billungs",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 70,
+     "evidence": "the bishopric of Oldenburg in the March of the Billungs"
+    }
+   ]
+  }
+ ]
+}
