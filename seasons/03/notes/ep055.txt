@@ -1,0 +1,106 @@
+E|Frederick Barbarossa|PERSON|Barbarossa;Frederick|Emperor who used Roman law to claim full power over Italy.|activity:1158
+E|Milan|LOCATION|Milan|Defeated city that had milder terms than the new laws.|activity:1158
+E|Monza|LOCATION|Monza|City where Conrad III had been crowned king of Italy.|activity:1158
+E|Conrad III|PERSON||Uncle of Barbarossa crowned at Monza.|
+E|Assembly of Roncaglia (1158)|EVENT|Imperial Assembly on the fields of Roncaglia;assembly in Roncaglia|Assembly of 11 November 1158 at which the laws were sworn.|event:1158
+E|Roncaglia|LOCATION|fields of Roncaglia;Roncaglia|Muddy field outside Piacenza.|activity:1158
+E|Laws of Roncaglia|ARTIFACT|Laws of Roncaglia|Laws that claimed regalia, palaces, taxes and courts for the emperor.|founded:1158
+E|Law on regalia|ARTIFACT|Lex Regalia;Laws of Regalia|Law that every royal right had to be proved by an imperial charter.|founded:1158
+E|Lex palatina|ARTIFACT|lex palatina|Law that let the emperor build palaces in any city.|founded:1158
+E|Lex tributum|ARTIFACT|Lex Tributum|Law on taxes, not to be put into force at once.|founded:1158
+E|Lex omnis iurisdictio|ARTIFACT|lex omnis iurisdictio|Law that all jurisdiction comes from the prince.|founded:1158
+E|Regalia|ARTIFACT|regalia;Regalia|Royal rights estimated to be worth 30,000 marks of silver a year.|activity:1158
+E|Fodrum|ARTIFACT|Fodrum|Special tax for an imperial expedition.|activity:1158
+E|Code of Justinian|ARTIFACT|Codex Juris Civilis;Codex Juris;Corpus Juris;Codex Civilis|Ordered and rational law of the Roman Empire, rediscovered in Italy.|founded:530
+E|Emperor Justinian I|PERSON|Emperor Justinian;Justinian|Emperor of the great law book.|activity:530
+E|Emperor Augustus|PERSON|Augustus|Emperor to whom the Roman people are said to have transferred the right to make laws.|
+E|Constantinople|LOCATION|Constantinople|City where Roman law had never died out.|
+E|Salic law|ARTIFACT|Salic law|Best-known law code of the Germanic rulers.|
+E|Lodi|LOCATION|Lodi|City supported by Barbarossa without a hearing.|activity:1154
+E|Henry I of England|PERSON|King Henry I|King under whom laws were to be codified.|
+E|Kingdom of England|LOCATION|England|Kingdom where Germanic law lives on.|
+E|Hansard|ARTIFACT|Hansard|Reports of the British parliament, named as a mere compilation.|
+E|Sachsenspiegel|ARTIFACT|Sachsenspiegel;Saxon Mirror|Collection of Saxon customary and feudal law.|founded:1220-1230
+E|Eike von Repgow|PERSON|Eike von Repgow|Author of the Sachsenspiegel.|activity:1220-1230
+E|Papacy|ORGANIZATION|papacy|Institution whose claim over the crown Roman law helped to deny.|activity:1158
+E|University of Bologna|ORGANIZATION|University of Bologna;school of Bologna|School that trained lawyers and supplied the four doctors.|activity:1158
+E|Four Doctors of Bologna|ORGANIZATION|four great doctors|Famous jurists who drew up the list of royal rights.|activity:1158
+E|Pietro della Vigna|PERSON|Pietro della Vigna|Jurist from Bologna and chancellor of Frederick II.|
+E|Emperor Frederick II|PERSON|Frederick II|Grandson of Barbarossa.|
+E|Otto I of Bavaria|PERSON|Otto|Envoy who had made 57 communes swear an oath.|activity:1158
+E|Rainald von Dassel|PERSON|Rainald|Envoy who had made 57 communes swear an oath.|activity:1158
+E|Oath of allegiance of the Italian communes|ARTIFACT|oaths|Oath not to deprive the emperor of his royal rights.|activity:1158
+E|Italian communes|ORGANIZATION|communes;Italian communes|Cities that gave up their regalia on oath.|activity:1158
+E|Pope Innocent II|PERSON|Pope Innocent II|Pope who had quarrelled with Henry the Proud over silver.|
+E|Henry the Proud|PERSON|Henry the Proud|Welf who lost the crown over a quarrel about silver.|
+E|Pavia|LOCATION|Pavia|City that had once destroyed its imperial palace.|activity:1024
+E|Ravenna|LOCATION|Ravenna|City with an imperial palace it did not want.|
+E|Imperial palace of Pavia|ARTIFACT|imperial Pfalz|Palace destroyed by the citizens of Pavia.|ended:1024
+E|Emperor Conrad II|PERSON|emperor Conrad II|Emperor who rebuked the citizens of Pavia.|
+E|Rahewin|PERSON|Rahewin|Chronicler of the assembly.|activity:1158
+E|Podestà|ORGANIZATION|Podesta;Podestas|Outsider with full power over a city for a fixed time.|activity:1158
+E|San Gimignano|LOCATION|San Gimignano|Tuscan town with many surviving tower houses.|
+E|Kingdom of France|LOCATION|France|Kingdom that took up Roman law.|
+E|House of Capet|ORGANIZATION|Capetians|French kings who used Roman lawyers.|
+E|University of Montpellier|ORGANIZATION|University of Montpellier|School founded to train lawyers for the French crown.|
+E|Code Civil|ARTIFACT|Code Civil|French code of 1804 based on Roman law.|founded:1804
+E|Napoleon|PERSON|Napoleon|Ruler who issued the Code Civil.|activity:1804
+E|Bürgerliches Gesetzbuch|ARTIFACT|Bürgerliche Gesetzbuch|German civil code shaped by Roman law.|founded:1900
+E|Charlemagne|PERSON|Charlemagne|Supposed giver of a privilege for Saxon law.|
+E|Oxford|LOCATION|Oxford|Place that is said to have had a copy of the code in 1149.|activity:1149
+E|Norman Cantor|PERSON|Norman Cantor|Historian of English law.|
+E|Magna Carta|ARTIFACT|Magna Carta|Charter that stood against an absolute king.|
+E|Duchy of Saxony|LOCATION|Saxons|Land of the Sachsenspiegel.|
+E|Monarchy above the law|ARTIFACT|Law was what pleases the emperor|Principle of Roman law that the emperor is the source of law.|
+R|Conrad III|was crowned king of Italy in|place|Monza||5|visits Monza where his uncle had been crowned king of Italy
+R|Conrad III|was uncle of|family|Frederick Barbarossa||5|visits Monza where his uncle had been crowned king of Italy
+R|Frederick Barbarossa|held|participation|Assembly of Roncaglia (1158)|1158|5|calls an Imperial Assembly on the fields of Roncaglia for November 11th
+R|Assembly of Roncaglia (1158)|took place in|place|Roncaglia|1158|5|calls an Imperial Assembly on the fields of Roncaglia for November 11th
+R|Frederick Barbarossa|sided with|alliance_and_politics|Lodi|1154|10|Barbarossa’s decision to support Lodi against Milan in 1154
+R|Henry I of England|tried to codify the laws of|rule_and_office|Kingdom of England||12|for example under King Henry I in England
+R|Emperor Justinian I|issued|creation|Code of Justinian|530|13|the rediscovery of the Codex Juris Civilis of Emperor Justinian
+R|Hansard|was contrasted with|other|Code of Justinian||15|it is a lot shorter and a lot easier to read than Hansard
+R|Italian communes|adopted|creation|Code of Justinian||18|worked very well for the Italian city states and that they first adopted
+R|Code of Justinian|traced the emperor's power to|rule_and_office|Emperor Augustus||23|under Augustus they had permanently transferred this right to the benevolent emperor
+R|Code of Justinian|contained the principle of|creation|Monarchy above the law||23|The emperor was the source of all laws and stood above the law
+R|Frederick Barbarossa|based his authority on|rule_and_office|Code of Justinian|1158|27|The emperor has absolute power over all citizens of the empire
+R|Frederick Barbarossa|rejected the claim to give the crown of|conflict|Papacy|1158|26|now residing in the papacy who could enfeoff the emperor with it
+R|University of Bologna|taught|creation|Code of Justinian||28|churning out a near endless stream of young, highly trained and mostly impecunious men
+R|Pietro della Vigna|studied at|other|University of Bologna||28|one such jurist who had studied in Bologna on a scholarship
+R|Pietro della Vigna|was chancellor of|rule_and_office|Emperor Frederick II||28|the chancellor of Barbarossa’s grandson Frederick II
+R|Frederick Barbarossa|was grandfather of|family|Emperor Frederick II||28|the chancellor of Barbarossa’s grandson Frederick II
+R|Frederick Barbarossa|issued|creation|Laws of Roncaglia|1158|31|He did promulgate the so-called Laws of Roncaglia
+R|Laws of Roncaglia|was issued at|participation|Assembly of Roncaglia (1158)|1158|31|During this assembly in Roncaglia, Barbarossa took this line very forcefully
+R|Code of Justinian|was the basis of|creation|Laws of Roncaglia|1158|31|just reminders of what the law already was according to the Codex Juris
+R|Law on regalia|was part of|creation|Laws of Roncaglia|1158|33|The first is the Lex Regalia, the law of the imperial rights
+R|Lex palatina|was part of|creation|Laws of Roncaglia|1158|41|The first is the lex palatina
+R|Lex tributum|was part of|creation|Laws of Roncaglia|1158|42|The second one is the Lex Tributum
+R|Lex omnis iurisdictio|was part of|creation|Laws of Roncaglia|1158|43|The third is the lex omnis iurisdictio
+R|Otto I of Bavaria|collected|participation|Oath of allegiance of the Italian communes|1158|34|the oaths that Otto and Rainald had made 57 communes swear earlier in the year
+R|Rainald von Dassel|collected|participation|Oath of allegiance of the Italian communes|1158|34|the oaths that Otto and Rainald had made 57 communes swear earlier in the year
+R|Italian communes|swore|participation|Oath of allegiance of the Italian communes|1158|34|the oaths that Otto and Rainald had made 57 communes swear earlier in the year
+R|Four Doctors of Bologna|belonged to|membership|University of Bologna|1158|35|the famous jurists of the University of Bologna
+R|Four Doctors of Bologna|drew up the list of|creation|Regalia|1158|35|Barbarossa tasks them with producing a comprehensive list of all the Regalia
+R|Four Doctors of Bologna|served|rule_and_office|Frederick Barbarossa|1158|35|For that he enlists the help of the famous jurists
+R|Law on regalia|reclaimed for the emperor|rule_and_office|Regalia|1158|37|has to prove ownership with an imperial charter explicitly awarding these rights
+R|Regalia|included|rule_and_office|Fodrum|1158|36|a special tax for an imperial expedition, the so-called Fodrum
+R|Italian communes|gave up|rule_and_office|Regalia|1158|45|the bishops, nobles and communes formally renounce their regalia
+R|Italian communes|swore to|participation|Laws of Roncaglia|1158|45|swear an oath on the four laws
+R|Henry the Proud|quarrelled with|conflict|Pope Innocent II||39|400 marks of silver Henry the Proud and Pope Innocent II fell out over
+R|Pavia|destroyed|conflict|Imperial palace of Pavia|1024|41|for destroying the imperial Pfalz in 1024
+R|Emperor Conrad II|rebuked|conflict|Pavia||41|emperor Conrad II gave the citizens of Pavia a harsh telling off
+R|Rahewin|reported on|creation|Assembly of Roncaglia (1158)|1158|45|Rahewin even tells the story that the communes suggest to Frederick
+R|Frederick Barbarossa|imposed on the communes|rule_and_office|Podestà|1158|45|An imperial Podesta chosen by Barbarossa and installed for an indeterminate time
+R|Eike von Repgow|wrote|creation|Sachsenspiegel|1220-1230|54|Eike von Repgow will publish his Sachsenspiegel
+R|Sachsenspiegel|recorded the law of|creation|Duchy of Saxony|1220-1230|54|a collection of Saxon laws and customs
+R|House of Capet|founded|creation|University of Montpellier||61|The Capetians found the University of Montpellier
+R|House of Capet|ruled|rule_and_office|Kingdom of France||61|the French kings get on board
+R|Napoleon|issued|creation|Code Civil|1804|61|the Code Civil promulgated by Napoleon in 1804
+R|Code Civil|was based on|creation|Code of Justinian|1804|61|led to a modernised form of the Codex Juris
+R|Code Civil|was in force in|rule_and_office|Kingdom of France||61|The Code Civil is still in force in France
+R|Charlemagne|is wrongly said to have protected|rule_and_office|Sachsenspiegel||62|a privilege granted by Charlemagne, which almost certainly never existed
+R|Bürgerliches Gesetzbuch|was based on|creation|Code of Justinian|1900|63|its structure and content were heavily influenced by the codex civilis
+R|Oxford|is said to have had a copy of|creation|Code of Justinian|1149|64|a copy of the Codex Civilis had come to Oxford as early as 1149
+R|Norman Cantor|explained the law of|creation|Kingdom of England||65|According to Norman Cantor it was mostly an issue of convenience
+R|Magna Carta|limited the king of|rule_and_office|Kingdom of England||65|hard to push through after Magna Carta
+R|San Gimignano|preserves the tower houses of the|creation|Italian communes||45|a small town in Tuscany which has preserved many of its medieval tower houses

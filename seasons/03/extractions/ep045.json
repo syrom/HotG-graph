@@ -1,0 +1,1581 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 45,
+ "title": "Episode 45 - Triple Division",
+ "url": "https://historyofthegermans.com/2026/01/episode-45-triple-division/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar III",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "King who faced two rival popes when he wanted the imperial crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1129,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen brother on the defensive after the fall of Speyer.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1129,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Conrad III",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen brother back from a failed attempt to win Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Siege of Speyer (1128-1129)",
+     "aliases": [
+      "besieged for 6 months"
+     ],
+     "type": "EVENT",
+     "description": "Siege that ended with the city's surrender at Christmas 1129.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1128,
+       "end_year": 1129
+      }
+     ]
+    },
+    {
+     "name": "Speyer",
+     "aliases": [
+      "city of Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "City held by a Hohenstaufen garrison.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1129,
+       "end_year": 1129
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy",
+      "popes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution too big for the Roman nobles, yet barely able to hold Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of fortified towers whose nobles fought over the papacy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Agreement signed by Henry V and Calixtus II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1122,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who captured Paschalis II and signed the Concordat of Worms.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Pope Calixtus II",
+     "aliases": [
+      "Calixtus II"
+     ],
+     "type": "PERSON",
+     "description": "Strong pope who agreed the Concordat of Worms.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1119,
+       "end_year": 1124
+      },
+      {
+       "kind": "death",
+       "start_year": 1124,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Pope Gelasius II",
+     "aliases": [
+      "Gelasius II"
+     ],
+     "type": "PERSON",
+     "description": "Pope attacked twice by Censius Frangipani, who died at Cluny.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1118,
+       "end_year": 1119
+      },
+      {
+       "kind": "death",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Pope Paschal II",
+     "aliases": [
+      "Paschalis II",
+      "Pope Paschalis II"
+     ],
+     "type": "PERSON",
+     "description": "Pope captured by Henry V in 1111, who lost his authority in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      },
+      {
+       "kind": "death",
+       "start_year": 1118,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "Papal States"
+     ],
+     "type": "LOCATION",
+     "description": "Territories in central Italy claimed on the basis of the Donation of Constantine.",
+     "dates": []
+    },
+    {
+     "name": "Donation of Constantine",
+     "aliases": [
+      "donation of Constantine"
+     ],
+     "type": "ARTIFACT",
+     "description": "Most influential forgery in European history, known as a fake in the 12th century.",
+     "dates": []
+    },
+    {
+     "name": "Roman Curia",
+     "aliases": [
+      "Curia",
+      "papal curia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papal court and last instance for disputes in the church.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "College of Cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body filled with learned foreigners since Leo IX.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who widened the role of the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "Leo IX",
+      "Pope Leo IX"
+     ],
+     "type": "PERSON",
+     "description": "Reform pope who brought foreigners into the College of Cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Impressive reform pope.",
+     "dates": []
+    },
+    {
+     "name": "Gregorian Reform",
+     "aliases": [
+      "Gregorian reform"
+     ],
+     "type": "EVENT",
+     "description": "Reform of the church that began in 1046.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Frangipani family",
+     "aliases": [
+      "Frangipani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Roman noble clan around the Colosseum, enemies of the Pierleoni.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Pierleoni family",
+     "aliases": [
+      "Pierleoni"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of papal bankers from Trastevere, of Jewish origin and the richest in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Leo de Benedicto",
+     "aliases": [
+      "Leo de Benedicto"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of the Pierleoni, said to have been baptised by Leo IX.",
+     "dates": []
+    },
+    {
+     "name": "Colosseum",
+     "aliases": [
+      "Colosseum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Roman ruin in the fortified quarter of the Frangipani.",
+     "dates": []
+    },
+    {
+     "name": "Theatre of Marcellus",
+     "aliases": [
+      "Theatre of Marcellus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ancient theatre turned into a fortress of the Pierleoni.",
+     "dates": []
+    },
+    {
+     "name": "Capture of Pope Paschal II",
+     "aliases": [
+      "Paschalis had been captured by imperial soldiers"
+     ],
+     "type": "EVENT",
+     "description": "Capture after the failed offer to hand back the church fiefs.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Censius Frangipani",
+     "aliases": [
+      "Censius Frangipani"
+     ],
+     "type": "PERSON",
+     "description": "Frangipani leader who beat and kidnapped Pope Gelasius II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1118,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Attack on Pope Gelasius II",
+     "aliases": [
+      "the Frangipani captured him, put him into a windowless cell"
+     ],
+     "type": "EVENT",
+     "description": "Kidnapping of the new pope on the day of his election.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1118,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Santa Prassede",
+     "aliases": [
+      "church of Santa Prassede"
+     ],
+     "type": "ARTIFACT",
+     "description": "Small ancient church in Rome where Gelasius II was attacked again.",
+     "dates": []
+    },
+    {
+     "name": "Abbey of Cluny",
+     "aliases": [
+      "abbey of Cluny",
+      "Cluny",
+      "Abbey of Cluny"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Centre of the first monastic reform, by now rich and slack.",
+     "dates": []
+    },
+    {
+     "name": "Papal election of 1124",
+     "aliases": [
+      "elected their respective candidates in two different churches"
+     ],
+     "type": "EVENT",
+     "description": "Double election decided by an attack of the Frangipani.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1124,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Roberto Frangipani",
+     "aliases": [
+      "Roberto"
+     ],
+     "type": "PERSON",
+     "description": "Frangipani who cut down the rival candidate in church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1124,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Celestine II, antipope",
+     "aliases": [
+      "Pope Celestine II"
+     ],
+     "type": "PERSON",
+     "description": "Pierleoni candidate of 1124, badly wounded before he could be consecrated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1124,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Pope Honorius II",
+     "aliases": [
+      "Honorius II",
+      "Pope Honorius II"
+     ],
+     "type": "PERSON",
+     "description": "Learned pope of humble origin, put forward by the Frangipani.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1124,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Council of Sutri in 1046"
+     ],
+     "type": "EVENT",
+     "description": "Council that ended the rule of Roman families over the papacy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Order of the Knights Templar"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose formation Honorius II had to decide on.",
+     "dates": []
+    },
+    {
+     "name": "Rule of Saint Benedict",
+     "aliases": [
+      "rule of St. Benedict",
+      "rule of Saint Benedict"
+     ],
+     "type": "ARTIFACT",
+     "description": "Strict rule of monastic life with prayer every three hours.",
+     "dates": []
+    },
+    {
+     "name": "Cluny Abbey Church",
+     "aliases": [
+      "Abbey Church of Cluny"
+     ],
+     "type": "ARTIFACT",
+     "description": "Vast church that nearly bankrupted the abbey.",
+     "dates": []
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "great imperial cathedral in Speyer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Only church in western Europe to rival Cluny.",
+     "dates": []
+    },
+    {
+     "name": "Norbert of Xanten",
+     "aliases": [
+      "Norbert of Xanten",
+      "Norbert"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Premonstratensians, now archbishop of Magdeburg.",
+     "dates": []
+    },
+    {
+     "name": "Premonstratensian Order",
+     "aliases": [
+      "order of the Premonstratensians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New strict order.",
+     "dates": []
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [
+      "Bernard of Clairvaux",
+      "St. Bernard",
+      "Bernard"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Cistercians, mystic, ascetic and the most powerful preacher of his age.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1153,
+       "end_year": 1153
+      },
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Cistercian Order",
+     "aliases": [
+      "Cistercian order",
+      "Cistercians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Austere order that grew from 9 to 338 abbeys between 1119 and 1153.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1153
+      }
+     ]
+    },
+    {
+     "name": "Abbey of Cîteaux",
+     "aliases": [
+      "monastery of Cîteaux"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Reformed monastery near Dijon joined by Bernard at 22.",
+     "dates": []
+    },
+    {
+     "name": "Abbey of Clairvaux",
+     "aliases": [
+      "abbey at Clairvaux"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey of Bernard.",
+     "dates": []
+    },
+    {
+     "name": "Song of Solomon",
+     "aliases": [
+      "Song of Solomon"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book of the Bible read by Bernard as the marriage of God and mankind.",
+     "dates": []
+    },
+    {
+     "name": "Ecstasy of Saint Teresa",
+     "aliases": [
+      "Ecstasy of Santa Teresa"
+     ],
+     "type": "ARTIFACT",
+     "description": "Later sculpture that captures Bernard's mysticism.",
+     "dates": []
+    },
+    {
+     "name": "Bernini",
+     "aliases": [
+      "Bernini"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor of the Ecstasy of Saint Teresa.",
+     "dates": []
+    },
+    {
+     "name": "Sénanque Abbey",
+     "aliases": [
+      "Senanque"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cistercian monastery in Provence.",
+     "dates": []
+    },
+    {
+     "name": "Silvacane Abbey",
+     "aliases": [
+      "Silvacane"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cistercian monastery in Provence.",
+     "dates": []
+    },
+    {
+     "name": "Le Thoronet Abbey",
+     "aliases": [
+      "Le Thoronet"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cistercian monastery in Provence.",
+     "dates": []
+    },
+    {
+     "name": "Provence",
+     "aliases": [
+      "Provence"
+     ],
+     "type": "LOCATION",
+     "description": "Region with three model Cistercian monasteries.",
+     "dates": []
+    },
+    {
+     "name": "Scholastics",
+     "aliases": [
+      "scholastics",
+      "Scholastics"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Scholars who used logic and disputation, opposed to the mystics.",
+     "dates": []
+    },
+    {
+     "name": "Aristotle",
+     "aliases": [
+      "Aristotle"
+     ],
+     "type": "PERSON",
+     "description": "Authority of the scholastics in logic.",
+     "dates": []
+    },
+    {
+     "name": "Averroes",
+     "aliases": [
+      "Averroes",
+      "Abu I Walid Muhammad Ibn Rusd"
+     ],
+     "type": "PERSON",
+     "description": "Islamic scholar from Cordoba, known as the commentator of Aristotle.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1126,
+       "end_year": 1126
+      },
+      {
+       "kind": "death",
+       "start_year": 1198,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Galen",
+     "aliases": [
+      "Galen"
+     ],
+     "type": "PERSON",
+     "description": "Ancient physician on whom medieval doctors relied.",
+     "dates": []
+    },
+    {
+     "name": "Peter Abelard",
+     "aliases": [
+      "Peter Abelard",
+      "Abelard"
+     ],
+     "type": "PERSON",
+     "description": "Leading early scholastic, accused of heresy and castrated after his affair with Heloise.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Sic et Non",
+     "aliases": [
+      "Yes and no"
+     ],
+     "type": "ARTIFACT",
+     "description": "Abelard's book on contradictions in the Bible.",
+     "dates": []
+    },
+    {
+     "name": "Heloise",
+     "aliases": [
+      "Heloise"
+     ],
+     "type": "PERSON",
+     "description": "Brilliant pupil and secret wife of Abelard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "Fulbert",
+     "aliases": [
+      "Fulbert"
+     ],
+     "type": "PERSON",
+     "description": "Canon of Notre Dame and uncle of Heloise, who had Abelard castrated.",
+     "dates": []
+    },
+    {
+     "name": "Notre-Dame school in Paris",
+     "aliases": [
+      "religious school of Notre Dame"
+     ],
+     "type": "ORGANIZATION",
+     "description": "School where Abelard taught.",
+     "dates": []
+    },
+    {
+     "name": "Argenteuil Abbey",
+     "aliases": [
+      "nunnery in Argenteuil"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nunnery to which Abelard brought Heloise.",
+     "dates": []
+    },
+    {
+     "name": "Astrolabe, son of Abelard",
+     "aliases": [
+      "Astrolabe"
+     ],
+     "type": "PERSON",
+     "description": "Son of Abelard and Heloise.",
+     "dates": []
+    },
+    {
+     "name": "Letters of Abelard and Heloise",
+     "aliases": [
+      "love letters"
+     ],
+     "type": "ARTIFACT",
+     "description": "Love letters and poems published in 1130 according to the podcast.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1130
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Speyer",
+     "predicate": "surrendered in",
+     "category": "participation",
+     "target": "Siege of Speyer (1128-1129)",
+     "start_year": 1129,
+     "end_year": 1129,
+     "paragraph": 3,
+     "evidence": "had been besieged for 6 months and surrendered at Christmas 1129"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "got the upper hand against",
+     "category": "conflict",
+     "target": "Frederick II of Swabia",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 3,
+     "evidence": "Lothar III managed to get the upper hand against the Hohenstaufen brothers Frederick and Konrad"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "got the upper hand against",
+     "category": "conflict",
+     "target": "Conrad III",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 3,
+     "evidence": "Lothar III managed to get the upper hand against the Hohenstaufen brothers Frederick and Konrad"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Concordat of Worms",
+     "start_year": 1122,
+     "end_year": 1122,
+     "paragraph": 6,
+     "evidence": "which was in 1122 when Henry V signed the Concordat of Worms"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Concordat of Worms",
+     "start_year": 1122,
+     "end_year": 1122,
+     "paragraph": 7,
+     "evidence": "The pope who had signed the Concordat was Calixtus II"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Papal States",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "The papacy claimed ownership based on the most impactful fake document in European history"
+    },
+    {
+     "source": "Donation of Constantine",
+     "predicate": "was used to claim",
+     "category": "other",
+     "target": "Papal States",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "The papacy claimed ownership based on the most impactful fake document in European history"
+    },
+    {
+     "source": "Roman Curia",
+     "predicate": "was the court of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "The Curia was the court of last instance for all disputes within the church"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "expanded the role of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "The expansion of the role of the pope under Gregory VII and his successors"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "brought foreigners into",
+     "category": "church",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Since Leo IX the popes stacked the College of Cardinals with well-trained and knowledgeable foreigners"
+    },
+    {
+     "source": "Frangipani family",
+     "predicate": "fortified the area around",
+     "category": "place",
+     "target": "Colosseum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the area around the Colosseum which they had turned into a heavily fortified town"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "were bankers of",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "These bankers were the Pierleoni"
+    },
+    {
+     "source": "Leo de Benedicto",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Pierleoni family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Their ancestor Leo de Benedicto had allegedly been baptised by Pope Leo IX himself"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "is said to have baptised",
+     "category": "church",
+     "target": "Leo de Benedicto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Their ancestor Leo de Benedicto had allegedly been baptised by Pope Leo IX himself"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "They had continuously supported the Gregorian reform papacy"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Theatre of Marcellus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "one of which was the ancient Theatre of Marcellus"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Capture of Pope Paschal II",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 20,
+     "evidence": "Paschalis had been captured by imperial soldiers and tortured"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Capture of Pope Paschal II",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 20,
+     "evidence": "Paschalis had been captured by imperial soldiers and tortured"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Paschal II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "His only support in the city were the Pierleoni"
+    },
+    {
+     "source": "Frangipani family",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Pope Paschal II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "whilst the Frangipani were set dead against him"
+    },
+    {
+     "source": "Censius Frangipani",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Attack on Pope Gelasius II",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 21,
+     "evidence": "grabbed the pope by the throat, struck him with his fists"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Attack on Pope Gelasius II",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 21,
+     "evidence": "the Frangipani captured him, put him into a windowless cell and tortured him mercilessly"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "rescued",
+     "category": "alliance_and_politics",
+     "target": "Pope Gelasius II",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 21,
+     "evidence": "Had he not been rescued by a mob paid for by the Pierleoni"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "was chancellor of",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "elected the former pope’s chancellor as pope Gelasius II"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "was attacked at",
+     "category": "participation",
+     "target": "Santa Prassede",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "whilst saying mass he was attacked by Censius Frangipani again"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Abbey of Cluny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "died in the safety of the abbey of Cluny"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Gelasius II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "His successor Calixtus II was a much stronger personality"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 21,
+     "evidence": "When Paschalis died in 1118 the Frangipani made their frustration felt"
+    },
+    {
+     "source": "Censius Frangipani",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Frangipani family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "making friends with that old snake, Censius Frangipani"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "made friends with",
+     "category": "alliance_and_politics",
+     "target": "Censius Frangipani",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "making friends with that old snake, Censius Frangipani"
+    },
+    {
+     "source": "Roberto Frangipani",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Frangipani family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Another Frangipani, Roberto, entered the church"
+    },
+    {
+     "source": "Roberto Frangipani",
+     "predicate": "cut down",
+     "category": "conflict",
+     "target": "Celestine II, antipope",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 24,
+     "evidence": "cut down what would have become Pope Celestine II"
+    },
+    {
+     "source": "Celestine II, antipope",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Papal election of 1124",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 24,
+     "evidence": "the Pierleoni candidate was about to be consecrated"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "put forward",
+     "category": "alliance_and_politics",
+     "target": "Celestine II, antipope",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 24,
+     "evidence": "the Pierleoni candidate was about to be consecrated"
+    },
+    {
+     "source": "Frangipani family",
+     "predicate": "put forward",
+     "category": "alliance_and_politics",
+     "target": "Pope Honorius II",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 25,
+     "evidence": "the pope the Frangipani had elected just before the attack"
+    },
+    {
+     "source": "Pope Honorius II",
+     "predicate": "was elected pope in",
+     "category": "participation",
+     "target": "Papal election of 1124",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 25,
+     "evidence": "He took the name Honorius II"
+    },
+    {
+     "source": "Pope Honorius II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Calixtus II",
+     "start_year": 1124,
+     "end_year": 1124,
+     "paragraph": 24,
+     "evidence": "Things blow up again on the day Calixtus II died in 1124"
+    },
+    {
+     "source": "Pope Honorius II",
+     "predicate": "negotiated",
+     "category": "participation",
+     "target": "Concordat of Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "entrusted with the all-important negotiations for the Concordat of Worms"
+    },
+    {
+     "source": "Pope Honorius II",
+     "predicate": "decided on the formation of",
+     "category": "church",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "the formation of the Order of the Knights Templar and the deposition of the abbot of Cluny"
+    },
+    {
+     "source": "Council of Sutri",
+     "predicate": "ended the hold of Roman families over",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 26,
+     "evidence": "the time before the Council of Sutri in 1046"
+    },
+    {
+     "source": "Abbey of Cluny",
+     "predicate": "wanted to restore",
+     "category": "church",
+     "target": "Rule of Saint Benedict",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The reformers’ objective was to bring back adherence to the rule of St. Benedict"
+    },
+    {
+     "source": "Abbey of Cluny",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Cluny Abbey Church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Building the abbey church nearly bankrupted this, probably the richest monastery in the world"
+    },
+    {
+     "source": "Speyer Cathedral",
+     "predicate": "rivalled",
+     "category": "other",
+     "target": "Cluny Abbey Church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "could rival the Abbey Church of Cluny in size and splendour was the great imperial cathedral in Speyer"
+    },
+    {
+     "source": "Norbert of Xanten",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Premonstratensian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Norbert of Xanten, the founder of the order of the Premonstratensians"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "led",
+     "category": "church",
+     "target": "Cistercian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "leader – not founder – of the Cistercian order of the Strict Observance"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "joined",
+     "category": "church",
+     "target": "Abbey of Cîteaux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Bernard had joined the reformist monastery of Cîteaux near Dijon at the age of 22"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "lived in",
+     "category": "church",
+     "target": "Abbey of Clairvaux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The monks of his abbey at Clairvaux"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "preached on",
+     "category": "creation",
+     "target": "Song of Solomon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "His most famous sermon was on the Song of Solomon"
+    },
+    {
+     "source": "Bernini",
+     "predicate": "made",
+     "category": "creation",
+     "target": "Ecstasy of Saint Teresa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "check out Bernini’s Ecstasy of Santa Teresa"
+    },
+    {
+     "source": "Ecstasy of Saint Teresa",
+     "predicate": "recalls the mysticism of",
+     "category": "other",
+     "target": "Bernard of Clairvaux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "If you want to see what St. Bernard may have had in mind"
+    },
+    {
+     "source": "Sénanque Abbey",
+     "predicate": "belonged to",
+     "category": "church",
+     "target": "Cistercian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Silvacane Abbey",
+     "predicate": "belonged to",
+     "category": "church",
+     "target": "Cistercian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Le Thoronet Abbey",
+     "predicate": "belonged to",
+     "category": "church",
+     "target": "Cistercian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Sénanque Abbey",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Silvacane Abbey",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Le Thoronet Abbey",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "check out the three monasteries of Senanque, Silvacane and Le Thoronet in Provence"
+    },
+    {
+     "source": "Scholastics",
+     "predicate": "relied on",
+     "category": "other",
+     "target": "Aristotle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Cicero for rhetoric, Aristotle for logic, the Justinian code for law"
+    },
+    {
+     "source": "Scholastics",
+     "predicate": "relied on",
+     "category": "other",
+     "target": "Averroes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "One of the authorities the scholastics rated most highly was Abu I Walid Muhammad Ibn Rusd"
+    },
+    {
+     "source": "Averroes",
+     "predicate": "wrote commentaries on",
+     "category": "creation",
+     "target": "Aristotle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Averroes’ commentary on Aristotle’s works was so universally acknowledged"
+    },
+    {
+     "source": "Scholastics",
+     "predicate": "relied on",
+     "category": "other",
+     "target": "Galen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Medical doctors who would prefer to rely on the books of Galen"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "was a leading member of",
+     "category": "membership",
+     "target": "Scholastics",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Peter Abelard was amongst the early scholastics"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sic et Non",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "He published a book entitled “Yes and no”"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Peter Abelard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "St. Bernard attacked Abelard directly"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Heloise",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "A marriage was conducted in secret"
+    },
+    {
+     "source": "Fulbert",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Heloise",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the super-smart niece of Fulbert, Canon of Notre Dame"
+    },
+    {
+     "source": "Fulbert",
+     "predicate": "had castrated",
+     "category": "conflict",
+     "target": "Peter Abelard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "hired some thugs to find Abelard and castrate him"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "taught at",
+     "category": "other",
+     "target": "Notre-Dame school in Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "no longer be able to work as a teacher at the religious school of Notre Dame"
+    },
+    {
+     "source": "Heloise",
+     "predicate": "was brought to",
+     "category": "place",
+     "target": "Argenteuil Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Abelard had her brought to a nunnery in Argenteuil outside Paris"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Letters of Abelard and Heloise",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 64,
+     "evidence": "In 1130 he and Heloise published their love letters"
+    },
+    {
+     "source": "Heloise",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Letters of Abelard and Heloise",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 64,
+     "evidence": "In 1130 he and Heloise published their love letters"
+    },
+    {
+     "source": "Peter Abelard",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Astrolabe, son of Abelard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "He and Heloise had a son and they called him Astrolabe"
+    },
+    {
+     "source": "Heloise",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Astrolabe, son of Abelard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "He and Heloise had a son and they called him Astrolabe"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "were rivals of",
+     "category": "conflict",
+     "target": "Frangipani family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Frangipani versus Pierleoni, Old-school Gregorians versus Cistercians"
+    },
+    {
+     "source": "Pierleoni family",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Scholastics",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "The Pierleoni who support the old-school Gregorian reformers and the scholastics"
+    },
+    {
+     "source": "Frangipani family",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Bernard of Clairvaux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "pushing for reform 2.0 and the mysticism of Bernard of Clairvaux"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "had its seat in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "struggling to keep control over the city of Rome itself"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "led",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "impressive popes like Gregory VII and Urban II ruled the roost"
+    }
+   ]
+  }
+ ]
+}

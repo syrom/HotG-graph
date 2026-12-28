@@ -31,6 +31,70 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 27. **Season 5 was made like seasons 6, 7, 9, 10 and 11.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 14 episodes. Points 18 to 20 apply, with the notes in `seasons/05/notes/`.
 28. **Season 4 was made like seasons 5, 6, 7, 9, 10 and 11.** The paid model service had refused every test call for these seasons for lack of credit, so Perplexity Computer read all 24 episodes. Points 18 to 20 apply, with the notes in `seasons/04/notes/`.
 
+29. **Season 3 was made like seasons 4, 5, 6, 7, 9, 10 and 11.** Perplexity Computer read all 25 episodes. The model service was not tried again. Points 18 to 20 apply, with the notes in `seasons/03/notes/`.
+
+## Judgements in season 3
+
+All 25 episodes were uploaded to the website again in January 2026, in the same folder as episodes from other seasons. The website's season 3 category holds exactly episodes 43 to 67, and only those were read. The title is the website's own.
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 43 | Welf reconciled with Henry IV in 1198 | 1098 |
+| 43, 44 | "Westenholz", "Welfenholz" | Battle of Welfesholz |
+| 43 | Lothar's coronation planned for Christmas 1125 | 13 September 1125, as in 44 |
+| 44 | Bernard as founder of the Cistercians | leader, as in 45 |
+| 46, 47 | "Richeza" | Richenza of Northeim |
+| 47 | vacant sees in December 1138 | 1137 |
+| 48 | Gertrud, wife of Konrad II | Gisela of Swabia |
+| 48 | "Rudolf", preacher of the massacres | Radulf |
+| 50 | last campaign against Roger in 1138, election in 1126, Forchheim in 1078 | 1136 to 1137, 1125, 1077 |
+| 50 | leader of the "Ratibor Slavs", "Winzenberg" | Pribislav-Henry of Brandenburg, Winzenburg |
+| 51, 59 | Conrad as stepbrother or brother of Barbarossa | half-brother |
+| 53 | Lothar's failed effort in 1139 | 1137 |
+| 56 | first assembly at Roncaglia in 1155 | 1154 |
+| 57 | Treaty of Constance with Hadrian IV | with Eugene III, 1153 |
+| 57 | Charlemagne made a saint in 1166 | 1165 to 1166 (29 December 1165) |
+| 59 | meeting on the bridge near Dijon in 1164 | 1162 |
+| 60 | "Gaivano" | Galvano Fiamma |
+| 61 | preliminary peace of Anagni in October 1177 | 1176 |
+| 62 | Henry the Lion's refusal in 1174 (paragraph 64) | 1176 |
+| 62 | "Berthold of Anhalt" | Bernhard of Anhalt |
+| 63 | Montebello in 1176, war cart lost in 1177 | 1175, 1176 |
+| 63 | "Louis II" of Thuringia on the journey of 1184 | Ludwig III |
+| 63 | Leonardo's Last Supper in Sant'Ambrogio | Santa Maria delle Grazie, as corrected in 64 |
+| 67 | "Johann Jakob Meyer" | Johann Friedrich Mayer |
+| 67 | Sachsenspiegel from the 12th century | about 1220, as later in the same episode |
+
+Not recorded, because the statement cannot be right as told: Lothar III at a siege of Crema in 1138 (56, he died in 1137), Adrian IV about to excommunicate in early 1160 (56, he died in 1159), Fulk of Anjou as father of Henry II of England (57), Richard's succession at the end of 1189 (64, it was July), the monument to Arminius in the Teutoburg Forest as a work of Bruno Schmitz (66), and the line "Denk ich an Deutschland in der Nacht" as the opening of Heine's "Winter's Tale" (66, it is from another poem).
+
+Conflicts and open points:
+
+- Barbarossa was born in 1120 (51) or 1122 (64), and was 67 when he died in 1190 (65). The graph has 1120.
+- Lothar III was 50 in 1125 (43), but 71 when he died in 1137 (46). The graph has 1075, calculated from the first.
+- Henry the Proud was 32 at the election of 1138 but 35 when he died in 1139 (47). No birth year was calculated.
+- The decision on Lodi is dated 1153 (52) or 1154 (55). The graph has 1153.
+- The income from the regalia is 30,000 marks (55) or pounds (56).
+- John II's agreement with Antioch is dated 1144 (49), but he died in 1143. The agreement was not recorded.
+- The conquest of Rügen is dated 1172 (59). It is shown as 1168 to 1172.
+- The stay in Venice of "almost six weeks" (61) was nearer eight by the podcast's own dates.
+- The king's feast at Mainz in 1184: the quarrel of Fulda and Cologne is told as it happened, though the podcast says some doubt it (63).
+- The disputed election of 1159 is told in the version the podcast finds most convincing or amusing (57).
+- Dietrich of Silve-Benite is only probably a son of Barbarossa (61).
+- The death of Urban III is told in two ways (64). The shock at the fall of Jerusalem is worded as said.
+- The count of Nassau of 1184 (63) and the envoy of 1189 (65) are treated as one person, Rupert of Nassau.
+- Conrad of Babenberg, bishop of Passau (47), and the archbishop of Salzburg (57) are treated as one person.
+- Legends, rumours and claims are worded as such: the women of Weinsberg, the poisoning of Henry the Proud, the origins of the tournament, the 22,000 baptisms, the sworn founding of the League at Pontida, the meeting at Chiavenna, Alberto da Giussano, the pope's foot on the emperor's neck, the descent from Troy, and the sleeping emperor.
+- Modern historians and mere comparisons have no year. The myth episode (66) brings in 19th and 20th century people and events, so some relations of Barbarossa have years long after his death.
+
+Some years are calculated from ages in the podcast: the births of Lothar III (1075), Henry the Lion (1129), Frederick IV of Swabia (1144) and Henry VI (1165).
+
+Some names and years are not in the transcripts and were supplied from general knowledge:
+
+- Names: Judith of Bavaria, Clementia of Zähringen, Theodora Komnene, Eilika of Saxony, Adalbert II of Mainz, Arnold of Mainz, Conrad of Wittelsbach, Conrad of Babenberg, Eskil of Lund, Henry II of Liège, Sebastiano Ziani, William V of Montferrat, Henry of France, Ottokar IV of Styria, Bernhard of Anhalt, Conrad II of Fulda, Gottfried of Aquileia, Raymond III of Tripoli, Hermann IV of Baden, Hermann II of Münster, Gottfried of Würzburg, Berthold III of Zähringen, and descriptive names for events.
+- Years: death of Frederick I of Swabia 1105, Bohemian campaign 1125 to 1126, tournament of Würzburg and election of the anti-king 1127, capture of Innocent II 1139 and his death 1143, Corfu and Thebes 1147, peace with Welf VI and Brandenburg 1150, murder of Hermann of Winzenburg 1152, Privilegium Minus 1156, meeting on the Saône 1162, Swabian feud 1164 to 1166, Oath of Würzburg 1165, Brunswick Lion 1166, Saxon war 1166 to 1170, arrest of the Venetians 1171, pilgrimage of Henry the Lion 1172, siege of Ancona 1173, Burgundian coronation 1178, massacre of the Latins 1182, invasion of Greece 1185, Conradin 1268, Tile Kolup 1284 to 1285, Battle of Leipzig 1813, Kyffhäuser Monument 1890 to 1896, and Goslar paintings to 1897.
+
 ## Judgements in season 4
 
 All 24 episodes were uploaded to the website again in January 2026, in the same folder as episodes from other seasons. The website's season 4 category holds exactly episodes 70 to 93, and only those were read. The title is the website's own. In episode 93 the podcast calls the same series season 3.
@@ -365,6 +429,19 @@ As for the other seasons read this way, this is Perplexity Computer checking its
 | Episodes covered | 70 to 93 only, 24 of 24 |
 | 60 random relations read against the transcripts | all supported, one year corrected |
 | Years of all relations compared with the dates of the people and events they link | reviewed, 8 entries set to "no year" |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 3
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| Episodes covered | 43 to 67 only, 25 of 25 |
+| 60 random relations read against the transcripts | all supported, one reworded as a story |
+| Entries and relations linked twice in opposite directions, and names listed twice | reviewed, 16 names merged, 35 pairs of relations joined |
+| Years of all relations compared with the dates of the people and events they link | reviewed, 11 entries set to "no year", 4 given a corrected span |
 | Entities and relations missed | not measured, no test set |
 
 As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.

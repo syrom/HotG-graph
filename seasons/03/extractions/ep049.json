@@ -1,0 +1,1668 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 49,
+ "title": "Episode 49 - The Second Crusade",
+ "url": "https://historyofthegermans.com/2026/01/episode-49-conrads-catastrophe/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Conrad III",
+     "aliases": [
+      "Konrad III",
+      "Konrad",
+      "Conrad"
+     ],
+     "type": "PERSON",
+     "description": "King whose great crusade ended in catastrophe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Second Crusade",
+     "aliases": [
+      "Second Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade led by two kings that achieved nothing.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [
+      "First Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Earlier crusade whose route Conrad wanted to retrace.",
+     "dates": []
+    },
+    {
+     "name": "Louis VII of France",
+     "aliases": [
+      "Louis VII",
+      "Louis",
+      "king Louis"
+     ],
+     "type": "PERSON",
+     "description": "Pious French king who took in the beaten Conrad and left his own men at Antalya.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantium"
+     ],
+     "type": "LOCATION",
+     "description": "Empire that did not want the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Emperor Manuel I Komnenos",
+     "aliases": [
+      "Manuel",
+      "emperor Manuel",
+      "Emperor Manuel"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor walking a tightrope between allies and crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Emperor John II Komnenos",
+     "aliases": [
+      "John II Komnenos",
+      "John II"
+     ],
+     "type": "PERSON",
+     "description": "Father of Manuel, who pushed Byzantine power towards Antioch.",
+     "dates": []
+    },
+    {
+     "name": "Bohemond of Taranto",
+     "aliases": [
+      "Bohemond"
+     ],
+     "type": "PERSON",
+     "description": "Norman crusader who refused to hand over Antioch.",
+     "dates": []
+    },
+    {
+     "name": "Principality of Antioch",
+     "aliases": [
+      "Antioch"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader state wanted back by Byzantium.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "County of Edessa",
+     "aliases": [
+      "Edessa"
+     ],
+     "type": "LOCATION",
+     "description": "Lost crusader state, by now a smouldering ruin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Roger II of Sicily",
+     "aliases": [
+      "Roger II"
+     ],
+     "type": "PERSON",
+     "description": "Norman king whose rise upset all alliances.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Robert Guiscard",
+     "aliases": [
+      "Robert Guiscard"
+     ],
+     "type": "PERSON",
+     "description": "Norman who had once wanted to take over Greece.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily",
+      "southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Well-governed and tolerant Norman state.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo"
+     ],
+     "type": "LOCATION",
+     "description": "Great trading hub of the Mediterranean.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Mahdia",
+     "aliases": [
+      "Mahdia"
+     ],
+     "type": "LOCATION",
+     "description": "North African seaport conquered by Roger's navy.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power opposed to the Normans.",
+     "dates": []
+    },
+    {
+     "name": "Bertha of Sulzbach",
+     "aliases": [
+      "Bertha"
+     ],
+     "type": "PERSON",
+     "description": "Adopted daughter of Conrad III, now empress.",
+     "dates": []
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "Naval ally of Byzantium.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [
+      "Pisa"
+     ],
+     "type": "LOCATION",
+     "description": "Naval ally of Byzantium.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Ally of Roger II that let the crusaders pass.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Géza II of Hungary",
+     "aliases": [
+      "King Geza of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King who agreed a truce for the march.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa",
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Commander who burned down a monastery in revenge and escaped the flood.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Welf VI",
+     "aliases": [
+      "Welf VI"
+     ],
+     "type": "PERSON",
+     "description": "Crusader who went home by Palermo and took Roger's gold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "City Conrad insisted on visiting.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Flood in the crusader camp",
+     "aliases": [
+      "a severe storm flooded the valley"
+     ],
+     "type": "EVENT",
+     "description": "Storm flood that drowned hundreds or thousands near Constantinople.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Otto of Freising",
+     "aliases": [
+      "Otto of Freising"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the pilgrims on the coastal road, one of the few to escape.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Seljuk Turks",
+     "aliases": [
+      "Seljuk Turks",
+      "Turks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Anatolia who destroyed the crusader armies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Sicilian raid on Corfu and Greece",
+     "aliases": [
+      "attacked the island of Corfu"
+     ],
+     "type": "EVENT",
+     "description": "Attack by Roger II, who also carried off silk weavers from Thebes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Corfu",
+     "aliases": [
+      "Corfu"
+     ],
+     "type": "LOCATION",
+     "description": "Island taken by Roger's forces.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Thebes, Greece",
+     "aliases": [
+      "Thebes"
+     ],
+     "type": "LOCATION",
+     "description": "Greek town whose silk weavers were kidnapped.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Later law that ended the need for a coronation in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Anatolia",
+     "aliases": [
+      "Anatolia"
+     ],
+     "type": "LOCATION",
+     "description": "Plateau crossed by the German army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Antalya",
+     "aliases": [
+      "Antalya"
+     ],
+     "type": "LOCATION",
+     "description": "Small Byzantine port where the French foot soldiers were left behind.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Konya",
+     "aliases": [
+      "Konya"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Turkish sultan and Conrad's target.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Battle of Dorylaeum (1147)",
+     "aliases": [
+      "the Turks attack from the high ground"
+     ],
+     "type": "EVENT",
+     "description": "Massacre of the German army at the river Bathys.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Dorylaeum",
+     "aliases": [
+      "Dorylaeum"
+     ],
+     "type": "LOCATION",
+     "description": "Site of the first crusaders' victory and of Conrad's defeat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Ephesus",
+     "aliases": [
+      "Ephesus"
+     ],
+     "type": "LOCATION",
+     "description": "Town where the sick Conrad stayed behind.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Henry Jasomirgott",
+     "aliases": [
+      "Henry Jasomirgott"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria who married a Byzantine princess.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Theodora Komnene",
+     "aliases": [
+      "Theodora"
+     ],
+     "type": "PERSON",
+     "description": "Niece of Emperor Manuel, wife of Henry Jasomirgott.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Alliance of Conrad III and Manuel I",
+     "aliases": [
+      "The two rulers renewed their alliance"
+     ],
+     "type": "EVENT",
+     "description": "Renewed alliance against Roger II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Langres",
+     "aliases": [
+      "bishop of Langres"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose bishop proposed to attack Constantinople.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Fourth Crusade",
+     "aliases": [
+      "what the Venetians would do in 1204"
+     ],
+     "type": "EVENT",
+     "description": "Later conquest of Constantinople.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1204,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Eleanor of Aquitaine",
+     "aliases": [
+      "Eleanor of Aquitaine",
+      "Eleanor"
+     ],
+     "type": "PERSON",
+     "description": "Queen of France dragged out of Antioch by her jealous husband.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Nur ad-Din",
+     "aliases": [
+      "Nur ed Din",
+      "Nur-ed-Din"
+     ],
+     "type": "PERSON",
+     "description": "Muslim ruler of Aleppo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Aleppo",
+     "aliases": [
+      "Aleppo"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Nur ad-Din.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Raymond of Antioch",
+     "aliases": [
+      "Raymond"
+     ],
+     "type": "PERSON",
+     "description": "Prince of Antioch who proposed to attack Aleppo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Henry II of England",
+     "aliases": [
+      "Henry II, king of England"
+     ],
+     "type": "PERSON",
+     "description": "Later husband of Eleanor.",
+     "dates": []
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "City where the new target was chosen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [
+      "kingdom of Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader kingdom whose barons were accused of treachery.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Siege of Damascus",
+     "aliases": [
+      "crusader army arrived before the city"
+     ],
+     "type": "EVENT",
+     "description": "Pointless attack that collapsed after five days.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Damascus",
+     "aliases": [
+      "Damascus"
+     ],
+     "type": "LOCATION",
+     "description": "Rich city that had not been openly hostile.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Ascalon",
+     "aliases": [
+      "Askalon"
+     ],
+     "type": "LOCATION",
+     "description": "City Conrad wanted to besiege, but nobody came.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Jaffa",
+     "aliases": [
+      "Jaffa"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the failed muster.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1148
+      }
+     ]
+    },
+    {
+     "name": "Thessaloniki",
+     "aliases": [
+      "Thessaloniki"
+     ],
+     "type": "LOCATION",
+     "description": "City where Conrad met Manuel on the way home.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1148,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Aquileia",
+     "aliases": [
+      "Aquileia"
+     ],
+     "type": "LOCATION",
+     "description": "Port of Conrad's return.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1149,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Starting point of the German host.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy where Welf VI resumed his war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1149,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of the imperial coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1149,
+       "end_year": 1149
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Conrad III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 7,
+     "evidence": "it was headed not by some ambitious noblemen but by two kings, Konrad III and Louis VII of France"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 7,
+     "evidence": "it was headed not by some ambitious noblemen but by two kings, Konrad III and Louis VII of France"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "did not want",
+     "category": "alliance_and_politics",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 8,
+     "evidence": "this time around the emperor had no interest in crusader help"
+    },
+    {
+     "source": "Bohemond of Taranto",
+     "predicate": "refused to hand over",
+     "category": "conflict",
+     "target": "Principality of Antioch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the Norman crusaders around Bohemond refused to hand over Antioch and Edessa"
+    },
+    {
+     "source": "Emperor John II Komnenos",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "John II Komnenos and the current emperor, his son Manuel"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "wanted to recover",
+     "category": "alliance_and_politics",
+     "target": "Principality of Antioch",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 10,
+     "evidence": "Recapturing Antioch and Edessa for the empire became one of the three main political objectives"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "wanted to recover",
+     "category": "alliance_and_politics",
+     "target": "County of Edessa",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 10,
+     "evidence": "Recapturing Antioch and Edessa for the empire became one of the three main political objectives"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 12,
+     "evidence": "Roger II had unified southern Italy by ousting his cousins"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Roger II of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "by ousting his cousins, the descendants of Robert Guiscard"
+    },
+    {
+     "source": "Palermo",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "helped make Palermo one of the great trading hubs of the Mediterranean"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Mahdia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "This navy conquered the coast of North Africa including the then-dominant seaport, Mahdia"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "was opposed to",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the three powers that had an interest in Southern Italy came together to oust them"
+    },
+    {
+     "source": "Bertha of Sulzbach",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Manuel married Bertha, the sister-in-law and adopted daughter of Konrad III"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "adopted",
+     "category": "family",
+     "target": "Bertha of Sulzbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Manuel married Bertha, the sister-in-law and adopted daughter of Konrad III"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 13,
+     "evidence": "The link between Byzantium and Konrad had recently been strengthened"
+    },
+    {
+     "source": "Venice",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Their alliance was joined by Venice and Pisa"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Their alliance was joined by Venice and Pisa"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Roger II of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "it only included the Hungarians who were fighting Venice over cities on the Balkan coast"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "it only included the Hungarians who were fighting Venice over cities on the Balkan coast"
+    },
+    {
+     "source": "Géza II of Hungary",
+     "predicate": "made a truce with",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 18,
+     "evidence": "King Geza of Hungary would let them pass"
+    },
+    {
+     "source": "Géza II of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 18,
+     "evidence": "King Geza of Hungary would let them pass"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 20,
+     "evidence": "Frederick Barbarossa, in one of his less honourable deeds, was sent back"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 25,
+     "evidence": "Only Frederick Barbarossa and Welf VI remained unharmed with their men"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "insisted on crossing at",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 23,
+     "evidence": "Why he wanted to go across in Constantinople is not quite clear"
+    },
+    {
+     "source": "Flood in the crusader camp",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 25,
+     "evidence": "In the night a severe storm flooded the valley"
+    },
+    {
+     "source": "Flood in the crusader camp",
+     "predicate": "happened near",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 25,
+     "evidence": "Konrad’s army made camp in a valley not far from Constantinople"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "survived",
+     "category": "participation",
+     "target": "Flood in the crusader camp",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 25,
+     "evidence": "Only Frederick Barbarossa and Welf VI remained unharmed with their men"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "survived",
+     "category": "participation",
+     "target": "Flood in the crusader camp",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 25,
+     "evidence": "Only Frederick Barbarossa and Welf VI remained unharmed with their men"
+    },
+    {
+     "source": "Otto of Freising",
+     "predicate": "saw as a bad omen",
+     "category": "other",
+     "target": "Flood in the crusader camp",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 26,
+     "evidence": "Otto of Freising who was there saw it as a bad omen for the whole enterprise"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Seljuk Turks",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 27,
+     "evidence": "Manuel signed a peace agreement with the Seljuk Turks he had fought just the year before"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Sicilian raid on Corfu and Greece",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 28,
+     "evidence": "His mainly Muslim forces attacked the island of Corfu"
+    },
+    {
+     "source": "Sicilian raid on Corfu and Greece",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Corfu",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 28,
+     "evidence": "His mainly Muslim forces attacked the island of Corfu"
+    },
+    {
+     "source": "Sicilian raid on Corfu and Greece",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Thebes, Greece",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 28,
+     "evidence": "kidnapped silk weavers from Thebes, shipped them to Palermo"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "refused troops to",
+     "category": "conflict",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 28,
+     "evidence": "had promised should Roger II attack, Konrad III refused"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "ended the need for a coronation in",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "until the Golden Bull does away with the need to go to Rome entirely"
+    },
+    {
+     "source": "Otto of Freising",
+     "predicate": "led the pilgrims on",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 34,
+     "evidence": "follow the coastal road under the leadership of Otto of Freising"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "marched towards",
+     "category": "conflict",
+     "target": "Konya",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 35,
+     "evidence": "thinking he would make it to Konya, the capital of the Turkish Sultan"
+    },
+    {
+     "source": "Konya",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "Seljuk Turks",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 35,
+     "evidence": "thinking he would make it to Konya, the capital of the Turkish Sultan"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "had besieged",
+     "category": "conflict",
+     "target": "Konya",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Konya was a large fortress and Manuel had besieged it for months before"
+    },
+    {
+     "source": "Battle of Dorylaeum (1147)",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Dorylaeum",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 37,
+     "evidence": "reaches the river Bathys, not far from Dorylaeum"
+    },
+    {
+     "source": "Battle of Dorylaeum (1147)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 37,
+     "evidence": "then the whole thing turns into a massacre"
+    },
+    {
+     "source": "Seljuk Turks",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Dorylaeum (1147)",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 37,
+     "evidence": "That is when the Turks attack from the high ground overlooking the river valley"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was wounded in",
+     "category": "participation",
+     "target": "Battle of Dorylaeum (1147)",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 37,
+     "evidence": "Conrad himself enters the fray receiving several arrows in the process"
+    },
+    {
+     "source": "Dorylaeum",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Anatolia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "reaches the river Bathys, not far from Dorylaeum"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "took in",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 38,
+     "evidence": "Louis graciously receives him and his much-diminished host into his camp"
+    },
+    {
+     "source": "Seljuk Turks",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Otto of Freising",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 39,
+     "evidence": "only a few, amongst them Otto of Freising escaped"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "stayed behind in",
+     "category": "place",
+     "target": "Ephesus",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 41,
+     "evidence": "When the army reached Ephesus, Conrad was too ill or too humiliated to keep going"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "nursed",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 41,
+     "evidence": "Manuel had a passionate interest in medicine and did look after Conrad himself"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "agreed",
+     "category": "participation",
+     "target": "Alliance of Conrad III and Manuel I",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 41,
+     "evidence": "The two rulers renewed their alliance, agreed to fight Roger II together"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "agreed",
+     "category": "participation",
+     "target": "Alliance of Conrad III and Manuel I",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 41,
+     "evidence": "The two rulers renewed their alliance, agreed to fight Roger II together"
+    },
+    {
+     "source": "Alliance of Conrad III and Manuel I",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Roger II of Sicily",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 41,
+     "evidence": "The two rulers renewed their alliance, agreed to fight Roger II together"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Theodora Komnene",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 41,
+     "evidence": "married Theodora, the niece of emperor Manuel"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Theodora Komnene",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "married Theodora, the niece of emperor Manuel"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Conrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Henry Jasomirgott, the duke of Bavaria and half-brother of Conrad"
+    },
+    {
+     "source": "Bishopric of Langres",
+     "predicate": "proposed an attack on",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 43,
+     "evidence": "the bishop of Langres had proposed to join forces with Roger II and attack Constantinople itself"
+    },
+    {
+     "source": "Venice",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Fourth Crusade",
+     "start_year": 1204,
+     "end_year": 1204,
+     "paragraph": 43,
+     "evidence": "from doing what the Venetians would do in 1204"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "left his men behind in",
+     "category": "place",
+     "target": "Antalya",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 46,
+     "evidence": "The rest was to stay in Antalya and wait for the next fleet"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eleanor of Aquitaine",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 46,
+     "evidence": "his wife, the famous Eleanor of Aquitaine"
+    },
+    {
+     "source": "Seljuk Turks",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Antalya",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 47,
+     "evidence": "That same night the Turks came back and attacked the crusader camp"
+    },
+    {
+     "source": "Nur ad-Din",
+     "predicate": "had his capital in",
+     "category": "rule_and_office",
+     "target": "Aleppo",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 51,
+     "evidence": "a scheme to attack Aleppo, the capital of Nur ed Din"
+    },
+    {
+     "source": "Raymond of Antioch",
+     "predicate": "ruled as prince",
+     "category": "rule_and_office",
+     "target": "Principality of Antioch",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 51,
+     "evidence": "proposed by Raymond, the prince of Antioch"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "was suspicious of",
+     "category": "conflict",
+     "target": "Raymond of Antioch",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 51,
+     "evidence": "Louis became suspicious of Raymond’s intentions towards his wife"
+    },
+    {
+     "source": "Raymond of Antioch",
+     "predicate": "proposed an attack on",
+     "category": "conflict",
+     "target": "Aleppo",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 51,
+     "evidence": "a scheme to attack Aleppo, the capital of Nur ed Din"
+    },
+    {
+     "source": "Eleanor of Aquitaine",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Henry II of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "benefitting not the strapping Raymond but Henry II, king of England"
+    },
+    {
+     "source": "Siege of Damascus",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 52,
+     "evidence": "decided on a new target, the fabulously rich and ancient city of Damascus"
+    },
+    {
+     "source": "Siege of Damascus",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Damascus",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 53,
+     "evidence": "The defenders were utterly unprepared when the crusader army arrived before the city"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Damascus",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 52,
+     "evidence": "In Jerusalem the crusader army and the barons of Outre Mer decided on a new target"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Damascus",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 52,
+     "evidence": "In Jerusalem the crusader army and the barons of Outre Mer decided on a new target"
+    },
+    {
+     "source": "Kingdom of Jerusalem",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Damascus",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 52,
+     "evidence": "In Jerusalem the crusader army and the barons of Outre Mer decided on a new target"
+    },
+    {
+     "source": "Nur ad-Din",
+     "predicate": "came to the relief of",
+     "category": "participation",
+     "target": "Siege of Damascus",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 53,
+     "evidence": "By day 5 news arrived that Nur-ed-Din was nearby, and the game was up"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "planned to besiege",
+     "category": "conflict",
+     "target": "Ascalon",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 54,
+     "evidence": "He agreed with the treacherous barons of Jerusalem to besiege Askalon"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "waited in vain for troops in",
+     "category": "place",
+     "target": "Jaffa",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 54,
+     "evidence": "when he shows up for the muster in Jaffa, nobody is there"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "made friends with",
+     "category": "alliance_and_politics",
+     "target": "Roger II of Sicily",
+     "start_year": 1149,
+     "end_year": 1149,
+     "paragraph": 55,
+     "evidence": "king Louis returned via Palermo, making friends with Roger II"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "met Manuel in",
+     "category": "place",
+     "target": "Thessaloniki",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Conrad took ship first to Thessaloniki where he meets up with Manuel"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "returned through",
+     "category": "place",
+     "target": "Aquileia",
+     "start_year": 1149,
+     "end_year": 1149,
+     "paragraph": 56,
+     "evidence": "where he meets up with Manuel and then to Aquileia"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "paid",
+     "category": "alliance_and_politics",
+     "target": "Welf VI",
+     "start_year": 1149,
+     "end_year": 1149,
+     "paragraph": 57,
+     "evidence": "In Palermo Welf VI received a bag of gold similar in size"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Henry Jasomirgott",
+     "start_year": 1149,
+     "end_year": 1149,
+     "paragraph": 57,
+     "evidence": "he resumed his guerrilla warfare against Henry Jasomirgott"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "resumed his war in",
+     "category": "conflict",
+     "target": "Duchy of Swabia",
+     "start_year": 1149,
+     "end_year": 1149,
+     "paragraph": 57,
+     "evidence": "returned to Swabia where he resumed his guerrilla warfare"
+    },
+    {
+     "source": "Second Crusade",
+     "predicate": "set out from",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 58,
+     "evidence": "The great host he led out of Regensburg in 1147 had vanished"
+    },
+    {
+     "source": "Seljuk Turks",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Anatolia",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 34,
+     "evidence": "this route went straight across territory held by the Seljuk Turks"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "called off an attack on",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 43,
+     "evidence": "king Louis could stop his army from doing what the Venetians would do in 1204"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "set the new target in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": 1148,
+     "end_year": 1148,
+     "paragraph": 51,
+     "evidence": "he dragged her out of Antioch and travelled to Jerusalem"
+    }
+   ]
+  }
+ ]
+}
