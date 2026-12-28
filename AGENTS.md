@@ -14,4 +14,4 @@
 - Entity types are fixed: PERSON, ORGANIZATION, LOCATION, EVENT, ARTIFACT.
 - After a change, run `python -m hotg_graph.pipeline --season 8 --from resolve --no-profile`, `python -m pytest` and `python tests/viewer_check.py 8 /tmp/shots`, and look at the screenshots.
 
-`HOTG_LLM_BACKEND` selects the model access: `anthropic` (default, needs `ANTHROPIC_API_KEY`) or `pplx` (Perplexity Computer sandbox only).
+`HOTG_LLM_BACKEND` selects the model access: `anthropic` (default, needs `ANTHROPIC_API_KEY`) or `pplx` (Perplexity Computer sandbox only). `HOTG_CONCURRENCY` sets how many calls run at once (default 8).
