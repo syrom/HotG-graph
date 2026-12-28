@@ -1,0 +1,1636 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 156,
+ "title": "Episode 156 – What Price a Crown",
+ "url": "https://historyofthegermans.com/2024/08/karl-iv-youth/",
+ "published": "2024-08-01",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Luxembourg claimant elected king of the Romans in 1346, fled Crecy, attacked Tyrol and was crowned king of Bohemia in Prague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of Bohemia and father of Karl IV, killed at Crecy; his funeral was paid for with borrowed money.",
+     "dates": []
+    },
+    {
+     "name": "Wenzel of Luxemburg",
+     "aliases": [
+      "Wenzel"
+     ],
+     "type": "PERSON",
+     "description": "Nine-year-old stepbrother of Karl IV to whom John's testament granted the county of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "emperor Ludwig",
+      "the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor, ruled over 30 years, who died aged 65 on a bear hunt at Fürstenfeldbruck.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": null,
+       "end_year": 1346
+      },
+      {
+       "kind": "death",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Ludwig the Elder",
+     "aliases": [
+      "Ludwig of Brandenburg"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Emperor Ludwig, margrave of Brandenburg, count of Tyrol and husband of Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Roman",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Emperor Ludwig the Bavarian, named so because he was born in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Countess of Tyrol who defended Schloss Tyrol against Karl; formerly married to Johann Heinrich, then to Ludwig the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Brother of Karl IV, first husband of Margarete Maultasch, thrown out of Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht II of Habsburg",
+     "aliases": [
+      "Albrecht",
+      "the Habsburg duke Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke of Austria who promised Karl only neutrality.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement VI"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope, friend and mentor of Karl who supported his election.",
+     "dates": []
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "Philip VI"
+     ],
+     "type": "PERSON",
+     "description": "King of France for whom Karl and his father fought at Crecy; lukewarm toward Karl.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "Edward III",
+      "Edward"
+     ],
+     "type": "PERSON",
+     "description": "English king, victor of Crecy, offered the German crown by the Wittelsbachs and declined.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle where John of Bohemia died and Karl fled the field.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Election of Karl IV at Rhens (1346)",
+     "aliases": [
+      "the election"
+     ],
+     "type": "EVENT",
+     "description": "Low-key election of Karl as king of the Romans by five prince-electors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Karl IV at Bonn",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Rushed coronation held in Bonn because Karl could not enter Aachen and lacked regalia.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Karl IV as King of Bohemia (1346)",
+     "aliases": [
+      "coronation as king of Bohemia"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Prague in August, attended by some imperial princes after Karl conceded to the barons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Siege of Schloss Tyrol (1346)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl's several-month attack on Tyrol, ended by Ludwig the Elder's relief army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Rhens",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of Karl's election.",
+     "dates": []
+    },
+    {
+     "name": "Bonn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl's hurried coronation took place.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Traditional coronation city that Karl could not enter.",
+     "dates": []
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory Karl took for himself despite his father's testament.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian capital where Karl was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Inherited kingdom of Karl, whose barons extracted concessions.",
+     "dates": []
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol",
+      "South Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "Wittelsbach-held county attacked by Karl from the south.",
+     "dates": []
+    },
+    {
+     "name": "Schloss Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Almost impregnable ancestral castle of the counts of Tyrol above Meran.",
+     "dates": []
+    },
+    {
+     "name": "Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wittelsbach possession on the Bohemian border.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Wittelsbach possession ruled by Ludwig the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Fürstenfeldbruck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Emperor Ludwig died during a bear hunt.",
+     "dates": []
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory Karl crossed disguised as a pilgrim.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of Philip VI.",
+     "dates": []
+    },
+    {
+     "name": "Holland and Hennegau",
+     "aliases": [
+      "counties of Holland and Hennegau"
+     ],
+     "type": "LOCATION",
+     "description": "Counties of Edward III's wife's inheritance, which the Wittelsbachs took.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl IV, to whose heirs the imperial title became tied.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty of Emperor Ludwig, left without a champion after his death.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty used as comparison for family rallying around eldest son.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electors, five of whom elected Karl.",
+     "dates": []
+    },
+    {
+     "name": "Patriarchate of Aquileia",
+     "aliases": [
+      "patriarch of Aquileia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church principality whose unnamed patriarch provided troops to Karl.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Trient",
+     "aliases": [
+      "bishop of Trient"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose unnamed bishop provided troops to Karl.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Nobles who forced Karl to confirm privileges before coronation.",
+     "dates": []
+    },
+    {
+     "name": "Avignon papacy",
+     "aliases": [
+      "Avignon popes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papacy resented in Germany after 20 years of interdict.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Law to be discussed in coming episodes that reduced succession crises.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Prince-electors",
+     "predicate": "elected Karl IV king of the Romans at",
+     "category": "rule_and_office",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 5,
+     "evidence": "he had been elected king of the Romans by five Prince-electors"
+    },
+    {
+     "source": "Election of Karl IV at Rhens (1346)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "At Rhens, where the election had taken place"
+    },
+    {
+     "source": "Coronation of Karl IV at Bonn",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Bonn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "a rushed coronation had to take place in Bonn"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was crowned at",
+     "category": "rule_and_office",
+     "target": "Coronation of Karl IV at Bonn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "a rushed coronation had to take place in Bonn"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "fought and fled at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 4,
+     "evidence": "left our most recent imperial hopeful at the Battle of Crecy"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "pay for John of Bohemia’s funeral"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenzel of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "his father’s testament had granted it to his stepbrother Wenzel"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "County of Luxemburg",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 7,
+     "evidence": "he took over the county of Luxemburg for himself"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Ludwig the Elder, who was – guess what – the older one"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig the Roman",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Ludwig the Roman, who was called that because he was born in the eternal city"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "supported Karl IV before his election",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": 1346,
+     "paragraph": 10,
+     "evidence": "pope Clement VI, his great friend and mentor who had supported him in the run-up"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "was lukewarm in endorsing",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "was at best lukewarm in his endorsement of Karl"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "County of Tyrol",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 15,
+     "evidence": "attacked Tyrol from the south"
+    },
+    {
+     "source": "Patriarchate of Aquileia",
+     "predicate": "provided troops to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 15,
+     "evidence": "sweet-talked the patriarch of Aquileia and the bishop of Trient into providing troops"
+    },
+    {
+     "source": "Bishopric of Trient",
+     "predicate": "provided troops to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 15,
+     "evidence": "sweet-talked the patriarch of Aquileia and the bishop of Trient into providing troops"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "was husband of",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the count of Tyrol and husband of Margarete Maultasch"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was previously married to",
+     "category": "family",
+     "target": "Johann Heinrich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "she had been married to Karl’s brother, Johann Heinrich and had him thrown out"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "fortified",
+     "category": "participation",
+     "target": "Schloss Tyrol",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 17,
+     "evidence": "fortified the ancestral residence of Schloss Tyrol above Meran"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "held out in",
+     "category": "participation",
+     "target": "Siege of Schloss Tyrol (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 18,
+     "evidence": "Margarete Maultasch held out against Karl and his allies for several months"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "besieged",
+     "category": "participation",
+     "target": "Siege of Schloss Tyrol (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 18,
+     "evidence": "held out against Karl and his allies for several months"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "relieved",
+     "category": "participation",
+     "target": "Siege of Schloss Tyrol (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 18,
+     "evidence": "her husband finally arrived from Berlin with a relief army, sending Karl packing"
+    },
+    {
+     "source": "Albrecht II of Habsburg",
+     "predicate": "promised neutrality to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 19,
+     "evidence": "All he promised was neutrality for now."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was crowned king at",
+     "category": "rule_and_office",
+     "target": "Coronation of Karl IV as King of Bohemia (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 20,
+     "evidence": "There he celebrated a coronation as king of Bohemia"
+    },
+    {
+     "source": "Coronation of Karl IV as King of Bohemia (1346)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 20,
+     "evidence": "In August Karl was finally back in Prague."
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "extracted concessions from",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 21,
+     "evidence": "the Bohemian barons drove a hard bargain"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "died at",
+     "category": "place",
+     "target": "Fürstenfeldbruck",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 22,
+     "evidence": "had gone on a bear hunt and had not returned"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "offered the crown to",
+     "category": "alliance_and_politics",
+     "target": "Edward III of England",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 25,
+     "evidence": "the natural choice of, drumroll, King Edward III of England"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "declined the offer of",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 25,
+     "evidence": "Edward III politely declined the offer."
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "cheated Edward III out of",
+     "category": "conflict",
+     "target": "Holland and Hennegau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The Wittelsbachs had just cheated Edward out of his wife’s inheritance"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Friedrich der Ernsthafte",
+     "aliases": [
+      "Friedrich the Serious",
+      "Friedrich the Serious of Meissen",
+      "Friedrich der Ernsthafte of Wettin"
+     ],
+     "type": "PERSON",
+     "description": "Wettin landgrave of Thuringia and Margrave of Meissen, courted by Karl and promised parts of Brandenburg, later given land and cash.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "Wettin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Friedrich the Serious, ruling Thuringia and Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory ruled by Friedrich the Serious as landgrave.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Territory ruled by Friedrich the Serious as margrave.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Karl's kingdom, neighbouring Friedrich's lands and the Upper Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg",
+      "margraviate"
+     ],
+     "type": "LOCATION",
+     "description": "Electoral margraviate contested between Ludwig the Elder and the false Woldemar.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach",
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty opposing Karl of Bohemia, whose cause lost Nürnberg and Swabian cities.",
+     "dates": []
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Archiepiscopal city from which the news of the returned margrave came.",
+     "dates": []
+    },
+    {
+     "name": "Wolmirstedt",
+     "aliases": [
+      "castle of Wolmirstedt"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the archbishop of Magdeburg where the pilgrim appeared in 1348.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "False Woldemar",
+     "aliases": [
+      "Woldemar",
+      "Waldemar",
+      "the pilgrim",
+      "Woldemar of Brandenburg",
+      "Woldemar the Great"
+     ],
+     "type": "PERSON",
+     "description": "Old man in pilgrim's garb who claimed to be the dead margrave Woldemar of Brandenburg, recognised by Karl, later dropped as a fake.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1348,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Woldemar of Brandenburg (d. 1319)",
+     "aliases": [
+      "margrave Waldemar of Brandenburg",
+      "margrave Woldemar of Brandenburg",
+      "the old margrave"
+     ],
+     "type": "PERSON",
+     "description": "Real margrave of Brandenburg who died in 1319 and was buried at Chorin.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1319,
+       "end_year": 1319
+      }
+     ]
+    },
+    {
+     "name": "Chorin Abbey",
+     "aliases": [
+      "abbey of Chorin"
+     ],
+     "type": "LOCATION",
+     "description": "Abbey where the real Woldemar was buried with pomp.",
+     "dates": []
+    },
+    {
+     "name": "Archbishop Otto of Magdeburg",
+     "aliases": [
+      "archbishop Otto of Magdeburg",
+      "the archbishop"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who accepted the pilgrim as Woldemar and was rewarded with castles and lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "House of Anhalt",
+     "aliases": [
+      "counts of Anhalt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts who were cousins of Woldemar and confirmed the pilgrim's identity, becoming heirs.",
+     "dates": []
+    },
+    {
+     "name": "Dukes of Saxe-Wittenberg",
+     "aliases": [
+      "dukes of Saxen-Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal house, relatives of Woldemar, who confirmed the pilgrim's identity and became heirs.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Elder of Wittelsbach",
+     "aliases": [
+      "Ludwig the Elder"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach margrave of Brandenburg and main opponent of Karl, who fought the false Woldemar and was reinstated in 1350.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1348,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Karl of Bohemia",
+      "Karl count of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia who bribed his way to the German throne, crowned at Aachen in 1349.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1349,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Waldemar Atterdag",
+     "aliases": [
+      "king of Denmark"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark, foe of the Hanseatic League, drawn into the Brandenburg war.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic league"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Trading league opposed by Waldemar Atterdag.",
+     "dates": []
+    },
+    {
+     "name": "Dukes of Pomerania",
+     "aliases": [
+      "Pomeranians",
+      "dukes of Pomerania"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dukes drawn into the war and made imperial princes by Karl.",
+     "dates": []
+    },
+    {
+     "name": "Dukes of Mecklenburg",
+     "aliases": [
+      "Mecklenburgers",
+      "dukes of Mecklenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dukes drawn into the war and made imperial princes by Karl.",
+     "dates": []
+    },
+    {
+     "name": "Brandenburg Civil War (1348–1350)",
+     "aliases": [
+      "civil war between Woldemar and Ludwig the Elder"
+     ],
+     "type": "EVENT",
+     "description": "Two-year civil war in Brandenburg between the false Woldemar and Ludwig the Elder.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Plague that began in 1348 and spread east and north across the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "patricians of Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial city whose patricians switched to Karl's side, bringing Swabian cities.",
+     "dates": []
+    },
+    {
+     "name": "Swabian cities",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Cities that followed Nürnberg away from the Wittelsbach cause.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf II, Count Palatine",
+     "aliases": [
+      "count palatinate Rudolf",
+      "old count palatinate"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach count palatine who married his daughter Anna to Karl and made him his heir.",
+     "dates": []
+    },
+    {
+     "name": "Anna of the Palatinate",
+     "aliases": [
+      "Anna"
+     ],
+     "type": "PERSON",
+     "description": "Daughter and sole heiress of Count Palatine Rudolf, married Karl.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of Karl IV and Anna",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Rapidly concluded marriage that brought Karl the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "Upper Palatinate",
+     "aliases": [
+      "Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Territory between Bohemia and Nürnberg that came to Karl.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor with whom Rudolf had an ambivalent relationship.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl's father, who sought victory or glorious death on the battlefield.",
+     "dates": []
+    },
+    {
+     "name": "Ferdinand Seibt",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who calculated Karl spent 1.8 million gold florins.",
+     "dates": []
+    },
+    {
+     "name": "Gunther of Schwarzenberg",
+     "aliases": [
+      "Count Gunther of Schwarzenberg"
+     ],
+     "type": "PERSON",
+     "description": "Knight and mercenary who was the Wittelsbach anti-king, stepped down for 20,000 florins and died soon after.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Election of Karl IV at Frankfurt (1349)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Second election of Karl by bribed princes at Frankfurt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Karl IV at Aachen (1349)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Second coronation of Karl, performed by Balduin of Trier.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl was elected again.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl was crowned again.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl's uncle, archbishop who crowned him at Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Edward III",
+     "aliases": [
+      "king Edward III"
+     ],
+     "type": "PERSON",
+     "description": "English king whose war loans from Florentine bankers ended in default.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "king Rudolf of Habsburgs",
+      "Rudolf von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King who rebuilt the imperial domain through Revindication.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl's son, whose election as king of the Romans Karl later secured.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electors who received about 900,000 florins and land from Karl.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Regalia handed over by the Wittelsbachs when reconciling with Karl.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Upper Lusatia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory given to Karl by the false Woldemar.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Luxemburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Poor count who rose to be king, cited as impossible after Karl.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Friedrich der Ernsthafte",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Friedrich der Ernsthafte, the serious of Wettin, himself landgrave of Thuringia and Margrave of Meissen"
+    },
+    {
+     "source": "Friedrich der Ernsthafte",
+     "predicate": "ruled as landgrave",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "landgrave of Thuringia and Margrave of Meissen"
+    },
+    {
+     "source": "Friedrich der Ernsthafte",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Margraviate of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "landgrave of Thuringia and Margrave of Meissen"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "appeared at the castle of",
+     "category": "place",
+     "target": "Wolmirstedt",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 28,
+     "evidence": "In Spring 1348 an old man in pilgrim’s garb had appeared at the gates of the castle of Wolmirstedt"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "claimed to be",
+     "category": "other",
+     "target": "Woldemar of Brandenburg (d. 1319)",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "the old man revealed that he was the margrave Woldemar of Brandenburg"
+    },
+    {
+     "source": "Woldemar of Brandenburg (d. 1319)",
+     "predicate": "was buried at",
+     "category": "place",
+     "target": "Chorin Abbey",
+     "start_year": 1319,
+     "end_year": 1319,
+     "paragraph": 28,
+     "evidence": "his body had been buried with great pomp in the abbey of Chorin"
+    },
+    {
+     "source": "Archbishop Otto of Magdeburg",
+     "predicate": "recognised as margrave",
+     "category": "alliance_and_politics",
+     "target": "False Woldemar",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "declared the old man to be indeed the one and only Woldemar the Great"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "rewarded with castles and lands",
+     "category": "alliance_and_politics",
+     "target": "Archbishop Otto of Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the grateful margrave rewarded the archbishop with valuable castles and lands"
+    },
+    {
+     "source": "House of Anhalt",
+     "predicate": "confirmed the identity of",
+     "category": "alliance_and_politics",
+     "target": "False Woldemar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the counts of Anhalt and the dukes of Saxen-Wittenberg came to see the man and confirmed his identity"
+    },
+    {
+     "source": "Dukes of Saxe-Wittenberg",
+     "predicate": "confirmed the identity of",
+     "category": "alliance_and_politics",
+     "target": "False Woldemar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the counts of Anhalt and the dukes of Saxen-Wittenberg came to see the man and confirmed his identity"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "made heirs to the margraviate",
+     "category": "rule_and_office",
+     "target": "House of Anhalt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Woldemar made them the heirs to the margraviate"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "made heirs to the margraviate",
+     "category": "rule_and_office",
+     "target": "Dukes of Saxe-Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Woldemar made them the heirs to the margraviate"
+    },
+    {
+     "source": "Ludwig the Elder of Wittelsbach",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Ludwig the Elder, head of the house of Wittelsbach and main opponent of Karl of Bohemia"
+    },
+    {
+     "source": "Ludwig the Elder of Wittelsbach",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": 1350,
+     "paragraph": 33,
+     "evidence": "the actual margrave of Brandenburg, Ludwig the Elder"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "confirmed as margrave of Brandenburg",
+     "category": "alliance_and_politics",
+     "target": "False Woldemar",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "confirmed him as the margrave of Brandenburg and in all his other fiefdoms"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "gave upper Lusatia to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "in return Woldemar gave him upper Lusatia"
+    },
+    {
+     "source": "False Woldemar",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": 1348,
+     "end_year": 1350,
+     "paragraph": 35,
+     "evidence": "Brandenburg suffered in a civil war between Woldemar and Ludwig the Elder"
+    },
+    {
+     "source": "Ludwig the Elder of Wittelsbach",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": 1348,
+     "end_year": 1350,
+     "paragraph": 35,
+     "evidence": "civil war between Woldemar and Ludwig the Elder"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was drawn into",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The war sucked in not just Karl"
+    },
+    {
+     "source": "Waldemar Atterdag",
+     "predicate": "was drawn into",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "also the king of Denmark, Waldemar Atterdag"
+    },
+    {
+     "source": "Dukes of Pomerania",
+     "predicate": "were drawn into",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the dukes of Pomerania and Mecklenburg"
+    },
+    {
+     "source": "Dukes of Mecklenburg",
+     "predicate": "were drawn into",
+     "category": "participation",
+     "target": "Brandenburg Civil War (1348–1350)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the dukes of Pomerania and Mecklenburg"
+    },
+    {
+     "source": "Waldemar Atterdag",
+     "predicate": "was great foe of",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Waldemar Atterdag, the great foe of the Hanseatic league"
+    },
+    {
+     "source": "Brandenburg Civil War (1348–1350)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Brandenburg suffered in a civil war"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "convinced to switch allegiance",
+     "category": "alliance_and_politics",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "convince the patricians of Nürnberg that their interest lay in the east"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married",
+     "category": "family",
+     "target": "Anna of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Karl charmed the old man to let him marry his daughter Anna"
+    },
+    {
+     "source": "Rudolf II, Count Palatine",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Anna of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "let him marry his daughter Anna, sole heiress to the principality"
+    },
+    {
+     "source": "Rudolf II, Count Palatine",
+     "predicate": "made fealty to Karl sworn by his estates",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "got his estates to swear Karl fealty in case of his death"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Upper Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "brought him the Upper Palatinate that lay between Bohemia and his latest ally"
+    },
+    {
+     "source": "Rudolf II, Count Palatine",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The count palatinate Rudolf was a Wittelsbach"
+    },
+    {
+     "source": "Marriage of Karl IV and Anna",
+     "predicate": "gave Karl influence in the",
+     "category": "place",
+     "target": "Upper Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The Palatinate hugely strengthened the Luxemburg position in the west"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Karl was as I said before the exact opposite of his father. John of Bohemia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "bribed",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Karl bribed the imperial princes lavishly. Prince Electors got land"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made dukes and imperial princes",
+     "category": "rule_and_office",
+     "target": "Dukes of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The Pomeranians and Mecklenburgers were made dukes and imperial princes."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made dukes and imperial princes",
+     "category": "rule_and_office",
+     "target": "Dukes of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The Pomeranians and Mecklenburgers were made dukes and imperial princes."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "gave land and cash to",
+     "category": "alliance_and_politics",
+     "target": "Friedrich der Ernsthafte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Friedrich the Serious of Meissen was given land and cash."
+    },
+    {
+     "source": "Ferdinand Seibt",
+     "predicate": "calculated Karl's spending of 1.8 million florins",
+     "category": "other",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Karl spent a total of 1.8 million gold florins"
+    },
+    {
+     "source": "Gunther of Schwarzenberg",
+     "predicate": "was fielded as anti-king against",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 44,
+     "evidence": "the anti-king the Wittelsbach finally fielded, Count Gunther of Schwarzenberg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "paid off",
+     "category": "alliance_and_politics",
+     "target": "Gunther of Schwarzenberg",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 44,
+     "evidence": "he accepted 20,000 florins as payment for stepping down"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Karl IV at Frankfurt (1349)",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 45,
+     "evidence": "The heavily bribed princes elected him again in Frankfurt"
+    },
+    {
+     "source": "Election of Karl IV at Frankfurt (1349)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 45,
+     "evidence": "The heavily bribed princes elected him again in Frankfurt"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Karl IV",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 45,
+     "evidence": "he was crowned again, this time in Aachen by his uncle Balduin of Trier"
+    },
+    {
+     "source": "Coronation of Karl IV at Aachen (1349)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 45,
+     "evidence": "he was crowned again, this time in Aachen"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "handed over",
+     "category": "alliance_and_politics",
+     "target": "Imperial regalia",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 45,
+     "evidence": "A year later he reconciled with the Wittelsbachs who handed over the imperial regalia."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "enfeoffed with Brandenburg",
+     "category": "rule_and_office",
+     "target": "Ludwig the Elder of Wittelsbach",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 45,
+     "evidence": "enfeoffed Ludwig the elder with Brandenburg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "dropped",
+     "category": "alliance_and_politics",
+     "target": "False Woldemar",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 45,
+     "evidence": "He dropped Woldemar who he now realised had been fake all along"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "rebuilt the imperial domain through Revindication",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "king Rudolf of Habsburgs spent most of his reign rebuilding the imperial domain"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "secured the election as king of the Romans of",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "when he secured the election of his son Wenceslaus as king of the Romans"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1349,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Karl count of Luxemburg, king of Bohemia, margrave of Moravia, duke of Silesia"
+    }
+   ]
+  }
+ ]
+}

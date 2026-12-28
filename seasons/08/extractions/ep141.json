@@ -1,0 +1,1765 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 141,
+ "title": "Episode 141 – Rudolf von Habsburg: Semper Augustus",
+ "url": "https://historyofthegermans.com/2024/03/semper-augustus/",
+ "published": "2024-03-21",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "Rudolf I",
+      "king Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and founder of the house of Habsburg, who rebuilt royal power through imperial cities and Vogts.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar",
+      "Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and Rudolf's rival, killed at Dürnkrut; earlier duke of Austria who founded the Minoritenkirche in Vienna.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1278,
+       "end_year": 1278
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Seven-year-old son of Ottokar II, who sued Rudolf for peace and was betrothed to Judith.",
+     "dates": []
+    },
+    {
+     "name": "Judith of Habsburg",
+     "aliases": [
+      "Judith"
+     ],
+     "type": "PERSON",
+     "description": "Youngest surviving child of Rudolf, betrothed to Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Dürnkrut (1278)",
+     "aliases": [
+      "battle of Dürnkrut"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Rudolf defeated and killed Ottokar II of Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1278,
+       "end_year": 1278
+      }
+     ]
+    },
+    {
+     "name": "Minoritenkirche (Vienna)",
+     "aliases": [
+      "Minoritenkirche"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Vienna founded by Ottokar, where his body was displayed.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the Minoritenkirche stands.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy controlled by Rudolf after Ottokar's defeat.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy controlled by Rudolf after Ottokar's defeat.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy controlled by Rudolf after Ottokar's defeat.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Ottokar II and Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Flemish slingers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Troops who fought for Ottokar at Dürnkrut.",
+     "dates": []
+    },
+    {
+     "name": "Cumans and Sarmatians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Horse archers from Hungary who joined Rudolf's forces at Dürnkrut.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg",
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty founded by Rudolf I, holding lands in Switzerland and Alsace.",
+     "dates": []
+    },
+    {
+     "name": "Martin Rady",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of a book on the Habsburgs who judged Rudolf's reign a failure.",
+     "dates": []
+    },
+    {
+     "name": "Imperial cities",
+     "aliases": [
+      "imperial cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities placed under royal protection by Rudolf in return for taxes, mostly in Franconia and Swabia.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "city of Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Large free city that rose against its archbishop and shook off his overlordship after Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Former stem duchy in the north where Rudolf had few imperial possessions; its duke acted as royal judge.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Brunswick",
+     "aliases": [
+      "Brunswick"
+     ],
+     "type": "LOCATION",
+     "description": "Northern duchy whose duke was appointed royal representative.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Peace law under which the northern dukes served as judges.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Limburg",
+     "aliases": [
+      "Limburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy between Liege and Aachen, a successor of Lothringia, disputed after its last duke died.",
+     "dates": []
+    },
+    {
+     "name": "War of the Limburg succession",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Feud over the Limburg inheritance that Rudolf could not prevent.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Worringen (1288)",
+     "aliases": [
+      "battle of Worringen"
+     ],
+     "type": "EVENT",
+     "description": "Decisive battle of the Limburg succession war, with about 4,000 men on each side.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop of Cologne, defeated at Worringen and supporter of the count of Guelders.",
+     "dates": []
+    },
+    {
+     "name": "County of Guelders",
+     "aliases": [
+      "count of Guelders"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Count of Guelders, claimant to Limburg supported by Cologne's archbishop and Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [
+      "counts of Luxemburg",
+      "Luxembourg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Luxemburg of the House of Ardenne, who suffered heavy losses at Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Adolf VII of Berg",
+     "aliases": [
+      "Adolf VII",
+      "count Adolf VII of Berg"
+     ],
+     "type": "PERSON",
+     "description": "Count of Berg who won at Worringen against the archbishop of Cologne.",
+     "dates": []
+    },
+    {
+     "name": "County of Berg",
+     "aliases": [
+      "counts of Berg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts east of the Rhine who greatly expanded their territory after Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "duke of Brabant"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Duke of Brabant, ally of Adolf VII of Berg.",
+     "dates": []
+    },
+    {
+     "name": "County of Mark",
+     "aliases": [
+      "counts of Mark"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Mark allied with Berg.",
+     "dates": []
+    },
+    {
+     "name": "County of Jülich",
+     "aliases": [
+      "Jülich"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Jülich allied with Berg, later comprised in Berg's lands.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Minor count who fought on the losing side at Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Hohenstaufen",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty whose former lands in Franconia and Swabia held many imperial cities.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Battle of Dürnkrut (1278)",
+     "predicate": "was won by",
+     "category": "conflict",
+     "target": "Rudolf I von Habsburg",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 6,
+     "evidence": "On 26th of August 1278 the body of Ottokar II, king of Bohemia is lies almost naked on the battlefield"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 8,
+     "evidence": "His enemy and only serious rival for the crown was defeated and dead."
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the body of Ottokar II, king of Bohemia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was killed at",
+     "category": "participation",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 6,
+     "evidence": "the body of Ottokar II, king of Bohemia is lies almost naked on the battlefield of Dürnkrut"
+    },
+    {
+     "source": "Flemish slingers",
+     "predicate": "fought for",
+     "category": "participation",
+     "target": "Ottokar II of Bohemia",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 4,
+     "evidence": "The Flemish slingers fought for Ottokar"
+    },
+    {
+     "source": "Cumans and Sarmatians",
+     "predicate": "fought for",
+     "category": "participation",
+     "target": "Rudolf I von Habsburg",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 4,
+     "evidence": "the Cumans and Sarmatians had joined Rudolf’s forces from Hungary"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Minoritenkirche (Vienna)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "a church Ottokar himself had founded in his heyday when he was duke of Austria"
+    },
+    {
+     "source": "Minoritenkirche (Vienna)",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "displayed in the Minoritenkirche in Vienna"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "when he was duke of Austria"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "His seven year old son, Wenceslaus comes to king Rudolf to sue for peace"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was betrothed to",
+     "category": "family",
+     "target": "Judith of Habsburg",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 7,
+     "evidence": "He was betrothed to Judith, the youngest of Rudolf’s surviving children."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Judith of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Judith, the youngest of Rudolf’s surviving children"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Rudolf I, founder of the house of Habsburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1278,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "He was in control of not just one, but three duchies, Austria, Styria and Carinthia."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": 1278,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "three duchies, Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1278,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "three duchies, Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "took under royal protection",
+     "category": "rule_and_office",
+     "target": "Imperial cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "If he took some of these cities under his protection, he himself or his vogt could fend off rapacious lords"
+    },
+    {
+     "source": "Martin Rady",
+     "predicate": "judged the reign of Rudolf a failure",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "The remainder of Rudolf’s reign up to his death in 1291 was a failure."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "appointed as royal representative",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "he appointed the dukes of Saxony and of Brunswick as the representatives of royal power in the north"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "appointed as royal representative",
+     "category": "rule_and_office",
+     "target": "Duchy of Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "he appointed the dukes of Saxony and of Brunswick as the representatives of royal power in the north"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "acted as judge under",
+     "category": "rule_and_office",
+     "target": "Mainzer Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "they could, and would take on the role of judges under the Mainzer Landfrieden"
+    },
+    {
+     "source": "War of the Limburg succession",
+     "predicate": "was fought over",
+     "category": "conflict",
+     "target": "Duchy of Limburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "these powers got into conflict over who should take over the territory"
+    },
+    {
+     "source": "County of Guelders",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the count of Guelders who was supported by the archbishop of Cologne and the counts of Luxemburg"
+    },
+    {
+     "source": "County of Guelders",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "County of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the count of Guelders who was supported by the archbishop of Cologne and the counts of Luxemburg"
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "count Adolf VII of Berg who could count on the duke of Brabant"
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "County of Mark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the counts of Mark and Jülich"
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "County of Jülich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the counts of Mark and Jülich and importantly, the city of Cologne"
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the city of Cologne that had risen up against their archbishop"
+    },
+    {
+     "source": "Battle of Worringen (1288)",
+     "predicate": "was the culmination of",
+     "category": "conflict",
+     "target": "War of the Limburg succession",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "This conflict culminated in the battle of Worringen on June 5, 1288."
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "It ended in a complete defeat of the archbishop of Cologne and his allies"
+    },
+    {
+     "source": "Adolf VII of Berg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "It ended in a complete defeat of the archbishop of Cologne and his allies"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "complete defeat of the archbishop of Cologne and his allies"
+    },
+    {
+     "source": "County of Luxemburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "his allies, the counts of Luxemburg as well as a minor count, Adolf von Nassau"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "as well as a minor count, Adolf von Nassau"
+    },
+    {
+     "source": "County of Berg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "The counts of Berg hugely expanded their territory"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "shook off the overlordship of",
+     "category": "conflict",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 21,
+     "evidence": "The city of Cologne shook off its archiepiscopal overlord."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Count of Berg",
+     "aliases": [
+      "the count of Berg"
+     ],
+     "type": "PERSON",
+     "description": "Unnamed count of Berg who granted city rights to the village at the Düssel mouth and named it Düsseldorf.",
+     "dates": []
+    },
+    {
+     "name": "Düsseldorf",
+     "aliases": [
+      "Dusseldorf"
+     ],
+     "type": "LOCATION",
+     "description": "City on the Rhine where the Düssel flows in, given city rights by the count of Berg; the host's hometown.",
+     "dates": []
+    },
+    {
+     "name": "Düssel",
+     "aliases": [
+      "Dussel"
+     ],
+     "type": "LOCATION",
+     "description": "Brook that flows into the Rhine at the village that became Düsseldorf.",
+     "dates": []
+    },
+    {
+     "name": "Rhine",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River into which the Düssel flows.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "king Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who pursued the revindication policy, spoke German and sought Hausmacht for his house.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who preferred Sicilian dialect and whose chancery excelled in courtly Latin.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II",
+      "Ottokar"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and duke of Austria, wealthier than Rudolf and defeated by him.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "the archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop had an income exceeding Rudolf's early income and who was one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Dürnkrut",
+     "aliases": [
+      "battle of Dürnkrut"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Rudolf defeated Ottokar II, after which Rudolf stayed in Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy wrestled from Ottokar II and enfeoffed to Rudolf's sons in 1282.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy wrestled from Ottokar II and enfeoffed to Rudolf's sons.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy wrestled from Ottokar II and enfeoffed to Rudolf's sons.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Rudolf stayed for five years after defeating Ottokar.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [
+      "king Richard of Cornwall"
+     ],
+     "type": "PERSON",
+     "description": "Weak king of the interregnum who confirmed Ottokar as duke of Austria in 1269.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1269,
+       "end_year": 1269
+      }
+     ]
+    },
+    {
+     "name": "Revindication policy",
+     "aliases": [
+      "revindication policy"
+     ],
+     "type": "EVENT",
+     "description": "Rudolf's program to return former imperial lands to the royal purse, requiring enfeoffments by king and electors together.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "seven electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven electors fixed by Rudolf: archbishops of Cologne, Mainz and Trier, king of Bohemia, duke of Saxony, margrave of Brandenburg and Count Palatine, whose consent was needed for enfeoffments.",
+     "dates": []
+    },
+    {
+     "name": "Albert I von Habsburg",
+     "aliases": [
+      "Albert"
+     ],
+     "type": "PERSON",
+     "description": "Son of Rudolf who was enfeoffed with Austria, Styria and Carinthia jointly with his brother Rudolf in 1282.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "Rudolf II of Austria",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of King Rudolf who held the duchies in common with his brother Albert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that acted as a clan supporting the success of the dynasty.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Arelat",
+     "aliases": [
+      "Arelat",
+      "kingdom of Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Almost forgotten kingdom, successor to Burgundy, property of Charles of Anjou, targeted by Rudolf for his son Hartmann.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Last emperor crowned king of Burgundy, at Arles.",
+     "dates": []
+    },
+    {
+     "name": "Arles",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Provence where Barbarossa received the crown of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Hartmann von Habsburg",
+     "aliases": [
+      "Hartmann"
+     ],
+     "type": "PERSON",
+     "description": "Rudolf's favorite son and intended successor, killed at 18 by a Savoyard nobleman.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Anjou",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of Sicily, one of the most powerful men in Europe, owner of the Arelat.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory X",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who supported Rudolf's Arelat plan as inducement for going on crusade.",
+     "dates": []
+    },
+    {
+     "name": "Len Scales",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Professor of medieval history at Durham who wrote on German identity between 1245 and 1414.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1245,
+       "end_year": 1414
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Count of Berg",
+     "predicate": "granted city rights to",
+     "category": "rule_and_office",
+     "target": "Düsseldorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the count of Berg rewarded some of his supporters, the inhabitants of a village where a brook, the Dussel flows into the Rhine with city rights"
+    },
+    {
+     "source": "Düssel",
+     "predicate": "flows into",
+     "category": "place",
+     "target": "Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "a brook, the Dussel flows into the Rhine"
+    },
+    {
+     "source": "Düsseldorf",
+     "predicate": "was located at the mouth of",
+     "category": "place",
+     "target": "Düssel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "a village where a brook, the Dussel flows into the Rhine"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Dürnkrut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "After the battle of Dürnkrut he stayed there for another 3 years"
+    },
+    {
+     "source": "Battle of Dürnkrut",
+     "predicate": "was fought against",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "he had wrestled from Ottokar II. After the battle of Dürnkrut"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the duchies of Austria, Styria and Carinthia he had wrestled from Ottokar II"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II",
+     "category": "conflict",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the duchies of Austria, Styria and Carinthia he had wrestled from Ottokar II"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II",
+     "category": "conflict",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the duchies of Austria, Styria and Carinthia he had wrestled from Ottokar II"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "stayed for five years in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "bringing his whole stay in Vienna to five years"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "confirmed Ottokar as duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1269,
+     "end_year": 1269,
+     "paragraph": 33,
+     "evidence": "king Richard of Cornwall had confirmed Ottokar as duke of Austria in 1269"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "set up",
+     "category": "creation",
+     "target": "Revindication policy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "When Rudolf set up the revindication policy, that is the program to return former imperial lands"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "defined the membership of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "he also firmed up who these electors were"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "enfeoffed Austria to",
+     "category": "rule_and_office",
+     "target": "Albert I von Habsburg",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 38,
+     "evidence": "enfeoffing Austria, Styria and Carinthia to his two sons, Albert and Rudolf"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "enfeoffed Austria to",
+     "category": "rule_and_office",
+     "target": "Rudolf II of Austria",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 38,
+     "evidence": "enfeoffing Austria, Styria and Carinthia to his two sons, Albert and Rudolf"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hartmann von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Rudolf’s plan was to make his son Hartmann the king of Arelat"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albert I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "his two sons, Albert and Rudolf"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf II of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "his two sons, Albert and Rudolf"
+    },
+    {
+     "source": "Albert I von Habsburg",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "The Habsburgs throughout their history acted as a clan."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "planned to make Hartmann king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Rudolf’s plan was to make his son Hartmann the king of Arelat"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was crowned king of Burgundy at",
+     "category": "rule_and_office",
+     "target": "Arles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Barbarossa who had received the crown in the city of Arles in Provence"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the Arelat was the property of Charles of Anjou"
+    },
+    {
+     "source": "Pope Gregory X",
+     "predicate": "supported Rudolf's Arelat plan",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Rudolf had obtained the support of Pope Gregory X for this adventure"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "king Rudolf",
+      "Rudolf von Habsburg",
+      "King of the Romans"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg King of the Romans elected in 1273, who failed to obtain the imperial crown and died in 1291.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1273,
+       "end_year": 1291
+      },
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Rudolf II von Habsburg",
+     "aliases": [
+      "young Rudolf",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of King Rudolf, pursued for the duchy of Swabia and as royal candidate, whose support from Bohemia was ended by his death in 1290.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albert",
+      "Albert, the duke of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Rudolf, administrator of Austria, disliked by the electors.",
+     "dates": []
+    },
+    {
+     "name": "Hartmann von Habsburg",
+     "aliases": [
+      "Hartmann"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Rudolf pushed as royal candidate, who died very young in 1281.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1281,
+       "end_year": 1281
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy vacant since the fall of the Hohenstaufen, whose lands were distributed among local lords.",
+     "dates": []
+    },
+    {
+     "name": "Egon, Count of Freiburg",
+     "aliases": [
+      "Egon, count of Freiburg"
+     ],
+     "type": "PERSON",
+     "description": "Swabian count targeted for expropriation by Habsburg.",
+     "dates": []
+    },
+    {
+     "name": "Eberhard I of Württemberg",
+     "aliases": [
+      "Count Eberhard of Württemberg"
+     ],
+     "type": "PERSON",
+     "description": "Count of Württemberg who led Swabian lords' resistance against Habsburg expansion.",
+     "dates": []
+    },
+    {
+     "name": "House of Württemberg",
+     "aliases": [
+      "Württemberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Swabian comital family, counts palatinate of Swabia based at Tübingen.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty founded by Rudolf, arguably the most significant European dynasty.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory X",
+     "aliases": [
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Pope who demanded electors choose a strong leader for a crusade and agreed a coronation date with Rudolf; died 1276.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1276,
+       "end_year": 1276
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent V",
+     "aliases": [
+      "Innocent V"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Gregory X who demanded Rudolf give up imperial rights in the Romagna and died before negotiations concluded.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXI",
+     "aliases": [
+      "John XXI"
+     ],
+     "type": "PERSON",
+     "description": "Only Portuguese pope, killed when the roof of his laboratory collapsed.",
+     "dates": []
+    },
+    {
+     "name": "Pope Nicholas III",
+     "aliases": [
+      "Nicolas III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who negotiated with Rudolf for about 2.5 years and died unexpectedly.",
+     "dates": []
+    },
+    {
+     "name": "Pope Martin IV",
+     "aliases": [
+      "Martin IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who supported Charles of Anjou and lasted 5 years, dying in 1285.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Charles I of Anjou",
+     "aliases": [
+      "Charles of Anjou"
+     ],
+     "type": "PERSON",
+     "description": "King of Sicily who opposed a German ruler coming to Italy; died 1285.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Meeting of Rudolf and Gregory X at Lausanne",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Meeting where pope and king agreed All Saints Day 1275 for the coronation in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Lausanne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Pope Gregory X and Rudolf met.",
+     "dates": []
+    },
+    {
+     "name": "Romagna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Northern Italian region where Innocent V demanded Rudolf give up imperial rights.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Neighbour of Austria, ruled by the most important secular elector.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "king Wenceslaus II of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia who agreed in 1290 to support young Rudolf's candidature.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria",
+      "Austrian lands"
+     ],
+     "type": "LOCATION",
+     "description": "Territory administered by Albert and subject of conflict with Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Speyer",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Burial place of Salian emperors where Rudolf travelled to die.",
+     "dates": []
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Cathedral where Rudolf was entombed next to Philipp of Swabia.",
+     "dates": []
+    },
+    {
+     "name": "Philipp of Swabia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Earlier king buried in Speyer Cathedral next to Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor regarded as long lived, who died aged 67 in a river in Anatolia.",
+     "dates": []
+    },
+    {
+     "name": "Death and burial of Rudolf von Habsburg (1291)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Rudolf died on 14 July 1291 and was entombed two days later.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Election of Rudolf I as King of the Romans (1273)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Rudolf at age 55.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Mainzer Landfriede",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Public peace law revived by Rudolf, one of the constitutional bases of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Landvogte",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "System of imperial bailiffs established by Rudolf that later became the imperial circles.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who elect the king; their list was settled by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose political structure Rudolf shaped.",
+     "dates": []
+    },
+    {
+     "name": "Martin Rady",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who stated Rudolf's reign was a disappointment.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf II von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he tried to gain his son Rudolf the duchy of Swabia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Albert was his eldest son"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hartmann von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "First Hartmann who however died very young in 1281"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "tried to gain for his son",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he tried to gain his son Rudolf the duchy of Swabia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "targeted for expropriation",
+     "category": "conflict",
+     "target": "Egon, Count of Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Egon, count of Freiburg was one of the targets"
+    },
+    {
+     "source": "Eberhard I of Württemberg",
+     "predicate": "led resistance against",
+     "category": "conflict",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "this effort ran into stiff resistance from another important Swabian lord, Count Eberhard of Württemberg"
+    },
+    {
+     "source": "Eberhard I of Württemberg",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Württemberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Württemberg’s had been counts palatinate of Swabia since time immemorial"
+    },
+    {
+     "source": "Pope Gregory X",
+     "predicate": "demanded a strong leader be chosen by",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Pope Gregory X who had demanded that the electors choose a strong leader"
+    },
+    {
+     "source": "Pope Gregory X",
+     "predicate": "met",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Pope and king met in Lausanne and agreed All Saints Day of 1275"
+    },
+    {
+     "source": "Meeting of Rudolf and Gregory X at Lausanne",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lausanne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Pope and king met in Lausanne"
+    },
+    {
+     "source": "Pope Innocent V",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Gregory X",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Gregory’s successor, Innocent V was a lot less accommodating."
+    },
+    {
+     "source": "Pope Innocent V",
+     "predicate": "demanded Rudolf give up imperial rights in",
+     "category": "alliance_and_politics",
+     "target": "Romagna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "He demanded that Rudolf gave up all imperial rights in the Romagna."
+    },
+    {
+     "source": "Pope Nicholas III",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "It was enough for Pope and king conclude their negotiations and even set another date"
+    },
+    {
+     "source": "Pope Martin IV",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Charles I of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "he was a strong supporter of Charles of Anjou, the king of Sicily"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "were asked for commitments to elect a son of Rudolf by",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "receiving firm commitments from the electors that they would choose one of his sons"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "agreed to support",
+     "category": "alliance_and_politics",
+     "target": "Rudolf II von Habsburg",
+     "start_year": 1290,
+     "end_year": 1290,
+     "paragraph": 53,
+     "evidence": "king Wenceslaus II of Bohemia agreed to support young Rudolf in 1290"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "defeated the father of",
+     "category": "conflict",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "king Rudolf had defeated Wenceslaus father in a battle where he had also perished"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "administered",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Albert had taken on the administration of the Austrian lands"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Election of Rudolf I as King of the Romans (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 55,
+     "evidence": "He had already been 55 years of age when he was elected in 1273."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "travelled to die at",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 56,
+     "evidence": "he had travelled to Speyer, the burial place of the great Salian emperors to die"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was entombed in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 56,
+     "evidence": "2 days later he was entombed next to Philipp of Swabia in Speyer Cathedral."
+    },
+    {
+     "source": "Death and burial of Rudolf von Habsburg (1291)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 56,
+     "evidence": "he had travelled to Speyer, the burial place of the great Salian emperors to die"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Not only is he the founder of the House of Habsburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "settled the list of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "He settled the list of electors"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "established",
+     "category": "creation",
+     "target": "Landvogte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "he established the system of the Landvogte that later transitioned into the imperial circles"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "revived",
+     "category": "creation",
+     "target": "Mainzer Landfriede",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "he revived the Mainzer Landfriede that became one of the constitutional bases of the empire"
+    },
+    {
+     "source": "Martin Rady",
+     "predicate": "stated Rudolf's reign was a disappointment, according to the question posed",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "So, was Rudolf’s reign a disappointment as Martin Rady stated?"
+    }
+   ]
+  }
+ ]
+}

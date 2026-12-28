@@ -1,0 +1,2627 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 149,
+ "title": "Episode 149 – The Real Ludwig of Bavaria",
+ "url": "https://historyofthegermans.com/2024/05/real_ludwig/",
+ "published": "2024-05-23",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig",
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Second son of the duke of Upper Bavaria, himself duke of Upper Bavaria in 1313, who defeated a Habsburg force and became a contender for King of the Romans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "emperor Henry VII",
+      "Henry of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "Emperor from the House of Luxemburg who died at Buonconvento and had gained Bohemia for his son.",
+     "dates": []
+    },
+    {
+     "name": "Buonconvento",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan village where Henry VII died.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig II of Bavaria",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mentally ill Bavarian king who built Neuschwanstein, Herrenchiemsee and Linderhof; mentioned as a romanticized namesake of Ludwig IV.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose demise in 1250 began the long period without emperors.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who declared that every monarch must be subject to the pope and was brought down by physical force.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Successor of Boniface VIII who moved the papacy to Avignon under French supervision.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat to which the papacy moved under Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "Kings of France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose kings captured the papacy and built a bureaucracy giving them far greater resources than the Kings of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "dukes of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Northern electorate whose dukes rarely attended elections and used their vote to extract cash.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Margraves of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Northern electorate whose margraves rarely attended elections and used their vote to extract cash.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome of Habsburg",
+     "aliases": [
+      "Frederick the Handsome",
+      "duke Frederick the Handsome of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria, oldest son of King Albrecht I, who headed the Habsburgs in 1313 with his brother Leopold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "king Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "King and father of Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Leopold of Habsburg",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Frederick the Handsome, co-head of the Habsburgs in 1313.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "King John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, son of Henry VII, co-head of the House of Luxemburg in 1313.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin",
+      "archbishop of Trier"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and uncle of John of Bohemia, co-head of the House of Luxemburg in 1313.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Rudolph I of Wittelsbach",
+     "aliases": [
+      "Rudolph",
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine of the Rhine and elder brother of Ludwig, co-leader of the Wittelsbachs in 1313.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of three main families of the empire, which had held the throne twice and held Austria.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of three main families, which held Bohemia and the throne via Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty, one of the three main families, which tried three times and failed to gain the throne before 1313.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory captured by Rudolf von Habsburg for his sons.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom gained by Henry of Luxemburg for his son and holding an electoral vote.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate held by the Luxemburg side, one of three votes held by the three families.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King who captured Austria for his sons.",
+     "dates": []
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "the Palatinate",
+      "Count palatinate on the Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Rhenish county palatine, an electoral vote held by the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Upper Bavaria",
+     "aliases": [
+      "Upper Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory ruled by Ludwig the Bavarian from the Alte Hof in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Alte Hof",
+     "aliases": [
+      "Old Court"
+     ],
+     "type": "ARTIFACT",
+     "description": "Modest residence of the dukes of Upper Bavaria in 1313 in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Monkey Tower",
+     "aliases": [
+      "Monkey tower"
+     ],
+     "type": "ARTIFACT",
+     "description": "Small tower in the Alte Hof tied to an invented story of a monkey abducting baby Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Munich Residenz",
+     "aliases": [
+      "Residenz"
+     ],
+     "type": "ARTIFACT",
+     "description": "Large modern royal palace in Munich that did not exist in 1313.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with the Residenz and the Alte Hof.",
+     "dates": []
+    },
+    {
+     "name": "Otto I von Wittelsbach",
+     "aliases": [
+      "Otto von Wittelsbach",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Loyal paladin of Barbarossa and hero of the Veroneser Klause, enfeoffed with Bavaria in 1180.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1180,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who enfeoffed Otto of Wittelsbach with Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Previous duke of Bavaria whose duchy was vacated.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to Otto of Wittelsbach in 1180.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Veroneser Klause",
+     "aliases": [
+      "Veroneser Klause"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Otto von Wittelsbach was a hero.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig I the Kelheimer",
+     "aliases": [
+      "Ludwig I",
+      "the Kelheimer"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto, who laid the foundation of Wittelsbach wealth and gained the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [
+      "emperor Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death plunged the empire into civil war.",
+     "dates": []
+    },
+    {
+     "name": "Otto VIII of Wittelsbach",
+     "aliases": [
+      "another Otto of Wittelsbach"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of the Kelheimer who murdered King Philipp of Swabia.",
+     "dates": []
+    },
+    {
+     "name": "Philipp of Swabia",
+     "aliases": [
+      "king Philipp of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "King murdered by Otto of Wittelsbach.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg-Bavarian battle of 1313",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Battle in which Ludwig defeated a much larger Habsburg force shortly after Henry VII's death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Election of the King of the Romans (1313)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "The upcoming election in which it was the Bavarians' turn.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "died at",
+     "category": "place",
+     "target": "Buonconvento",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "emperor Henry VII had died in the Tuscan village of Buonconvento"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Habsburg-Bavarian battle of 1313",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 1,
+     "evidence": "made his name defeating a much larger Habsburg force"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Habsburg-Bavarian battle of 1313",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 1,
+     "evidence": "defeating a much larger Habsburg force"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "his successor Clement V had moved to Avignon"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "moved the papacy to",
+     "category": "church",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "his successor Clement V had moved to Avignon under the de facto supervision of the king of France"
+    },
+    {
+     "source": "Frederick the Handsome of Habsburg",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "oldest son of king Albrecht I"
+    },
+    {
+     "source": "Frederick the Handsome of Habsburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Leopold of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "together with his brother Leopold was the head of the Habsburgs"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "King John of Bohemia, son of emperor Henry VII"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "together with his uncle Balduin, the archbishop of Trier"
+    },
+    {
+     "source": "Rudolph I of Wittelsbach",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "two brothers, Rudolph, the Count Palatinate on the Rhine and his brother Ludwig"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Upper Bavaria",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 12,
+     "evidence": "his brother Ludwig, the duke of upper Bavaria"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Rudolf von Habsburg captured Austria for his sons"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Henry of Luxemburg by gained Bohemia for his"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "their champion, Ludwig, duke of Upper Bavaria"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Alte Hof",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 18,
+     "evidence": "the dukes of Upper Bavaria resided in what is today called the Alte Hof"
+    },
+    {
+     "source": "Monkey Tower",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Alte Hof",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "inside the Old Court you find a small tower, called the Monkey tower"
+    },
+    {
+     "source": "Otto I von Wittelsbach",
+     "predicate": "fought as a hero in",
+     "category": "participation",
+     "target": "Battle of the Veroneser Klause",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "hero of the battle on the Veroneser Klause"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "enfeoffed with Bavaria",
+     "category": "rule_and_office",
+     "target": "Otto I von Wittelsbach",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 20,
+     "evidence": "was enfeoffed with the duchy of Bavaria recently vacated by Henry the Lion"
+    },
+    {
+     "source": "Otto I von Wittelsbach",
+     "predicate": "became duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 20,
+     "evidence": "enfeoffed with the duchy of Bavaria recently vacated by Henry the Lion"
+    },
+    {
+     "source": "Ludwig I the Kelheimer",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Otto I von Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "It was Otto’s son, Ludwig I, known as the Kelheimer"
+    },
+    {
+     "source": "Ludwig I the Kelheimer",
+     "predicate": "obtained",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "walked away with the title of Count palatinate on the Rhine"
+    },
+    {
+     "source": "Otto VIII of Wittelsbach",
+     "predicate": "murdered",
+     "category": "conflict",
+     "target": "Philipp of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "another Otto of Wittelsbach murdered king Philipp of Swabia"
+    },
+    {
+     "source": "Ludwig I the Kelheimer",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Otto VIII of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "When his cousin, another Otto of Wittelsbach murdered king Philipp of Swabia"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Otto I von Wittelsbach, the Kelheimer",
+     "aliases": [
+      "the Kelheimer"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach duke of Bavaria, born in Kelheim and murdered there in 1230; father of Otto II.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Kelheim",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in Bavaria, birthplace and murder site of the Kelheimer.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Emperor suspected of ordering the Kelheimer's murder, with close links to the Middle East.",
+     "dates": []
+    },
+    {
+     "name": "Old Man of the Mountain",
+     "aliases": [
+      "Old man of the Mountain"
+     ],
+     "type": "PERSON",
+     "description": "Head of the Assassins, rumoured to be a friend of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Assassins",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order in the Middle East led by the Old Man of the Mountain.",
+     "dates": []
+    },
+    {
+     "name": "Otto II of Wittelsbach, the Illustrious",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Son of the Kelheimer, duke of Bavaria with a splendid court, who divided Bavaria between his two sons in 1255.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "First Bavarian Division (1255)",
+     "aliases": [
+      "first Bavarian division of 1255"
+     ],
+     "type": "EVENT",
+     "description": "Partition of the duchy of Bavaria into Upper and Lower Bavaria between Otto II's two sons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty that split its lands among surviving sons.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy divided in 1255 into Upper and Lower Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Upper Bavaria",
+     "aliases": [
+      "Upper Bavaria",
+      "Upper Bavarians"
+     ],
+     "type": "LOCATION",
+     "description": "Part of Bavaria received by Ludwig the Severe in 1255.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lower Bavaria",
+     "aliases": [
+      "Lower Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Part of Bavaria received by Otto II's younger son in 1255.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "Palatinate",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory held with Upper Bavaria by Ludwig the Severe and later his sons.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig II the Severe",
+     "aliases": [
+      "Ludwig der Strenge",
+      "Ludwig the Severe",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Upper Bavaria, first Bavarian ruler to make Munich his main residence, father of Ludwig of Bavaria and Rudolf; died 1294.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Munich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City made main residence by Ludwig the Severe; where Rudolf imprisoned his mother.",
+     "dates": []
+    },
+    {
+     "name": "Marie of Brabant",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "First wife of Ludwig the Severe, executed on suspicion of infidelity.",
+     "dates": []
+    },
+    {
+     "name": "Fürstenfeld Monastery",
+     "aliases": [
+      "monastery of Fürstenfeld"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery founded by Ludwig the Severe out of remorse.",
+     "dates": []
+    },
+    {
+     "name": "Mechthild von Habsburg",
+     "aliases": [
+      "Mechthild"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Rudolf von Habsburg, third wife of Ludwig the Severe, mother of Rudolf and Ludwig, guardian and co-regent of young Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Lower Bavaria",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Ludwig the Severe, candidate in the 1273 election.",
+     "dates": []
+    },
+    {
+     "name": "Election of 1273",
+     "aliases": [
+      "election of 1273"
+     ],
+     "type": "EVENT",
+     "description": "Royal election won by Rudolf von Habsburg over Ludwig and Henry.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King elected in 1273 who married his daughter Mechthild to Ludwig the Severe.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1273,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Rudolf I of the Palatinate",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of Ludwig the Severe, born 1274, who schemed against Albrecht and his own mother; every scheme failed.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig",
+      "Ludwig of Bavaria",
+      "little Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Ludwig the Severe, born most likely in 1282; focus of the episode, raised at Vienna.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [
+      "emperor Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who wrote poetry, cited as an example of poetic aristocrats.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht",
+      "Albrecht von Habsburg",
+      "king Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria, brother of Mechthild, became king of the Romans in 1298 after defeating Adolf at Göllheim.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1298,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory ruled by Albrecht before he became king.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Albrecht's court, where young Ludwig grew up.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Albrecht, raised alongside Ludwig in Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Leopold of Austria",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht, raised alongside Ludwig in Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "king Adolf von Nassau"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans, voted for by Rudolf, father-in-law of Rudolf, defeated by Albrecht at Göllheim.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [
+      "battle of Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle where Albrecht defeated Adolf von Nassau.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht's coronation"
+     ],
+     "type": "EVENT",
+     "description": "Coronation attended by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Rhenish archbishops",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishops of the Rhineland who joined Rudolf's attempt to overthrow Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Heidelberg",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Siege in which Albrecht captured Heidelberg and Rudolf submitted.",
+     "dates": []
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City besieged and captured by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Konrad Oettlinger",
+     "aliases": [
+      "Oettlinger"
+     ],
+     "type": "PERSON",
+     "description": "Key advisor of Mechthild, arrested and executed by Rudolf.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Otto I von Wittelsbach, the Kelheimer",
+     "predicate": "was murdered in",
+     "category": "place",
+     "target": "Kelheim",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 22,
+     "evidence": "the Kelheimer was murdered, weirdly in Kelheim, the place of his birth"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was suspected of ordering the murder of",
+     "category": "conflict",
+     "target": "Otto I von Wittelsbach, the Kelheimer",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 22,
+     "evidence": "Fingers pointed at emperor Frederick II."
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was rumoured to be a friend of",
+     "category": "alliance_and_politics",
+     "target": "Old Man of the Mountain",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "rumored to be a friend of the Old man of the Mountain"
+    },
+    {
+     "source": "Old Man of the Mountain",
+     "predicate": "was head of",
+     "category": "rule_and_office",
+     "target": "Assassins",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the head of the Assassins"
+    },
+    {
+     "source": "Otto I von Wittelsbach, the Kelheimer",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto II of Wittelsbach, the Illustrious",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "The Kelheimer’s son Otto II became known as the Illustrious."
+    },
+    {
+     "source": "Otto II of Wittelsbach, the Illustrious",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "First Bavarian Division (1255)",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 24,
+     "evidence": "Otto II had two sons, and so the duchy of Bavaria was divided into two parts"
+    },
+    {
+     "source": "First Bavarian Division (1255)",
+     "predicate": "divided",
+     "category": "place",
+     "target": "Duchy of Bavaria",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 24,
+     "evidence": "the duchy of Bavaria was divided into two parts"
+    },
+    {
+     "source": "Otto II of Wittelsbach, the Illustrious",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig II the Severe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "The oldest son, another Ludwig got Upper Bavaria and the Palatinate"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Upper Bavaria",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 24,
+     "evidence": "The oldest son, another Ludwig got Upper Bavaria and the Palatinate"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Palatinate",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 24,
+     "evidence": "The oldest son, another Ludwig got Upper Bavaria and the Palatinate"
+    },
+    {
+     "source": "Otto II of Wittelsbach, the Illustrious",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "whilst the younger one received Lower Bavaria."
+    },
+    {
+     "source": "Henry of Lower Bavaria",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 24,
+     "evidence": "whilst the younger one received Lower Bavaria."
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "This Ludwig duke of Upper Bavaria was the father of our Ludwig"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "made his main residence",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "first Bavarian ruler who made Munich their main residence"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "had executed",
+     "category": "conflict",
+     "target": "Marie of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "he had his beautiful young wife, Marie of Brabant executed because he suspected her of infidelity"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Fürstenfeld Monastery",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "founded the monastery of Fürstenfeld"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "married",
+     "category": "family",
+     "target": "Mechthild von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "after which he married Mechthild von Habsburg"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "was a candidate at",
+     "category": "participation",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 25,
+     "evidence": "Ludwig and his brother Henry had both been candidates at the election of 1273"
+    },
+    {
+     "source": "Henry of Lower Bavaria",
+     "predicate": "was a candidate at",
+     "category": "participation",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 25,
+     "evidence": "Ludwig and his brother Henry had both been candidates at the election of 1273"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "won",
+     "category": "rule_and_office",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 25,
+     "evidence": "had to concede to Rudolf von Habsburg pretty quickly"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Mechthild von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The marriage to Mechthild was part of Rudolf von Habsburg’s charm offensive"
+    },
+    {
+     "source": "Mechthild von Habsburg",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 26,
+     "evidence": "Mechthild gave Ludwig the Severe five children, of which two sons, Rudolf born 1274"
+    },
+    {
+     "source": "Mechthild von Habsburg",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 26,
+     "evidence": "Ludwig, born most likely in 1282"
+    },
+    {
+     "source": "Ludwig II the Severe",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "All that changed when his father died in 1294."
+    },
+    {
+     "source": "Mechthild von Habsburg",
+     "predicate": "was appointed guardian and co-regent of",
+     "category": "rule_and_office",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1294,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Mechthild had been appointed young Ludwig’s guardian and co-regent by the old duke"
+    },
+    {
+     "source": "Mechthild von Habsburg",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "she sent him to the court of her brother, Albrecht"
+    },
+    {
+     "source": "Mechthild von Habsburg",
+     "predicate": "sent Ludwig to the court at",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "she sent him to the court of her brother, Albrecht, then still duke of Austria"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": 1298,
+     "paragraph": 31,
+     "evidence": "Albrecht, then still duke of Austria and on his way to become king of the Romans"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Ludwig grew up with Albrecht’s two son’s, Frederick the Handsome and Leopold"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Leopold of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Ludwig grew up with Albrecht’s two son’s, Frederick the Handsome and Leopold"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "grew up with",
+     "category": "other",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "In Vienna little Ludwig grew up with Albrecht’s two son’s"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "grew up with",
+     "category": "other",
+     "target": "Leopold of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "In Vienna little Ludwig grew up with Albrecht’s two son’s"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became king of the Romans in",
+     "category": "rule_and_office",
+     "target": "Vienna",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 32,
+     "evidence": "in particular once Albrecht had become king of the Romans in 1298"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "voted for",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Rudolf had voted for Adolf von Nassau as king"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "married the daughter of",
+     "category": "family",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Then Rudolf married the daughter of king Adolf von Nassau"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 33,
+     "evidence": "At the battle of Göllheim where Albrecht defeated king Adolf von Nassau"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 33,
+     "evidence": "At the battle of Göllheim where Albrecht defeated king Adolf von Nassau"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "fought on the losing side at",
+     "category": "participation",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 33,
+     "evidence": "Rudolf had fought on the losing side of his father-in-law"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Coronation of Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Rudolf attended Albrecht’s coronation"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "attempted to overthrow Albrecht together with",
+     "category": "conflict",
+     "target": "Rhenish archbishops",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Rudolf attempted to overthrow Albrecht together with the Rhenish archbishops."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht besieged and captured Heidelberg and Rudolf had to submit"
+    },
+    {
+     "source": "Siege of Heidelberg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht besieged and captured Heidelberg"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "ordered co-rule of Ludwig with",
+     "category": "rule_and_office",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "king Albrecht demanded that Rudolf accepted the now 19 year old Ludwig as his co-ruler"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "had arrested",
+     "category": "conflict",
+     "target": "Mechthild von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "He had her and her key advisor, Konrad Oettlinger arrested and brought to Munich."
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "had executed",
+     "category": "conflict",
+     "target": "Konrad Oettlinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Rudolf then had her advisor Konrad Oettlinger executed."
+    },
+    {
+     "source": "Konrad Oettlinger",
+     "predicate": "was brought to",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "arrested and brought to Munich"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Rudolf I of the Palatinate",
+     "aliases": [
+      "Rudolf",
+      "Rudolph"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine of the Rhine and duke of Upper Bavaria, scheming elder brother of Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Upper Bavaria, younger brother of Rudolf, who became guardian of the Lower Bavarian dukes and fought the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Mechthild",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sister of King Albrecht who was pressured by Rudolf into handing over her lands and rights.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht",
+      "king Albrecht von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King and brother of Mechthild, who annulled her agreement with Rudolf and was murdered in 1308.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor elect"
+     ],
+     "type": "PERSON",
+     "description": "Luxembourg king elected after Albrecht, who went to Italy and Rome and was broke.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Lower Bavaria",
+     "aliases": [
+      "Otto",
+      "duke Otto of Lower Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lower Bavaria and cousin of Ludwig, who made Ludwig guardian of his son and then died.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick",
+      "duke of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke of Austria, Ludwig's cousin, who accepted guardianship of the Lower Bavarian dukes.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [
+      "Duke Henry of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Carinthia, expelled as king of Bohemia by his Habsburg cousins.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry VII who departed for Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Upper Bavaria",
+     "aliases": [
+      "Upper Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled jointly by Ludwig and Rudolf, split between them then reunited.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Lower Bavaria",
+     "aliases": [
+      "Lower Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Bavarian duchy with several dukes, controlled by Ludwig as guardian and contested by Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Habsburg duchy ruled by Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Albrecht and Frederick, which had interests in Lower Bavaria and went to war with the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty of Ludwig and Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxembourg",
+     "aliases": [
+      "Luxembourgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Henry VII, supported by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom from which Henry of Carinthia was expelled and which John went to.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian capital from which the Luxembourgs sought to remove Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Rudolf fought in the streets with Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Rudolf caught up with Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City besieged by Henry VII in a farcical siege.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City Rudolf returned to from Italy.",
+     "dates": []
+    },
+    {
+     "name": "Castle of Landau",
+     "aliases": [
+      "Landau"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where Frederick and Ludwig failed to resolve the conflict.",
+     "dates": []
+    },
+    {
+     "name": "Division of Upper Bavaria",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Split of the duchy into two halves by a commission, with lots drawn by the brothers.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Florence",
+     "aliases": [
+      "siege of Florence"
+     ],
+     "type": "EVENT",
+     "description": "Farcical siege of Florence by Henry VII, attended by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Negotiations at Landau",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Meeting of Frederick and Ludwig that ended in a shouting match.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg–Wittelsbach War",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "War between Habsburgs and Wittelsbachs over guardianship of Lower Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Albrecht I",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Murder of King Albrecht von Habsburg in 1308.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Election of Henry VII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election after Albrecht's death, at which Rudolf declared Henry VII emperor elect.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "pressured Mechthild to hand over her lands to him",
+     "category": "conflict",
+     "target": "Mechthild",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Mechthild agreed to hand over her lands and rights to Rudolf"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Mechthild",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "get this agreement confirmed by her brother, king Albrecht"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "annulled the agreement and rebuked",
+     "category": "conflict",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Albrecht turned on Rudolf, declared the agreement null and void"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "The two brothers ran the territory jointly"
+    },
+    {
+     "source": "Murder of Albrecht I",
+     "predicate": "was the murder of",
+     "category": "participation",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 40,
+     "evidence": "king Albrecht von Habsburg was murdered in 1308"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "declared emperor elect at",
+     "category": "participation",
+     "target": "Election of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "it was actually Rudolf who declared Henry VII emperor elect"
+    },
+    {
+     "source": "Election of Henry VII",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "At the election of Henry VII"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "became a strong supporter of",
+     "category": "alliance_and_politics",
+     "target": "House of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Rudolf became a strong supporter of the Luxembourgs"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "proposed the division of",
+     "category": "other",
+     "target": "Division of Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He proposed to Rudolf that they should split the Duchy of Upper Bavaria"
+    },
+    {
+     "source": "Division of Upper Bavaria",
+     "predicate": "divided",
+     "category": "other",
+     "target": "Duchy of Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "split the duchy into two equal parts"
+    },
+    {
+     "source": "Otto of Lower Bavaria",
+     "predicate": "sat on the commission for",
+     "category": "participation",
+     "target": "Division of Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "including duke Otto of Lower Bavaria, Frederick the Handsome duke of Austria"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "sat on the commission for",
+     "category": "participation",
+     "target": "Division of Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Frederick the Handsome duke of Austria, Duke Henry of Carinthia"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "sat on the commission for",
+     "category": "participation",
+     "target": "Division of Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "still Henry of Carinthia was on the commission"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was in a feud with",
+     "category": "conflict",
+     "target": "Otto of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Frederick the handsome and the duke of Lower Bavaria were in the middle of a hot war"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Frederick the Handsome duke of Austria"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "expelled Henry of Carinthia from",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Henry of Carinthia had been expelled as king of Bohemia by his Habsburg cousins"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "supported removing Henry of Carinthia from",
+     "category": "alliance_and_politics",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Rudolf supported the Luxembourgs in their scheme to remove him again from Prague"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Rudolf as a supporter of Henry VII first joined John"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "caught up with Henry VII at",
+     "category": "participation",
+     "target": "Pisa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "then caught up with the emperor in Pisa"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "fought in the streets of",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "gained much praise for his street fighting skills in Rome"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "cut a fine figure at the farce of a siege of Florence"
+    },
+    {
+     "source": "Siege of Florence",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "farce of a siege of Florence"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "returned to",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "When Rudolf returned to Munich"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Otto of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "his cousin and neighbour, duke Otto of Lower Bavaria"
+    },
+    {
+     "source": "Otto of Lower Bavaria",
+     "predicate": "made guardian of his son",
+     "category": "family",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "made him the guardian of his son should he suddenly and unexpectedly pass away"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "became de facto ruler of",
+     "category": "rule_and_office",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "which made him the de facto ruler down there"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "stirred up unrest against Ludwig in",
+     "category": "conflict",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "He noticed that there were many in Lower Bavaria who hated the Habsburgs"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "He kissed and made up with his brother and retained control of Lower Bavaria."
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "gave over his Upper Bavarian share to",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Rudolf whose main heir had died gave everything over to Ludwig"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "were offered guardianship of Lower Bavaria by the mothers of the dukes",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "These ladies now offered the guardianship over the young dukes and hence control of lower Bavaria to the Habsburgs."
+    },
+    {
+     "source": "Negotiations at Landau",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Castle of Landau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "met on the castle of Landau to resolve the conflict"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Negotiations at Landau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Frederick the Handsome and his cousin Ludwig who had grown up together met"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Negotiations at Landau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Frederick the Handsome and his cousin Ludwig who had grown up together met"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "accepted guardianship of the dukes of",
+     "category": "rule_and_office",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Frederick accepted the guardianship of the Lower Bavarian dukes"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "went to war with",
+     "category": "conflict",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "war was on between the Habsburgs and the Wittelsbachs"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Eldest Habsburg brother and duke running Austria, who led an army into Bavaria, lost at Gammelsdorf and was a candidate for king.",
+     "dates": []
+    },
+    {
+     "name": "Leopold of Austria",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Younger Habsburg brother, the brains and brawns of the enterprise, loyal to Frederick, who raised a second army in Switzerland and Alsace.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Young Wittelsbach duke of Bavaria who won at Gammelsdorf against Frederick, his childhood friend, and released prisoners without ransom.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Wittelsbach",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Ludwig's Wittelsbach brother, an elector, who spent huge sums on Henry VII's Italian wars without return.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who died in Italy a few months before Gammelsdorf, father of John of Bohemia and brother of Balduin of Trier.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and son of Henry VII, candidate in the royal election with three votes expected.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier, brother of Henry VII and uncle of John of Bohemia, a Luxemburg supporter.",
+     "dates": []
+    },
+    {
+     "name": "Peter von Aspel",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz, close Luxemburg ally who brought John onto the throne of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unnamed archbishop of Cologne, elector who backed the Habsburgs after falling out with Mainz.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that stuck together and had more resources than the Wittelsbachs; ruled Austria and possessions in Switzerland and Alsace.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty whose members divided lands and fought each other.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Henry VII, John of Bohemia and Balduin, expected to have three electoral votes.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Gammelsdorf",
+     "aliases": [
+      "Gammelsdorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Ludwig defeated Frederick the Handsome's army, becoming part of Bavarian mythology.",
+     "dates": []
+    },
+    {
+     "name": "Gammelsdorf",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place 60km north-east of Munich near Landshut where the armies met.",
+     "dates": []
+    },
+    {
+     "name": "Landshut",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bavarian city near Gammelsdorf which provided infantry and celebrates the battle.",
+     "dates": []
+    },
+    {
+     "name": "Moosbach",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bavarian city that provided much of Ludwig's infantry at Gammelsdorf.",
+     "dates": []
+    },
+    {
+     "name": "Straubing",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bavarian city that provided much of Ludwig's infantry at Gammelsdorf.",
+     "dates": []
+    },
+    {
+     "name": "Ingolstadt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bavarian city that provided much of Ludwig's infantry at Gammelsdorf.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Habsburg territory run by Frederick, from which his army marched.",
+     "dates": []
+    },
+    {
+     "name": "Upper Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region of Bavaria that Frederick planned to invade.",
+     "dates": []
+    },
+    {
+     "name": "Lower Bavaria",
+     "aliases": [
+      "lower Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Bavarian territory with dissolute finances that Ludwig bailed out; its nobles joined Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled by Ludwig and invaded by Habsburg armies.",
+     "dates": []
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region of Habsburg possessions from which Leopold's army was to come.",
+     "dates": []
+    },
+    {
+     "name": "Alsace",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region of Habsburg possessions from which Leopold's army was to come.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City from which Austrian and Hungarian forces came up.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by John, who expelled the previous holder of the electoral title.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "king of France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king, like the pope, had often influenced elections.",
+     "dates": []
+    },
+    {
+     "name": "Royal election of 1314",
+     "aliases": [
+      "election"
+     ],
+     "type": "EVENT",
+     "description": "Complex, protracted election to succeed Henry VII, with Frederick and John as early frontrunners.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where two sets of electors would elect two Kings of the Romans.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Leopold of Austria",
+     "predicate": "was loyal to",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "he remained loyal to his brother in the interest of the Habsburg family"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Frederick who ran Austria was assembling an army to lead into Upper Bavaria"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "assembled an army to invade",
+     "category": "conflict",
+     "target": "Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Frederick who ran Austria was assembling an army to lead into Upper Bavaria"
+    },
+    {
+     "source": "Leopold of Austria",
+     "predicate": "raised a second army in",
+     "category": "conflict",
+     "target": "Switzerland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Leopold put together a second force that was to come up from the Habsburg possessions in Switzerland and Alsace"
+    },
+    {
+     "source": "Leopold of Austria",
+     "predicate": "raised a second army in",
+     "category": "conflict",
+     "target": "Alsace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Leopold put together a second force that was to come up from the Habsburg possessions in Switzerland and Alsace"
+    },
+    {
+     "source": "Rudolf of Wittelsbach",
+     "predicate": "spent money on the wars of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Rudolf had spent huge amounts of money on Henry VII’s wars in Italy"
+    },
+    {
+     "source": "Ludwig of Bavaria",
+     "predicate": "bailed out the finances of",
+     "category": "rule_and_office",
+     "target": "Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "had spent quite a bit bailing out the dissolute finances of Lower Bavaria"
+    },
+    {
+     "source": "Ludwig of Bavaria",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The two armies met at Gammelsdorf"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The two armies met at Gammelsdorf"
+    },
+    {
+     "source": "Battle of Gammelsdorf",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The two armies met at Gammelsdorf, 60km north-east of Munich, near the city of Landshut."
+    },
+    {
+     "source": "Landshut",
+     "predicate": "provided infantry at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Landshut, Moosbach, Straubing and Ingolstadt who had provided the majority of the infantry"
+    },
+    {
+     "source": "Moosbach",
+     "predicate": "provided infantry at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Landshut, Moosbach, Straubing and Ingolstadt who had provided the majority of the infantry"
+    },
+    {
+     "source": "Straubing",
+     "predicate": "provided infantry at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Landshut, Moosbach, Straubing and Ingolstadt who had provided the majority of the infantry"
+    },
+    {
+     "source": "Ingolstadt",
+     "predicate": "provided infantry at",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Landshut, Moosbach, Straubing and Ingolstadt who had provided the majority of the infantry"
+    },
+    {
+     "source": "Ludwig of Bavaria",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "What is very much clear though is that Ludwig did win the engagement"
+    },
+    {
+     "source": "Ludwig of Bavaria",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "the defeat of the mighty Habsburgs by this young and underpowered duke of Bavaria"
+    },
+    {
+     "source": "Ludwig of Bavaria",
+     "predicate": "released prisoners without ransom after",
+     "category": "conflict",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Ludwig released all his prisoners without a ransom"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "John, the son of the recently deceased emperor Henry VII and the king of Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "the son of the recently deceased emperor Henry VII and the king of Bohemia"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "his uncle Balduin, the archbishop of Trier and brother of the unfortunate Henry VII"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "archbishop of Trier and brother of the unfortunate Henry VII"
+    },
+    {
+     "source": "Peter von Aspel",
+     "predicate": "brought onto the Bohemian throne",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "the man who had brought John onto the throne of Bohemia"
+    },
+    {
+     "source": "Peter von Aspel",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "was a close ally of the Luxemburgs"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "supported the candidacy of",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "On the Habsburg side, there was the archbishop of Cologne"
+    },
+    {
+     "source": "Rudolf of Wittelsbach",
+     "predicate": "was an elector in",
+     "category": "participation",
+     "target": "Royal election of 1314",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "As for the remaining electors, one of whom was Rudolf of Wittelsbach"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was candidate in",
+     "category": "participation",
+     "target": "Royal election of 1314",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "Who was it to be, Frederick the Handsome, the head of the House of Habsburg or John"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was candidate in",
+     "category": "participation",
+     "target": "Royal election of 1314",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "or John, the son of the recently deceased emperor Henry VII and the king of Bohemia?"
+    },
+    {
+     "source": "Royal election of 1314",
+     "predicate": "would take place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "two sets of electors elect two Kings of the Romans at two different ends of the city of Frankfurt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "mention": [
+  {"episode": 138, "name": "Henry (VII)", "as": "Heinrich (VII)"},
+  {"episode": 138, "name": "Louis of Bavaria", "as": "Ludwig I the Kelheimer"},
+  {"episode": 139, "name": "Pope", "as": "Pope Gregory X"},
+  {"episode": 161, "name": "Pope", "as": "Papacy", "type": "ORGANIZATION"},
+  {"episode": 139, "name": "Duke of Bavaria", "as": "Henry of Lower Bavaria"},
+  {"episode": 142, "name": "Ludwig II of Bavaria", "as": "Ludwig II the Severe"},
+  {"episode": 145, "name": "Rudolf of Habsburg", "as": "Rudolf III of Habsburg"},
+  {"episode": 152, "name": "Duke of Lower Bavaria", "as": "Henry the Older of Lower Bavaria"},
+  {"episode": 154, "name": "Henry of Lower Bavaria", "as": "Henry the Older of Lower Bavaria"},
+  {"episode": 155, "name": "Anne of Bohemia", "as": "Anne of Bohemia, daughter of John"},
+  {"episode": 156, "name": "Henry of Luxemburg", "as": "Henry VII of Luxemburg"},
+  {"episode": 158, "name": "Wenceslaus", "as": "St. Wenceslaus"},
+  {"episode": 161, "name": "Henry of Luxemburg", "as": "Henry of Luxemburg, son of Karl IV"}
+ ],
+ "split": [
+  {"name": "Dominicans", "names": ["Dominicans"], "type": "ORGANIZATION", "hint": "Mendicant order"},
+  {"name": "Kreise", "names": ["Kreise"], "type": "ORGANIZATION", "hint": "Imperial circles"},
+  {"name": "Cardinal bishop of Ostia", "names": ["Cardinal bishop of Ostia"], "type": "ORGANIZATION", "hint": "Office"},
+  {"name": "Aargau", "names": ["Aargau"], "type": "LOCATION", "hint": "Region in northern Switzerland"},
+  {"name": "Arles", "names": ["Arles"], "type": "LOCATION", "hint": "City in Provence"},
+  {"name": "Lower Lusatia", "names": ["Lower Lusatia"], "type": "LOCATION", "hint": "Territory bought by Karl IV"},
+  {"name": "Amiens Cathedral", "names": ["Amiens Cathedral"], "type": "ARTIFACT", "hint": "French cathedral"},
+  {"name": "Crown of Bohemia (constitutional concept)", "names": ["Crown of Bohemia"], "type": "ARTIFACT", "hint": "Constitutional construct of Karl IV"},
+  {"name": "Guelphs and Ghibellines", "names": ["Guelphs and Ghibellines"], "type": "ORGANIZATION", "hint": "Compound name"}
+ ],
+ "merge": [
+  {"into": "Frederick II the Great", "names": ["Frederick the Great"]},
+  {"into": "Anna of the Palatinate", "names": ["Anne of Bavaria"]},
+  {"into": "Jutta of Luxemburg", "names": ["Bonne of Bohemia"]},
+  {"into": "House of Hohenstaufen", "names": ["Hohenstaufen"]},
+  {"into": "Capetian dynasty", "names": ["House of Capet"]},
+  {"into": "House of Ascania", "names": ["House of Anhalt"]},
+  {"into": "Burggrave of Nürnberg", "names": ["Burgraviate of Nuremberg"]},
+  {"into": "Imperial Diet", "names": ["Reichstag"]},
+  {"into": "Election of Henry VII (1308)", "names": ["Election of Henry VII"]},
+  {"into": "Election of Karl IV at Rhens (1346)", "names": ["Election of Charles IV as anti-king (1346)"]},
+  {"into": "Election of Karl IV at Frankfurt (1349)", "names": ["Election of Charles IV (1349)"]},
+  {"into": "Civil war between Ludwig and Frederick", "names": ["Imperial civil war"]},
+  {"into": "Diet of Metz (1356)", "names": ["Diet of Metz (1357)"]},
+  {"into": "Torre delle Milizie", "names": ["Tower of the Milizii"]},
+  {"into": "Lateran Basilica", "names": ["St. John Lateran"]},
+  {"into": "Duchy of Brabant", "names": ["Brabant"]},
+  {"into": "Schwyz", "names": ["Canton of Schwyz"]},
+  {"into": "Grand Duchy of Lithuania", "names": ["Lithuania"]},
+  {"into": "Electoral Palatinate", "names": ["Palatinate"]},
+  {"into": "Kingdom of Germany", "names": ["Regnum Teutonicum"]},
+  {"into": "Franche Comte", "names": ["County of Burgundy"]},
+  {"into": "County of Holland", "names": ["Holland"]}
+ ],
+ "rename": {
+  "Diet of Metz (1356)": "Imperial Diet of Metz (1356/57)",
+  "Anne of Bohemia": "Anne of Bohemia, daughter of Wenceslaus II",
+  "Henry of Lower Bavaria": "Henry of Lower Bavaria, brother of Ludwig the Severe",
+  "Margaret": "Margaret, daughter of Waldemar Atterdag",
+  "Uissingheim": "Knight of Uissingheim"
+ },
+ "drop_relations": [
+  {"source": "Pope Urban V", "predicate": "bought", "target": "Comtat Venaissin"}
+ ],
+ "dates": {
+  "Len Scales": {},
+  "Battle of Sempach": {"start": 1386, "end": 1386},
+  "Imperial Diet of Metz (1356/57)": {"start": 1356, "end": 1357}
+ },
+ "drop": ["Guelphs and Ghibellines", "Yersinia pestis", "Pope"]
+}

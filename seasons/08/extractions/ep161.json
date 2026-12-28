@@ -1,0 +1,2089 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 161,
+ "title": "Episode 161 – A Luxemburg Empire",
+ "url": "https://historyofthegermans.com/2024/08/hausmacht/",
+ "published": "2024-08-29",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "the lord emperor",
+      "Emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor who held the great diet at Metz where the Golden Bull was celebrated and later settled with the Wittelsbachs over Brandenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      },
+      {
+       "kind": "activity",
+       "start_year": 1358,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Metz",
+     "aliases": [
+      "city of Metz"
+     ],
+     "type": "LOCATION",
+     "description": "Large city where Karl IV held the imperial court and diet at Christmas, welcomed by citizens and princes.",
+     "dates": []
+    },
+    {
+     "name": "Diet of Metz (1356)",
+     "aliases": [
+      "great diet in Metz",
+      "imperial court and council"
+     ],
+     "type": "EVENT",
+     "description": "Imperial court at Metz at Christmas where the electors performed their offices and the Golden Bull was celebrated.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law fixing the seven electors and the election procedure for the King of the Romans, excluding any papal say.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Cardinal Talleyrand",
+     "aliases": [
+      "lord cardinal"
+     ],
+     "type": "PERSON",
+     "description": "Papal ambassador who attended the court at Metz and sang the first Mass before the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Abbot of Cluny",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Papal ambassador who attended the imperial court at Metz alongside Cardinal Talleyrand.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "Archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector archbishopric whose archbishop celebrated the High Mass on Christmas at Metz.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "Archbishop of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector archbishopric whose archbishop was present at Metz.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "Archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector archbishopric whose archbishop was present at Metz.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus I of Luxembourg",
+     "aliases": [
+      "Wenceslaus",
+      "Duke of Luxembourg"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Luxembourg and Brabant, brother of Karl IV, who served as cupbearer representing the King of Bohemia at Metz.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "King of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king held the office of arch-cupbearer.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Duke of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Electoral territory whose duke held the office of arch-marshal and seated the princes at the banquet.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg",
+      "Margrave of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electoral margraviate whose margrave was arch-chamberlain; acquired by Ludwig the Bavarian for his son and a battleground of Karl's war.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatine",
+      "Palatinate",
+      "count Palatinate"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector holding the office of arch-steward, who brought food to the emperor; the only Wittelsbach vote allowed by the Golden Bull for the Palatinate line.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "Margrave of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Territory whose margrave was arch-huntsman at the banquet in Metz.",
+     "dates": []
+    },
+    {
+     "name": "Count of Schwarzburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Under-huntsman who brought a stag and a wild boar with the Margrave of Meissen at the banquet.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "King of France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king's two sons, nephews of the emperor, came to the court at Metz.",
+     "dates": []
+    },
+    {
+     "name": "Dauphin of France",
+     "aliases": [
+      "Dauphin"
+     ],
+     "type": "PERSON",
+     "description": "Heir of France who came to Metz to do homage to Karl IV for lands he held in the empire.",
+     "dates": []
+    },
+    {
+     "name": "Prague Bridge",
+     "aliases": [
+      "new Prague Bridge"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bridge in Prague whose foundation stone the emperor laid near the monastery of St. Clement.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1357,
+       "end_year": 1357
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Bohemia where the new bridge was begun.",
+     "dates": []
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land to which the emperor went in 1358 to construct many buildings.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Bavarian Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty with two electoral votes in 1357 that constantly fought among its branches.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that usually stuck together in the dynastic interest and was a loser from the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "emperor Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor who acquired Brandenburg for his son Ludwig the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Elder",
+     "aliases": [
+      "Ludwig the elder"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ludwig the Bavarian, margrave of Brandenburg, expelled by the false Waldemar and re-enfeoffed by Karl in 1350.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "False Waldemar",
+     "aliases": [
+      "false Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "Usurper supported by Karl who threw Ludwig the Elder out of Brandenburg until Karl dropped him in 1350.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "dukes of Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory of the Bavarian Wittelsbach line, whose dukes were frozen out of the electoral vote by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Pope",
+     "aliases": [
+      "the pope"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papacy, which lost any say in royal elections through the Golden Bull.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "held court at",
+     "category": "place",
+     "target": "Metz",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 1,
+     "evidence": "he entered the city of Metz, a city both large and exceedingly famous"
+    },
+    {
+     "source": "Diet of Metz (1356)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Metz",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 6,
+     "evidence": "celebrated at the great diet in Metz you just heard about"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "convened",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 2,
+     "evidence": "summoned an imperial court and council with the princes of the empire to be held in the same city"
+    },
+    {
+     "source": "Cardinal Talleyrand",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the ambassadors of the lord pope arrived at the imperial court, namely Cardinal Talleyrand and the Abbot of Cluny"
+    },
+    {
+     "source": "Abbot of Cluny",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the ambassadors of the lord pope arrived at the imperial court, namely Cardinal Talleyrand and the Abbot of Cluny"
+    },
+    {
+     "source": "Archbishopric of Trier",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the archbishops of Trier, Cologne, and Mainz were present"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the archbishops of Trier, Cologne, and Mainz were present"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the archbishops of Trier, Cologne, and Mainz were present"
+    },
+    {
+     "source": "Wenceslaus I of Luxembourg",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Duke of Luxembourg, representing the King of Bohemia, who is the arch-cupbearer"
+    },
+    {
+     "source": "Wenceslaus I of Luxembourg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Wenceslaus, Duke of Luxembourg and Brabant, the brother of the lord emperor"
+    },
+    {
+     "source": "Wenceslaus I of Luxembourg",
+     "predicate": "represented at the banquet",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "representing the lord King of Bohemia, who is the arch-cupbearer, carrying wine in golden cups"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "The Duke of Saxony, the arch-marshal"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Margrave of Brandenburg, the arch-chamberlain, also attended"
+    },
+    {
+     "source": "Count Palatine of the Rhine",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Count Palatine of the Rhine, the arch-steward"
+    },
+    {
+     "source": "Margraviate of Meissen",
+     "predicate": "was represented at",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Margrave of Meissen, the arch-huntsman"
+    },
+    {
+     "source": "Count of Schwarzburg",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the Count of Schwarzburg, the under-huntsman, came with hunting dogs and many horns"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "sent princes to",
+     "category": "participation",
+     "target": "Diet of Metz (1356)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the two sons of the King of France, the firstborn and the second, the nephews of the lord emperor"
+    },
+    {
+     "source": "Dauphin of France",
+     "predicate": "did homage to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 6,
+     "evidence": "Even the Dauphin of France had come to do homage to Karl IV"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "laid the foundation stone of",
+     "category": "creation",
+     "target": "Prague Bridge",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 5,
+     "evidence": "the emperor laid the foundation or the primary stone for the new Prague Bridge"
+    },
+    {
+     "source": "Prague Bridge",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "new Prague Bridge near the monastery of St. Clement"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "went to",
+     "category": "place",
+     "target": "Bohemia",
+     "start_year": 1358,
+     "end_year": 1358,
+     "paragraph": 5,
+     "evidence": "In the year of our Lord 1358, the lord emperor went to Bohemia"
+    },
+    {
+     "source": "Diet of Metz (1356)",
+     "predicate": "celebrated",
+     "category": "other",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 6,
+     "evidence": "The Golden Bull had been debated, agreed, sealed and then celebrated at the great diet in Metz"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "excluded the say of",
+     "category": "alliance_and_politics",
+     "target": "Pope",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 9,
+     "evidence": "the pope had no say in the choice of ruler"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "lost out through",
+     "category": "conflict",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 11,
+     "evidence": "There were also the Bavarian Wittelsbachs and the Habsburgs."
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "lost out through",
+     "category": "conflict",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 11,
+     "evidence": "There were also the Bavarian Wittelsbachs and the Habsburgs."
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "froze out of the electoral vote",
+     "category": "rule_and_office",
+     "target": "Ludwig the Elder",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 15,
+     "evidence": "That froze the dukes of Bavaria, specifically Ludwig the elder out of this vote."
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "acquired by emperor Ludwig the Bavarian for his son Ludwig the Elder"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "acquired for his son",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Brandenburg as you may remember had initially been acquired by emperor Ludwig the Bavarian"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "False Waldemar",
+     "start_year": null,
+     "end_year": 1350,
+     "paragraph": 16,
+     "evidence": "Karl had supported a usurper called the false Waldemar"
+    },
+    {
+     "source": "False Waldemar",
+     "predicate": "expelled from Brandenburg",
+     "category": "conflict",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "who had thrown Ludwig the Elder out of the Margraviate"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "enfeoffed again with Brandenburg",
+     "category": "rule_and_office",
+     "target": "Ludwig the Elder",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 16,
+     "evidence": "In 1350 Karl had settled with the Wittelsbachs, dropped the false Waldemar and enfeoffed Ludwig the elder as margrave again."
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1350,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "enfeoffed Ludwig the elder as margrave again"
+    },
+    {
+     "source": "Count Palatine of the Rhine",
+     "predicate": "defected to Karl's side",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 13,
+     "evidence": "the defection of the Wittelsbach count palatinate to his side in 1348"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ludwig the Elder",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach margrave of Brandenburg, disappointed by the Golden Bull, who feuded against Karl IV and then gave up Brandenburg to his brothers.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg",
+      "the margraviate",
+      "the county"
+     ],
+     "type": "LOCATION",
+     "description": "Sandy, war-devastated territory held by the Wittelsbachs and sold to Karl IV in 1373 for 500,000 gold florins.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1373,
+       "end_year": 1373
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Bavarian Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty that held Brandenburg, sold it to Karl IV, and was thereby excluded from the electors until 1623.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor and king of Bohemia who built up his Hausmacht by buying Brandenburg and other territories.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [
+      "the Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law that gave the prince electors king-like status and drew criticism from Ludwig the Elder, the Habsburgs and later historians.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Roman",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Wittelsbach brother of Ludwig the Elder who received the margraviate of Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Otto the Lazy",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Wittelsbach brother of Ludwig the Elder who received the margraviate of Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "War of the false Waldemar",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "War that further devastated Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Berlin",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Largest city of Brandenburg, which feuded with Ludwig the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bavarian city far from Brandenburg; also name of one of the four Bavarian branches.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy split into four branches (Munich, Ingolstadt, Landshut, Straubing) until reunited in 1505.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1505,
+       "end_year": 1505
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince Electors",
+      "the electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Inner circle of princes given elevated status and special rights by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose Capetian kings rose by acquiring counties and duchies as private possessions.",
+     "dates": []
+    },
+    {
+     "name": "Capetian dynasty",
+     "aliases": [
+      "Capetian kings"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French royal house that came to dominate France by acquiring territories privately and merging them with the crown.",
+     "dates": []
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who attempted to impose centralised rule and found himself in trouble.",
+     "dates": []
+    },
+    {
+     "name": "Lothar III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who made a serious attempt at imperial control and ran into trouble.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who tried to assert control over princes and last visited Lübeck before Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Upper Palatinate",
+     "aliases": [
+      "upper palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Area between the Czech border and Nürnberg acquired by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Lower Lusatia",
+     "aliases": [
+      "lower Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory bought by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Upper Lusatia",
+     "aliases": [
+      "upper Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory bought by Karl IV after lower Lusatia.",
+     "dates": []
+    },
+    {
+     "name": "Wenzel of Luxemburg",
+     "aliases": [
+      "Wenzel"
+     ],
+     "type": "PERSON",
+     "description": "Karl IV's brother who built a major position around Luxemburg and Brabant.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western territory where Wenzel built a power base.",
+     "dates": []
+    },
+    {
+     "name": "Brabant",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western territory where Wenzel built a power base.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Karl IV's dynasty, which at its height controlled a quarter of the empire directly.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Northern city visited by Karl IV, the first emperor to do so since Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf IV of Habsburg",
+     "aliases": [
+      "Rudolf IV",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria and head of the Habsburgs, fiercest opponent of the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that held Austria, was given no electoral seat, and engaged in mythmaking.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King and ancestor of Rudolf IV.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Babenbergs and then the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenberg family",
+      "Babenberg's"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ancient dynasty that held Austria from the 10th century and was co-opted by the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Leopold III of Babenberg",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Babenberg duke called \"the Holy\", to whom miracles were attributed and whose name Habsburgs adopted.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "But for Ludwig the Elder Brandenburg was a bit second best."
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "started a feud against",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Hence he started a feud against Karl and tried to bring together a coalition"
+    },
+    {
+     "source": "Berlin",
+     "predicate": "feuded with",
+     "category": "conflict",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "kept feuding with each other and with Ludwig the Elder"
+    },
+    {
+     "source": "War of the false Waldemar",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The war of the false Waldemar had further devastated the land"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "won over three of Ludwig's brothers against Ludwig the Elder",
+     "category": "alliance_and_politics",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Karl managed to pull three of the five brothers over to his side"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "passed Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Ludwig the Roman",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "He even passed the margraviate of Brandenburg to his two brothers, Ludwig the Roman and Otto the Lazy"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "passed Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Otto the Lazy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "He even passed the margraviate of Brandenburg to his two brothers, Ludwig the Roman and Otto the Lazy"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "sold Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Karl IV",
+     "start_year": 1373,
+     "end_year": 1373,
+     "paragraph": 21,
+     "evidence": "in 1373 the Wittelsbachs were willing to sell the margraviate to Karl IV for the astronomic sum"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "bought",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1373,
+     "end_year": 1373,
+     "paragraph": 29,
+     "evidence": "And he bought Brandenburg."
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "were excluded from the electors until 1623 after selling",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": 1373,
+     "end_year": 1623,
+     "paragraph": 22,
+     "evidence": "By selling Brandenburg they were kept out of the exclusive circle of the electors until 1623."
+    },
+    {
+     "source": "Duchy of Bavaria",
+     "predicate": "remained split into four branches",
+     "category": "place",
+     "target": "Munich",
+     "start_year": 1373,
+     "end_year": 1505,
+     "paragraph": 22,
+     "evidence": "the duchy of Bavaria remained split into four different branches, Munich, Ingolstadt, Landshut and Straubing"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "By giving the Prince electors king-like status inside their lands, he had made the creation"
+    },
+    {
+     "source": "Golden Bull",
+     "predicate": "elevated",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the Prince Electors had been given an elevated social status above the other imperial princes"
+    },
+    {
+     "source": "Capetian dynasty",
+     "predicate": "rose to dominate",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Capetian kings did not come to dominate France by enforcing the ancient royal rights"
+    },
+    {
+     "source": "Henry IV",
+     "predicate": "failed in attempting to centralise imperial rule",
+     "category": "conflict",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The emperors who had made serious attempts, Henry IV, Lothar III and Barbarossa had found themselves in hot water"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Upper Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Karl acquired not just Brandenburg, but vast holdings in an area called the upper palatinate"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "bought",
+     "category": "rule_and_office",
+     "target": "Lower Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "He bought lower Lusatia and then upper Lusatia."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "bought",
+     "category": "rule_and_office",
+     "target": "Upper Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "He bought lower Lusatia and then upper Lusatia."
+    },
+    {
+     "source": "Wenzel of Luxemburg",
+     "predicate": "built a major position in",
+     "category": "rule_and_office",
+     "target": "Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "His brother Wenzel had also built a major position in the West around Luxemburg and Brabant."
+    },
+    {
+     "source": "Wenzel of Luxemburg",
+     "predicate": "built a major position in",
+     "category": "rule_and_office",
+     "target": "Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "His brother Wenzel had also built a major position in the West around Luxemburg and Brabant."
+    },
+    {
+     "source": "Wenzel of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "His brother Wenzel had also built a major position in the West"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "visited",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "he is the first to visit Lübeck since Barbarossa"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "At its height, the Luxemburgs controlled a quarter of the empire directly."
+    },
+    {
+     "source": "Rudolf IV of Habsburg",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Golden Bull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Its fiercest opponent is Rudolf IV, duke of Austria, head of the House of Habsburg."
+    },
+    {
+     "source": "Rudolf IV of Habsburg",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Rudolf IV, duke of Austria, head of the House of Habsburg"
+    },
+    {
+     "source": "Rudolf IV of Habsburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "He was after all a descendant of Rudolf von Habsburg and duke of Austria"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Rudolf IV of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "He was after all a descendant of Rudolf von Habsburg"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the Babenberg family that had held Austria from the 10th century onwards"
+    },
+    {
+     "source": "Leopold III of Babenberg",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "The latter, Leopold became a particular focus thanks to the miracles that were attributed to him."
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "claimed inheritance of Austria from",
+     "category": "alliance_and_politics",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the Habsburgs now claimed they had received Austria as an inheritance from the Babenberg’s"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Rudolf IV von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "Rudolf IV",
+      "the angry archduke"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke of Austria who had forged documents produced to assert his house's standing and formed a coalition against Karl IV; died childless in 1364.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor who resolved the conflict with Rudolf and the coalition through diplomacy and marriage alliances.",
+     "dates": []
+    },
+    {
+     "name": "Privilegium Maius",
+     "aliases": [
+      "privilegium maius",
+      "greater privilege",
+      "Greater privilege"
+     ],
+     "type": "ARTIFACT",
+     "description": "Forged charter produced by Rudolf's chancery granting the Austrian dukes special rights, the title of archduke and rank equal to electors.",
+     "dates": []
+    },
+    {
+     "name": "Privilegium Minus",
+     "aliases": [
+      "privilegium minus",
+      "lesser privilege"
+     ],
+     "type": "ARTIFACT",
+     "description": "Genuine privilege by which Barbarossa elevated the Babenbergs to dukes of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who issued the privilegium minus elevating the Babenbergs to dukes of Austria.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenbergs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of dukes of Austria, claimed in the forgeries as ancestors of the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "house of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Rudolf IV, who sought to enhance its eminence and eventually won out.",
+     "dates": []
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor named as issuer of a purported 1056 charter confirming the Caesar and Nero letters.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Ernst of Austria",
+     "aliases": [
+      "Babenberger duke Ernst of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Babenberg duke said to possess the two letters from Caesar and Nero.",
+     "dates": []
+    },
+    {
+     "name": "Julius Caesar",
+     "aliases": [
+      "Caesar"
+     ],
+     "type": "PERSON",
+     "description": "Roman figure to whom a forged letter to the people of Noricum was attributed.",
+     "dates": []
+    },
+    {
+     "name": "Nero",
+     "aliases": [
+      "emperor Nero"
+     ],
+     "type": "PERSON",
+     "description": "Roman emperor to whom a forged letter freeing Noricum from taxes was attributed.",
+     "dates": []
+    },
+    {
+     "name": "Noricum",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Roman province roughly equivalent to Austria, addressed in the forged letters.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory of the Babenbergs and then the Habsburgs, ruled by dukes later styled archdukes.",
+     "dates": []
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Poet and Latinist who judged the forged documents' anachronisms stomach churning.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that joined Rudolf's coalition against Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Realm ruled by Louis I, part of the coalition against Karl and later linked to Sigismund by marriage.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Kasimir the Great, later inherited by Louis I of Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Military order long associated with Karl and in conflict with Poland over Pomerelia and Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Pomerelia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region contested between the Teutonic Knights and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Grand principality contested with the Teutonic Knights, ruled by Jogaila.",
+     "dates": []
+    },
+    {
+     "name": "Brandenburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory in which Karl had interest, which made the Poles uncomfortable.",
+     "dates": []
+    },
+    {
+     "name": "Casimir III the Great",
+     "aliases": [
+      "Kasimir the great",
+      "Kasimir",
+      "Kazimir"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland whom Karl met in person; had no male heir and was succeeded by Louis in 1370.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Elizabeth of Pomerania",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Granddaughter of Kasimir, married Karl IV in 1363.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of Karl IV and Elizabeth of Pomerania (1363)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Marriage that sealed the reconciliation between Karl and Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1363,
+       "end_year": 1363
+      }
+     ]
+    },
+    {
+     "name": "Louis I the Great",
+     "aliases": [
+      "Louis I",
+      "Louis"
+     ],
+     "type": "PERSON",
+     "description": "Angevin king of Hungary who inherited Poland in 1370 and died in 1382 without male heir.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1382,
+       "end_year": 1382
+      }
+     ]
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French dynasty that ruled Hungary and the kingdom of Naples.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by the house of Anjou.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Karl's second son, promised in 1373 to Mary of Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Mary of Hungary",
+     "aliases": [
+      "Mary"
+     ],
+     "type": "PERSON",
+     "description": "Second daughter of Louis I, promised to Sigismund in 1373.",
+     "dates": []
+    },
+    {
+     "name": "Catherine of Hungary",
+     "aliases": [
+      "Catherine"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Louis I, married to the dauphin of France.",
+     "dates": []
+    },
+    {
+     "name": "Hedwig of Poland",
+     "aliases": [
+      "Hedwig",
+      "Jadwiga"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Louis I, called by Polish nobles to rule Poland and married to Jogaila.",
+     "dates": []
+    },
+    {
+     "name": "Jogaila",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand prince of Lithuania who married Hedwig.",
+     "dates": []
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [
+      "Polish Lithuanian Commonwealth"
+     ],
+     "type": "ORGANIZATION",
+     "description": "State created by Hedwig and Jogaila stretching from the Baltic to almost the Black Sea.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg-Luxemburg family compact",
+     "aliases": [
+      "family compact",
+      "family compound"
+     ],
+     "type": "ARTIFACT",
+     "description": "Agreement that if either family died out in the male line the other would inherit its possessions.",
+     "dates": []
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "Territory whose acquisition by the Habsburgs Karl confirmed.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy on which Karl gained an option through marrying Elizabeth.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus of Luxemburg",
+     "aliases": [
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Son of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Luxemburg",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Son of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich of Moravia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Brother of Karl IV, father of Jobst.",
+     "dates": []
+    },
+    {
+     "name": "Jobst of Moravia",
+     "aliases": [
+      "Jobst"
+     ],
+     "type": "PERSON",
+     "description": "Son of Johann Heinrich of Moravia.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht III von Habsburg",
+     "aliases": [
+      "Albrecht III"
+     ],
+     "type": "PERSON",
+     "description": "Brother who inherited Rudolf IV's lands and squabbled with Leopold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Leopold III von Habsburg",
+     "aliases": [
+      "Leopold III"
+     ],
+     "type": "PERSON",
+     "description": "Brother who inherited Rudolf IV's lands and divided them with Albrecht.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law that relegated the Habsburgs to second division.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "instructed his chancery to produce",
+     "category": "creation",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "He instructed his chancery to include provisions such as the right to wear a special crown"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Privilegium Minus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the privilegium minus, or lesser privilege by which Barbarossa had elevated the Babenbergs to dukes of Austria"
+    },
+    {
+     "source": "Privilegium Maius",
+     "predicate": "was based on",
+     "category": "other",
+     "target": "Privilegium Minus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "That was based on something that actually did exist, the privilegium minus"
+    },
+    {
+     "source": "Henry IV",
+     "predicate": "was falsely presented as issuer of a charter confirming letters of Caesar and Nero to",
+     "category": "other",
+     "target": "Ernst of Austria",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 36,
+     "evidence": "a charter from emperor Henry IV from 1056 confirming the existence of 2 letters"
+    },
+    {
+     "source": "Julius Caesar",
+     "predicate": "was forged as author of a letter to",
+     "category": "other",
+     "target": "Noricum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "The first letter was from none other than Julius Caesar addressed to the people of Noricum"
+    },
+    {
+     "source": "Nero",
+     "predicate": "was forged as author of a letter freeing from taxes",
+     "category": "other",
+     "target": "Noricum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "saying that Noricum/Austria is by far the most splendid of the Roman provinces"
+    },
+    {
+     "source": "Petrarch",
+     "predicate": "ridiculed the anachronisms of",
+     "category": "other",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Petrarch called the obvious anachronisms “not just risible but stomach churning”."
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "formed a coalition with",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "He did put together a coalition with the Wittelsbachs and the kings of Hungary and Poland against Karl IV."
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "formed a coalition with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "coalition with the Wittelsbachs and the kings of Hungary and Poland against Karl IV"
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "formed a coalition with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "coalition with the Wittelsbachs and the kings of Hungary and Poland against Karl IV"
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "formed a coalition against",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "against Karl IV"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was long associated with",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Karl’s long time association with the Teutonic Knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "clashed with Poland over",
+     "category": "conflict",
+     "target": "Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Teutonic Knights who had been clashing with the Poles over Pomerelia and Lithuania"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "met in person and reassured",
+     "category": "alliance_and_politics",
+     "target": "Casimir III the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "He went to meet king Kasimir the great of Poland in person and reassured him"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "dropped support for the Teutonic Knights over",
+     "category": "alliance_and_politics",
+     "target": "Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "he dropped his support for the Teutonic Knights in the conflict over Pomerelia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Marriage of Karl IV and Elizabeth of Pomerania (1363)",
+     "start_year": 1363,
+     "end_year": 1363,
+     "paragraph": 43,
+     "evidence": "in 1363 he married Kazimir’s granddaughter, Elizabeth of Pomerania"
+    },
+    {
+     "source": "Elizabeth of Pomerania",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Marriage of Karl IV and Elizabeth of Pomerania (1363)",
+     "start_year": 1363,
+     "end_year": 1363,
+     "paragraph": 43,
+     "evidence": "he married Kazimir’s granddaughter, Elizabeth of Pomerania"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Elizabeth of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Kazimir’s granddaughter, Elizabeth of Pomerania"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "He was from the French house of Anjou that also ruled the kingdom of Naples."
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "French house of Anjou that also ruled the kingdom of Naples"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Louis was an eminently capable ruler who vastly extended Hungary"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 44,
+     "evidence": "he finally inherited Poland from Kasimir who had no male heir in 1370"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": 1370,
+     "paragraph": 43,
+     "evidence": "king Kasimir the great of Poland"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "promised his daughter Mary in marriage to",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1373,
+     "end_year": 1373,
+     "paragraph": 45,
+     "evidence": "in 1373 Louis promised his second daughter Mary in marriage to Karl’s second son, Sigismund"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Mary of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Louis promised his second daughter Mary"
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Catherine of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "His three daughters, Catherine, Mary and Hedwig would inherit Hungary and Poland."
+    },
+    {
+     "source": "Louis I the Great",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hedwig of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "His three daughters, Catherine, Mary and Hedwig"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Karl’s second son, Sigismund"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He had by now three sons, Wenceslaus, Sigismund and Henry"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He had by now three sons, Wenceslaus, Sigismund and Henry"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Johann Heinrich of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "plus a brother, Johann Heinrich of Moravia with his son Jobst"
+    },
+    {
+     "source": "Johann Heinrich of Moravia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jobst of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Johann Heinrich of Moravia with his son Jobst"
+    },
+    {
+     "source": "Hedwig of Poland",
+     "predicate": "was called to rule",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The nobles of Poland called her to rule the kingdom, changed her name to Jadwiga"
+    },
+    {
+     "source": "Hedwig of Poland",
+     "predicate": "married",
+     "category": "family",
+     "target": "Jogaila",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "married her to Jogaila, the grand prince of Lithuania"
+    },
+    {
+     "source": "Hedwig of Poland",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "These two than created the Polish Lithuanian Commonwealth"
+    },
+    {
+     "source": "Jogaila",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "These two than created the Polish Lithuanian Commonwealth"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "confirmed the Habsburg acquisition of",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "He confirmed the Habsburg acquisition of Tyrol"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Habsburg-Luxemburg family compact",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "he agreed a family compact"
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Habsburg-Luxemburg family compact",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Instead he sat down with the angry archduke and soothed his pains."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "accepted some provisions of",
+     "category": "alliance_and_politics",
+     "target": "Privilegium Maius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "He accepted some of the provisions of the greater Privilege despite knowing them to be fake."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "gained an option on",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he had gained an option on the duchy of Pomerania"
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "left his lands to",
+     "category": "family",
+     "target": "Albrecht III von Habsburg",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 49,
+     "evidence": "died already in 1364, leaving his lands to two brothers, Albrecht III and Leopold III"
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "left his lands to",
+     "category": "family",
+     "target": "Leopold III von Habsburg",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 49,
+     "evidence": "leaving his lands to two brothers, Albrecht III and Leopold III"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "relegated to second division",
+     "category": "other",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "relegation to second division in the Golden Bull"
+    }
+   ]
+  }
+ ]
+}

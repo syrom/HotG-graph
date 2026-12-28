@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--TITLE--></title>
+<meta name="description" content="People, places, events, organizations and artifacts in the History of the Germans podcast, linked to the episodes that mention them.">
+<style>/*FONTS*/</style>
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#q">Skip to search</a>
+<div class="app">
+  <header class="top">
+    <h1><!--TITLE--></h1>
+    <div class="search">
+      <label class="vh" for="q">Search people, places, events and works</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search a name" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+      <ul id="hits" class="hits" role="listbox" aria-label="Search results" hidden></ul>
+    </div>
+    <button id="openFilters" class="btn only-small" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
+  </header>
+
+  <aside id="filters" class="panel filters" aria-label="Filters">
+    <div class="panel-head"><h2>Filters</h2>
+      <button id="reset" class="link" type="button">Reset</button>
+      <button id="closeFilters" class="btn only-small" type="button">Close</button></div>
+    <p id="count" class="count" aria-live="polite"></p>
+    <fieldset><legend>Type</legend><div id="types" class="checks"></div></fieldset>
+    <fieldset><legend>Episodes</legend><div id="episodes"></div>
+      <p id="epNote" class="note"></p></fieldset>
+    <fieldset><legend>Years</legend>
+      <div class="years"><label>From <input id="y0" type="number" inputmode="numeric"></label><label>to <input id="y1" type="number" inputmode="numeric"></label></div>
+      <label class="check"><input id="undated" type="checkbox" checked><span>Include undated entries</span></label>
+    </fieldset>
+    <fieldset><legend>Connections</legend>
+      <label class="range" for="deg"><span>At least <output id="degOut">1</output></span></label>
+      <input id="deg" type="range" min="0" max="20" value="1">
+    </fieldset>
+    <fieldset><legend>Kind of link</legend><div id="cats" class="checks"></div></fieldset>
+  </aside>
+
+  <main class="stage">
+    <canvas id="c" tabindex="0" aria-label="Interactive graph. Use search to open an entity; its links are listed as text."></canvas>
+    <div class="dock">
+    <section id="time" class="time" aria-label="Timeline" hidden>
+      <button id="play" class="btn" type="button">Play</button>
+      <output id="now" class="now" for="slide"></output>
+      <label class="vh" for="slide">Year</label><input id="slide" type="range" step="1">
+      <label class="speed"><span class="vh">Speed</span><select id="speed"><option value="1400">Slow</option><option value="700" selected>Normal</option><option value="250">Fast</option></select></label>
+      <button id="closeTime" class="btn" type="button">Close</button>
+      <p id="news" class="news"></p>
+    </section>
+    <div class="tools" role="group" aria-label="View">
+      <button id="zin" class="btn sq" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+      <button id="zout" class="btn sq" type="button" aria-label="Zoom out" title="Zoom out">&minus;</button>
+      <button id="fit" class="btn" type="button">Fit</button>
+      <button id="arrange" class="btn" type="button" title="Lay out only the entries that pass the filters">Rearrange</button>
+      <button id="openPath" class="btn" type="button">Find a path</button>
+      <button id="openTime" class="btn" type="button" aria-pressed="false">Timeline</button>
+    </div>
+    </div>
+    <p id="empty" class="empty" hidden>No entries match these filters. Reset them or widen the years.</p>
+    <div id="tip" class="tip" hidden></div>
+  </main>
+
+  <aside id="detail" class="panel detail" aria-label="Selected entry" hidden></aside>
+</div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*D3*/</script>
+<script>/*JS*/</script>
+</body>
+</html>

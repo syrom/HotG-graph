@@ -1,0 +1,2223 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 150,
+ "title": "Episode 150 – The Last Chivalric Battles",
+ "url": "https://historyofthegermans.com/2024/05/150-2/",
+ "published": "2024-05-30",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death left a triangle of power among three families.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose death in 1250 began the Interregnum.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the dukes of Austria and major lords in south-west Germany, Switzerland and Alsace.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs",
+      "Luxemburg clan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty controlling Trier and Bohemia, led by Balduin and John.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty controlling Bavaria and the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Youngest scion of the Luxemburgs, 17-year-old king of Bohemia in 1314, a loose cannon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin",
+      "Balduin of Trier"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and elector, uncle of John and astute politician who arranged the alliance with the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "Peter von Aspelt",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz and elector who worked with the Luxemburgs.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach duke of Bavaria who beat Frederick the Handsome at Gammelsdorf and was the Luxemburg-backed candidate in 1314.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke of Austria, son of Albrecht I and grandson of Rudolf I, elected king by four electors in 1314.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Battle of Gammelsdorf",
+     "aliases": [
+      "Gammelsdorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Ludwig defeated Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "King Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "King murdered after the Habsburgs briefly held Bohemia, father of Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "King Rudolf I"
+     ],
+     "type": "PERSON",
+     "description": "King and grandfather of Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Election of 1314",
+     "aliases": [
+      "election"
+     ],
+     "type": "EVENT",
+     "description": "Royal election at Frankenerde outside Frankfurt in late October 1314, with two rival candidates.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Frankenerde",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Field outside Frankfurt traditionally regarded as the place of imperial elections.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Free and imperial city on the Main River.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom recently acquired by the Luxemburgs, once held by the Habsburgs and by Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric held by Balduin, a Luxemburg vote.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric held by Peter von Aspelt.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric whose unnamed holder joined Frederick's camp.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margrave of Brandenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral margraviate whose unnamed margrave agreed to support Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of the Palatinate",
+     "aliases": [
+      "Rudolf of the Palatinate",
+      "Count Palatine of the Rhine"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine and elector, brother of Ludwig, who nonetheless sided with Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Sachsen-Wittenberg",
+     "aliases": [
+      "duke of Sachsen-Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon branch whose unnamed duke backed Frederick and claimed the Saxon electoral vote.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Sachsen-Lauenburg",
+     "aliases": [
+      "dukes of Sachsen-Lauenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon branch with three dukes who backed Ludwig and disputed the Saxon vote.",
+     "dates": []
+    },
+    {
+     "name": "Albert I of Saxony",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke who split his lands between his sons into Wittenberg and Lauenburg.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [
+      "Henry, duke of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Carinthia who twice held the throne of Bohemia and was recognised by Frederick as king, giving him a fourth vote.",
+     "dates": []
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Lawbook naming the electors and the process, referencing ancient lore.",
+     "dates": []
+    },
+    {
+     "name": "Schwabenspiegel",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Lawbook naming the electors, not identical to the Sachsenspiegel.",
+     "dates": []
+    },
+    {
+     "name": "Interregnum",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Period begun with the death of Frederick II in 1250 from which three dominant families emerged.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1250,
+       "end_year": null
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick II",
+     "predicate": "died, beginning",
+     "category": "other",
+     "target": "Interregnum",
+     "start_year": 1250,
+     "end_year": 1250,
+     "paragraph": 7,
+     "evidence": "Interregnum that had begun with the death of Frederick II in 1250"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "whose youngest scion, John had risen to King of Bohemia whilst his uncle, Balduin was archbishop of Trier"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The House of Luxemburg whose youngest scion, John had risen to King of Bohemia"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was archbishop of",
+     "category": "rule_and_office",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Balduin was archbishop of Trier aka an elector as well"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "was archbishop of",
+     "category": "rule_and_office",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Peter von Aspelt, the archbishop of Mainz"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 10,
+     "evidence": "the 17-year old king John of Bohemia who was already a bit of a loose cannon"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the House of Wittelsbach that controlled Bavaria and the Palatinate"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "there was a Wittelsbach around who not only opposed the Habsburgs"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "had beaten Frederick the Handsome in the battle of Gammelsdorf"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "had beaten Frederick the Handsome in the battle of Gammelsdorf"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Gammelsdorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "had beaten Frederick the Handsome in the battle of Gammelsdorf"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 12,
+     "evidence": "An alliance with the Wittelsbachs would give them a 2:1 advantage over the Habsburgs."
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "persuaded to accept Ludwig",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 13,
+     "evidence": "Balduin and Peter von Aspelt got him to grudgingly accept."
+    },
+    {
+     "source": "Election of 1314",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Frankenerde",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 14,
+     "evidence": "gathered on a field called Frankenerde outside Frankfurt"
+    },
+    {
+     "source": "Frankenerde",
+     "predicate": "was located outside",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "a field called Frankenerde outside Frankfurt"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was candidate in",
+     "category": "participation",
+     "target": "Election of 1314",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 15,
+     "evidence": "Ludwig and his allies were fairly certain of victory."
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "agreed to support",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 15,
+     "evidence": "the margrave of Brandenburg and the duke of Saxony had agreed to support the Bavarian"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Rudolf of the Palatinate, after all Ludwig’s own brother"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Frederick the Handsome, duke of Austria, son of King Albrecht I and grandson of King Rudolf I"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "son of King Albrecht I and grandson of King Rudolf I"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "joined the camp of",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 17,
+     "evidence": "with him were the archbishop of Cologne, the Count Palatine of the Rhine"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "joined the camp of",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 17,
+     "evidence": "with him were the archbishop of Cologne, the Count Palatine of the Rhine"
+    },
+    {
+     "source": "Duchy of Sachsen-Wittenberg",
+     "predicate": "joined the camp of",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 18,
+     "evidence": "The duke of Saxony in Frederick’s camp was the duke of Sachsen-Wittenberg"
+    },
+    {
+     "source": "Duchy of Sachsen-Lauenburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 18,
+     "evidence": "whilst the dukes in Ludwig’s camp there were three dukes of Sachsen-Lauenburg"
+    },
+    {
+     "source": "Albert I of Saxony",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Duchy of Sachsen-Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "descendants of Albert I of Saxony who had split his lands between his sons"
+    },
+    {
+     "source": "Albert I of Saxony",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Duchy of Sachsen-Lauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "descendants of Albert I of Saxony who had split his lands between his sons"
+    },
+    {
+     "source": "Duchy of Sachsen-Wittenberg",
+     "predicate": "feuded with",
+     "category": "conflict",
+     "target": "Duchy of Sachsen-Lauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The two main branches of the family were obviously perennially feuding with each other"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "joined the camp of",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 19,
+     "evidence": "the fourth elector in Frederick’s train was a genuine surprise, Henry, duke of Carinthia"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "recognized the Bohemian claim of",
+     "category": "alliance_and_politics",
+     "target": "Henry of Carinthia",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 19,
+     "evidence": "So Frederick recognized his claim and hey presto he had a fourth elector."
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "twice held the throne of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "had held the throne of Bohemia for short periods, twice"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was elected king by four electors at",
+     "category": "participation",
+     "target": "Election of 1314",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 20,
+     "evidence": "these four electors voted for Frederick the Handsome as king of the Romans."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig",
+      "Ludwig of Bavaria",
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach duke of Upper Bavaria, elected king by a minority of electors and crowned at Aachen, rival of Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxembourg",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Elector who was flabbergasted by the split vote and supported Ludwig's election.",
+     "dates": []
+    },
+    {
+     "name": "Peter of Aspelt",
+     "aliases": [
+      "Peter"
+     ],
+     "type": "PERSON",
+     "description": "Elector who joined Ludwig and Balduin in electing Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg claimant to the kingship, crowned at Bonn by the archbishop of Cologne and holding the imperial regalia.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "7 electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven electors of the king, whose purpose was to avoid a split vote and two kings.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the election took place and where the king was raised on the altar of St. Bartholomew.",
+     "dates": []
+    },
+    {
+     "name": "St. Bartholomew's Church, Frankfurt",
+     "aliases": [
+      "St. Bartholomew"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Frankfurt where the elected king was placed on the altar after mass.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Traditional coronation city whose citizens refused Frederick but welcomed Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose cathedral was being built and which also turned Frederick away.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The correct archbishopric for coronation, whose archbishop sided with Frederick; may have kept the regalia.",
+     "dates": []
+    },
+    {
+     "name": "Bonn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small town where Frederick the Handsome was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Holy Lance, Imperial Crown, Cross, Sceptre and other items held by Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Frederick the Handsome at Bonn",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Frederick's coronation by the right archbishop in the wrong place.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Ludwig IV at Aachen",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Ludwig crowned in Aachen by the wrong archbishop with a fake crown.",
+     "dates": []
+    },
+    {
+     "name": "Election of Ludwig IV (1314)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Ludwig as king the day after Frederick's election, producing two kings.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "Former king from whom the regalia may never have been handed over to Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Former emperor, predecessor of the contested kings, who may not have received the regalia.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "pope Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who died in April 1314, leaving no judge for the disputed election.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Clement V, elected in August 1316.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1316,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Civil war between Ludwig and Frederick",
+     "aliases": [
+      "civil war"
+     ],
+     "type": "EVENT",
+     "description": "Eight-year war between Ludwig the Bavarian and Frederick the Handsome with no decisive battle.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": null,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Frederick the Handsome, with greater ability to raise money.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian dynasty of Ludwig, whose resources he relied on relatives for.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of the Palatinate",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Ludwig the Bavarian, relied on for Wittelsbach resources.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Older of Lower Bavaria",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of Ludwig in Lower Bavaria called \"the Older\".",
+     "dates": []
+    },
+    {
+     "name": "Upper Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Ludwig's own lands.",
+     "dates": []
+    },
+    {
+     "name": "Lower Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory of Ludwig's cousins.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Legnano",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Battle cited as example where loot-motivated campaign went badly.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Election of Ludwig IV (1314)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Ludwig IV was elected the next day."
+    },
+    {
+     "source": "Election of Ludwig IV (1314)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the city of Frankfurt to open its gates and letting the new elected king in"
+    },
+    {
+     "source": "Balduin of Luxembourg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Ludwig IV (1314)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "electing Ludwig as planned and starting a civil war"
+    },
+    {
+     "source": "Peter of Aspelt",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Ludwig IV (1314)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Ludwig, Balduin and Peter were flabbergasted."
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was raised onto the altar at",
+     "category": "participation",
+     "target": "St. Bartholomew's Church, Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "it was Ludwig the Bavarian who sat on the altar of St. Bartholomew"
+    },
+    {
+     "source": "St. Bartholomew's Church, Frankfurt",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "celebrate mass in St. Bartholomew"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "held",
+     "category": "other",
+     "target": "Imperial regalia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "he had the imperial regalia, the Holy Lance, Imperial Crown, Imperial Cross"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "He had the correct archbishop the one of Cologne"
+    },
+    {
+     "source": "Aachen",
+     "predicate": "refused entry to",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the citizens of Aachen refused to let him in"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "refused entry to",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Cologne where the mighty cathedral was going up at that same time turned him down too"
+    },
+    {
+     "source": "Coronation of Frederick the Handsome at Bonn",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Bonn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "He was eventually crowned in Bonn"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Frederick the Handsome at Bonn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "He was eventually crowned in Bonn"
+    },
+    {
+     "source": "Coronation of Ludwig IV at Aachen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Ludwig managed to get crowned in the right place"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Ludwig IV at Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Ludwig found a much friendlier reception in Aachen."
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Clement V",
+     "start_year": 1316,
+     "end_year": 1316,
+     "paragraph": 29,
+     "evidence": "his successor, John XXII wasn’t elected until August 1316"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "fought a civil war against",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Frederick the Handsome and Ludwig of Bavaria would raise armies, march about, burn down each other’s villages"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Civil war between Ludwig and Frederick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "For eight years Frederick the Handsome and Ludwig of Bavaria would raise armies"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Civil war between Ludwig and Frederick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "For eight years Frederick the Handsome and Ludwig of Bavaria would raise armies"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Frederick the Handsome and his Habsburg relatives were in a much stronger position"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "for the rest of the Wittelsbach resources he had to rely on his relatives"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Upper Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Ludwig had his own lands in Upper Bavaria"
+    },
+    {
+     "source": "Rudolf I of the Palatinate",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "his brother Rudolf and his cousins in Lower Bavaria"
+    },
+    {
+     "source": "Henry the Older of Lower Bavaria",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "his cousins in Lower Bavaria, in particular Henry, called “the Older” of Lower Bavaria"
+    },
+    {
+     "source": "Henry the Older of Lower Bavaria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Henry, called “the Older” of Lower Bavaria"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach claimant to the imperial crown who survived the civil war against the Habsburgs by relying on allies and cities.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "king John of Bohemia",
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg king of Bohemia, restless chivalric adventurer and ally of Ludwig, who ruled through marriage to Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that was Ludwig's main ally.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Archbishop of Trier who had aimed for a set-up in which Ludwig depended on the Luxemburgs.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Bohemia",
+     "aliases": [
+      "Elisabeth",
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Wenceslaus II and wife of John of Bohemia, estranged from him and keen to run her own kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, father of Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Realm ruled by John, where nobles rebelled against him.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty opposed to Ludwig in the imperial civil war and imperial vicars over the Swiss cantons.",
+     "dates": []
+    },
+    {
+     "name": "Imperial civil war",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Conflict between Ludwig and the Habsburgs for the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Gotthard Pass",
+     "aliases": [
+      "Gotthard"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass whose opening via a bridge over the Schöllenen Gorge in the early 13th century fuelled Habsburg wealth and Swiss prosperity.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1200,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Uri",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swiss canton north of the Gotthard pass.",
+     "dates": []
+    },
+    {
+     "name": "Schwyz",
+     "aliases": [
+      "canton of Schwyz"
+     ],
+     "type": "LOCATION",
+     "description": "Swiss canton whose farmers occupied Einsiedeln land and was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Nidwalden",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swiss canton north of the Gotthard pass.",
+     "dates": []
+    },
+    {
+     "name": "Lucerne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "First town a traveller reached after crossing the Gotthard.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm Tell",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Legendary Swiss figure that everyone now agrees never existed.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who granted the three cantons imperial immediacy.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of Habsburg",
+     "aliases": [
+      "Rudolf I",
+      "Rudolf of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king whose death in 1291 led to a supposed agreement among the three cantons.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Agreement of the three cantons",
+     "aliases": [
+      "Rütli Oath"
+     ],
+     "type": "EVENT",
+     "description": "Mutual support agreement of the three cantons, traditionally dated 1291, but possibly 1307 or 1315.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Wernher of Homberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Imperial vicar in Italy for Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor for whom Wernher of Homberg served as imperial vicar in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Abbey of Einsiedeln",
+     "aliases": [
+      "Einsiedeln",
+      "the monastery"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery protected by the Habsburgs, whose lands were occupied and which was ransacked by the Swiss.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Konstanz",
+     "aliases": [
+      "bishop of Konstanz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unnamed bishop who excommunicated Schwyz at the abbot's request.",
+     "dates": []
+    },
+    {
+     "name": "Leopold I of Habsburg",
+     "aliases": [
+      "duke Leopold",
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke and brother of Frederick the Handsome who led mercenaries against Schwyz.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Habsburg rival king, brother of Leopold.",
+     "dates": []
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler who routed the Hungarians on the Lechfeld in 955.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Lechfeld (955)",
+     "aliases": [
+      "Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Battle where Otto the Great routed the Hungarians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "People routed by Otto the Great at the Lechfeld.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "John of Bohemia",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he was heavily dependent upon his allies the Luxemburgs"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "the House of Luxemburg and king John of Bohemia in particular"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "aimed for an alliance with",
+     "category": "alliance_and_politics",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "pretty much the kind of set-up Balduin of Trier had aimed for"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "He derived his legitimacy from his marriage to Elisabeth"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Elisabeth, daughter of king Wenceslaus II"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "John of Bohemia never really settled in Bohemia."
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "lure the Habsburgs into over hiring a huge army and then hide behind the walls"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Imperial civil war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "one of the parties in the imperial civil war, the Habsburgs"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Imperial civil war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "one of the parties in the imperial civil war, the Habsburgs"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Uri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "The emperor Frederick II granted them immediacy"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "The emperor Frederick II granted them immediacy"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Nidwalden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "The emperor Frederick II granted them immediacy"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "held the office of imperial vicar over",
+     "category": "rule_and_office",
+     "target": "Uri",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the Habsburgs held the role of imperial vicar over these cantons"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was king when Habsburgs held vicarship, and died in",
+     "category": "other",
+     "target": "Agreement of the three cantons",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 54,
+     "evidence": "Things became more difficult in 1291 when Rudolf of Habsburg died."
+    },
+    {
+     "source": "Uri",
+     "predicate": "was party to",
+     "category": "participation",
+     "target": "Agreement of the three cantons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the three cantons signed an agreement of mutual support"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "was party to",
+     "category": "participation",
+     "target": "Agreement of the three cantons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the three cantons signed an agreement of mutual support"
+    },
+    {
+     "source": "Nidwalden",
+     "predicate": "was party to",
+     "category": "participation",
+     "target": "Agreement of the three cantons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the three cantons signed an agreement of mutual support"
+    },
+    {
+     "source": "Wernher of Homberg",
+     "predicate": "served as imperial vicar in Italy for",
+     "category": "rule_and_office",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Wernher of Homberg, who had become imperial vicar in Italy for Henry VII"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "occupied land of",
+     "category": "conflict",
+     "target": "Abbey of Einsiedeln",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "farmers from Schwyz occupied land belonging to the abbey of Einsiedeln"
+    },
+    {
+     "source": "Bishop of Konstanz",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "the abbot convinced the bishop of Konstanz to excommunicate the canton of Schwyz"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Abbey of Einsiedeln",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The Swiss retaliated by attacking the monastery, taking the monks captive"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was protector of",
+     "category": "rule_and_office",
+     "target": "Abbey of Einsiedeln",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "This was a provocation for the Habsburgs as protectors of Einsiedeln."
+    },
+    {
+     "source": "Leopold I of Habsburg",
+     "predicate": "led an army against",
+     "category": "conflict",
+     "target": "Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "took some of his mercenaries that had again failed to lure Ludwig into battle and led them to Schwyz"
+    },
+    {
+     "source": "Leopold I of Habsburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "duke Leopold, the brother of Frederick the Handsome"
+    },
+    {
+     "source": "Otto the Great",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of the Lechfeld (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 57,
+     "evidence": "Otto the Great had routed the Hungarians on the Lechfeld in 955"
+    },
+    {
+     "source": "Otto the Great",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Hungarians",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 57,
+     "evidence": "Otto the Great had routed the Hungarians on the Lechfeld in 955"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Leopold I of Austria",
+     "aliases": [
+      "Leopold",
+      "Leopold of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke and commander, brother of Frederick the Handsome, who was nearly wiped out at Morgarten and brought forces from the Habsburg ancestral lands in the south west.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1315,
+       "end_year": 1315
+      }
+     ]
+    },
+    {
+     "name": "Battle of Morgarten (1315)",
+     "aliases": [
+      "battle on the Morgarten",
+      "Morgarten"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Swiss peasants using halberds destroyed Leopold's Habsburg force on a narrow road by the Ägerisee.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1315,
+       "end_year": 1315
+      }
+     ]
+    },
+    {
+     "name": "Swiss Confederates",
+     "aliases": [
+      "The Swiss",
+      "the peasants"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Swiss peasants and local nobles of the canton of Schwyz who ambushed Leopold's army.",
+     "dates": []
+    },
+    {
+     "name": "Canton of Schwyz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swiss canton that Leopold entered, with barricades across its main roads.",
+     "dates": []
+    },
+    {
+     "name": "Ägerisee",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lake beside the narrow road on which Leopold's army column was ambushed.",
+     "dates": []
+    },
+    {
+     "name": "Halberd",
+     "aliases": [
+      "halberd"
+     ],
+     "type": "ARTIFACT",
+     "description": "Polearm with axe blade, spike and hook designed for foot soldiers against armoured riders, first recorded at Morgarten.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1315,
+       "end_year": 1315
+      }
+     ]
+    },
+    {
+     "name": "Battle of Sempach",
+     "aliases": [
+      "Sempach"
+     ],
+     "type": "EVENT",
+     "description": "Battle 70 years after Morgarten where Swiss infantry proved their superiority over Habsburg knights on open ground.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Habsburg dynasty",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling house of Austria whose forces fought Swiss at Sempach and Ludwig at Mühldorf and which was running out of cash.",
+     "dates": []
+    },
+    {
+     "name": "Gotthard Pass",
+     "aliases": [
+      "Gotthard pass"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass below which lay the mountainous lands of Morgarten.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach claimant to the imperial crown who won at Mühldorf and captured his rival Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg anti-king, brother of Leopold, who was captured at Mühldorf and held in a Bavarian castle.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Gammelsdorf",
+     "aliases": [
+      "Gammelsdorf"
+     ],
+     "type": "EVENT",
+     "description": "Earlier battle with a similar set-up to Mühldorf but on a smaller scale.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Eight-hour battle between Ludwig and Frederick that decided the fight for the imperial crown, regarded as the last major battle fought almost entirely by knights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "Mühldorf",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place roughly halfway between Munich and Passau where the two armies met.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Salzburg",
+     "aliases": [
+      "Salzburg forces",
+      "archbishop of Salzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose unnamed archbishop brought forces to Frederick's side and was attacked first by John of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Lavant",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose unnamed bishop brought forces from the south to support the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory from which Frederick brought his army, including Austrian knights.",
+     "dates": []
+    },
+    {
+     "name": "Cumans and Hungarians",
+     "aliases": [
+      "Cumans",
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cheap mercenary companies in Frederick's army who plundered the land.",
+     "dates": []
+    },
+    {
+     "name": "Passau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Frederick joined with the Salzburg forces.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and ally of Ludwig who led the first charge at Mühldorf and also took part at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Older of Lower Bavaria",
+     "aliases": [
+      "duke Henry the Older of Lower Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lower Bavaria and main ally of Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Burgrave of Nürnberg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Hohenzollern burgrave whose reserve forces decided Mühldorf; the person is not named.",
+     "dates": []
+    },
+    {
+     "name": "Bakers of Munich",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bakers who rescued Ludwig and were granted the imperial eagle as their coat of arms.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Later battle decided by English and Welsh longbowmen, in which John of Bohemia also took part.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Henry of Austria",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Frederick the Handsome, captured at Mühldorf.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "New pope who would become Ludwig's most implacable enemy.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of Habsburg",
+     "aliases": [
+      "king Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "King whose grandsons were Ludwig and Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Ludwig's territory where he gathered his forces and held Frederick prisoner.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Leopold I of Austria",
+     "predicate": "was defeated at",
+     "category": "conflict",
+     "target": "Battle of Morgarten (1315)",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 61,
+     "evidence": "The forces of Leopold of Austria, one of the most highly regarded commanders of his day were almost entirely wiped out."
+    },
+    {
+     "source": "Swiss Confederates",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Morgarten (1315)",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 59,
+     "evidence": "At that point the Swiss attacked, rolling tree trunks down the hill and pelting the horses with rocks."
+    },
+    {
+     "source": "Swiss Confederates",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Leopold I of Austria",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 61,
+     "evidence": "The forces of Leopold of Austria, one of the most highly regarded commanders of his day were almost entirely wiped out."
+    },
+    {
+     "source": "Battle of Morgarten (1315)",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Ägerisee",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "took his main force on a road along a lake called the Ägerisee"
+    },
+    {
+     "source": "Battle of Morgarten (1315)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Canton of Schwyz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Swiss had built barricades across all the major roads leading into the canton of Schwyz."
+    },
+    {
+     "source": "Battle of Morgarten (1315)",
+     "predicate": "took place below",
+     "category": "place",
+     "target": "Gotthard Pass",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 62,
+     "evidence": "in the mountainous lands below the Gotthard pass"
+    },
+    {
+     "source": "Swiss Confederates",
+     "predicate": "used in battle",
+     "category": "participation",
+     "target": "Halberd",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 59,
+     "evidence": "the peasants tackled them with a new weapon, the halberd"
+    },
+    {
+     "source": "Swiss Confederates",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 62,
+     "evidence": "at the battle of Sempach when the Swiss and Habsburgs square up on an open battlefield"
+    },
+    {
+     "source": "Habsburg dynasty",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Sempach",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 62,
+     "evidence": "the Swiss and Habsburgs square up on an open battlefield"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "brought a force from",
+     "category": "participation",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Frederick the Handsome was bringing a force up from Austria"
+    },
+    {
+     "source": "Leopold I of Austria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "whilst his brother Leopold came in from the Habsburg ancestral lands"
+    },
+    {
+     "source": "Archbishopric of Salzburg",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "He joined with the Salzburg forces in Passau."
+    },
+    {
+     "source": "Bishopric of Lavant",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the bishops of Salzburg and Lavant were bringing up forces from the south"
+    },
+    {
+     "source": "Cumans and Hungarians",
+     "predicate": "served as mercenaries for",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Frederick’s army consisted of Austrian knights and their supporters as well as Cumans and Hungarians"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "joined forces with the Salzburg forces at",
+     "category": "place",
+     "target": "Passau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "He joined with the Salzburg forces in Passau."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "had gathered his main allies, king John of Bohemia with his significant force"
+    },
+    {
+     "source": "Henry the Older of Lower Bavaria",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "duke Henry the Older of Lower Bavaria"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "gathered forces in",
+     "category": "place",
+     "target": "Kingdom of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Ludwig meanwhile had gathered his forces in Bavaria."
+    },
+    {
+     "source": "Battle of Mühldorf (1322)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Mühldorf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "the two armies met at Mühldorf, roughly halfway between Munich and Passau"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "Ludwig and his allies had won and made a huge number of prisoners"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "including Frederick the Handsome himself and his brother Henry"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Frederick decided to seek battle and Ludwig accepted."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "John of Bohemia was the first out of the box, leading his forces straight at the archbishop of Salzburg"
+    },
+    {
+     "source": "Burgrave of Nürnberg",
+     "predicate": "decided",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "What decided the encounter were the reserve forces under the Burgrave of Nürnberg, a Hohenzollern"
+    },
+    {
+     "source": "Bakers of Munich",
+     "predicate": "rescued",
+     "category": "participation",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "also fell but was rescued by the bakers of Munich"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 73,
+     "evidence": "The participation of John of Bohemia in both events is the only thing they have in common."
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Henry of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "including Frederick the Handsome himself and his brother Henry"
+    },
+    {
+     "source": "Henry of Austria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "including Frederick the Handsome himself and his brother Henry"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "both jailor and jailed were both grandsons of king Rudolf"
+    },
+    {
+     "source": "Rudolf I of Habsburg",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "both jailor and jailed were both grandsons of king Rudolf"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "became implacable enemy of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "the new pope, John XXII, who as we will see becomes Ludwig’s most implacable enemy"
+    }
+   ]
+  }
+ ]
+}

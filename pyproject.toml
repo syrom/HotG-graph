@@ -1,0 +1,20 @@
+[project]
+name = "hotg-graph"
+version = "0.1.0"
+description = "Knowledge graph of the History of the Germans podcast"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=0.75", "beautifulsoup4", "requests", "pydantic>=2.7", "networkx>=3.4", "matplotlib>=3.8", "numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "jsonschema", "playwright"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

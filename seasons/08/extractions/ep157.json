@@ -1,0 +1,1285 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 157,
+ "title": "Episode 157 – The Black Death and other Calamities",
+ "url": "https://historyofthegermans.com/2024/08/black-death/",
+ "published": "2024-08-01",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Black Death",
+     "aliases": [
+      "the plague",
+      "plague",
+      "the Black death"
+     ],
+     "type": "EVENT",
+     "description": "The plague pandemic of 1346-1353 caused by Yersinia pestis that killed 20 to 60% of Europe's population.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1353
+      }
+     ]
+    },
+    {
+     "name": "Lake Issyk-Kul",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lake in Kyrgyzstan near which the rats started dying around 1320 and where the plague likely originated.",
+     "dates": []
+    },
+    {
+     "name": "Caffa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Genoese trading city on Crimea besieged by a Mongol army in 1346.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Caffa (1346)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Mongol siege of Caffa during which the army succumbed to plague and catapulted diseased corpses into the city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Mongols",
+     "aliases": [
+      "Mongol hordes",
+      "Mongol army"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mongol hordes and army affected by plague by 1330 and besieging Caffa in 1346.",
+     "dates": []
+    },
+    {
+     "name": "Messina",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sicilian city the plague reached in 1347.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city where mortality began in May 1348 according to Agnolo di Tura.",
+     "dates": []
+    },
+    {
+     "name": "Agnolo di Tura",
+     "aliases": [
+      "Agnolo di Tura, called the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Citizen of Siena who buried his five children himself and described the Black Death in a quoted account.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Hanse",
+     "aliases": [
+      "Hanse merchants"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchant league whose merchants brought grain from Prussia, Lithuania and Ukraine into the empire during the famine.",
+     "dates": []
+    },
+    {
+     "name": "Great Famine (1309-1317)",
+     "aliases": [
+      "famine"
+     ],
+     "type": "EVENT",
+     "description": "Famine across almost all of Europe following eight years of wet summers, hard winters and crop failures.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1309,
+       "end_year": 1317
+      }
+     ]
+    },
+    {
+     "name": "Justinian Plague",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Plague outbreak of the 6th century that petered out in the 8th and killed about a third of the Mediterranean population.",
+     "dates": []
+    },
+    {
+     "name": "Keeling and Gilligan",
+     "aliases": [
+      "Keeling",
+      "Gilligan"
+     ],
+     "type": "PERSON",
+     "description": "Two zoologists who published a 2000 article in Nature hypothesising that plague is primarily a rat disease.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 2000,
+       "end_year": 2000
+      }
+     ]
+    },
+    {
+     "name": "Yersinia pestis",
+     "aliases": [
+      "Yersinia Pestis"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bacterium that causes plague, found in human remains from 3600BC.",
+     "dates": []
+    },
+    {
+     "name": "Plague of locusts (1338)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Locust plague in 1338 preceding the Black Death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1338,
+       "end_year": 1338
+      }
+     ]
+    },
+    {
+     "name": "Plague of locusts (1346)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Locust plague in 1346 preceding the Black Death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Earthquake of 1348",
+     "aliases": [
+      "massive earthquake in 1348"
+     ],
+     "type": "EVENT",
+     "description": "Massive earthquake in 1348 among the calamities of the century.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Black Death",
+     "predicate": "began near",
+     "category": "place",
+     "target": "Lake Issyk-Kul",
+     "start_year": 1320,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "In around 1320 near Lake Issyk-Kul in Kyrgyzstan the rats started dying."
+    },
+    {
+     "source": "Siege of Caffa (1346)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Caffa",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 2,
+     "evidence": "In 1346 a Mongol army besieging the Genoese trading city of Caffa on Crimea succumbed to the disease."
+    },
+    {
+     "source": "Mongols",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Caffa (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 2,
+     "evidence": "a Mongol army besieging the Genoese trading city of Caffa on Crimea succumbed to the disease"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Messina",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 2,
+     "evidence": "The disease reached Messina in Sicily in 1347."
+    },
+    {
+     "source": "Black Death",
+     "predicate": "began in",
+     "category": "place",
+     "target": "Siena",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 12,
+     "evidence": "The mortality began in Siena in May 1348."
+    },
+    {
+     "source": "Agnolo di Tura",
+     "predicate": "described the Black Death in",
+     "category": "participation",
+     "target": "Black Death",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "This how Agnolo di Tura, called the Fat, a citizen of Siena who had buried his five children"
+    },
+    {
+     "source": "Agnolo di Tura",
+     "predicate": "was a citizen of",
+     "category": "place",
+     "target": "Siena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "a citizen of Siena who had buried his five children with his own hands"
+    },
+    {
+     "source": "Hanse",
+     "predicate": "brought grain during",
+     "category": "participation",
+     "target": "Great Famine (1309-1317)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the Hanse merchants were now busy bringing grain from the Prussia, Lithuania and even Ukraine into the empire"
+    },
+    {
+     "source": "Yersinia pestis",
+     "predicate": "caused",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Yersinia Pestis the bacteria that caused the disease"
+    },
+    {
+     "source": "Keeling and Gilligan",
+     "predicate": "proposed a rat-based hypothesis for",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": 2000,
+     "end_year": 2000,
+     "paragraph": 18,
+     "evidence": "Two zoologists, Keeling and Gilligan published an article in Nature in 2000 that provides a hypothesis"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Black Death",
+     "aliases": [
+      "the Plague",
+      "the plague",
+      "Plague",
+      "Black death"
+     ],
+     "type": "EVENT",
+     "description": "The plague pandemic that reached Germany from Messina in 1347 and killed 20 to 60 percent of the population, with later outbreaks into 1400.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Messina",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Sicily where the first cases of the plague were reported in 1347.",
+     "dates": []
+    },
+    {
+     "name": "Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island where Messina lies, the entry point of the plague in 1347.",
+     "dates": []
+    },
+    {
+     "name": "Scandinavia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region the plague reached about three years after the first cases in Messina.",
+     "dates": []
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region the plague reached a year after Scandinavia.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where in 1350 over 6,966 plague dead were recorded, more than half of its inhabitants.",
+     "dates": []
+    },
+    {
+     "name": "City Council of Bremen",
+     "aliases": [
+      "the city Council of Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Council that in 1350 ordered a list of everyone who had died of the plague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that reported heavy plague deaths among bakers, butchers, civil servants and 16 of 21 council members.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose council lost 30% or more of its members to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose council lost 30% or more of its members to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Reval",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose council lost 30% or more of its members to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose council lost 30% or more of its members to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where 20 to 60% of the population is estimated to have died of the plague.",
+     "dates": []
+    },
+    {
+     "name": "Joerg Hoenisch",
+     "aliases": [
+      "Joerg Hoenisch"
+     ],
+     "type": "PERSON",
+     "description": "Historian who estimated the population decline in Germany and the empire due to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The empire whose population fell from 12-13 million to 8-9 million and whose structure changed after the plague.",
+     "dates": []
+    },
+    {
+     "name": "Reichsritter",
+     "aliases": [
+      "the knights",
+      "Ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Landowning knights, formerly Ministeriales, who lost income and military relevance after the plague and turned to brigandry or submission.",
+     "dates": []
+    },
+    {
+     "name": "Territorial princes",
+     "aliases": [
+      "the princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rulers of territories who gained from the Black Death and incorporated knightly holdings.",
+     "dates": []
+    },
+    {
+     "name": "Pfahlbürger",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Knights taken into cities as citizens but not patricians, who kept their castles and joined the city's military force.",
+     "dates": []
+    },
+    {
+     "name": "Patricians",
+     "aliases": [
+      "the patricians",
+      "patrician families"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Intermarried oligarchy of rich city families who controlled city councils and grew richer after the plague.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of cities where closely linked patricians suppressed attempts to overthrow their regime.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that acquired a large territory around it after taking in impoverished knights.",
+     "dates": []
+    },
+    {
+     "name": "Rothenburg ob der Tauber",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that acquired a large territory around it after taking in impoverished knights.",
+     "dates": []
+    },
+    {
+     "name": "Zurich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that acquired a large territory around it after taking in impoverished knights.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Black Death",
+     "predicate": "began with first reported cases in",
+     "category": "place",
+     "target": "Messina",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 26,
+     "evidence": "first reported cases in Messina in Sicily in 1347"
+    },
+    {
+     "source": "Messina",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "first reported cases in Messina in Sicily in 1347"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "spread to",
+     "category": "place",
+     "target": "Scandinavia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "until the disease took hold in Scandinavia and another year to make it to Poland"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "spread to",
+     "category": "place",
+     "target": "Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "until the disease took hold in Scandinavia and another year to make it to Poland"
+    },
+    {
+     "source": "City Council of Bremen",
+     "predicate": "ordered a list of plague victims in",
+     "category": "other",
+     "target": "Bremen",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 26,
+     "evidence": "In 1350 the city Council of Bremen ordered to list the names of everyone who had died"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed more than half of the inhabitants of",
+     "category": "other",
+     "target": "Bremen",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 26,
+     "evidence": "more than half fell victim to the disease"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 16 of 21 council members in",
+     "category": "other",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "a staggering 16 out of 21 members of its council"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 30% or more of the council members of",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 30% or more of the council members of",
+     "category": "other",
+     "target": "Wismar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 30% or more of the council members of",
+     "category": "other",
+     "target": "Reval",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 30% or more of the council members of",
+     "category": "other",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed 20 to 60% of the population of",
+     "category": "other",
+     "target": "Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "south of Germany and Bohemia, but the estimates range from 20 to 60% of the population"
+    },
+    {
+     "source": "Joerg Hoenisch",
+     "predicate": "estimated the plague's population decline in",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "in the empire overall from 12-13 million to 8-9 million"
+    },
+    {
+     "source": "Territorial princes",
+     "predicate": "incorporated the holdings of",
+     "category": "rule_and_office",
+     "target": "Reichsritter",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "the princes were able to incorporate many knightly holdings into their territories"
+    },
+    {
+     "source": "Patricians",
+     "predicate": "controlled the councils of cities in",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "In most cities the council was refilled by appointment from within a small number of patrician families"
+    },
+    {
+     "source": "Pfahlbürger",
+     "predicate": "were former members of",
+     "category": "membership",
+     "target": "Reichsritter",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the Pfahlbürger, the knights who had joined the cities"
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "took in impoverished knights as",
+     "category": "alliance_and_politics",
+     "target": "Pfahlbürger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The cities were happy to take them in as so-called Pfahlbürger"
+    },
+    {
+     "source": "Patricians",
+     "predicate": "suppressed insurrections in",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "suppressed these attempts to overthrow their regime"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Agnolo di Tura",
+     "aliases": [
+      "Agnolo di Tura, called the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler from Siena who described how survivors gave themselves over to pleasure after the plague abated.",
+     "dates": []
+    },
+    {
+     "name": "Giovanni Boccaccio",
+     "aliases": [
+      "Boccaccio"
+     ],
+     "type": "PERSON",
+     "description": "Author who published the Decameron, full of practical jokes and erotic adventures.",
+     "dates": []
+    },
+    {
+     "name": "Decameron",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Boccaccio's book of stories about practical jokes, erotic adventures and dissolute clerics.",
+     "dates": []
+    },
+    {
+     "name": "Geoffrey Chaucer",
+     "aliases": [
+      "Chaucer"
+     ],
+     "type": "PERSON",
+     "description": "Writer shortly after Boccaccio whose works also contain saucy stories and dissolute clerics.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "the plague",
+      "pestilence"
+     ],
+     "type": "EVENT",
+     "description": "Plague of 1348 that devastated Europe and prompted hedonism, flagellant movements and pogroms against Jews.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Avignon papacy",
+     "aliases": [
+      "Avignon church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The Avignon church, criticised for corruption, wealth and ostentation and made a scapegoat for the calamities.",
+     "dates": []
+    },
+    {
+     "name": "Flagellants",
+     "aliases": [
+      "flagellant movement"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Penitential movement of self-whipping groups that existed since 1261 and became a mass movement during the plague, suppressed by the 1350s.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1261,
+       "end_year": 1261
+      },
+      {
+       "kind": "ended",
+       "start_year": 1350,
+       "end_year": 1359
+      }
+     ]
+    },
+    {
+     "name": "Jesus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Allegedly wrote a letter promising not to destroy the world if there were regular lashings and Sunday rest.",
+     "dates": []
+    },
+    {
+     "name": "Jews",
+     "aliases": [
+      "Jewish communities",
+      "Jewish community"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Non-Christian minority in the empire, living in about 350 communities along the Rhine by 1348 and blamed for the plague.",
+     "dates": []
+    },
+    {
+     "name": "Rhine",
+     "aliases": [
+      "Rhine river"
+     ],
+     "type": "LOCATION",
+     "description": "River along which about 350 Jewish communities existed by 1348.",
+     "dates": []
+    },
+    {
+     "name": "Mainz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town with a Jewish community of about 250-300 and a centre of Jewish learning in the 11th century.",
+     "dates": []
+    },
+    {
+     "name": "Trier",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town with a Jewish community of about 250-300 people.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with a Jewish community recorded from the 4th century and significantly larger than Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with up to 1,500 Jews out of 25,000 citizens, indebted for 70,000 gold guilders; its Jewish community perished in 1349.",
+     "dates": []
+    },
+    {
+     "name": "Worms",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Centre of Jewish learning, law and culture in the 11th century.",
+     "dates": []
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Crusade whose build-up saw massacres of Jewish communities, covered in episode 53.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was an exception among rulers in respecting the Jews.",
+     "dates": []
+    },
+    {
+     "name": "Pogrom of 1298",
+     "aliases": [
+      "persecutions and pogroms in 1298"
+     ],
+     "type": "EVENT",
+     "description": "Persecution that killed about 3,000 Jews in the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Bavarian pogroms of 1336-1338",
+     "aliases": [
+      "another one in 1336 and 1338 in Bavaria"
+     ],
+     "type": "EVENT",
+     "description": "Attacks on Jews in Bavaria, one led by the knight Uissingheim.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1336,
+       "end_year": 1338
+      }
+     ]
+    },
+    {
+     "name": "Uissingheim",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Knight who led an attack on Jews in Bavaria, apprehended and executed by the bishop of Würzburg after 900 Jews of Würzburg died.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Würzburg",
+     "aliases": [
+      "bishop of Würzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Its unnamed bishop apprehended and executed Uissingheim.",
+     "dates": []
+    },
+    {
+     "name": "Edward I",
+     "aliases": [
+      "King Edward I"
+     ],
+     "type": "PERSON",
+     "description": "King of England who expelled the Jews from England in 1290.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Realm from which the Jews were expelled in 1290.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm that ordered expulsions of Jews in 1254, 1306 and 1322; rumours of well poisoning spread from its south.",
+     "dates": []
+    },
+    {
+     "name": "Strasburg",
+     "aliases": [
+      "Strasbourg"
+     ],
+     "type": "LOCATION",
+     "description": "City in constitutional crisis where Jews were burned in 1349 after the guilds' revolt; expelled Jews in 1389.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1389,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Strasburg Ammeister",
+     "aliases": [
+      "the Ammeister"
+     ],
+     "type": "PERSON",
+     "description": "Unnamed senior city magistrate of Strasburg who refused to kill the Jews, was forced to step down and exiled.",
+     "dates": []
+    },
+    {
+     "name": "Strasburg pogrom of 1349",
+     "aliases": [
+      "On Friday they caught the Jews"
+     ],
+     "type": "EVENT",
+     "description": "Massacre of about 2,000 Jews in Strasburg, burned the day after being caught; debts to them were cancelled.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that tried to protect its Jews but where the mob ended in bloodshed.",
+     "dates": []
+    },
+    {
+     "name": "Ulm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that tried to protect its Jewish neighbours.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and king of Bohemia, recognised as king of the Romans in 1349, who failed to protect the Jews and collaborated in their persecution.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Karl IV's homeland where Jewish communities remained largely unmolested.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Karl IV's homeland where Jewish communities remained largely unmolested.",
+     "dates": []
+    },
+    {
+     "name": "Moravia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Karl IV's homeland where Jewish communities remained largely unmolested.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig of Brandenburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Negotiating partner of Karl IV, with whom Karl disposed of Jewish property before owners were killed.",
+     "dates": []
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose banking families took over high finance from the Jews and which expelled its Jews in 1440.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1440,
+       "end_year": 1440
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that expelled its Jews in 1400 and was to be expanded by Karl IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1400,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that expelled its Jews in 1421.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Breslau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that expelled its Jews in 1453.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1453,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Carinthia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory that expelled its Jews in 1496.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1496,
+       "end_year": 1496
+      }
+     ]
+    },
+    {
+     "name": "Kasimir the Great",
+     "aliases": [
+      "King Kasimir the Great"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland who welcomed Jewish refugees with open arms.",
+     "dates": []
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom to which many Jews emigrated and where they helped cities and the country prosper.",
+     "dates": []
+    },
+    {
+     "name": "Synagogue of Nürnberg",
+     "aliases": [
+      "the Synagogue"
+     ],
+     "type": "ARTIFACT",
+     "description": "Synagogue of the largest Jewish community in the realm, whose replacement by a church Karl IV approved.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Agnolo di Tura",
+     "predicate": "described the post-plague hedonism after",
+     "category": "participation",
+     "target": "Black Death",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "when the pestilence abated, all who survived gave themselves over to pleasures"
+    },
+    {
+     "source": "Giovanni Boccaccio",
+     "predicate": "published",
+     "category": "creation",
+     "target": "Decameron",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Boccaccio published his Decameron which is full of stories about practical jokes and erotic adventures"
+    },
+    {
+     "source": "Avignon papacy",
+     "predicate": "was made a scapegoat for",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "The Avignon church, its corruption, wealth and ostentation made a great scapegoat"
+    },
+    {
+     "source": "Jesus",
+     "predicate": "was claimed to have written a letter demanding lashings to",
+     "category": "other",
+     "target": "Flagellants",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "a letter, allegedly written by Jesus where he promised not to destroy the world"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "turned into a mass movement",
+     "category": "other",
+     "target": "Flagellants",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "they only turned into a mass movement when the plague hit"
+    },
+    {
+     "source": "Edward I",
+     "predicate": "expelled the Jews from",
+     "category": "rule_and_office",
+     "target": "Kingdom of England",
+     "start_year": 1290,
+     "end_year": 1290,
+     "paragraph": 63,
+     "evidence": "King Edward I had expelled the Jews from England in 1290"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "ordered expulsions of",
+     "category": "rule_and_office",
+     "target": "Jews",
+     "start_year": 1306,
+     "end_year": 1322,
+     "paragraph": 63,
+     "evidence": "in France expulsions were ordered in 1254, 1306 and 1322"
+    },
+    {
+     "source": "Bishopric of Würzburg",
+     "predicate": "apprehended and executed",
+     "category": "conflict",
+     "target": "Uissingheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "was finally apprehended by the bishop of Würzburg and executed"
+    },
+    {
+     "source": "Uissingheim",
+     "predicate": "led an attack in",
+     "category": "participation",
+     "target": "Bavarian pogroms of 1336-1338",
+     "start_year": 1336,
+     "end_year": 1338,
+     "paragraph": 62,
+     "evidence": "The leader of one of these attacks, a knight Uissingheim"
+    },
+    {
+     "source": "Jews",
+     "predicate": "were rumoured to have poisoned wells during",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 64,
+     "evidence": "Rumours had spread from the South of France that the Jews had poisoned the wells"
+    },
+    {
+     "source": "Strasburg Ammeister",
+     "predicate": "refused to kill the Jews of",
+     "category": "conflict",
+     "target": "Strasburg",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 66,
+     "evidence": "The Ammeister, the senior city magistrate refused and the city guard protected the Jewish community."
+    },
+    {
+     "source": "Strasburg pogrom of 1349",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Strasburg",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 66,
+     "evidence": "One example happened in Strasburg."
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "owed gold guilders and saw its Jewish community perish in",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Nürnberg owed 70,000 gold guilders, roughly the cities annual budget. Their Jewish community perished…"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "approved the destruction of",
+     "category": "participation",
+     "target": "Synagogue of Nürnberg",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 69,
+     "evidence": "In Nürnberg he approved the destruction of the Synagogue and its replacement with a church"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "That emperor was Karl IV, king of Bohemia."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "negotiated with and disposed of Jewish property alongside",
+     "category": "alliance_and_politics",
+     "target": "Ludwig of Brandenburg",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 69,
+     "evidence": "In his negotiations with the cities and with Ludwig of Brandenburg he disposed of Jewish property"
+    },
+    {
+     "source": "Kasimir the Great",
+     "predicate": "welcomed Jewish refugees to",
+     "category": "rule_and_office",
+     "target": "Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Many Jews left for Poland where King Kasimir the Great welcomed them with open arms"
+    },
+    {
+     "source": "Strasburg",
+     "predicate": "expelled Jews in",
+     "category": "place",
+     "target": "Jews",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 71,
+     "evidence": "they were formally expelled from various cities and territories, namely Strasburg in 1389"
+    }
+   ]
+  }
+ ]
+}

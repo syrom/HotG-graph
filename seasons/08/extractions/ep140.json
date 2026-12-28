@@ -1,0 +1,2063 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 140,
+ "title": "Episode 140 – Rudolf von Habsburg and the Golden King Ottokar II of Bohemia",
+ "url": "https://historyofthegermans.com/2024/03/durnkrut/",
+ "published": "2024-03-14",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf von Habsburg",
+      "Rudolf of Habsburg",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Poor-seeming but wealthy Swabian count of Habsburg, elected King of the Romans in 1273, who expanded his holdings through inheritance claims and feuds.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1218,
+       "end_year": 1218
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II",
+      "king Ottokar II of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Immeasurably rich and vain king of Bohemia, holder of the duchies of Austria, Styria and Carinthia, from whom Rudolf wrested them.",
+     "dates": []
+    },
+    {
+     "name": "William of Holland",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Earlier king elected as a man of modest means who failed to turn his status into tangible gains.",
+     "dates": []
+    },
+    {
+     "name": "Hermann von Salm",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Earlier elected king of modest means who failed to leverage his status.",
+     "dates": []
+    },
+    {
+     "name": "Albert the Wise of Habsburg",
+     "aliases": [
+      "Albert, called the Wise of Habsburg",
+      "Alber the Wise"
+     ],
+     "type": "PERSON",
+     "description": "Father of Rudolf von Habsburg, whose death gave Rudolf his inheritance.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Noble family based in the Aargau, loyal vassals of the Hohenstaufen who grew rich from Gotthard bridge tolls and inheritances.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that held the dukes of Swabia and was supported by the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Aargau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region in northern Switzerland where the Habsburgs were based.",
+     "dates": []
+    },
+    {
+     "name": "Habichtsburg",
+     "aliases": [
+      "castle of the hawk"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ancestral castle of the Habsburgs near the market town of Brugg.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Hohenstaufen in which the Habsburgs lay and where Rudolf became the most powerful lord.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa",
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor in whose campaigns early Habsburgs took part, including the siege of Rome in 1167.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "Frederick of Sicily",
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who came to Germany as young king of Sicily in 1212 and was supported with money by the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1212
+      }
+     ]
+    },
+    {
+     "name": "Otto IV",
+     "aliases": [
+      "emperor Otto IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor opposed by Frederick of Sicily, and earlier rival in a civil war with Philipp of Schwaben.",
+     "dates": []
+    },
+    {
+     "name": "Philipp of Schwaben",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen claimant in the civil war against Otto IV, backed by the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Rome (1167)",
+     "aliases": [
+      "siege of Rome in 1167"
+     ],
+     "type": "EVENT",
+     "description": "Siege at which Barbarossa's imperial army and political capital vanished, attended by a Habsburg ancestor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City besieged by Barbarossa's army in 1167.",
+     "dates": []
+    },
+    {
+     "name": "Constance",
+     "aliases": [
+      "city of Constance"
+     ],
+     "type": "LOCATION",
+     "description": "City Frederick of Sicily reached just in time in 1212.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Worms",
+     "aliases": [
+      "bishops of Worms"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose contribution to Frederick II's campaigns was less than the Habsburgs'.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Mainz",
+     "aliases": [
+      "bishops of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose contribution to Frederick II's campaigns was less than the Habsburgs'.",
+     "dates": []
+    },
+    {
+     "name": "Schöllenen Gorge",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Gorge bridged to open up the Gotthard Pass.",
+     "dates": []
+    },
+    {
+     "name": "Gotthard Pass",
+     "aliases": [
+      "Gotthard"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass that became a busy trade route from Northern Italy, whose tolls enriched the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Agnes von Staufen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Person the Habsburgs later claimed as Rudolf's grandmother, which may or may not be true.",
+     "dates": []
+    },
+    {
+     "name": "House of Lenzburg",
+     "aliases": [
+      "The Lenzburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Neighbouring family that died out, with Rudolf claiming a share.",
+     "dates": []
+    },
+    {
+     "name": "House of Kiburg",
+     "aliases": [
+      "the Kiburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Neighbouring family that died out, with Habsburg claims in the inheritance.",
+     "dates": []
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "dukes of Zähringen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mighty ducal family that died out naturally.",
+     "dates": []
+    },
+    {
+     "name": "Frederick III of Nürnberg",
+     "aliases": [
+      "Frederick of Nürnberg"
+     ],
+     "type": "PERSON",
+     "description": "Burgrave who brought Rudolf to Frankfurt for the formal election in 1273.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Election of 1273",
+     "aliases": [
+      "election of 1273"
+     ],
+     "type": "EVENT",
+     "description": "Royal election at Frankfurt in which Rudolf von Habsburg was elected King of the Romans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Rudolf's formal election took place.",
+     "dates": []
+    },
+    {
+     "name": "Basel",
+     "aliases": [
+      "city of Basel"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by Rudolf in 1270 and again in feud against its bishop in 1273.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Basel",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Unnamed bishop against whom Rudolf conducted a feud during the election negotiations.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Bishop of Strasbourg",
+     "aliases": [
+      "bishop of Strasburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishop who refused to hand over an inheritance and was stripped of all strongholds by Rudolf; his successor recognised Rudolf's victory.",
+     "dates": []
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [
+      "Strasburg"
+     ],
+     "type": "LOCATION",
+     "description": "City held by the bishop and taken by Rudolf in the feud.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order alongside which Rudolf fought in Prussia as penance.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where Rudolf fought with the Teutonic Knights as penance.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Law laying down the rules of feuding, which Rudolf disregarded on several occasions.",
+     "dates": []
+    },
+    {
+     "name": "Annals of Basel",
+     "aliases": [
+      "annals of Basel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle recording Rudolf's conquests and burnings from 1268 to 1272.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Ottokar II that Rudolf wrested from him.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Ottokar II that Rudolf wrested from him.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Ottokar II that Rudolf wrested from him.",
+     "dates": []
+    },
+    {
+     "name": "Granfelden monastery",
+     "aliases": [
+      "monastery at Granfelden"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery burned down by Rudolf in 1271.",
+     "dates": []
+    },
+    {
+     "name": "Reichenstein",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle taken by Rudolf in 1269.",
+     "dates": []
+    },
+    {
+     "name": "Utzenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle conquered by Rudolf in 1268.",
+     "dates": []
+    },
+    {
+     "name": "Tiefenstein",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle destroyed by Rudolf in 1271.",
+     "dates": []
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose surroundings Rudolf destroyed in 1272.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Albert the Wise of Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf I von Habsburg",
+     "start_year": 1218,
+     "end_year": 1218,
+     "paragraph": 8,
+     "evidence": "Rudolf was born in 1218 the son of Albert, called the Wise of Habsburg."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Rudolf was born in 1218 the son of Albert, called the Wise of Habsburg."
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Aargau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "The Habsburgs were nobles based in the Aargau"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was named after",
+     "category": "other",
+     "target": "Habichtsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "They were named after their ancestral castle, the Habichtsburg or castle of the hawk"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II the duchy of",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "he managed to wrestle the duchies of Austria, Styria and Carinthia from their current owner"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II the duchy of",
+     "category": "conflict",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "he managed to wrestle the duchies of Austria, Styria and Carinthia from their current owner"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "wrested from Ottokar II the duchy of",
+     "category": "conflict",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "he managed to wrestle the duchies of Austria, Styria and Carinthia from their current owner"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "their current owner, the immeasurably rich and profoundly vain king Ottokar II of Bohemia"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "were dukes of",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "the Hohenstaufen had been the dukes of Swabia"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "backed the Hohenstaufen side in the civil war won by",
+     "category": "alliance_and_politics",
+     "target": "Philipp of Schwaben",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "During the civil war between Otto IV and Philipp of Schwaben , the Habsburgs were backing up their Hohenstaufen side."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "had a grandfather who joined Frederick II against Otto IV",
+     "category": "alliance_and_politics",
+     "target": "Frederick II",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 9,
+     "evidence": "in 1212 Rudolf’s grandfather made an audacious and ultimately very profitable move. He joined the young king Frederick of Sicily"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Otto IV",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 9,
+     "evidence": "desperate mission to oust his enemy the emperor Otto IV"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "reached in time",
+     "category": "place",
+     "target": "Constance",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 9,
+     "evidence": "Only by a stroke of luck did Frederick get into the city of Constance on time."
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "funded the campaigns of",
+     "category": "alliance_and_politics",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The Habsburgs contributed 1000 marks of silver to the subsequent campaigns of Frederick II"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "took part in the",
+     "category": "participation",
+     "target": "Siege of Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 9,
+     "evidence": "One ancestor had been at the fateful siege of Rome in 1167"
+    },
+    {
+     "source": "Siege of Rome (1167)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 9,
+     "evidence": "One ancestor had been at the fateful siege of Rome in 1167"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "led the army at",
+     "category": "participation",
+     "target": "Siege of Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 9,
+     "evidence": "when the imperial army and with it all of Barbarossa’s political capital vanished"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "controlled the route over",
+     "category": "place",
+     "target": "Gotthard Pass",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "the Habsburgs by various means controlled the whole section"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was enriched by tolls from",
+     "category": "other",
+     "target": "Schöllenen Gorge",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "the construction of a bridge across the Schöllenen Gorge which opened up the Gotthard Pass"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "later claimed Rudolf's grandmother was",
+     "category": "family",
+     "target": "Agnes von Staufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "asserting that Rudolf’s grandmother was a certain Agnes von Staufen"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "inherited from",
+     "category": "family",
+     "target": "Albert the Wise of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Rudolf comes into his inheritance when he was 22 and his father, Alber the Wise had died."
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Lenzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Then a number of neighbours suffered from extinction, The Lenzburgs"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Kiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "then the Kiburgs whose ancestor Werner von Kiburg was the friend of duke Ernst"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "claimed a share of the inheritance of",
+     "category": "conflict",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "finally the mighty dukes of Zähringen disappeared from natural causes"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "became the most powerful lord in",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "until he was the most powerful lord in Swabia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Utzenberg",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 15,
+     "evidence": "in 1268 he conquered Utzenberg and some other castles"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Reichenstein",
+     "start_year": 1269,
+     "end_year": 1269,
+     "paragraph": 15,
+     "evidence": "in 1269 he takes Reichenstein"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Basel",
+     "start_year": 1270,
+     "end_year": 1270,
+     "paragraph": 15,
+     "evidence": "in 1270 he besieges the city of Basel for 3 days"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "burned down",
+     "category": "conflict",
+     "target": "Granfelden monastery",
+     "start_year": 1271,
+     "end_year": 1271,
+     "paragraph": 15,
+     "evidence": "in 1271 he burns down the monastery at Granfelden and several villages"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Tiefenstein",
+     "start_year": 1271,
+     "end_year": 1271,
+     "paragraph": 15,
+     "evidence": "that same year he also destroys the castle at Tiefenstein"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Freiburg",
+     "start_year": 1272,
+     "end_year": 1272,
+     "paragraph": 15,
+     "evidence": "in 1272 he goes after Freiburg and destroys the surroundings of the city"
+    },
+    {
+     "source": "Annals of Basel",
+     "predicate": "recorded Rudolf's campaigns of",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": 1268,
+     "end_year": 1272,
+     "paragraph": 15,
+     "evidence": "The annals of Basel record that in 1268 he conquered Utzenberg"
+    },
+    {
+     "source": "Frederick III of Nürnberg",
+     "predicate": "brought Rudolf to",
+     "category": "alliance_and_politics",
+     "target": "Frankfurt",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 16,
+     "evidence": "Frederick of Nürnberg thought it expedient to bring Rudolf up to Frankfurt for the formal election"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was elected King of the Romans in",
+     "category": "participation",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 16,
+     "evidence": "When the negotiations over the election of 1273 drew to a close"
+    },
+    {
+     "source": "Election of 1273",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 16,
+     "evidence": "bring Rudolf up to Frankfurt for the formal election"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "conducted a feud against",
+     "category": "conflict",
+     "target": "Bishop of Basel",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 16,
+     "evidence": "in the midst of a siege of the city of Basel where he conducted a feud against the bishop"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "fought a feud against",
+     "category": "conflict",
+     "target": "Bishop of Strasbourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "He made his name in a feud against the bishop of Strasburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "stripped of strongholds and cities including",
+     "category": "conflict",
+     "target": "Strasbourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "stripped of all his strongholds and cities, including Strasburg itself"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "disregarded",
+     "category": "other",
+     "target": "Mainzer Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The rules of feuding as laid down by the Mainzer Landfrieden he disregarded on several occasions"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "fought as penance alongside",
+     "category": "participation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "had to do penance by fighting with the Teutonic Knights in Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "were active in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "fighting with the Teutonic Knights in Prussia"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "Rudolf von Habsburg",
+      "Rudolf of Habsburg",
+      "little Habsburg count"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who revived the Mainzer Landfriede, pursued revindication of imperial lands and confronted Ottokar II of Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar",
+      "Ottokar II",
+      "golden king"
+     ],
+     "type": "PERSON",
+     "description": "Rich and powerful king of Bohemia who refused to swear allegiance to Rudolf and styled himself an independent king.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfriede",
+     "aliases": [
+      "Mainzer Landfried"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial peace ordinance requiring consultation of a judge before a feud and sanctioning breaches with the imperial ban.",
+     "dates": []
+    },
+    {
+     "name": "Landvogte",
+     "aliases": [
+      "Landvogt",
+      "Vogts",
+      "Vogt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Protectors of the land appointed by Rudolf, each over a district, who resolved disputes, enforced the Landfriede and recovered imperial lands.",
+     "dates": []
+    },
+    {
+     "name": "Revindication",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Rudolf's policy of recovering lost imperial lands, his second most important policy.",
+     "dates": []
+    },
+    {
+     "name": "Peter Wilson",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who calculated the percentages of lands returned to royal control under Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty whose family possessions were largely recovered by Rudolf and under whom renewal of vows was standard.",
+     "dates": []
+    },
+    {
+     "name": "Franconia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where most of the recovered lands lay.",
+     "dates": []
+    },
+    {
+     "name": "Swabia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where most of the recovered lands lay.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "the North"
+     ],
+     "type": "LOCATION",
+     "description": "Former stem duchy in the north that remained distant from Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Rhine valley",
+     "aliases": [
+      "Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Region where robber barons threatened trade and Rudolf campaigned.",
+     "dates": []
+    },
+    {
+     "name": "Mainz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that pooled forces with other cities against robber barons.",
+     "dates": []
+    },
+    {
+     "name": "Worms",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that pooled forces against robber barons.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that pooled forces against robber barons.",
+     "dates": []
+    },
+    {
+     "name": "Strasburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that pooled forces against robber barons.",
+     "dates": []
+    },
+    {
+     "name": "Rhine cities' campaign against robber barons (1256)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Failed attempt by the Rhine cities with pooled forces to dislodge the robber barons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Campaign against the Rhine robber barons (1273)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Rudolf's flagship campaign with city forces that took Soonegg and hanged the robber knights of Reichenstein.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Soonegg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Robber baron castle taken and burned by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Reichenstein",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle whose robber knights were hanged by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Diet of Nuremberg (1274)",
+     "aliases": [
+      "imperial diet in Nuremberg",
+      "that diet in Nürnberg"
+     ],
+     "type": "EVENT",
+     "description": "Diet at which Rudolf required imperial princes to renew their vows of allegiance, which Ottokar boycotted.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Nuremberg",
+     "aliases": [
+      "Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "City where Rudolf held the imperial diet of 1274.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop who helped outmanoeuvre Ottokar and later excommunicated him and issued an interdict.",
+     "dates": []
+    },
+    {
+     "name": "Burgraviate of Nuremberg",
+     "aliases": [
+      "burgrave of Nürnberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Burgrave who helped outmanoeuvre Ottokar in the royal election.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Ottokar's rich homeland with silver and gold mines, an honorific kingdom within the empire.",
+     "dates": []
+    },
+    {
+     "name": "Ore mountains",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Mountains in Bohemia with rich silver mines.",
+     "dates": []
+    },
+    {
+     "name": "Jilove",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Location of gold mines outside Prague.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop with an annual income of 50,000 mark of silver, three times that of the king.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled by the Babenbergs, acquired by Ottokar after a war of succession.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy acquired by Ottokar.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy acquired by Ottokar.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Universal empire with an inner core of territories accepting the emperor as direct overlord.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "kings of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose kings no longer accepted the emperor as direct overlord.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "kings of Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose kings no longer accepted the emperor as direct overlord.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled the duchy of Austria since the 10th century.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II the Quarrelsome",
+     "aliases": [
+      "Frederick the Quarrelsome"
+     ],
+     "type": "PERSON",
+     "description": "Last Babenberg duke of Austria whose death triggered a war of succession.",
+     "dates": []
+    },
+    {
+     "name": "Austrian war of succession",
+     "aliases": [
+      "war of succession"
+     ],
+     "type": "EVENT",
+     "description": "Prolonged war after Frederick's death involving the king of Bohemia, Austrian nobles and the duke's female relatives.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Babenberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sister of the last Babenberg duke, much older, taken from a monastery and married by Ottokar, later divorced.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Earlier emperor whose war cry 'the honour of the empire' is invoked.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "made central to his political program",
+     "category": "rule_and_office",
+     "target": "Mainzer Landfriede",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he made the resurrection of the admittedly rickety but only available conflict resolution system, the Mainzer Landfriede the core of his political program"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "appointed",
+     "category": "rule_and_office",
+     "target": "Landvogte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The way Rudolf revived the old order was by appointing Landvogte, protectors of the land each looking after a district."
+    },
+    {
+     "source": "Landvogte",
+     "predicate": "enforced",
+     "category": "rule_and_office",
+     "target": "Mainzer Landfriede",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "enforce the limitations set by the Mainzer Landfriede"
+    },
+    {
+     "source": "Landvogte",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Revindication",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "part of the Landvogt’s job was to recover these lands. This process was called the revindication"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "pursued",
+     "category": "rule_and_office",
+     "target": "Revindication",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "This process was called the revindication and formed Rudolf’s second most important policy."
+    },
+    {
+     "source": "Peter Wilson",
+     "predicate": "calculated the results of",
+     "category": "other",
+     "target": "Revindication",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Peter Wilson has calculated that Rudolf’s policy brought 66% of the imperial church fiefs back into royal control"
+    },
+    {
+     "source": "Franconia",
+     "predicate": "contained most of the recovered lands of",
+     "category": "place",
+     "target": "Revindication",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the vast majority of these lands were in Franconia and Swabia"
+    },
+    {
+     "source": "Swabia",
+     "predicate": "contained most of the recovered lands of",
+     "category": "place",
+     "target": "Revindication",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the vast majority of these lands were in Franconia and Swabia"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "remained distant from",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The north that used to be the stem duchy of Saxony remained distant from the king."
+    },
+    {
+     "source": "Mainz",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rhine cities' campaign against robber barons (1256)",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 27,
+     "evidence": "The cities along the Rhine, Mainz, Worms, Cologne, Strasburg etc. had pooled their military forces"
+    },
+    {
+     "source": "Worms",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rhine cities' campaign against robber barons (1256)",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 27,
+     "evidence": "The cities along the Rhine, Mainz, Worms, Cologne, Strasburg etc. had pooled their military forces"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rhine cities' campaign against robber barons (1256)",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 27,
+     "evidence": "The cities along the Rhine, Mainz, Worms, Cologne, Strasburg etc. had pooled their military forces"
+    },
+    {
+     "source": "Strasburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rhine cities' campaign against robber barons (1256)",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 27,
+     "evidence": "The cities along the Rhine, Mainz, Worms, Cologne, Strasburg etc. had pooled their military forces"
+    },
+    {
+     "source": "Rhine cities' campaign against robber barons (1256)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhine valley",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 27,
+     "evidence": "cleaning out of the robber barons in the Rhine valley"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Campaign against the Rhine robber barons (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "in 1273, Rudolf von Habsburg gathers an army, joins up with the city forces"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "took and burned",
+     "category": "conflict",
+     "target": "Soonegg",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "takes and burns Soonegg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "had the robber knights hanged at",
+     "category": "conflict",
+     "target": "Reichenstein",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "had the robber knights of Reichenstein hanged"
+    },
+    {
+     "source": "Campaign against the Rhine robber barons (1273)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhine valley",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "the cleaning out of the robber barons in the Rhine valley"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Imperial Diet of Nuremberg (1274)",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 28,
+     "evidence": "He calls an imperial diet in Nuremberg where he requires all the imperial princes"
+    },
+    {
+     "source": "Imperial Diet of Nuremberg (1274)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Nuremberg",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 28,
+     "evidence": "In November 1274 ... He calls an imperial diet in Nuremberg"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "failed to attend",
+     "category": "conflict",
+     "target": "Imperial Diet of Nuremberg (1274)",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 30,
+     "evidence": "Only one did not show, did not want a marriage alliance with Rudolf"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Ottokar II of Bohemia, the richest and most powerful of the imperial princes"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "bore a grudge against",
+     "category": "conflict",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "outmanoeuvred by the princes, the archbishop of Mainz and the burgrave of Nürnberg for which he bore a grudge"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "bore a grudge against",
+     "category": "conflict",
+     "target": "Burgraviate of Nuremberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "outmanoeuvred by the princes, the archbishop of Mainz and the burgrave of Nürnberg for which he bore a grudge"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "refused to recognise as true king",
+     "category": "conflict",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "he also made clear that he did not recognise Rudolf as the true king"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "added the imperial eagle to his coat of arms and issued charters as king by the grace of God, thereby challenging",
+     "category": "conflict",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "added the imperial eagle to his coat of arms and issued charters in the style of the imperial chancellery"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "drew income from",
+     "category": "place",
+     "target": "Ore mountains",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The mines in the Ore mountains were rammed full of mainly silver"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "drew income from gold mines at",
+     "category": "place",
+     "target": "Jilove",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "there were gold mines in Jilove just outside Prague"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he had the income from his acquired duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he had the income from his acquired duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he had the income from his acquired duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "had an income three times that of",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "annual income of 50,000 mark of silver, three times that of his king"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The archbishop of Mainz kindly excommunicated Ottokar and issued an interdict"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "mustered armies against",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He mustered his armies, both secular and spiritual."
+    },
+    {
+     "source": "Imperial Diet of Nuremberg (1274)",
+     "predicate": "was provoked by Ottokar's refusal in a way that rallied princes around",
+     "category": "alliance_and_politics",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "It was not just an insult to him, but also to all the other imperial princes who had elected him"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "no longer accepted as direct overlord",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The kings of Poland and Hungary no longer did that."
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "no longer accepted as direct overlord",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The kings of Poland and Hungary no longer did that."
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The duchy of Austria had been ruled by the house of Babenberg since the 10th century"
+    },
+    {
+     "source": "Frederick II the Quarrelsome",
+     "predicate": "was last duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the last Babenberger duke, Frederick the Quarrelsome had died"
+    },
+    {
+     "source": "Frederick II the Quarrelsome",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the last Babenberger duke, Frederick the Quarrelsome"
+    },
+    {
+     "source": "Austrian war of succession",
+     "predicate": "followed the death of",
+     "category": "other",
+     "target": "Frederick II the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "when the last Babenberger duke, Frederick the Quarrelsome had died a prolonged war of succession ensued"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Austrian war of succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "a prolonged war of succession ensued that involved the king of Bohemia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margaret of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "had married the sister of the last duke"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "divorced",
+     "category": "family",
+     "target": "Margaret of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "when he divorced the much older woman that he had snatched from a monastery"
+    },
+    {
+     "source": "Margaret of Babenberg",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Frederick II the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "had married the sister of the last duke"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "originated the war cry invoked by",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "The honour of the empire, Barbarossa’s old war cry, is back in play."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar",
+      "Ottokar II",
+      "King Ottokar II",
+      "the golden king",
+      "the iron king"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, the 'golden king' and crusader in Prussia, who lost Austria to Rudolf and was killed at Dürnkrut in 1278.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1278,
+       "end_year": 1278
+      }
+     ]
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [
+      "Rudolf",
+      "Rudolf of Habsburg",
+      "the little count"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans, a Swabian count who defeated Ottokar II and confirmed Habsburg rule of Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1278,
+       "end_year": 1278
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet",
+     "aliases": [
+      "imperial diet"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly of imperial princes that declared Ottokar's rule in Austria unlawful and placed him under the imperial ban.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop of Mainz, who placed an interdict on Ottokar's people.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria",
+      "the duchies"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken from Ottokar and given to Rudolf, adding 100,000 marks of silver annually to his income.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Ottokar II, left to his son Wenceslaus after his death.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian capital where Ottokar expected Rudolf to attack and where his body was buried.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Austria that Rudolf took and where Ottokar's body was displayed for six months.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary",
+      "the king of Hungary",
+      "the Hungarians"
+     ],
+     "type": "LOCATION",
+     "description": "Realm in long conflict with Ottokar that became Rudolf's ally and sent troops in 1278.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Dürnkrut (1278)",
+     "aliases": [
+      "the decisive battle",
+      "second round"
+     ],
+     "type": "EVENT",
+     "description": "Battle fought on 26 August 1278 on a plain by the March river in which Rudolf defeated and killed Ottokar II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1278,
+       "end_year": 1278
+      }
+     ]
+    },
+    {
+     "name": "Dürnkrut",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Market town about 50km north-east of Vienna, site of the battle.",
+     "dates": []
+    },
+    {
+     "name": "River March",
+     "aliases": [
+      "March"
+     ],
+     "type": "LOCATION",
+     "description": "River bordering the eastern flank of the battlefield.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Ottokar's son, who inherited Bohemia and married Rudolf's last available daughter.",
+     "dates": []
+    },
+    {
+     "name": "St. Vitus's Cathedral",
+     "aliases": [
+      "St. Vitus’s cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Prague where Ottokar II is buried.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Rudolf, which received rule of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Princes",
+     "aliases": [
+      "imperial princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes of the empire who backed Rudolf against Ottokar but stayed out of the 1278 rematch.",
+     "dates": []
+    },
+    {
+     "name": "Poitiers",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Battle mentioned as comparison.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Imperial Diet",
+     "predicate": "placed under the imperial ban",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "they went one further and placed him under the imperial ban, making him an outlaw."
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "placed an interdict on the people of",
+     "category": "church",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "His people did not like the interdict placed on them by the archbishop of Mainz."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "outmanoeuvred",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he has been outmanoeuvred by the little count"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "marched on and took",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Rudolf went instead to the barely defended Vienna"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Rudolf von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He came to Rudolf to swear his allegiance."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Hungary",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 52,
+     "evidence": "Rudolf managed to find a new ally, the king of Hungary."
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 53,
+     "evidence": "Ottokar made the first move on July 20th 1278 and invaded Austria."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 59,
+     "evidence": "the two leaders, easily identifiable one by his crowned helmet and the red Lion of Habsburg"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 59,
+     "evidence": "the other clad in the most splendid armour and flying S. Wenceslaus flaming eagle"
+    },
+    {
+     "source": "Battle of Dürnkrut (1278)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Dürnkrut",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 54,
+     "evidence": "a large plain outside the market town of Dürnkrut, about 50km north-east from Vienna"
+    },
+    {
+     "source": "Battle of Dürnkrut (1278)",
+     "predicate": "took place beside",
+     "category": "place",
+     "target": "River March",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "bordered on its eastern flank by the river March"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 62,
+     "evidence": "The momentum of the assault broke the Bohemian lines and they fled."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 65,
+     "evidence": "Again the little count had prevailed"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "sent allied troops to",
+     "category": "participation",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 55,
+     "evidence": "a large part of his army was infantry and lightly armoured Hungarians"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of Dürnkrut (1278)",
+     "start_year": 1278,
+     "end_year": 1278,
+     "paragraph": 63,
+     "evidence": "he killed King Ottokar II, the great golden king of Bohemia"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "had Ottokar's body displayed in",
+     "category": "other",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "displayed in Vienna for six months to make sure no fake Ottokars appeared"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "St. Vitus's Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "buried in St. Vitus’s cathedral where he still lies."
+    },
+    {
+     "source": "St. Vitus's Cathedral",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "brought to Prague and buried in St. Vitus’s cathedral"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "confirmed Habsburg rule of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1278,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Rudolf used the victory to confirm the Habsburg rule of Austria"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Bohemia was left to Ottokar’s son, Wenceslaus"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1278,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Bohemia was left to Ottokar’s son, Wenceslaus"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "married a daughter of",
+     "category": "family",
+     "target": "Rudolf von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Wenceslaus who married Rudolf’s last available daughter"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Rudolf used the victory to confirm the Habsburg rule of Austria"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "formed alliances with",
+     "category": "alliance_and_politics",
+     "target": "Imperial Princes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Rudolf had formed a number of alliances with the main imperial princely houses"
+    }
+   ]
+  }
+ ]
+}

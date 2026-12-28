@@ -1,0 +1,1434 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 147,
+ "title": "Episode 147 – Brescia or Bust",
+ "url": "https://historyofthegermans.com/2024/05/brescia_or_bust/",
+ "published": "2024-05-09",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry VII’s",
+      "king Henry VII",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who was crowned King of Italy in Milan in 1311 and lost the goodwill of northern Italy through heavy demands and the sack of Milan's Guelphs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Margarete of Brabant",
+     "aliases": [
+      "Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Henry VII, described as beautiful and clever, who accompanied him in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "pope Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope expected to crown Henry VII emperor in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Dante Alighieri",
+     "aliases": [
+      "Dante"
+     ],
+     "type": "PERSON",
+     "description": "Poet who enthusiastically hailed Henry VII as the \"Hectorian shepherd\".",
+     "dates": []
+    },
+    {
+     "name": "Niccolo de Buonsignori",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Henry VII's right hand man and imperial vicar of Milan who raised the topic of a present from the Milanese.",
+     "dates": []
+    },
+    {
+     "name": "Guglielmo Pusterla",
+     "aliases": [
+      "Guglielmo"
+     ],
+     "type": "PERSON",
+     "description": "Milanese designated to determine the size of the present to the king, who set it at 50,000 gold florins.",
+     "dates": []
+    },
+    {
+     "name": "Matteo Visconti",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Milanese leader who demanded a further 10,000 florins for the empress, helped Henry VII crush the uprising and was later made imperial vicar of Milan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Guido della Torre",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ex-signore of Milan and enemy of the Visconti who plotted the failed uprising of 1311 and fled Milan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Galeazzo Visconti",
+     "aliases": [
+      "Galeazzo"
+     ],
+     "type": "PERSON",
+     "description": "Son of Matteo Visconti who negotiated with the della Torre, then helped hunt down the Guelphs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Leopold I, Duke of Austria",
+     "aliases": [
+      "duke Leopold of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the imperial patrol that clashed with the della Torre on the day of the uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Albertus Mussatus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler who wrote that people across Northern Italy cursed the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Villani",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler according to whom Galeazzo proposed a della Torre–Visconti alliance against the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Della Torre family",
+     "aliases": [
+      "della Torre",
+      "the della Torre",
+      "the della Torres"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Guelph Milanese family led by Guido, which staged a failed uprising against Henry VII and fled to Cremona.",
+     "dates": []
+    },
+    {
+     "name": "Visconti family",
+     "aliases": [
+      "Visconti",
+      "the Visconti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Milanese family, enemies of the della Torre, made imperial vicars of Milan and later dukes of Milan.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Faction in northern Italian cities opposed to imperial rule, whose Milanese members were sacked by imperial troops.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibelline"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pro-imperial faction which the Guelphs accused Henry VII of favouring in a takeover.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "city of Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Lombard city where Henry VII was crowned King of Italy and where the 1311 uprising and sack took place.",
+     "dates": []
+    },
+    {
+     "name": "Padova",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Northern Italian city asked for a one-time contribution of 60,000 gold coins and annual taxes.",
+     "dates": []
+    },
+    {
+     "name": "Cremona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which the della Torre escaped after the uprising.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "Destination of Henry VII's planned journey for his imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [
+      "Italy",
+      "Italian peninsula"
+     ],
+     "type": "LOCATION",
+     "description": "Region Henry VII brought under his control and then alienated through taxation.",
+     "dates": []
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region with broadly Guelph cities that received the della Torre's report.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "King of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king, the richest imperial prince, collected less in a year than the 100,000 florins.",
+     "dates": []
+    },
+    {
+     "name": "Uprising of the della Torre in Milan (1311)",
+     "aliases": [
+      "the uprising"
+     ],
+     "type": "EVENT",
+     "description": "Failed revolt against Henry VII's forces on 12 February 1311 in Milan.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Sack of Milan's Guelphs (1311)",
+     "aliases": [
+      "three day long sack of Milan’s Guelphs"
+     ],
+     "type": "EVENT",
+     "description": "Three-day sack in which the imperial army raided and burned Guelph houses in Milan after the uprising.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Henry VII as King of Italy (1311)",
+     "aliases": [
+      "great coronation feast",
+      "coronation as King of Italy"
+     ],
+     "type": "EVENT",
+     "description": "Henry VII's coronation in Milan, followed by a feast at which the present was demanded.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VII",
+     "predicate": "was crowned King of Italy at",
+     "category": "rule_and_office",
+     "target": "Coronation of Henry VII as King of Italy (1311)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Last week we left Henry VII at his coronation as King of Italy in Milan."
+    },
+    {
+     "source": "Coronation of Henry VII as King of Italy (1311)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "his coronation as King of Italy in Milan"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was husband of",
+     "category": "family",
+     "target": "Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "He and his beautiful and clever wife Margarete"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "was expected to crown",
+     "category": "church",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "pope Clement V will be eagerly waiting to crown the “Hectorian shepherd"
+    },
+    {
+     "source": "Dante Alighieri",
+     "predicate": "praised",
+     "category": "other",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "as the always enthusiastic Dante called him"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "appointed as imperial vicar of Milan",
+     "category": "rule_and_office",
+     "target": "Niccolo de Buonsignori",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Henry’s right hand man and now imperial vicar of Milan, Niccolo de Buonsignori"
+    },
+    {
+     "source": "Niccolo de Buonsignori",
+     "predicate": "raised the demand for a present from",
+     "category": "alliance_and_politics",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Niccolo de Buonsignori brings up the topic of a suitable present"
+    },
+    {
+     "source": "Milan",
+     "predicate": "designated to set the present",
+     "category": "alliance_and_politics",
+     "target": "Guglielmo Pusterla",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "they designated Guglielmo Pusterla to determine the size of the present"
+    },
+    {
+     "source": "Matteo Visconti",
+     "predicate": "demanded a further 10,000 florins for the empress",
+     "category": "alliance_and_politics",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Matteo Visconti then jumps up and demands a further 10,000 for the empress"
+    },
+    {
+     "source": "Guido della Torre",
+     "predicate": "sarcastically suggested 100,000 florins to",
+     "category": "alliance_and_politics",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "comments cynically, why not 100,000 Gold florin then?"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "demanded contributions from",
+     "category": "alliance_and_politics",
+     "target": "Padova",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Padova for instance was asked to make a one-time contribution of 60,000 gold coins"
+    },
+    {
+     "source": "Albertus Mussatus",
+     "predicate": "recorded people cursing",
+     "category": "other",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "one hear people cursing the emperor on the market square"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "demanded as escorts to Rome members of the elites of",
+     "category": "alliance_and_politics",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "he demanded that 50 of the most senior members of the city elites should accompany him"
+    },
+    {
+     "source": "Galeazzo Visconti",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Matteo Visconti",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "represented by Matteo’s son Galeazzo"
+    },
+    {
+     "source": "Galeazzo Visconti",
+     "predicate": "was reported by Villani to have proposed an alliance to",
+     "category": "alliance_and_politics",
+     "target": "Guido della Torre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the two families should bury the hatchet, agree a marriage alliance"
+    },
+    {
+     "source": "Villani",
+     "predicate": "reported the Visconti proposal to",
+     "category": "other",
+     "target": "Della Torre family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "According to Villani, Galeazzo complained to the della Torre"
+    },
+    {
+     "source": "Della Torre family",
+     "predicate": "launched",
+     "category": "conflict",
+     "target": "Uprising of the della Torre in Milan (1311)",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "The date was set for the 12th of February, 1311."
+    },
+    {
+     "source": "Uprising of the della Torre in Milan (1311)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "The della Torre had been gathering their supporters for several days"
+    },
+    {
+     "source": "Leopold I, Duke of Austria",
+     "predicate": "led an imperial patrol attacked by",
+     "category": "conflict",
+     "target": "Della Torre family",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "The leader of the patrol, duke Leopold of Austria and his men escaped"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "crushed",
+     "category": "conflict",
+     "target": "Uprising of the della Torre in Milan (1311)",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "That is where the forces then attacked and they fairly rapidly overwhelmed the della Torre."
+    },
+    {
+     "source": "Matteo Visconti",
+     "predicate": "offered help to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "offered his help to put down the uprising"
+    },
+    {
+     "source": "Galeazzo Visconti",
+     "predicate": "helped hunt down",
+     "category": "conflict",
+     "target": "Guelphs",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "he and his men participated in hunting down the remaining Guelphs"
+    },
+    {
+     "source": "Guido della Torre",
+     "predicate": "fled from",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 17,
+     "evidence": "The della Torres, Guido and his two sons fled from Milan."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Sack of Milan's Guelphs (1311)",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 18,
+     "evidence": "The imperial army was let loose and began a three day long sack of Milan’s Guelphs."
+    },
+    {
+     "source": "Sack of Milan's Guelphs (1311)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 18,
+     "evidence": "three day long sack of Milan’s Guelphs"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "made imperial vicars of Milan",
+     "category": "rule_and_office",
+     "target": "Visconti family",
+     "start_year": 1311,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "called them back shortly after the massacre and made them imperial vicars of Milan"
+    },
+    {
+     "source": "Della Torre family",
+     "predicate": "escaped to",
+     "category": "place",
+     "target": "Cremona",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 20,
+     "evidence": "The della Torre who had escaped to Cremona reported their ordeal"
+    },
+    {
+     "source": "Della Torre family",
+     "predicate": "accused Henry VII before",
+     "category": "alliance_and_politics",
+     "target": "Lombardy",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 20,
+     "evidence": "reported their ordeal to the broadly Guelph cities of Lombardy"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "the emperor",
+      "the emperor elect",
+      "king of the Romans",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans on his journey to Rome for imperial coronation, who punished Cremona and moved against Brescia.",
+     "dates": []
+    },
+    {
+     "name": "Cremona",
+     "aliases": [
+      "Cremonese"
+     ],
+     "type": "LOCATION",
+     "description": "The largest of three Lombard cities (with Lodi and Crema) that submitted to Henry VII and were then harshly punished.",
+     "dates": []
+    },
+    {
+     "name": "Lodi",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city that broke away from imperial rule, then bowed down to Henry VII and was forgiven.",
+     "dates": []
+    },
+    {
+     "name": "Crema",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city that broke away from imperial rule, then bowed down to Henry VII and was forgiven.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city, originally Ghibelline, that defected and prepared to resist Henry VII's siege.",
+     "dates": []
+    },
+    {
+     "name": "Bergamo",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city that joined the della Torre view and ejected Ghibellines and imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city whose uprising began the defection of the Lombard cities; source of Guelph refugees and place of brutality.",
+     "dates": []
+    },
+    {
+     "name": "Padova",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that refused the emperor's cash demands, then was subdued when Vicenza was given to Cangrande and sent an embassy to submit.",
+     "dates": []
+    },
+    {
+     "name": "Vicenza",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Commune dependent on Padova, handed by Henry VII to Cangrande della Scala.",
+     "dates": []
+    },
+    {
+     "name": "Verona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City ruled by Cangrande della Scala, whose Lombard supporters joined Henry's army.",
+     "dates": []
+    },
+    {
+     "name": "Romagna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose cities ousted Ghibellines and imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florentines"
+     ],
+     "type": "LOCATION",
+     "description": "Most powerful Tuscan city and center of Guelph resistance to Henry VII, building new walls.",
+     "dates": []
+    },
+    {
+     "name": "Bologna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City allied with Florence against Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of King Robert, allied with Florence against the imperial army.",
+     "dates": []
+    },
+    {
+     "name": "Robert of Naples",
+     "aliases": [
+      "king Robert of Naples"
+     ],
+     "type": "PERSON",
+     "description": "King of Naples who allied with Florence to block Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Lucca",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan ally of Florence with uncertain loyalty.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan ally of Florence with uncertain loyalty.",
+     "dates": []
+    },
+    {
+     "name": "Pistoia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan ally of Florence with uncertain loyalty.",
+     "dates": []
+    },
+    {
+     "name": "Volterra",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan ally of Florence with uncertain loyalty.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Destination of Henry VII's journey for the imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Antonio di Fissiraga",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Former ruler of Lodi, Crema and Cremona, sent by Henry VII as emissary promising forgiveness.",
+     "dates": []
+    },
+    {
+     "name": "Amadeus of Savoy",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sent by Henry VII with an army to devastate lands around rebellious cities.",
+     "dates": []
+    },
+    {
+     "name": "Cangrande della Scala",
+     "aliases": [
+      "CanGrande della Scala"
+     ],
+     "type": "PERSON",
+     "description": "Signore of Verona, given Vicenza by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Tebaldo Brusato",
+     "aliases": [
+      "Tebaldo"
+     ],
+     "type": "PERSON",
+     "description": "Guelph put in charge of Brescia by Henry VII, who smuggled out Ghibelline prisoners.",
+     "dates": []
+    },
+    {
+     "name": "Maggi family",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ghibelline family of Brescia that the city demanded never be readmitted.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who sent three cardinals authorized to crown Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Giovanni Villani",
+     "aliases": [
+      "Giorgio Villani"
+     ],
+     "type": "PERSON",
+     "description": "Florentine chronicler who reported on Florence's lack of defenses and Henry's mistake at Brescia.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Italian political faction opposed to imperial rule, including the della Torre party in Milan.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibelline"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pro-imperial Italian faction ejected from Lombard cities.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Brescia (1311)",
+     "aliases": [
+      "besieging Brescia"
+     ],
+     "type": "EVENT",
+     "description": "Henry VII's siege of Brescia, whose initial assault was repelled in May 1311.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VII",
+     "predicate": "sent out as emissary",
+     "category": "rule_and_office",
+     "target": "Antonio di Fissiraga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He sent out two emissaries. One was Antonio di Fissiraga"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "sent out as emissary with an army",
+     "category": "rule_and_office",
+     "target": "Amadeus of Savoy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Amadeus of Savoy was the bad cop, sent out with an army"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "forgave",
+     "category": "conflict",
+     "target": "Lodi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Lodi and Crema quickly bowed down and were forgiven."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "forgave",
+     "category": "conflict",
+     "target": "Crema",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Lodi and Crema quickly bowed down and were forgiven."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "punished harshly and fined",
+     "category": "conflict",
+     "target": "Cremona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The city was fined 100,000 Gold florin."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "handed Vicenza to",
+     "category": "rule_and_office",
+     "target": "Cangrande della Scala",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Henry VII handed Vicenza, which at that point was a commune dependent on Padova to CanGrande della Scala"
+    },
+    {
+     "source": "Padova",
+     "predicate": "sent an embassy submitting to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Padova immediately changed tack and sent an embassy to Henry, submitting to his mercy"
+    },
+    {
+     "source": "Cangrande della Scala",
+     "predicate": "was signore of",
+     "category": "rule_and_office",
+     "target": "Verona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "CanGrande della Scala, the signore of Verona"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "put in charge of Brescia",
+     "category": "rule_and_office",
+     "target": "Tebaldo Brusato",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Henry VII had put Tebaldo Brusato, a Guelph in charge of Brescia."
+    },
+    {
+     "source": "Tebaldo Brusato",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Tebaldo Brusato, a Guelph in charge of Brescia"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "joined the defection of Lombard cities from",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Brescia had joined the other Lombard cities in their defection from the imperial cause."
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "sent cardinals to crown",
+     "category": "church",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Pope Clement V had sent him three cardinals authorized to perform the coronation"
+    },
+    {
+     "source": "Florence",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Bologna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Florence had formed an alliance with Bologna and then with king Robert of Naples"
+    },
+    {
+     "source": "Florence",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Robert of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Florence had formed an alliance with Bologna and then with king Robert of Naples"
+    },
+    {
+     "source": "Florence",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The most powerful of the Tuscan cities had opposed Henry right from the beginning"
+    },
+    {
+     "source": "Giovanni Villani",
+     "predicate": "reported on Henry's choice of Brescia",
+     "category": "other",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "As the Florentine Giovanni Villani reported with huge relief"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "conducted",
+     "category": "participation",
+     "target": "Siege of Brescia (1311)",
+     "start_year": 1311,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "If that initial assault is repelled, as it happened in May 1311"
+    },
+    {
+     "source": "Siege of Brescia (1311)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Brescia",
+     "start_year": 1311,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Brescia it was and as the great army of the king of the Romans moved towards the city"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "defended itself in",
+     "category": "participation",
+     "target": "Siege of Brescia (1311)",
+     "start_year": 1311,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Unlike Cremona, Brescia had used the last months to prepare for a siege."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Siege of Brescia (1311)",
+     "aliases": [
+      "siege of Brescia",
+      "this siege"
+     ],
+     "type": "EVENT",
+     "description": "Months-long imperial siege of Brescia by Henry VII's army, marked by disease and mass death, ending in the city's surrender.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Guelph-aligned Lombard city besieged by Henry VII, which eventually surrendered on terms.",
+     "dates": []
+    },
+    {
+     "name": "Tebaldo Brusato",
+     "aliases": [
+      "Tebaldo"
+     ],
+     "type": "PERSON",
+     "description": "Leader of Brescia, captured during a sortie and executed by Henry VII in a gruesome manner.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry",
+      "the emperor",
+      "the king"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans campaigning in Italy, who besieged Brescia and aimed for coronation in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Walram of Luxembourg",
+     "aliases": [
+      "Walram"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry VII, killed by a crossbow bolt while attacking the walls of Brescia.",
+     "dates": []
+    },
+    {
+     "name": "Margarete of Brabant",
+     "aliases": [
+      "Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Wife and adviser of Henry VII, who died of disease at Genoa aged 37 and was buried in the Franciscan church there.",
+     "dates": []
+    },
+    {
+     "name": "Cardinal Fieschi",
+     "aliases": [
+      "cardinal Fieschi"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal who persuaded Brescia to surrender on terms and spoke with Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Mussatus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler cited for the death toll at Brescia and for Henry VII's reaction to Margarete's death.",
+     "dates": []
+    },
+    {
+     "name": "Leopold I, Duke of Austria",
+     "aliases": [
+      "duke Leopold of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria who survived the plague and returned home in haste from the siege.",
+     "dates": []
+    },
+    {
+     "name": "Giovanni Pisano",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sculptor commissioned by Henry to create Margarete's funerary monument.",
+     "dates": []
+    },
+    {
+     "name": "Funerary monument of Margarete of Brabant",
+     "aliases": [
+      "funerary monument"
+     ],
+     "type": "ARTIFACT",
+     "description": "Sculpted tomb in Genoa showing angels carrying Margarete's soul to heaven; only parts survive.",
+     "dates": []
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Port city from which Henry planned to sail to Rome and where Margarete died and was buried.",
+     "dates": []
+    },
+    {
+     "name": "Cremona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII summoned the Lombard cities after Brescia fell.",
+     "dates": []
+    },
+    {
+     "name": "Pavia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry ordered Lombard city leaders to gather.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Intended site of Henry VII's imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Guelph city hostile to Henry VII that strengthened its defenses during the siege.",
+     "dates": []
+    },
+    {
+     "name": "Bologna",
+     "aliases": [
+      "Bolognese"
+     ],
+     "type": "LOCATION",
+     "description": "Guelph city hostile to Henry VII, blocking passes against him.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "king of Naples",
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Southern kingdom whose king was an enemy of Henry VII and blocked passes against him.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Italian political faction opposed to the emperor, whose colors Tebaldo raised.",
+     "dates": []
+    },
+    {
+     "name": "Church of the Franciscans, Genoa",
+     "aliases": [
+      "church of the Franciscans in Genoa"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Genoa where Margarete was buried.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII's Italian march to Rome (1311)",
+     "aliases": [
+      "actual journey to Rome"
+     ],
+     "type": "EVENT",
+     "description": "Henry's journey toward Rome beginning on 15 October 1311, forced to go by sea from Genoa.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1311,
+       "end_year": 1311
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Tebaldo Brusato",
+     "predicate": "led the defenders in",
+     "category": "participation",
+     "target": "Siege of Brescia (1311)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Tebaldo Brusato, the leader of Brescia captured an outlying tower"
+    },
+    {
+     "source": "Siege of Brescia (1311)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "For months did the imperial army lay before Brescia"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Brescia",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 44,
+     "evidence": "For months did the imperial army lay before Brescia, waiting for the defenders to fall victim to hunger."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "ordered the execution of",
+     "category": "conflict",
+     "target": "Tebaldo Brusato",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "condemned his erstwhile friend and ally to a most painful death"
+    },
+    {
+     "source": "Tebaldo Brusato",
+     "predicate": "raised the colors of",
+     "category": "alliance_and_politics",
+     "target": "Guelphs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "proudly raise the Guelph colors"
+    },
+    {
+     "source": "Walram of Luxembourg",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Siege of Brescia (1311)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "it wasn’t the king himself who became the first prominent imperial victim of this siege, but his brother Walram"
+    },
+    {
+     "source": "Walram of Luxembourg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "but his brother Walram. A crossbow bolt penetrated his armor"
+    },
+    {
+     "source": "Margarete of Brabant",
+     "predicate": "was wife of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Margarete, his wife and probably his best council too argued for a withdrawal."
+    },
+    {
+     "source": "Leopold I, Duke of Austria",
+     "predicate": "survived and fled from",
+     "category": "participation",
+     "target": "Siege of Brescia (1311)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Very few survived, amongst them duke Leopold of Austria who returned home in haste."
+    },
+    {
+     "source": "Mussatus",
+     "predicate": "recorded the death toll of",
+     "category": "other",
+     "target": "Siege of Brescia (1311)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Of the leaders of the imperial army died 71, of the knights and armed men, 7,700"
+    },
+    {
+     "source": "Cardinal Fieschi",
+     "predicate": "persuaded the surrender of",
+     "category": "church",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "cardinal Fieschi went into Brescia and convinced the citizens to surrender"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "accepted the surrender of",
+     "category": "conflict",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Henry VII accepted the surrender."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "summoned the Lombard cities at",
+     "category": "rule_and_office",
+     "target": "Cremona",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "Within days of the fall of Brescia we find Henry VII in Cremona."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "ordered Lombard leaders to gather at",
+     "category": "rule_and_office",
+     "target": "Pavia",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "Some of them show up in Pavia where he had ordered them to go"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "began",
+     "category": "participation",
+     "target": "Henry VII's Italian march to Rome (1311)",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "Still on October 15th , 1311"
+    },
+    {
+     "source": "Henry VII's Italian march to Rome (1311)",
+     "predicate": "was directed to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "did he begin his actual journey to Rome"
+    },
+    {
+     "source": "Florence",
+     "predicate": "blocked the land route of",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "even smaller passes across the spine of Italy are blocked by Bolognese, the Florentines and the king of Naples"
+    },
+    {
+     "source": "Bologna",
+     "predicate": "blocked the land route of",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "blocked by Bolognese, the Florentines and the king of Naples"
+    },
+    {
+     "source": "Kingdom of Naples",
+     "predicate": "blocked the land route of",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 56,
+     "evidence": "blocked by Bolognese, the Florentines and the king of Naples"
+    },
+    {
+     "source": "Margarete of Brabant",
+     "predicate": "died at",
+     "category": "place",
+     "target": "Genoa",
+     "start_year": 1311,
+     "end_year": 1311,
+     "paragraph": 58,
+     "evidence": "In Genoa he experiences the worst tragedy. His wife, Margarete"
+    },
+    {
+     "source": "Margarete of Brabant",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Church of the Franciscans, Genoa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Margarete was buried in the church of the Franciscans in Genoa"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "Funerary monument of Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Henry commissioned a splendid funerary monument by Giovanni Pisano."
+    },
+    {
+     "source": "Giovanni Pisano",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Funerary monument of Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "a splendid funerary monument by Giovanni Pisano"
+    },
+    {
+     "source": "Mussatus",
+     "predicate": "described Henry's reaction to the death of",
+     "category": "other",
+     "target": "Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Mussatus writes that quote “the king bore this loss with manly dignity"
+    }
+   ]
+  }
+ ]
+}

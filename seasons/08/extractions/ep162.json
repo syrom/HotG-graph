@@ -1,0 +1,2114 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 162,
+ "title": "Episode 162 – Schisms and Deals",
+ "url": "https://historyofthegermans.com/2024/09/schisms/",
+ "published": "2024-09-05",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Emperor Karl IV",
+      "Karl",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Holy Roman Emperor who pursued stabilising diplomacy at home and an international policy toward the Hanse, Denmark and the papacy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The realm ruled by Karl IV, long troubled by infighting among princely families.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Earlier emperor who had also looked beyond the empire's borders.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was in Lübeck in 1181 during the campaign against Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1181,
+       "end_year": 1181
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke toppled by a campaign of Frederick Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hanse cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Trading league of cities that defeated Denmark and gained a monopoly on Baltic trade by 1370.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Leading Hanse city, visited by Karl IV in 1375 and whose burgermeisters he made imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Waldemar IV Atterdag",
+     "aliases": [
+      "Waldemar Atterdag",
+      "king Waldemar of Denmark",
+      "Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who reconsolidated his kingdom, was defeated by the Hanse, fled to Prague and died without a male heir.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Waldemar Atterdag, fought over after his death.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial court city of Karl IV where Waldemar fled.",
+     "dates": []
+    },
+    {
+     "name": "Burgermeisters of Lübeck",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Mayors of Lübeck appointed by Karl IV as imperial vicars in the North.",
+     "dates": []
+    },
+    {
+     "name": "Imperial visit to Lübeck (1375)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl IV's 11-day visit to Lübeck, celebrated at great cost to the city's finances.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1375,
+       "end_year": 1375
+      }
+     ]
+    },
+    {
+     "name": "Duke of Mecklenburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Duchy's ruler, claimant in the Danish succession war, whose claim Karl let slip he preferred.",
+     "dates": []
+    },
+    {
+     "name": "Margaret",
+     "aliases": [
+      "Waldemar's daughter"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Waldemar Atterdag, claimant in the war of succession, supported by the Hanse.",
+     "dates": []
+    },
+    {
+     "name": "Danish war of succession",
+     "aliases": [
+      "war of succession"
+     ],
+     "type": "EVENT",
+     "description": "War between the duke of Mecklenburg and Margaret after Waldemar's death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1375,
+       "end_year": 1375
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban V",
+     "aliases": [
+      "Urban V",
+      "Urban"
+     ],
+     "type": "PERSON",
+     "description": "Sixth pope at Avignon who sought to return to Rome and demanded Karl's help.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Papal residence where the popes lived outside Italy, visited by Karl in 1365.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Comtat Venaissin",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County around Avignon bought by the popes from the house of Anjou and released from imperial overlordship by Karl.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that sold the Comtat Venaissin to the popes.",
+     "dates": []
+    },
+    {
+     "name": "House of Valois",
+     "aliases": [
+      "French kings"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French royal house whose influence the popes chafed under.",
+     "dates": []
+    },
+    {
+     "name": "Cardinal Albarnoz",
+     "aliases": [
+      "Albarnoz"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal sent to rebuild papal influence in Rome, who had accompanied and helped topple Cola di Rienzi.",
+     "dates": []
+    },
+    {
+     "name": "Cola di Rienzi",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Roman leader accompanied by Albarnoz, later toppled.",
+     "dates": []
+    },
+    {
+     "name": "Viterbo",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where Urban V's journey to Rome stalled in 1367.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City the popes wished to return to.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV's second Italian expedition (1368)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl's 1368 march to Italy with a mercenary army to secure the pope's return to Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Barnabo Visconti",
+     "aliases": [
+      "Visconti"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Milan and opponent of the emperor, who agreed a deal with Karl.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City ruled by Barnabo Visconti, reached by Karl's army.",
+     "dates": []
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the Visconti were made imperial vicars.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Lübeck",
+     "start_year": 1370,
+     "end_year": 1375,
+     "paragraph": 10,
+     "evidence": "he actively supported Lübeck"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "appointed as imperial vicars",
+     "category": "rule_and_office",
+     "target": "Burgermeisters of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "He appointed the Burgermeisters of Lübeck as his imperial vicars"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Waldemar IV Atterdag",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 8,
+     "evidence": "They have just defeated king Waldemar Atterdag"
+    },
+    {
+     "source": "Waldemar IV Atterdag",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "when Waldemar Atterdag fled Denmark after his defeat, he came to Prague"
+    },
+    {
+     "source": "Waldemar IV Atterdag",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "king Waldemar Atterdag, the morning dawn who had reconsolidated the Danish kingdom"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "refused to help",
+     "category": "alliance_and_politics",
+     "target": "Waldemar IV Atterdag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Karl did not only refuse to help king Waldemar of Denmark"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Imperial visit to Lübeck (1375)",
+     "start_year": 1375,
+     "end_year": 1375,
+     "paragraph": 10,
+     "evidence": "on the 20th October 1375 he showed up in person"
+    },
+    {
+     "source": "Imperial visit to Lübeck (1375)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1375,
+     "end_year": 1375,
+     "paragraph": 10,
+     "evidence": "the city of Lübeck celebrated an imperial visit"
+    },
+    {
+     "source": "Duke of Mecklenburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Danish war of succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "a war of succession between the duke of Mecklenburg and Waldemar’s daughter"
+    },
+    {
+     "source": "Margaret",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Danish war of succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "a war of succession between the duke of Mecklenburg and Waldemar’s daughter"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Margaret",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "The Hanse very much supported Margaret"
+    },
+    {
+     "source": "Waldemar IV Atterdag",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Waldemar’s daughter. Margaret."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "let it be known he preferred",
+     "category": "alliance_and_politics",
+     "target": "Duke of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Karl let slip that he preferred the Mecklenburg succession."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "released from imperial overlordship",
+     "category": "rule_and_office",
+     "target": "Comtat Venaissin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Karl had released it from imperial overlordship"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "bought",
+     "category": "other",
+     "target": "Comtat Venaissin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "they had bought the Comtat Venaissin, the county surrounding Avignon from the house of Anjou"
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "sold",
+     "category": "other",
+     "target": "Comtat Venaissin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "they had bought the Comtat Venaissin, the county surrounding Avignon from the house of Anjou"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The reigning pope, Urban V was the sixth pontiff to live in Avignon."
+    },
+    {
+     "source": "Cardinal Albarnoz",
+     "predicate": "accompanied and helped topple",
+     "category": "conflict",
+     "target": "Cola di Rienzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Albarnoz was the cardinal who had accompanied Cola di Rienzi and then helped topple him"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "visited",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 16,
+     "evidence": "when Karl came to Avignon in 1365"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "urged a journey to Rome by",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 16,
+     "evidence": "pope Urban V steered the conversation forcefully towards a second journey to Rome"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "travelled to",
+     "category": "place",
+     "target": "Viterbo",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 18,
+     "evidence": "Pope Urban V sets off for Italy in 1367 and miraculously made it to Viterbo."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Karl IV's second Italian expedition (1368)",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 19,
+     "evidence": "Finally in April 1368 did he set off with a sizeable army"
+    },
+    {
+     "source": "Karl IV's second Italian expedition (1368)",
+     "predicate": "passed through",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 19,
+     "evidence": "He entered Italy from the North East via Friuli and Aquilae and made his way to Milan."
+    },
+    {
+     "source": "Barnabo Visconti",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Barnabo Visconti, the ruler of Milan"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made imperial vicar of Lombardy",
+     "category": "rule_and_office",
+     "target": "Barnabo Visconti",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 19,
+     "evidence": "in exchange for being made imperial vicars of Lombardy"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "campaigned against",
+     "category": "conflict",
+     "target": "Henry the Lion",
+     "start_year": 1181,
+     "end_year": 1181,
+     "paragraph": 7,
+     "evidence": "Frederick Barbarossa had been in Lübeck in 1181 as part of the campaign to topple Henry the Lion"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Karl IV."
+     ],
+     "type": "PERSON",
+     "description": "Holy Roman Emperor who entered Rome in 1368, led the pope's horse and freed Lucca from Pisan control in 1369.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1369
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban V",
+     "aliases": [
+      "Urban V",
+      "pope Urban V"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope welcomed by Karl IV in Rome in 1368, who returned to Avignon and died a few months later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1369
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory XI",
+     "aliases": [
+      "Gregory XI"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Urban V who relied on money and mercenaries to return the papacy to Rome, entering it in January 1378 and dying in March.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      },
+      {
+       "kind": "activity",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Robert of Geneva",
+     "aliases": [
+      "Pope Clement VII",
+      "Clement VII"
+     ],
+     "type": "PERSON",
+     "description": "Legate of Gregory XI, perpetrator of the massacre of Cesena, elected pope Clement VII by the Avignon cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban VI",
+     "aliases": [
+      "Urban VI",
+      "Bartolomeo Prignano"
+     ],
+     "type": "PERSON",
+     "description": "Neapolitan archbishop of Bari and vice-chancellor, elected pope in Rome in 1378 under pressure from a mob.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "John Harwood",
+     "aliases": [
+      "company of John Harwood"
+     ],
+     "type": "PERSON",
+     "description": "Mercenary leader whose company fought its way to Rome for Gregory XI.",
+     "dates": []
+    },
+    {
+     "name": "Ulman Stromer",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nürnberg banker who described Karl's service to the pope as a humiliation for the Reich.",
+     "dates": []
+    },
+    {
+     "name": "Coluccio Salutati",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Italian humanist who saw Karl leading the pope's horse as an image of hope.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "King Edward III of England",
+      "Edward III"
+     ],
+     "type": "PERSON",
+     "description": "English king who won Crecy, took Calais and renounced his claim to the French crown at Bretigny.",
+     "dates": []
+    },
+    {
+     "name": "John II of France",
+     "aliases": [
+      "John II",
+      "King John II",
+      "John II le Bon",
+      "John the Good"
+     ],
+     "type": "PERSON",
+     "description": "French king captured at Poitiers in 1356, returned to captivity in England and died there in 1364.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Charles V of France",
+     "aliases": [
+      "Charles V"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of John II who bore the burden of royalty in his father's absence, a diligent and competent ruler.",
+     "dates": []
+    },
+    {
+     "name": "Bertrand du Guescelin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Exceptional military commander in the service of Charles V.",
+     "dates": []
+    },
+    {
+     "name": "Philip the Bold, Duke of Burgundy",
+     "aliases": [
+      "Philip"
+     ],
+     "type": "PERSON",
+     "description": "Youngest son of John II, made duke of Burgundy, later acquired Flanders by marriage.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "Karl's father"
+     ],
+     "type": "PERSON",
+     "description": "Father of Karl IV who died at the battle of Crecy in an act of chivalric madness.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl IV welcomed Urban V in 1368 and where Gregory XI returned in 1378.",
+     "dates": []
+    },
+    {
+     "name": "Lateran palace",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Papal palace in Rome to which Karl led the pope's horse.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papacy in France, to which Urban V returned and where the cardinals elected Clement VII.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian region Karl passed through, politically complicated.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan city where a coup attempt by pope and emperor failed.",
+     "dates": []
+    },
+    {
+     "name": "Lucca",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan city freed from Pisan overlordship by Karl IV in 1369 and declared free and imperial.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1369,
+       "end_year": 1369
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [
+      "the Pisan"
+     ],
+     "type": "LOCATION",
+     "description": "Tuscan city which had controlled Lucca and was torn by infighting between elites and middle classes.",
+     "dates": []
+    },
+    {
+     "name": "Cesena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where Robert of Geneva carried out a massacre.",
+     "dates": []
+    },
+    {
+     "name": "Bari",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Archbishopric held by Bartolomeo Prignano.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Reich",
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Karl IV, whose rivalry with France began to take shape.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm devastated in the Hundred Years' War and by ransom payments.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Edward III, where John II was held captive and died.",
+     "dates": []
+    },
+    {
+     "name": "Calais",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City acquired by Edward III after Crecy.",
+     "dates": []
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "County Philip acquired by marriage.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to Philip by his father John II.",
+     "dates": []
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "papal states"
+     ],
+     "type": "LOCATION",
+     "description": "Territories of the pope in Italy that Karl and Urban V discussed stabilizing.",
+     "dates": []
+    },
+    {
+     "name": "Cardinals",
+     "aliases": [
+      "Avignon cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mostly French cardinals who elected Urban VI, then declared the election void and elected Clement VII.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Church office whose moral authority was damaged by the Western Schism.",
+     "dates": []
+    },
+    {
+     "name": "Western Schism",
+     "aliases": [
+      "the schism"
+     ],
+     "type": "EVENT",
+     "description": "Almost forty years of competing popes in Avignon and Rome beginning in 1378.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Election of Urban VI (1378)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Papal election in Rome under pressure from a mob, later declared void by the Avignon cardinals.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred-years war"
+     ],
+     "type": "EVENT",
+     "description": "War between England and France that began in 1337.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1337,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "First major battle of the Hundred Years' War, won by Edward III, where Karl fought and his father died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "Black death",
+      "the Plague"
+     ],
+     "type": "EVENT",
+     "description": "Plague that struck in 1348 and paused hostilities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Battle of Poitiers (1356)",
+     "aliases": [
+      "Poitiers"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which John II of France was captured.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Bretigny",
+     "aliases": [
+      "Bretigny"
+     ],
+     "type": "EVENT",
+     "description": "Treaty in which France ceded territory and paid a 3 million ecu ransom, and Edward III renounced the French crown.",
+     "dates": []
+    },
+    {
+     "name": "Estates General",
+     "aliases": [
+      "estates general"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French assembly called by Charles V that extracted concessions.",
+     "dates": []
+    },
+    {
+     "name": "League of north Italian cities",
+     "aliases": [
+      "league"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of almost all north Italian cities formed to stop the pope returning to Rome.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "welcomed at the gates of Rome",
+     "category": "alliance_and_politics",
+     "target": "Pope Urban V",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 21,
+     "evidence": "he welcomed pope Urban V at the gates of the city"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "entered",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 21,
+     "evidence": "In October 1368 Karl IV entered Rome"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "led the papal horse to",
+     "category": "participation",
+     "target": "Lateran palace",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 21,
+     "evidence": "leads the papal horse with the pope on top to the Lateran palace"
+    },
+    {
+     "source": "Ulman Stromer",
+     "predicate": "described Karl's service as a humiliation for",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "described this act as a humiliation for the Reich"
+    },
+    {
+     "source": "Coluccio Salutati",
+     "predicate": "saw Karl's act as an image of hope",
+     "category": "other",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Italian humanist Coluccio Salutati sees it as an image of hope"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "discussed stabilizing the papal states with",
+     "category": "alliance_and_politics",
+     "target": "Pope Urban V",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 22,
+     "evidence": "discussing how Italy in general and the papal states in particular could be stabilized"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "tried to instigate a failed coup in",
+     "category": "conflict",
+     "target": "Siena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "They tried to instigate a coup in Siena, but that failed."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "declared a free and imperial city",
+     "category": "rule_and_office",
+     "target": "Lucca",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 23,
+     "evidence": "Karl took his army to Lucca and declared it a free and imperial city"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "cancelled the overlordship of",
+     "category": "conflict",
+     "target": "Pisa",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 23,
+     "evidence": "thereby cancelling the Pisan overlordship"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "returned to",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 25,
+     "evidence": "He packed his bags and returned to Avignon"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Urban V died a few months later, passing the baton on to Gregory XI."
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "hired as mercenary leader",
+     "category": "alliance_and_politics",
+     "target": "John Harwood",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The pope hired even more mercenaries including the famous company of John Harwood"
+    },
+    {
+     "source": "Robert of Geneva",
+     "predicate": "served as legate of",
+     "category": "rule_and_office",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Gregory XI and his legate, Robert of Geneva, believed in the power of money."
+    },
+    {
+     "source": "League of north Italian cities",
+     "predicate": "was formed to oppose",
+     "category": "conflict",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "almost all north Italian cities had joined a league intended to stop the pope from returning"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "entered",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 26,
+     "evidence": "He entered Rome on January 17th , 1378."
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 27,
+     "evidence": "So they chose the next best option, Bartolomeo Prignano, the archbishop of Bari"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Bari",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Bartolomeo Prignano, the archbishop of Bari and vice-chancellor of the church"
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "declared void",
+     "category": "church",
+     "target": "Election of Urban VI (1378)",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 27,
+     "evidence": "the Avignon cardinals declared the election of Urban VI null and void"
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Robert of Geneva",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 27,
+     "evidence": "they then proceeded to elect Robert of Geneva"
+    },
+    {
+     "source": "Robert of Geneva",
+     "predicate": "perpetrated a massacre at",
+     "category": "conflict",
+     "target": "Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Robert of Geneva, perpetrator of the massacre of Cesena"
+    },
+    {
+     "source": "Election of Urban VI (1378)",
+     "predicate": "began",
+     "category": "church",
+     "target": "Western Schism",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 28,
+     "evidence": "This is the beginning of the western Schism"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "supported the Roman pope in",
+     "category": "alliance_and_politics",
+     "target": "Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "another in Rome, supported by, amongst others, the Holy Roman Emperors, including Karl IV"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 31,
+     "evidence": "King Edward III of England had won this battle"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 31,
+     "evidence": "a battle that Karl had actually taken part in and where his father had died"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 31,
+     "evidence": "where his father had died in an act of chivalric madness"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "acquired",
+     "category": "conflict",
+     "target": "Calais",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "used it to acquire the city of Calais"
+    },
+    {
+     "source": "Battle of Crecy (1346)",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Hundred Years' War",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 31,
+     "evidence": "The Hundred-years war had begun in 1337. The first major battle at Crecy took place in 1346"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Poitiers (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 31,
+     "evidence": "The next encounter at Poitiers in 1356 goes horribly wrong. The king John II called le Bon, the Good was captured."
+    },
+    {
+     "source": "John II of France",
+     "predicate": "was captured at",
+     "category": "participation",
+     "target": "Battle of Poitiers (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 31,
+     "evidence": "The king John II called le Bon, the Good was captured."
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "renounced his claim to the French crown at",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Bretigny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "king Edward III of England renounced his claim to the French crown"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "ceded territory to England in",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Bretigny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the French ceded vast amounts of territory around the west and south west of France to the English"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "paused",
+     "category": "other",
+     "target": "Hundred Years' War",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "When the Black death hit in 1348, hostilities ceased for a few years."
+    },
+    {
+     "source": "John II of France",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Kingdom of England",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 32,
+     "evidence": "John II died in England in 1364."
+    },
+    {
+     "source": "John II of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the burden of royalty fell on his eldest son, the future king Charles V"
+    },
+    {
+     "source": "Bertrand du Guescelin",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Charles V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "attracted exceptional military commanders to his service like Bertrand du Guescelin"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Estates General",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "forcing him to call the estates general that squeezed concessions out of him"
+    },
+    {
+     "source": "John II of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Bold, Duke of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "The youngest who had stayed with his father in captivity was most generously rewarded, Philip"
+    },
+    {
+     "source": "John II of France",
+     "predicate": "made duke of Burgundy",
+     "category": "rule_and_office",
+     "target": "Philip the Bold, Duke of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Philip was made duke of Burgundy."
+    },
+    {
+     "source": "Philip the Bold, Duke of Burgundy",
+     "predicate": "acquired by marriage",
+     "category": "family",
+     "target": "County of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Philip would later acquire the county of Flanders by marriage"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Charles V of France",
+     "aliases": [
+      "Charles V",
+      "the future Charles V",
+      "The French King"
+     ],
+     "type": "PERSON",
+     "description": "King of France who secured his reign, recovered territory from the English and negotiated with Emperor Karl IV in Paris in 1378.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Bertrand du Guesclin",
+     "aliases": [
+      "Du Guescelin"
+     ],
+     "type": "PERSON",
+     "description": "French commander who led the recovery of territory given up to the English in the treaty of Bretigny.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of the Valois kings, which recovered its lands from the English and gained Provence in the deal with Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "the English"
+     ],
+     "type": "LOCATION",
+     "description": "Realm that was pushed back to Aquitaine and Calais by 1378 in the war with France.",
+     "dates": []
+    },
+    {
+     "name": "Treaty of Bretigny",
+     "aliases": [
+      "treaty of Bretigny"
+     ],
+     "type": "EVENT",
+     "description": "Treaty under which France ceded territory to the English, later recovered.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "our emperor Karl",
+      "Karl IV",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Holy Roman Emperor of the House of Luxemburg, crowned king of the Arelat in 1365 and visiting Paris in 1378 to thwart the French plan on Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire ruled by Karl IV, which lost Provence from its purview and was threatened with encirclement by France.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Diet of Metz",
+     "aliases": [
+      "splendid diet in Metz"
+     ],
+     "type": "EVENT",
+     "description": "Splendid diet held by Karl IV in Metz to assert imperial authority on the western border.",
+     "dates": []
+    },
+    {
+     "name": "Metz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the western border where Karl IV held a diet.",
+     "dates": []
+    },
+    {
+     "name": "Dauphiné",
+     "aliases": [
+      "Dauphine"
+     ],
+     "type": "LOCATION",
+     "description": "Territory held by the French heir as an imperial fief and made an imperial vicariate in 1378.",
+     "dates": []
+    },
+    {
+     "name": "Franche-Comté",
+     "aliases": [
+      "Franche Comte"
+     ],
+     "type": "LOCATION",
+     "description": "Territory that the future Charles V accepted as an imperial fief.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban V",
+     "aliases": [
+      "pope Urban V"
+     ],
+     "type": "PERSON",
+     "description": "Pope with whom Karl IV was negotiating in 1365.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Arles",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl IV was crowned king of the Arelat in 1365.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Karl IV as King of Arelat (1365)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl IV was crowned king of the Arelat in Arles, which nobody had done since Barbarossa.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Arelat",
+     "aliases": [
+      "the Arelat",
+      "ancient kingdom of Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Ancient kingdom of Burgundy, reorganized by Karl IV and then placed under the French dauphin as vicar.",
+     "dates": []
+    },
+    {
+     "name": "Savoy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory moved by Karl IV out of the Arelat and under direct imperial control.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Earlier emperor, the last before Karl IV to be crowned king of the Arelat.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "The house of Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cadet branch of the French royal house that amassed the crowns of Sicily, Hungary, Poland and Provence.",
+     "dates": []
+    },
+    {
+     "name": "Louis the Great of Hungary",
+     "aliases": [
+      "King Louis the Great of Hungary",
+      "King Louis of Hungary",
+      "cousin Louis of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary of the house of Anjou who had three daughters and no son.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Anjou-ruled kingdom targeted by the French plan.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom next on the list of the French plan, later joined with Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Provence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory that passed under the de facto rule of the French monarch in 1378 and formally joined France in 1486.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1486,
+       "end_year": 1486
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Anjou crown included in the French plan.",
+     "dates": []
+    },
+    {
+     "name": "Louis of Valois",
+     "aliases": [
+      "Louis",
+      "young Louis"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Charles V of France, engaged to Catherine of Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Catherine of Hungary",
+     "aliases": [
+      "Catherine"
+     ],
+     "type": "PERSON",
+     "description": "Eldest daughter and heir presumptive of Louis of Hungary, engaged to Louis of Valois, who died aged 7 in 1378.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Hedwig of Hungary",
+     "aliases": [
+      "Hedwig",
+      "Jadwiga"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Louis of Hungary who went to Poland, took the name Jadwiga and married the grand duke of Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl IV, whose policy shifted towards the east.",
+     "dates": []
+    },
+    {
+     "name": "House of Valois",
+     "aliases": [
+      "Valois"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French royal dynasty that threatened to surround and absorb the empire.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son and heir of Karl IV who accompanied him to Paris in 1378.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Paris",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl IV spent his youth and visited in 1378.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV's visit to Paris (1378)",
+     "aliases": [
+      "The event"
+     ],
+     "type": "EVENT",
+     "description": "State visit in which Karl IV and Charles V negotiated rank and protocol, then agreed on terms about Provence and Hungary.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Otto II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose attempt to take Paris in 978 was ill-fated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 978,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Cambrai",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial territory where the French held Karl back until after Christmas 1377.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Charles VI of France",
+     "aliases": [
+      "the dauphin of France",
+      "Charles VI"
+     ],
+     "type": "PERSON",
+     "description": "Dauphin appointed imperial vicar of the Dauphiné and then the Arelat for life by Karl IV.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1378,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Grand Duchy of Lithuania",
+     "aliases": [
+      "grand duke of Lithuania"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose grand duke married Hedwig, creating the Polish-Lithuanian Commonwealth.",
+     "dates": []
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "State created through Jadwiga's marriage to the grand duke of Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that later continued the eastward policy of the Luxemburgs.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler whose time marked the approximate end of the France-Empire rivalry axis.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles V of France",
+     "predicate": "resumed hostilities with",
+     "category": "conflict",
+     "target": "Kingdom of England",
+     "start_year": 1369,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "in 1369 resumed hostilities with the English"
+    },
+    {
+     "source": "Bertrand du Guesclin",
+     "predicate": "led the French recovery of territory from",
+     "category": "conflict",
+     "target": "Kingdom of England",
+     "start_year": 1369,
+     "end_year": 1378,
+     "paragraph": 35,
+     "evidence": "the French, led by Du Guescelin recovered every single bit of territory they had given up"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Imperial Diet of Metz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "by holding his splendid diet in Metz"
+    },
+    {
+     "source": "Imperial Diet of Metz",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Metz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "by holding his splendid diet in Metz"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "accepted Dauphiné and Franche-Comté as imperial fief from",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "get the future Charles V to accept his lands in the Dauphine and Franche Comte as an imperial fief"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Pope Urban V",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "In 1365 he took a few days off from his negotiations with pope Urban V"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was crowned king at",
+     "category": "participation",
+     "target": "Coronation of Karl IV as King of Arelat (1365)",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 36,
+     "evidence": "nipped down to Arles to get himself crowned king of the Arelat"
+    },
+    {
+     "source": "Coronation of Karl IV as King of Arelat (1365)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Arles",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 36,
+     "evidence": "nipped down to Arles to get himself crowned king of the Arelat"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "crowned king of the Arelat, the ancient kingdom of Burgundy"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "moved Savoy under direct imperial control from",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he moved Savoy out of the Arelat and under direct control of the empire"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "placed under direct imperial control",
+     "category": "rule_and_office",
+     "target": "Savoy",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he moved Savoy out of the Arelat and under direct control of the empire"
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "amassed the crown of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "had amassed a whole host of crowns, Sicily, Hungary, Poland and Provence"
+    },
+    {
+     "source": "Louis the Great of Hungary",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "The house of Anjou, the cadet branch of the French royal house"
+    },
+    {
+     "source": "Louis the Great of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Catherine of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "King Louis’ eldest daughter and heir presumptive, Catherine"
+    },
+    {
+     "source": "Louis the Great of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hedwig of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "King Louis of Hungary still had another daughter, Hedwig"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Louis of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "get his younger son Louis engaged to King Louis’ eldest daughter"
+    },
+    {
+     "source": "Louis of Valois",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Catherine of Hungary",
+     "start_year": null,
+     "end_year": 1378,
+     "paragraph": 40,
+     "evidence": "get his younger son Louis engaged to King Louis’ eldest daughter and heir presumptive, Catherine"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he took his son and heir Wenceslaus"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "travelled with Wenceslaus to",
+     "category": "participation",
+     "target": "Karl IV's visit to Paris (1378)",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 42,
+     "evidence": "in 1378 he took his son and heir Wenceslaus and set off to the city"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Karl IV's visit to Paris (1378)",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 42,
+     "evidence": "in 1378 he took his son and heir Wenceslaus and set off to the city"
+    },
+    {
+     "source": "Karl IV's visit to Paris (1378)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Paris",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 42,
+     "evidence": "set off to the city where he had spent his youth, Paris"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "received at court",
+     "category": "participation",
+     "target": "Karl IV's visit to Paris (1378)",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 45,
+     "evidence": "Charles V and his courtiers did an exceptional job of treading the fine line"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "held back in Cambrai",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 47,
+     "evidence": "the French held Karl back in Cambrai, on imperial territory until after Christmas 1377"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "appointed imperial vicar",
+     "category": "rule_and_office",
+     "target": "Charles VI of France",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The emperor appointed the dauphin of France, the future Charles VI as imperial vicar"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "became imperial vicar of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "imperial vicar first in the Dauphine and then in the whole of the Arelat"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "became imperial vicar of",
+     "category": "rule_and_office",
+     "target": "Dauphiné",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "imperial vicar first in the Dauphine and then in the whole of the Arelat"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "became de facto ruler of",
+     "category": "rule_and_office",
+     "target": "Provence",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the French monarch became the de facto ruler of Provence and the Rhone valley"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "formally acquired",
+     "category": "rule_and_office",
+     "target": "Provence",
+     "start_year": 1486,
+     "end_year": 1486,
+     "paragraph": 49,
+     "evidence": "It would still take until 1486 before Provence became formally a part of France."
+    },
+    {
+     "source": "Hedwig of Hungary",
+     "predicate": "married and created the",
+     "category": "family",
+     "target": "Grand Duchy of Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "married the grand duke of Lithuania creating the Polish-Lithuanian Commonwealth"
+    },
+    {
+     "source": "Hedwig of Hungary",
+     "predicate": "went to",
+     "category": "place",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "went to Poland, changed her name to Jadwiga"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "was speculated to have given up plans on",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Hungary",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The French King gave up his plans on Hungary and in exchange he got Provence."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was rumoured to have made a deal with",
+     "category": "alliance_and_politics",
+     "target": "Charles V of France",
+     "start_year": 1378,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "my best guess is that Karl and Charles had come to an agreement"
+    },
+    {
+     "source": "Otto II",
+     "predicate": "made an ill-fated attempt to take",
+     "category": "conflict",
+     "target": "Paris",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 42,
+     "evidence": "since Otto II’s ill-fated attempt at taking the city in 978"
+    }
+   ]
+  }
+ ]
+}

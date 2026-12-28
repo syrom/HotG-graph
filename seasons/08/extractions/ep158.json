@@ -1,0 +1,1498 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 158,
+ "title": "Episode 158 – Prague - A new Rome",
+ "url": "https://historyofthegermans.com/2024/08/prague/",
+ "published": "2024-08-08",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and King of Bohemia who planned the New Town of Prague and the Crown of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Bohemia, elevated to an archbishopric and expanded by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Prager Neustadt",
+     "aliases": [
+      "New Town",
+      "Prague's New Town"
+     ],
+     "type": "LOCATION",
+     "description": "The New Town of Prague, a huge urban project founded by Karl IV in 1347 as a new Rome.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Foundation charter of Prager Neustadt (1347)",
+     "aliases": [
+      "the charter"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter of March 8, 1347, by which Karl IV founded the New Town of Prague.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern kingdom of the empire, Karl IV's hereditary kingdom, which stayed subject to Mainz and within the Holy Roman Empire.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement VI"
+     ],
+     "type": "PERSON",
+     "description": "Pope and friend of Karl who raised Prague to an archbishopric in 1344.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Prague",
+     "aliases": [
+      "archbishopric"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church province created in 1344 by raising the bishopric of Prague.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Arnost of Pardubice",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "First archbishop of Prague and one of Karl's closest advisors and confidants.",
+     "dates": []
+    },
+    {
+     "name": "St. Vitus Cathedral",
+     "aliases": [
+      "St. Vitus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral of Prague within the royal castle, begun in 1344, both archiepiscopal cathedral and royal chantry.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Matthias of Arras",
+     "aliases": [
+      "Matthias"
+     ],
+     "type": "PERSON",
+     "description": "French architect appointed by Karl to design St. Vitus, who had worked on the papal palace in Avignon.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1352,
+       "end_year": 1352
+      }
+     ]
+    },
+    {
+     "name": "Peter Parler",
+     "aliases": [
+      "Parler"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor and architect from Schwäbisch Gmünd who took over St. Vitus at age 23 and introduced the Parler Style.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Frauenkirche (Nürnberg)",
+     "aliases": [
+      "Frauenkirche"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Nürnberg built over the ruins of the old synagogue, intended for imperial ceremonies, built by Parler's father.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the Frauenkirche was built over the old synagogue site.",
+     "dates": []
+    },
+    {
+     "name": "Schwäbisch Gmünd",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hometown of Peter Parler, with the church of the Holy Cross.",
+     "dates": []
+    },
+    {
+     "name": "Otto III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who in the year 1000 raised Gniezno to an archbishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Gniezno",
+     "aliases": [
+      "Gniezno"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Polish archbishopric created in 1000, freeing the Polish church from Mainz.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Esztergom",
+     "aliases": [
+      "Esztergom"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hungarian archbishopric founded in 1001.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1001,
+       "end_year": 1001
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that had oversight over the Polish church and still over Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Crown of Bohemia",
+     "aliases": [
+      "the Crown of Bohemia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Constitutional construct Karl created to cement his family's rule over Bohemian lands.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus",
+     "aliases": [
+      "St. Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Saint and ruler who created the Bohemian church in the 10th century.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "Yersinia Pestis"
+     ],
+     "type": "EVENT",
+     "description": "Plague whose first grain shipments from Caffa reached Messina in 1347, arriving in Prague about two years later.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Messina",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sicilian port where plague-bearing ships from Caffa arrived in 1347.",
+     "dates": []
+    },
+    {
+     "name": "Caffa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Port from which grain shipments carrying the plague departed.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Foundation charter of Prager Neustadt (1347)",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 10,
+     "evidence": "The foundation document for Prager Neustadt dates to March 8, 1347"
+    },
+    {
+     "source": "Foundation charter of Prager Neustadt (1347)",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Prager Neustadt",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 4,
+     "evidence": "the charter that founded one of the Middle Ages’ most ambitious infrastructure projects, the creation of Prague’s New Town"
+    },
+    {
+     "source": "Prager Neustadt",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the creation of Prague’s New Town, the third city to be created near the ancient castles"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "King of the Romans, ever august, and King of Bohemia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "persuaded to raise Prague to an archbishopric",
+     "category": "alliance_and_politics",
+     "target": "Pope Clement VI",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 12,
+     "evidence": "Karl, at the time still only the crown prince convinced his friend, the pope Clement VI"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "created",
+     "category": "church",
+     "target": "Archbishopric of Prague",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 12,
+     "evidence": "raise the status of the bishopric of Prague to an archbishopric"
+    },
+    {
+     "source": "Otto III",
+     "predicate": "created",
+     "category": "church",
+     "target": "Archbishopric of Gniezno",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 14,
+     "evidence": "in the year 1000, Otto III raised Gniezno to become an archbishopric"
+    },
+    {
+     "source": "Archbishopric of Esztergom",
+     "predicate": "was founded in",
+     "category": "church",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Of the three monarchies on the eastern side of the empire only one, Bohemia, remained subject"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "remained subject to",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "only one, Bohemia, remained subject to the archbishopric of Mainz"
+    },
+    {
+     "source": "Archbishopric of Prague",
+     "predicate": "was a key part of creating",
+     "category": "creation",
+     "target": "Crown of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "it was a key puzzle piece in the Karl’s creation of what he called “the Crown of Bohemia”"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Crown of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Karl’s creation of what he called “the Crown of Bohemia”"
+    },
+    {
+     "source": "Arnost of Pardubice",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the freshly minted archbishop, who also happened to be one of Karl’s closest advisors and confidants, Arnost of Pardubice"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "began construction of",
+     "category": "creation",
+     "target": "St. Vitus Cathedral",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 17,
+     "evidence": "On November 21, 1344 work began on St. Vitus cathedral."
+    },
+    {
+     "source": "St. Vitus Cathedral",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "a cathedral that towers over a city, a solid half hour walk uphill from the main square"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "created",
+     "category": "church",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The Bohemian church had been created by St. Wenceslaus way back in the 10th century."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "appointed as architect of St. Vitus",
+     "category": "creation",
+     "target": "Matthias of Arras",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "he appointed Matthias of Arras, a Frenchman"
+    },
+    {
+     "source": "Matthias of Arras",
+     "predicate": "designed and began building",
+     "category": "creation",
+     "target": "St. Vitus Cathedral",
+     "start_year": 1352,
+     "end_year": 1352,
+     "paragraph": 19,
+     "evidence": "Matthias died in 1352 having finished only the easternmost part of the choir."
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "was called to complete",
+     "category": "creation",
+     "target": "St. Vitus Cathedral",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 19,
+     "evidence": "until the arrival of Peter Parler in 1356"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Schwäbisch Gmünd",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "in his hometown of Schwäbisch Gmünd"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "noticed and summoned to Prague",
+     "category": "other",
+     "target": "Peter Parler",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "that is where he noticed Peter and called him to Prague"
+    },
+    {
+     "source": "Frauenkirche (Nürnberg)",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "the building of the Frauenkirche in Nürnberg"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "arrived at",
+     "category": "place",
+     "target": "Messina",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 10,
+     "evidence": "first grain shipments from Caffa enter the port of Messina in Sicily"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Caffa",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 10,
+     "evidence": "first grain shipments from Caffa enter the port of Messina"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 10,
+     "evidence": "leaving barely 2 years before the disease reaches Prague"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Peter Parler",
+     "aliases": [
+      "Parler"
+     ],
+     "type": "PERSON",
+     "description": "Architect whose workshop led many of Karl IV's building projects in Bohemia and the empire, including Charles Bridge and St. Stephen's in Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and King of the Romans who created the crown of St. Wenceslaus and founded Prague's New Town.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "St. Vitus Cathedral",
+     "aliases": [
+      "St. Vitus cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Prague then under construction that housed the chapel of St. Wenceslaus and the Bohemian crown.",
+     "dates": []
+    },
+    {
+     "name": "Chapel of St. Wenceslaus",
+     "aliases": [
+      "St. Wenceslaus chapel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chapel within St. Vitus Cathedral with Parler vaults, semi-precious stones and frescoes, which was the heart of Karl's concept of the Bohemian crown.",
+     "dates": []
+    },
+    {
+     "name": "Crown of St. Wenceslaus",
+     "aliases": [
+      "crown of Bohemia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crown made on Karl's orders in 1344, kept with the saint's bust and presented as the saint's crown and a symbol of the Bohemian lands.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Reliquary of St. Wenceslaus",
+     "aliases": [
+      "bust"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bust-shaped reliquary of St. Wenceslaus once kept in the chapel, on which the crown rested.",
+     "dates": []
+    },
+    {
+     "name": "St. Wenceslaus",
+     "aliases": [
+      "Wenceslaus",
+      "good king Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Saint and early Bohemian king whose name the crown bears, though he never wore it.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Prague",
+     "aliases": [
+      "archbishop of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church province to which Prague was elevated in 1344.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Bohemia, expanded by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "Bohemian Kingdom"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Karl IV, where Luxemburg power had been fragile.",
+     "dates": []
+    },
+    {
+     "name": "John the Blind",
+     "aliases": [
+      "King John the Blind",
+      "Karl's father"
+     ],
+     "type": "PERSON",
+     "description": "Karl's father, King of Bohemia, who spent most of his time outside the kingdom, was unpopular and lost the power struggle with the barons.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose hold on Bohemia was fragile.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslid"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ancient Bohemian dynasty from which Karl claimed descent.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons and patricians",
+     "aliases": [
+      "barons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Powerful nobles and town elites in Bohemia who believed they could elect and depose kings.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land declared an inseparable part of the crown of Bohemia by Karl.",
+     "dates": []
+    },
+    {
+     "name": "Crown of Thorns",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Relic from which a thorn was enclosed in the crown of St. Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of the Bohemian king",
+     "aliases": [
+      "coronation ceremony"
+     ],
+     "type": "EVENT",
+     "description": "Ceremony designed by Karl, performed by a Czech archbishop with some songs in Czech.",
+     "dates": []
+    },
+    {
+     "name": "Foundation of Prague New Town (1347)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl IV laid the first stone of the New Town extension of Prague in March 1347.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Prague New Town",
+     "aliases": [
+      "New Town",
+      "Neustadt"
+     ],
+     "type": "LOCATION",
+     "description": "Huge planned city extension of 7.5 square kilometres with its own rights, walls and large squares, surrounding the Old Town.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Prague Old Town",
+     "aliases": [
+      "Old Town"
+     ],
+     "type": "LOCATION",
+     "description": "Independent city on the opposite bank of the Vltava from Prague castle, which lost privileges under John the Blind.",
+     "dates": []
+    },
+    {
+     "name": "Mala Strana",
+     "aliases": [
+      "Little Side",
+      "Lesser Town"
+     ],
+     "type": "LOCATION",
+     "description": "City below Prague castle.",
+     "dates": []
+    },
+    {
+     "name": "Vyšehrad",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle downriver on the Vltava, residence of early medieval Bohemian rulers.",
+     "dates": []
+    },
+    {
+     "name": "Vltava",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River running through Prague.",
+     "dates": []
+    },
+    {
+     "name": "Prague Castle",
+     "aliases": [
+      "Prague castle"
+     ],
+     "type": "LOCATION",
+     "description": "Royal castle above Mala Strana.",
+     "dates": []
+    },
+    {
+     "name": "Charles Square",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Square of 80,550 square metres in the New Town, the largest medieval square in Europe.",
+     "dates": []
+    },
+    {
+     "name": "Horse Market",
+     "aliases": [
+      "St. Wenceslaus square"
+     ],
+     "type": "LOCATION",
+     "description": "Market square in the New Town, 60 metres wide and 750 m long.",
+     "dates": []
+    },
+    {
+     "name": "Charles Bridge",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Bridge in Prague without houses, built by Peter Parler's workshop, construction beginning in 1357.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1357,
+       "end_year": 1357
+      }
+     ]
+    },
+    {
+     "name": "St. Stephen's Cathedral, Vienna",
+     "aliases": [
+      "St. Stephens in Vienna"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Vienna built by the Parlers.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Peter Parler",
+     "predicate": "led building projects for",
+     "category": "creation",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Peter Parler and his sons and workshop would be leading many of Karl’s projects"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "built",
+     "category": "creation",
+     "target": "St. Stephen's Cathedral, Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "also built St. Stephens in Vienna"
+    },
+    {
+     "source": "Chapel of St. Wenceslaus",
+     "predicate": "was located within",
+     "category": "place",
+     "target": "St. Vitus Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Within St. Vitus cathedral there is a chapel"
+    },
+    {
+     "source": "Reliquary of St. Wenceslaus",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Chapel of St. Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "It once held two immensely valuable objects"
+    },
+    {
+     "source": "Crown of St. Wenceslaus",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Chapel of St. Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "this crown was kept in St. Wenceslaus chapel on the bust of its namesake"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ordered the making of",
+     "category": "creation",
+     "target": "Crown of St. Wenceslaus",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 23,
+     "evidence": "this crown had been made on Karl’s orders in 1344"
+    },
+    {
+     "source": "Prague",
+     "predicate": "was elevated to",
+     "category": "church",
+     "target": "Archbishopric of Prague",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 23,
+     "evidence": "the year of Prague’s elevation to an archbishopric"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was descended from",
+     "category": "family",
+     "target": "Premyslid dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "his descent from the ancient Premyslid dynasty"
+    },
+    {
+     "source": "John the Blind",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Karl’s father spent most of his time outside the kingdom"
+    },
+    {
+     "source": "Bohemian barons and patricians",
+     "predicate": "won a power struggle against",
+     "category": "conflict",
+     "target": "John the Blind",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "had lost the power struggle with the barons"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "declared inseparable part of the crown of Bohemia",
+     "category": "rule_and_office",
+     "target": "Silesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "he declared the lands of Silesia and some territories west of the Bohemian forest"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "enclosed a thorn from the Crown of Thorns in",
+     "category": "creation",
+     "target": "Crown of St. Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "he enclosed in it a thorn from the Crown of Thorns"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "designed",
+     "category": "creation",
+     "target": "Coronation of the Bohemian king",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "A ceremony he conveniently had designed himself."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "laid the first stone of",
+     "category": "participation",
+     "target": "Foundation of Prague New Town (1347)",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 30,
+     "evidence": "watching Karl IV laying the first stone in the greatest plan for a city extension"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ordered the building of",
+     "category": "creation",
+     "target": "Prague New Town",
+     "start_year": 1347,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The New Town that Karl ordered to be built"
+    },
+    {
+     "source": "Foundation of Prague New Town (1347)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 30,
+     "evidence": "in a field outside the walls of Prague’s Old Town"
+    },
+    {
+     "source": "Prague New Town",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "With the New Town the population of Prague rose to 40,000"
+    },
+    {
+     "source": "Mala Strana",
+     "predicate": "lay below",
+     "category": "place",
+     "target": "Prague Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Mala Strana, the Little Side or Lesser Town in English which had risen up below Prague castle"
+    },
+    {
+     "source": "Prague Old Town",
+     "predicate": "lay on the Vltava",
+     "category": "place",
+     "target": "Vltava",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "On the opposite side of the Vltava sat the Old Town."
+    },
+    {
+     "source": "Vyšehrad",
+     "predicate": "lay on the Vltava",
+     "category": "place",
+     "target": "Vltava",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "downriver on the Vltava sat the Vyšehrad"
+    },
+    {
+     "source": "Prague New Town",
+     "predicate": "surrounded",
+     "category": "place",
+     "target": "Prague Old Town",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "This new settlement surrounded the Old Town on all three sides"
+    },
+    {
+     "source": "Charles Square",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague New Town",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Charles Square which at 80,550 square metres is still one of the largest city squares"
+    },
+    {
+     "source": "Horse Market",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague New Town",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "was then called the Horse market. And it was already 60 metres wide and 750m long"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Charles Bridge",
+     "start_year": 1357,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "tells again of the great skill of Peter Parler and his workshop"
+    },
+    {
+     "source": "Charles Bridge",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "every visitor to Prague had been on, the Charles Bridge"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Karl",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia who founded the New Town of Prague, collected relics, founded a university and proposed the Majestas Carolina.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "city of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Kingdom of Bohemia, enlarged and made a pilgrimage centre and university seat by Charles.",
+     "dates": []
+    },
+    {
+     "name": "New Town of Prague",
+     "aliases": [
+      "New City",
+      "said New City"
+     ],
+     "type": "LOCATION",
+     "description": "Newly founded part of Prague where Charles invited settlers, including Jews, and donated relics to churches.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "crown of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Charles, redefined as increasingly detached from the empire.",
+     "dates": []
+    },
+    {
+     "name": "Jews of Prague",
+     "aliases": [
+      "Jewish people"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Jewish settlers whom Charles took under his protection in the New Town's foundation document.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "the Plague"
+     ],
+     "type": "EVENT",
+     "description": "Plague that wiped out roughly a third of Europe's population.",
+     "dates": []
+    },
+    {
+     "name": "St. Gall",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Monastery where Charles had the head of a saintly abbot sawn off as a relic.",
+     "dates": []
+    },
+    {
+     "name": "Holy Lance",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Relic contained in the Bohemian crown jewels, paraded through Prague on holy days.",
+     "dates": []
+    },
+    {
+     "name": "Charles University",
+     "aliases": [
+      "University of Prague",
+      "the University"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First university east of the Rhine, founded by Charles in Prague and modelled on Paris, funded by the king.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1347,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement"
+     ],
+     "type": "PERSON",
+     "description": "Pope on good terms with Charles who granted the bull establishing the university.",
+     "dates": []
+    },
+    {
+     "name": "Papal bull establishing the University of Prague (1347)",
+     "aliases": [
+      "bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bull granted by Clement VI establishing a place of general studies in Prague.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Bohemian golden bull of 1348",
+     "aliases": [
+      "Bohemian royal golden bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal golden bull by which anti-papal historians claimed the university was founded.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "Paris"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that served as the model for Prague's university.",
+     "dates": []
+    },
+    {
+     "name": "Cathedral of St. Vitus",
+     "aliases": [
+      "St. Vitus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Prague housing the crown of St. Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Crown of St. Wenceslaus",
+     "aliases": [
+      "crown of St. Wenceslaus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bohemian crown kept in St. Vitus, symbol of the Bohemian commonwealth.",
+     "dates": []
+    },
+    {
+     "name": "Majestas Carolina",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Draft constitution for Bohemia by Charles, covering heretics, crown estates and the Landfrieden, rejected by the barons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [
+      "barons",
+      "nobility"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian nobles who opposed the Majestas Carolina for fear of losing power.",
+     "dates": []
+    },
+    {
+     "name": "Assembly of 1355",
+     "aliases": [
+      "general assembly"
+     ],
+     "type": "EVENT",
+     "description": "General assembly called by Charles to pass the Majestas Carolina, at which he faced a hostile crowd.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Constitutions of Melfi",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Lawbook issued by Frederick II for Sicily, which also met baronial opposition.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who issued the Constitutions of Melfi for his kingdom of Sicily.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles IV",
+     "predicate": "took under his protection",
+     "category": "rule_and_office",
+     "target": "Jews of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "we take under our special protection all and each Jew, both male and female"
+    },
+    {
+     "source": "Jews of Prague",
+     "predicate": "were invited to settle in",
+     "category": "place",
+     "target": "New Town of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "who will come to inhabit the said New City"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "invited settlers to",
+     "category": "rule_and_office",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He also invited settlers from the West and East to come to Prague"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "took relics from",
+     "category": "other",
+     "target": "St. Gall",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "In St. Gall he had the head of one of its saintly abbots sawn off"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "donated relics to churches in",
+     "category": "other",
+     "target": "New Town of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he donated even more to various churches on his demesne, in particular in the New Town of Prague"
+    },
+    {
+     "source": "Holy Lance",
+     "predicate": "was part of",
+     "category": "other",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the great relics contained in the Bohemian crown, the Holy Lance and other holy objects"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Charles University",
+     "start_year": 1347,
+     "end_year": 1348,
+     "paragraph": 43,
+     "evidence": "to found a university he named after himself in his typical modesty"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "granted",
+     "category": "church",
+     "target": "Papal bull establishing the University of Prague (1347)",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 43,
+     "evidence": "Clement granted a bull establishing a place of general studies in January 1347."
+    },
+    {
+     "source": "Papal bull establishing the University of Prague (1347)",
+     "predicate": "established",
+     "category": "creation",
+     "target": "Charles University",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 43,
+     "evidence": "a bull establishing a place of general studies in January 1347"
+    },
+    {
+     "source": "Bohemian golden bull of 1348",
+     "predicate": "was claimed by anti-papal historians to have founded",
+     "category": "creation",
+     "target": "Charles University",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 43,
+     "evidence": "the university was founded through a Bohemian royal golden bull in 1348"
+    },
+    {
+     "source": "Charles University",
+     "predicate": "was modelled on",
+     "category": "other",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "modelled on the University of Paris offering all four faculties"
+    },
+    {
+     "source": "Charles University",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The university of Prague was founded and maintained by the king of Bohemia."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "What Karl is attempting here is a redefinition of the Kingdom of Bohemia."
+    },
+    {
+     "source": "Crown of St. Wenceslaus",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Cathedral of St. Vitus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the cathedral of St. Vitus and within it the crown of St. Wenceslaus"
+    },
+    {
+     "source": "Cathedral of St. Vitus",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "a capital massively enlarged with squares on a scale that takes people’s breath away"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "proposed",
+     "category": "creation",
+     "target": "Majestas Carolina",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 49,
+     "evidence": "This document he called the Majestas Carolina"
+    },
+    {
+     "source": "Majestas Carolina",
+     "predicate": "was intended as a constitution for",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "This new entity, the crown of Bohemia needed a constitution."
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Constitutions of Melfi issued more than a hundred years earlier by Frederick II"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Assembly of 1355",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 53,
+     "evidence": "When Karl called a general assembly in 1355 to pass this shiny capstone"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "rejected the Majestas Carolina at",
+     "category": "conflict",
+     "target": "Assembly of 1355",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 53,
+     "evidence": "got shot down by the barons"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Majestas Carolina",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 52,
+     "evidence": "it ran into opposition from the barons"
+    },
+    {
+     "source": "Assembly of 1355",
+     "predicate": "was convened to pass",
+     "category": "participation",
+     "target": "Majestas Carolina",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 53,
+     "evidence": "to pass this shiny capstone of the Bohemian reforms"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "reduced the population of",
+     "category": "other",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "anti-clerical trends had been boosted by the recent plague"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2134 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 155,
+ "title": "Episode 155– The Youth of Emperor Karl IV",
+ "url": "https://historyofthegermans.com/2024/07/youth-of-karl-iv/",
+ "published": "2024-07-18",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Wenceslaus",
+      "Wenceslas",
+      "Wenzel",
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Holy Roman Emperor who wrote an autobiography; born as Wenceslaus in Prague, the eldest son of John of Bohemia, raised at the French court.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1316,
+       "end_year": 1316
+      }
+     ]
+    },
+    {
+     "name": "John of Luxemburg, King of Bohemia",
+     "aliases": [
+      "John",
+      "king John of Bohemia",
+      "John, the not yet blind"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia through his marriage to Elisabeth, father of Karl IV, who imprisoned his young son and had a cold relationship with him.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Bohemia",
+     "aliases": [
+      "Elisabeth"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid wife of King John of Bohemia and mother of Karl IV, banished to Melnik by her husband.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Bohemia",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Eldest daughter of John and Elisabeth of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Jutta of Bohemia",
+     "aliases": [
+      "Jutta"
+     ],
+     "type": "PERSON",
+     "description": "Second daughter of John and Elisabeth of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid king of Bohemia and Poland, maternal grandfather of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Charles IV of France",
+     "aliases": [
+      "king Charles IV",
+      "King Charles of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France who hosted young Karl, became his godfather, gave him the name Charles and arranged his marriage.",
+     "dates": []
+    },
+    {
+     "name": "Maria of Luxemburg",
+     "aliases": [
+      "Maria"
+     ],
+     "type": "PERSON",
+     "description": "Queen of France and aunt of Karl IV, wife of Charles IV of France.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Valois",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "French noble whose daughter was chosen as wife for Karl.",
+     "dates": []
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "Philip VI",
+      "king Philip VI"
+     ],
+     "type": "PERSON",
+     "description": "King of France who succeeded Charles IV, brother-in-law of Karl, criticised by Karl for ignoring counsellors and greed.",
+     "dates": []
+    },
+    {
+     "name": "Jean le Bon",
+     "aliases": [
+      "Jean"
+     ],
+     "type": "PERSON",
+     "description": "Son of Philip VI, later king of France captured at Poitiers, Karl's lifelong best friend.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Poitiers",
+     "aliases": [
+      "battle of Poitiers"
+     ],
+     "type": "EVENT",
+     "description": "Battle at which Jean le Bon was captured.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Pierre Roger"
+     ],
+     "type": "PERSON",
+     "description": "Pierre Roger, abbot of Fecamp and adviser of Charles IV of France, tutor of Karl in religious studies, later pope.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1342,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Fecamp Abbey",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Abbey of which Pierre Roger was abbot.",
+     "dates": []
+    },
+    {
+     "name": "Dauphin of Vienne",
+     "aliases": [
+      "the Dauphin"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of the Dauphiné who appeared in Karl's vision as struck for lust and who was then shot by a crossbow at a castle of the Count of Savoy.",
+     "dates": []
+    },
+    {
+     "name": "County of Savoy",
+     "aliases": [
+      "Count of Savoy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Count of Savoy whose castle the Dauphin attacked.",
+     "dates": []
+    },
+    {
+     "name": "Thomas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Companion of Karl and his father who heard of the vision's outcome.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV's autobiography",
+     "aliases": [
+      "autobiography"
+     ],
+     "type": "ARTIFACT",
+     "description": "Autobiography believed to be largely written by Karl IV himself, describing his visions and youth.",
+     "dates": []
+    },
+    {
+     "name": "Karlštejn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle Karl built in a remote valley, with a relic-filled jewelled room.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by John of Luxemburg through marriage to Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Karl was born in 1316.",
+     "dates": []
+    },
+    {
+     "name": "Melnik",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place to which Elisabeth and her daughters were banished.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose court Karl attended from age seven.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place to which Karl's father called him and his wife in 1330.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1330,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of John and Karl, which traditionally sent sons to the French court.",
+     "dates": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Where Karl stayed at the French court until 1330 and met Pierre Roger.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": 1316,
+     "end_year": 1316,
+     "paragraph": 10,
+     "evidence": "celebrated the birth of their first son"
+    },
+    {
+     "source": "Elisabeth of Bohemia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": 1316,
+     "end_year": 1316,
+     "paragraph": 10,
+     "evidence": "John, the not yet blind and his wife Elisabeth celebrated the birth of their first son"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "was husband of",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "John, the not yet blind and his wife Elisabeth"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the two older ones Margaret and Jutta had been girls"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jutta of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the two older ones Margaret and Jutta had been girls"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was maternal grandfather of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "named Wenceslaus after his maternal grandfather, the great Premyslid king of Bohemia and Poland, Wenceslaus II"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1316,
+     "end_year": 1316,
+     "paragraph": 10,
+     "evidence": "On May 14, 1316 in Prague the royal couple of Bohemia"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "he was only king thanks to his marriage to Elisabeth"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "banished to Melnik",
+     "category": "conflict",
+     "target": "Elisabeth of Bohemia",
+     "start_year": 1320,
+     "end_year": 1320,
+     "paragraph": 11,
+     "evidence": "banished her and the girls to Melnik and took hold of young Wenceslaus"
+    },
+    {
+     "source": "Elisabeth of Bohemia",
+     "predicate": "was banished to",
+     "category": "place",
+     "target": "Melnik",
+     "start_year": 1320,
+     "end_year": 1320,
+     "paragraph": 11,
+     "evidence": "banished her and the girls to Melnik"
+    },
+    {
+     "source": "John of Luxemburg, King of Bohemia",
+     "predicate": "imprisoned in a cellar",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": 1320,
+     "end_year": 1320,
+     "paragraph": 11,
+     "evidence": "was placed in harsh custody in Cubitum for two months in a cellar"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was sent to the court of",
+     "category": "place",
+     "target": "Kingdom of France",
+     "start_year": 1323,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Aged seven he is sent to the court of the king of France"
+    },
+    {
+     "source": "Charles IV of France",
+     "predicate": "was godfather of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "he became his godfather and gifted him a new name, Charles or Karl"
+    },
+    {
+     "source": "Maria of Luxemburg",
+     "predicate": "was aunt of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "The queen of France was his aunt Maria"
+    },
+    {
+     "source": "Maria of Luxemburg",
+     "predicate": "was wife of",
+     "category": "family",
+     "target": "Charles IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "The queen of France was his aunt Maria"
+    },
+    {
+     "source": "Charles IV of France",
+     "predicate": "found a wife for",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "found his ward a wife, a daughter of Charles of Valois"
+    },
+    {
+     "source": "Charles of Valois",
+     "predicate": "was father of the wife of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "a wife, a daughter of Charles of Valois"
+    },
+    {
+     "source": "Charles IV of France",
+     "predicate": "was predecessor of",
+     "category": "rule_and_office",
+     "target": "Philip VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the new king Philip VI who succeeded king Charles IV"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "his brother-in-law the new king Philip VI"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jean le Bon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Jean, the son of Philip VI and better known as Jean le Bon"
+    },
+    {
+     "source": "Jean le Bon",
+     "predicate": "was best friend of",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "his best friend who would remain close until he died, Jean"
+    },
+    {
+     "source": "Jean le Bon",
+     "predicate": "was captured at",
+     "category": "participation",
+     "target": "Battle of Poitiers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the king of France who was captured at the battle of Poitiers"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "was abbot of",
+     "category": "church",
+     "target": "Fecamp Abbey",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 17,
+     "evidence": "Pierre Roger, the abbot of Fecamp was one of king Charles’ closest advisors"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Charles IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "one of king Charles’ closest advisors"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "became tutor in religious studies to",
+     "category": "church",
+     "target": "Karl IV",
+     "start_year": 1328,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "convinced him to become his tutor in religious studies"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was called to Luxemburg by his father",
+     "category": "place",
+     "target": "Luxemburg",
+     "start_year": 1330,
+     "end_year": 1330,
+     "paragraph": 18,
+     "evidence": "Karl’s days in Paris end in 1330 when his father calls him and his wife to come to Luxemburg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "left Paris in",
+     "category": "place",
+     "target": "Paris",
+     "start_year": 1330,
+     "end_year": 1330,
+     "paragraph": 18,
+     "evidence": "Karl’s days in Paris end in 1330"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Karlštejn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "When he built his magical castle of Karlštejn in a remote valley"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Karl IV's autobiography",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "did write an autobiography, which is believed to have been written by the emperor himself"
+    },
+    {
+     "source": "Dauphin of Vienne",
+     "predicate": "was attacked by an arrow at a castle of",
+     "category": "conflict",
+     "target": "County of Savoy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "had come before a certain castle of the Count of Savoy and that he had been shot by a large arrow"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Bohemia, who at 16 nominally led the Italian campaign, later governed Bohemia and broke with his father over Ludwig the Bavarian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "King John"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, father of Karl, who tried to take over Northern Italy and in 1340 reconciled with Ludwig the Bavarian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1340,
+       "end_year": 1340
+      }
+     ]
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor in conflict with John of Bohemia, who recognised him as legitimate emperor in 1340; Karl regarded him as excommunicate.",
+     "dates": []
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "king Philip VI of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France, irritated by John of Bohemia's attempt to take over Northern Italy.",
+     "dates": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "French city that Karl had to leave because of his father's Italian project.",
+     "dates": []
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region that John of Bohemia tried to take over, drawing French interest.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory where Karl stayed for one year before going to Italy.",
+     "dates": []
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region of Italy that was John's newfound power base.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian region into which John and Karl expanded their influence.",
+     "dates": []
+    },
+    {
+     "name": "Lucca",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan city taken by John and Karl, which John offered to the Florentines for money.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor and Karl's grandfather, defeated by the political project of Italian conquest.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Great emperor said to have been defeated by the Italian political project.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Great emperor said to have been defeated by the Italian political project.",
+     "dates": []
+    },
+    {
+     "name": "Louis of Savoy",
+     "aliases": [
+      "count of Savoy",
+      "count Louis of Savoy"
+     ],
+     "type": "PERSON",
+     "description": "Count left by John as adviser to Karl in Italy, who later vanished.",
+     "dates": []
+    },
+    {
+     "name": "Pavia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city where John gathered his forces and where Karl was poisoned.",
+     "dates": []
+    },
+    {
+     "name": "Poisoning of Karl's companions at Pavia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Poisoned breakfast that killed three of Karl's companions; a young man confessed under torture to acting for the Visconti.",
+     "dates": []
+    },
+    {
+     "name": "Visconti of Milan",
+     "aliases": [
+      "Visconti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Milanese ruling family blamed for the poisoning and who turned against the Bohemians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Della Scala",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian ruling family who turned against the Bohemians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Este",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian ruling family who turned against the Bohemians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Battle of San Felice (1332)",
+     "aliases": [
+      "battle of San Felice"
+     ],
+     "type": "EVENT",
+     "description": "Battle near the castle of San Felice in which Karl's army confronted the Italian lords and the enemy suddenly fled.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Saint Catherine",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Saint whose feast day it was at San Felice and to whom the miracle was attributed.",
+     "dates": []
+    },
+    {
+     "name": "Dauphin of Vienne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Subject of Karl's vision about an angelic castration.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florentines"
+     ],
+     "type": "LOCATION",
+     "description": "City attacked by Karl without consulting his father and to which John offered Lucca.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl's brother, married to Margarete Maultasch in Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Wife of Karl's brother Johann Heinrich.",
+     "dates": []
+    },
+    {
+     "name": "Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory of Johann Heinrich and Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Lower Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lands of Karl's sister Margaret.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Bohemia",
+     "aliases": [
+      "Margaret",
+      "his sister Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Karl's sister, who held lands in Lower Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Bonne of Bohemia",
+     "aliases": [
+      "Bonne"
+     ],
+     "type": "PERSON",
+     "description": "Karl's sister who had gone to France.",
+     "dates": []
+    },
+    {
+     "name": "Anne of Bohemia",
+     "aliases": [
+      "Anne"
+     ],
+     "type": "PERSON",
+     "description": "Karl's youngest sister, who went to France with Bonne.",
+     "dates": []
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "the kingdom"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that Karl governed and found neglected and mortgaged.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Bohemia where father and son arrived to find no family.",
+     "dates": []
+    },
+    {
+     "name": "Prague Castle",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Ruinous castle abandoned since King Ottokar, where Karl had a new palace built.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "King Ottokar"
+     ],
+     "type": "PERSON",
+     "description": "Former king of Bohemia since whose time Prague Castle had been abandoned.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement VI"
+     ],
+     "type": "PERSON",
+     "description": "Future pope who instructed Karl, who became fluent in several languages.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Moravia",
+     "aliases": [
+      "Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory Karl received earlier and which was removed from his direct control.",
+     "dates": []
+    },
+    {
+     "name": "Miltenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Karl met his father after John went over to the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Reconciliation of John of Bohemia with Ludwig the Bavarian (1340)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Agreement in which John recognised Ludwig as emperor, swore loyalty and received his fiefs, rejected by Karl and the Bohemian barons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1340,
+       "end_year": 1340
+      }
+     ]
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [
+      "barons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nobles whom Karl pushed back and who leaned on John to remove him and refused to ratify the 1340 agreement.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French crown",
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm developing an interest in Northern Italy.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "John of Bohemia",
+     "predicate": "irritated",
+     "category": "conflict",
+     "target": "Philip VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "it also irritated king Philip VI of France"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "had to leave",
+     "category": "place",
+     "target": "Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "which meant Karl had to leave Paris"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "attempted to take over",
+     "category": "conflict",
+     "target": "Northern Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "John of Bohemia had begun his bold attempt to take over Northern Italy."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "intensified conflict with",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "This project had not only intensified the conflict with the emperor Ludwig the Bavarian"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "stayed for one year in",
+     "category": "place",
+     "target": "Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Karl’s stay in Luxemburg lasted just one year."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "helped his father in",
+     "category": "participation",
+     "target": "Lombardy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "help him run his newfound power base in Lombardy"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Lucca",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "expanding their influence into Tuscany by taking over Lucca"
+    },
+    {
+     "source": "Louis of Savoy",
+     "predicate": "was left as adviser to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "His father had left him one of his advisors, the count Louis of Savoy"
+    },
+    {
+     "source": "Visconti of Milan",
+     "predicate": "was alleged to have ordered the poisoning in",
+     "category": "conflict",
+     "target": "Poisoning of Karl's companions at Pavia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "he had put poison in the breakfast upon orders from the Visconti of Milan"
+    },
+    {
+     "source": "Poisoning of Karl's companions at Pavia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pavia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "3 days after he had arrived in Pavia where his father had gathered his forces"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 25,
+     "evidence": "the one significant battle he fought during this campaign, near the castle of San Felice in October 1332"
+    },
+    {
+     "source": "Visconti of Milan",
+     "predicate": "fought against Karl at",
+     "category": "participation",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 25,
+     "evidence": "the Visconti, della Scala and Este had turned against the Bohemians"
+    },
+    {
+     "source": "Della Scala",
+     "predicate": "fought against Karl at",
+     "category": "participation",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 25,
+     "evidence": "the Visconti, della Scala and Este had turned against the Bohemians"
+    },
+    {
+     "source": "Este",
+     "predicate": "fought against Karl at",
+     "category": "participation",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 25,
+     "evidence": "the Visconti, della Scala and Este had turned against the Bohemians"
+    },
+    {
+     "source": "Saint Catherine",
+     "predicate": "was credited with the miracle at",
+     "category": "church",
+     "target": "Battle of San Felice (1332)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Another miracle, this one attributed to Saint Catherine whose feast day it was."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 28,
+     "evidence": "Despite Karl’s victory at the battle of San Felice"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was knighted after",
+     "category": "other",
+     "target": "Battle of San Felice (1332)",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 29,
+     "evidence": "he had been knighted after the battle of San Felice"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "when he attacked Florence without first consulting with his father"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "offered Lucca to",
+     "category": "alliance_and_politics",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "he offered the loyal city of Lucca to the Florentines for money"
+    },
+    {
+     "source": "Johann Heinrich",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Karl’s brother Johann Heinrich had married Margarete Maultasch"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "he left his oldest son in charge of the kingdom"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann Heinrich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Karl’s brother Johann Heinrich"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bonne of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "his sister Bonne had gone to France together with his youngest sister Anne"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Anne of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "his sister Bonne had gone to France together with his youngest sister Anne"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "lands of his sister Margaret"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was left in charge of",
+     "category": "rule_and_office",
+     "target": "Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "And then he left his oldest son in charge of the kingdom."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "had built a new palace at",
+     "category": "creation",
+     "target": "Prague Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "we had a large and beautiful palace built from scratch at great expense"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "pushed back the power of",
+     "category": "conflict",
+     "target": "Bohemian barons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "released others that had been pawned and pushed back the power of the barons"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "instructed",
+     "category": "other",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "All this instruction by the future pope Clement VI had clearly borne fruit."
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "pressed for the removal of Karl from governorship to",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the barons leaned on his father to remove him from his post as governor"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "lost direct control of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Even the margraviate of Moravia that he had received a few years earlier was removed"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 35,
+     "evidence": "John of Bohemia reconciled with emperor Ludwig the Bavarian in 1340"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "met his father at",
+     "category": "place",
+     "target": "Miltenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he raced to meet him in Miltenberg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "refused to sign",
+     "category": "conflict",
+     "target": "Reconciliation of John of Bohemia with Ludwig the Bavarian (1340)",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 36,
+     "evidence": "Karl refused to sign up to the agreement"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "refused to ratify",
+     "category": "conflict",
+     "target": "Reconciliation of John of Bohemia with Ludwig the Bavarian (1340)",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 36,
+     "evidence": "the Bohemian barons refused to ratify it"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Karl of Moravia",
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Moravia and crown prince of Bohemia, who took over Bohemia from his father and was elected king of the Romans in 1346.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "King John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Blind king of Bohemia, father of Karl, ally of France and the pope, who died at Crecy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "King Philip VI"
+     ],
+     "type": "PERSON",
+     "description": "King of France whom John served as governor of Guyenne.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [
+      "countess Margarete Maultasch"
+     ],
+     "type": "PERSON",
+     "description": "Countess of Tyrol who expelled her husband Johann Heinrich, was divorced and married to Ludwig the Brandenburger, and resisted Karl's attempt to dislodge Ludwig from Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich of Luxemburg",
+     "aliases": [
+      "Johann Heinrich",
+      "Karl's brother"
+     ],
+     "type": "PERSON",
+     "description": "Karl's brother, husband of Margarete Maultasch, thrown out of Tyrol, who refused to sign the deal with Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig",
+      "emperor Ludwig",
+      "emperor Ludwig of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor, victor of Mühldorf, excommunicated, who died of a heart attack on 11 October 1347.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Ludwig of Brandenburg",
+     "aliases": [
+      "his eldest son also called Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Emperor Ludwig, who married Margarete Maultasch after her civil divorce.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Pierre Roger",
+      "Clement VI",
+      "the abbot of Fecamp"
+     ],
+     "type": "PERSON",
+     "description": "Former abbot of Fecamp and friend of Karl's youth, elected pope; he declared Ludwig unfit and endorsed Karl.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1342,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier, uncle of King John and great uncle of Karl, brother of Henry VII, who switched from Ludwig to Karl for a high price.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor and Balduin's brother, placed on the throne 36 years before 1346; grandfather of Karl.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1310,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Waldemar the False",
+     "aliases": [
+      "the false Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "Mysterious figure to be used by Karl against anti-kings, mentioned in the preview of the next episode.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg dynasty",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl and John, whose reconciliation with the Wittelsbachs collapsed.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Emperor Ludwig, whose territory reached its largest extent under him.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty rewarded by Ludwig with Carinthia and aid against the Luxemburgs for their support.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Electors",
+      "Prince Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial electors who were told by the pope to choose a new king of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of cardinals dominated by French members that elected Clement VI.",
+     "dates": []
+    },
+    {
+     "name": "Avignon papacy",
+     "aliases": [
+      "Avignon"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papacy based in Avignon, strongly under French influence, disliked in Germany for its wealth, interference and taxes.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric whose unnamed archbishop was placed by the pope against Ludwig's candidate.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric whose archbishop took part in Karl's election.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duke of Saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral duchy whose unnamed duke voted for Karl at Rhens.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by John and then effectively by Karl.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian capital that John promised not to return to for two years.",
+     "dates": []
+    },
+    {
+     "name": "Guyenne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "French province that John governed for Philip VI.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Philip VI, whose influence dominated the Avignon papacy.",
+     "dates": []
+    },
+    {
+     "name": "Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory taken from the Luxemburgs by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Lusatia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory offered by Ludwig to John in exchange for recognition of his right to Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory seized by Ludwig for his sons and offered as a mortgage to John.",
+     "dates": []
+    },
+    {
+     "name": "Lower Bavaria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory seized by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Palatinate",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory seized by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Holland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory later acquired by Ludwig for his sons.",
+     "dates": []
+    },
+    {
+     "name": "Hennegau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory later acquired by Ludwig for his sons.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to the Habsburgs as reward.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl and John spent much time between 1342 and 1346 and where Ludwig's removal was discussed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1342,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Rhens",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Karl was elected king in 1346.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory where Karl stayed at age 15 or 16.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "battle of Mühldorf",
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle won by Ludwig; 24 years later the papacy had still not put up an anti-king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle in France where John died and Karl left early.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Election of Karl IV at Rhens (1346)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Karl as king of the Romans by five electors on 20 May 1346.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Kurverein zu Rhens",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Electors' declaration at Rhens in which Ludwig ended papal dominance over imperial politics, supported by Balduin.",
+     "dates": []
+    },
+    {
+     "name": "Papal election of 1342",
+     "aliases": [
+      "conclave"
+     ],
+     "type": "EVENT",
+     "description": "Conclave that elected Pierre Roger as Clement VI.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1342,
+       "end_year": 1342
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "ruled without regard for his father's wishes",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Karl who from this point forward ruled Bohemia without much regard for his father’s wishes"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Father and son made a deal whereby Karl became the ruler of Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "promised not to return to",
+     "category": "other",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "upon promising not to come back to Prague for 2 years"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "served as governor of",
+     "category": "rule_and_office",
+     "target": "Guyenne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "he fought for King Philip VI as his governor of Guyenne"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought for",
+     "category": "alliance_and_politics",
+     "target": "Philip VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "John disappeared to France where he fought for King Philip VI"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "threw out of Tyrol",
+     "category": "conflict",
+     "target": "Johann Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Margarete Maultasch throws her husband, Karl’s brother out of Tyrol"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "married to his son",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "granting Margarete Maultasch a civil divorce and marry her to his eldest son also called Ludwig"
+    },
+    {
+     "source": "Ludwig of Brandenburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "marry her to his eldest son also called Ludwig"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "marry her to his eldest son also called Ludwig"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "offered recognition of Ludwig's right to",
+     "category": "alliance_and_politics",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He recognised Ludwig’s right to Tyrol in exchange for Lusatia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "refused to sign the deal with Ludwig",
+     "category": "conflict",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Karl and his brother Johann Heinrich again refused to sign on the dotted line"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "was elected pope at",
+     "category": "church",
+     "target": "Papal election of 1342",
+     "start_year": 1342,
+     "end_year": 1342,
+     "paragraph": 40,
+     "evidence": "had been elected pope Clement VI with the votes of the now 14 French"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "participated in",
+     "category": "participation",
+     "target": "Papal election of 1342",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "with the votes of the now 14 French, 3 Italian and one Spanish cardinals"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "spent much time in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1342,
+     "end_year": 1346,
+     "paragraph": 41,
+     "evidence": "Karl, with his father in tow, spent a lot of time in Avignon between 1342 and 1346."
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "supported through rights and privileges",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "He could count on the imperial and free cities that he supported through rights and privileges."
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": 1322,
+     "end_year": 1322,
+     "paragraph": 51,
+     "evidence": "the victor of Mühldorf"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "rewarded with Carinthia",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The Habsburgs had been rewarded for their support with the duchy of Carinthia"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Balduin, the archbishop of Trier who was John’s uncle sided with Ludwig"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "most of the German clergy, including even Balduin, the archbishop of Trier who was John’s uncle sided with Ludwig"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he had seized Brandenburg, Lower Bavaria, the Palatinate and now Tyrol"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he had seized Brandenburg, Lower Bavaria, the Palatinate and now Tyrol"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he had seized Brandenburg, Lower Bavaria, the Palatinate and now Tyrol"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he had seized Brandenburg, Lower Bavaria, the Palatinate and now Tyrol"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "acquired for his sons",
+     "category": "rule_and_office",
+     "target": "Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "a bit later Holland and Hennegau for his almost innumerable sons"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "acquired for his sons",
+     "category": "rule_and_office",
+     "target": "Hennegau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "a bit later Holland and Hennegau for his almost innumerable sons"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "called for the election of a new king instead of",
+     "category": "conflict",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 45,
+     "evidence": "the pope first declared that Ludwig had not shown enough contrition"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "endorsed",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 45,
+     "evidence": "preferably Karl, the margrave of Moravia and crown prince of Bohemia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made concessions to",
+     "category": "alliance_and_politics",
+     "target": "Pope Clement VI",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 45,
+     "evidence": "Karl made a number of concessions to the pope that went far beyond anything"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "had placed his brother Henry VII on the throne 36 years earlier"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Karl of Moravia, grandson of the emperor Henry VII"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was great uncle of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He may be Karl’s great uncle but their relationship seemed to have been distant."
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Kurverein zu Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Balduin had settled into Ludwig’s camp during the Kurverein zu Rhens."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was elected king of the Romans at",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "elected Karl of Moravia, grandson of the emperor Henry VII as king of the Romans"
+    },
+    {
+     "source": "Election of Karl IV at Rhens (1346)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhens",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "got together at Rhens and elected Karl of Moravia"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "the three archbishops of Mainz, Cologne and Trier, the duke of Saxony and King John of Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "the duke of Saxony and King John of Bohemia got together at Rhens"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "the three archbishops of Mainz, Cologne and Trier"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "the three archbishops of Mainz, Cologne and Trier"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Election of Karl IV at Rhens (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "the duke of Saxony and King John of Bohemia got together at Rhens"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "sent approbation of",
+     "category": "church",
+     "target": "Karl IV",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 48,
+     "evidence": "Pope Clement VI sent his approbation even though Karl had not asked for it explicitly."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 49,
+     "evidence": "the fateful battle of Crecy, where John died his heroic or foolish death"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "left early from",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 49,
+     "evidence": "Karl was smart enough to leave before things went totally pear shaped"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "unsuccessfully tried to dislodge Ludwig from",
+     "category": "conflict",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Karl made a half-hearted attempt to dislodge Ludwig from Tyrol that failed"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "resisted Karl in",
+     "category": "conflict",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "failed thanks to the determined resistance of the countess Margarete Maultasch"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "died in",
+     "category": "other",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 51,
+     "evidence": "died from a heart attack on October 11, 1347"
+    }
+   ]
+  }
+ ]
+}

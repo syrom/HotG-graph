@@ -1,0 +1,2039 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 139,
+ "title": "Episode 139 - The End of the Interregnum",
+ "url": "https://historyofthegermans.com/2024/03/interregnum/",
+ "published": "2024-03-07",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Election of 1273",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election in which seven princes chose a new king of the Romans, ending the Interregnum.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "Stupor Mundi",
+      "the Wonder of the World"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who died in 1250 after decades of conflict with the papacy and others.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Castel Fiorentino",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place near Torremaggiore in Puglia where Frederick II died.",
+     "dates": []
+    },
+    {
+     "name": "Puglia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region in southern Italy beloved by Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Parma",
+     "aliases": [
+      "battle of Parma"
+     ],
+     "type": "EVENT",
+     "description": "Crucial battle lost by Frederick II, costing him his war chest.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Major European dynasty whose era ended with the death of Frederick II.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose coronation in 962 began the high medieval empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law setting out the political structure of the Holy Roman Empire with electors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm with electors, prince-bishops, free imperial cities, diets and courts.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who excommunicated and deposed Frederick II in 1245.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1245,
+       "end_year": 1245
+      }
+     ]
+    },
+    {
+     "name": "Heinrich Raspe",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia elected anti-king against Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "William of Holland",
+     "aliases": [
+      "William Count of Holland"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holland elected anti-king, king from 1251 until killed in winter 1256.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1251,
+       "end_year": 1256
+      },
+      {
+       "kind": "death",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Frederick II, elected King of the Romans in 1237, never crowned, died in Sicily in 1254.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1254,
+       "end_year": 1254
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1237,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that Frederick II's descendants tried to hold and regain.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso X of Castile",
+     "aliases": [
+      "Alfonso X, the Wise of Castile",
+      "Alfonso"
+     ],
+     "type": "PERSON",
+     "description": "Castilian king with Hohenstaufen blood who accepted the crown proposed by Pisa and Marseille but never travelled north.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [
+      "Richard"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry III of England, raised king by some electors and crowned at Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Henry III of England",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of England, brother of Richard of Cornwall.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Richard of Cornwall was crowned king.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfriede",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Peace law that formalized the relationship between princes and emperor and set rules for conflict resolution.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor of great prestige, grandfather of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that proposed Alfonso X for the crown.",
+     "dates": []
+    },
+    {
+     "name": "Marseille",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that proposed Alfonso X for the crown.",
+     "dates": []
+    },
+    {
+     "name": "House of Salian",
+     "aliases": [
+      "Salians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty preceding the Hohenstaufen whose emperors were also often absent.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick II",
+     "predicate": "died at",
+     "category": "place",
+     "target": "Castel Fiorentino",
+     "start_year": 1250,
+     "end_year": 1250,
+     "paragraph": 3,
+     "evidence": "On December 13, 1250 in Castel Fiorentino, near the small town of Torremaggiore"
+    },
+    {
+     "source": "Castel Fiorentino",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Puglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "in the northern part of his beloved Puglia"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Parma",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "he had lost the crucial battle of Parma and with it his war chest"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was last emperor of",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": 1250,
+     "end_year": 1250,
+     "paragraph": 6,
+     "evidence": "The death of the last of the Hohenstaufen emperors"
+    },
+    {
+     "source": "Otto the Great",
+     "predicate": "began the high medieval empire with his coronation in",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 4,
+     "evidence": "the high medieval empire that had begun with the coronation of Otto the Great in 962"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "excommunicated and deposed",
+     "category": "church",
+     "target": "Frederick II",
+     "start_year": 1245,
+     "end_year": 1245,
+     "paragraph": 8,
+     "evidence": "In 1245 Pope Innocent IV had excommunicated and deposed Frederick II."
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "was elected anti-king against",
+     "category": "conflict",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "some of the German princes elected anti-kings, first Heinrich Raspe, the Landgrave of Thuringia"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was elected anti-king after Heinrich Raspe against",
+     "category": "conflict",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "These anti-kings stood against Konrad IV, the son of Frederick II"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Konrad IV, the son of Frederick II who had been elected King of the Romans way back in 1237"
+    },
+    {
+     "source": "Konrad IV",
+     "predicate": "sought his fortunes in",
+     "category": "participation",
+     "target": "Kingdom of Sicily",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 8,
+     "evidence": "Konrad IV decided to seek his fortunes in Sicily in 1251 where he died in 1254"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "was proposed as king by",
+     "category": "alliance_and_politics",
+     "target": "Pisa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "took the crown proposed by the cities of Pisa and Marseille"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "was proposed as king by",
+     "category": "alliance_and_politics",
+     "target": "Marseille",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "took the crown proposed by the cities of Pisa and Marseille"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "was crowned king at",
+     "category": "rule_and_office",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "traveled to Aachen to be crowned king"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Richard of Cornwall",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Richard of Cornwall, the brother of king Henry III of England"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Frederick II and his grandfather Frederick Barbarossa were hard to beat"
+    },
+    {
+     "source": "Mainzer Landfriede",
+     "predicate": "was agreed upon in",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 12,
+     "evidence": "The Mainzer Landfriede that formalized the relationship between the princes and the emperor"
+    },
+    {
+     "source": "Election of 1273",
+     "predicate": "elected a king for",
+     "category": "participation",
+     "target": "Holy Roman Empire",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 1,
+     "evidence": "On October 1, 1273 seven princes elected a new king of the Romans."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that held the dukedom of Swabia, Welf and Salian lands and Sicily, whose possessions were dismembered after its extinction.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who held castles in Italy and the kingdom of Sicily and had regained Jerusalem for the crusaders.",
+     "dates": []
+    },
+    {
+     "name": "Ezzelino da Romano",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son-in-law of Frederick II whose conquests in northern Italy gave the emperor castles.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Countess whose inheritance provided Frederick II with castles south of the Alps.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fantastically rich kingdom held by the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy held by the Hohenstaufen, covering lands in Alsace, the Palatinate and Wurttemberg.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rapidly expanding city in Franconia controlled by the Hohenstaufen through their imperial role.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "English king of the Romans, wealthy and a military leader, who rarely stayed long enough to follow through on his decisions and died in 1272.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1272,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Peter H. Wilson",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Modern historian who disputes the view that the Interregnum was chaos, calling it Habsburg propaganda.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht the Degenerate",
+     "aliases": [
+      "Albrecht the degenerate"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave of Meissen who feuded with his sons.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich der Gebissene",
+     "aliases": [
+      "Frederick the Bitten"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht the Degenerate who fought a feud against his father.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "king Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "King who rapidly expanded into Austria, Styria, Friuli and Salzburg by force.",
+     "dates": []
+    },
+    {
+     "name": "League of Rhenish Cities",
+     "aliases": [
+      "league of Rhenish cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of Rhine cities founded in 1254 to keep trade open and fight robber barons, dissolved by 1257.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1254,
+       "end_year": 1254
+      },
+      {
+       "kind": "ended",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that co-led the league of Rhenish cities.",
+     "dates": []
+    },
+    {
+     "name": "Worms",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rhine city that co-led the league of Rhenish cities.",
+     "dates": []
+    },
+    {
+     "name": "Rheinfels",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle on the Rhine built by robber barons, besieged by the Rhenish league.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Rheinfels",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Unsuccessful siege of Rheinfels castle by the league of Rhenish cities.",
+     "dates": []
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen king who went south in 1251 and died in 1254.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Konradin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last Hohenstaufen, executed in Naples in 1268.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Konradin was executed.",
+     "dates": []
+    },
+    {
+     "name": "Execution of Konradin (1268)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Execution of the last Hohenstaufen, which set off the final feeding frenzy over Hohenstaufen lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "landgrave of Thuringia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Its landgrave claimed to be the true heir of the House of Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Crusader kingdom on its last legs in the second half of the 13th century.",
+     "dates": []
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City regained by Frederick II for the crusaders and lost and sacked in 1244.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1244,
+       "end_year": 1244
+      }
+     ]
+    },
+    {
+     "name": "Louis IX of France",
+     "aliases": [
+      "Saint Louis"
+     ],
+     "type": "PERSON",
+     "description": "Led a crusade into Egypt that ended in catastrophe.",
+     "dates": []
+    },
+    {
+     "name": "Mamluks of Egypt",
+     "aliases": [
+      "Mamluks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Egypt who took over Syria and pushed the crusaders back to the coast.",
+     "dates": []
+    },
+    {
+     "name": "Baibars",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sultan of Egypt who captured great crusader strongholds including Krak des Chevaliers and Montfort in 1270.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1270,
+       "end_year": 1270
+      }
+     ]
+    },
+    {
+     "name": "Krak des Chevaliers",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Stronghold of the Hospitallers taken by Baibars.",
+     "dates": []
+    },
+    {
+     "name": "Montfort",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Stronghold of the Teutonic Knights taken by Baibars.",
+     "dates": []
+    },
+    {
+     "name": "Acre",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Last crusader outpost left after 1272.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory X",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who demanded the next king of the Romans be elected unanimously and be able to lead a crusade.",
+     "dates": []
+    },
+    {
+     "name": "Werner von Eppstein",
+     "aliases": [
+      "Werner"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz tasked with bringing about the unanimous election of a new king.",
+     "dates": []
+    },
+    {
+     "name": "Simon de Montfort",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "English baronial leader who pushed for a proper parliament in England.",
+     "dates": []
+    },
+    {
+     "name": "Lothar III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor elected in 1125 whose election saw the Hohenstaufen brothers storm out and go to war.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Election of Lothar III (1125)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election after which the Hohenstaufen brothers stormed out, ending the model of unanimous elections.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Henry the Fowler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King elected in 919 by the stem duchies.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Election of Henry the Fowler (919)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election by the stem duchies of Swabians, Bavarians, Saxons and Franconians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "They had been the dukes of Swabia and hence held large swathes of lands"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose election in 1152 was seen as open to all lords, ecclesiastic and secular.",
+     "dates": []
+    },
+    {
+     "name": "Election of Frederick I Barbarossa (1152)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Royal election at which all lords were generally held to be allowed to participate.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1152,
+       "end_year": 1152
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose 1196 election excluded counts and whose 1198 election excluded abbots; grandfather of Frederick the Bitten.",
+     "dates": []
+    },
+    {
+     "name": "Election of Frederick II (1196)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election at which counts were excluded from participation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1196,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King whose election was the last universally recognised as valid, attended by only 11 electors.",
+     "dates": []
+    },
+    {
+     "name": "Election of Konrad IV",
+     "aliases": [
+      "Konrad IV’s election"
+     ],
+     "type": "EVENT",
+     "description": "Last universally recognised royal election, with 11 electors present and described as unanimous.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop was an elector and archchancellor of Germany.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop was an elector and archchancellor of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop was an elector and archchancellor of Italy, absent from Konrad IV's election.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Salzburg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric attending Konrad IV's election; rich but outmanoeuvred by the other three archbishoprics.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy whose duke was Grand Marshall, held by the house of Anhalt.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Secular elector and High Steward, held by the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Margraviate whose margrave was High Chamberlain and an elector; held by the house of Anhalt.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom with rich silver mines and fertile lands, whose king was Grand Cup Bearer and elector.",
+     "dates": []
+    },
+    {
+     "name": "Schwabenspiegel",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Legal text of 1273, the first to state the election rights of the seven electors, claiming they dated from Charlemagne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Claimed by the Schwabenspiegel to have decreed the electors' rights.",
+     "dates": []
+    },
+    {
+     "name": "Election of 1273",
+     "aliases": [
+      "election of 1273"
+     ],
+     "type": "EVENT",
+     "description": "Momentous royal election at which seven electors were acknowledged.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Seven prince-electors",
+     "aliases": [
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "College of seven princes with the right to elect the king, whose origin is debated.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "college of cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body with the exclusive right to elect the pope since the 11th century; model in the canon law theory.",
+     "dates": []
+    },
+    {
+     "name": "Eike von Repgow",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of the Sachsenspiegel, who stated there were 6 electors as early as 1237.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Law book by Eike von Repgow stating there were 6 electors.",
+     "dates": []
+    },
+    {
+     "name": "Werner von Eppstein, Archbishop of Mainz",
+     "aliases": [
+      "archbishop Werner of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz who organised the 1273 election under papal instruction.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II",
+      "Ottokar",
+      "King Ottokar II of Bohemia",
+      "Golden King"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, the richest and most powerful imperial prince, a crusader in the Baltic and candidate in 1273.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty holding the duchy of Bavaria and the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "House of Anhalt",
+     "aliases": [
+      "Anhalt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty who were dukes of Saxony and margraves of Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that inherited the Landgraviate of Thuringia but was mid-feud.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Bitten",
+     "aliases": [
+      "Frederick III"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia and margrave of Meissen, grandson of Frederick II, seen by Ghibellines as Frederick III.",
+     "dates": []
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the dukes of Brunswick, squabbling and distant.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso X of Castile",
+     "aliases": [
+      "King Alfonso X of Castile",
+      "Alfonso"
+     ],
+     "type": "PERSON",
+     "description": "King of Castile, elected in 1257 alongside Richard of Cornwall, whose bid was rebuffed by the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [
+      "old king Richard"
+     ],
+     "type": "PERSON",
+     "description": "King elected in 1257 at the same time as Alfonso X; had died by the time of the events described.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory X",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who rebuffed Alfonso's request for endorsement.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Order",
+     "aliases": [
+      "Teutonic Knight"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose position in Prussia was rescued and expanded by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [
+      "Koenigsberg"
+     ],
+     "type": "LOCATION",
+     "description": "City in Prussia named after Ottokar in gratitude.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken over by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken over by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken over by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the Teutonic Knights' position was rescued by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibelline faction"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Italian faction that saw Frederick the Bitten as the promised emperor Frederick III.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian faction to be expelled by the expected Frederick III.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Election of Frederick I Barbarossa (1152)",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Frederick I Barbarossa",
+     "start_year": 1152,
+     "end_year": 1152,
+     "paragraph": 34,
+     "evidence": "In 1152 at Barbarossa’s election, the general view was still that all lords, ecclesiastic and secular were allowed to participate"
+    },
+    {
+     "source": "Election of Frederick II (1196)",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Frederick II",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 34,
+     "evidence": "At Frederick II election in 1196 counts were excluded"
+    },
+    {
+     "source": "Election of Konrad IV",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "At Konrad IV’s election, the last one that had been universally recognised as valid, only 11 electors were present."
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "These were the archbishops of Mainz, Trier and Salzburg"
+    },
+    {
+     "source": "Archbishopric of Trier",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "These were the archbishops of Mainz, Trier and Salzburg"
+    },
+    {
+     "source": "Archbishopric of Salzburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "These were the archbishops of Mainz, Trier and Salzburg"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the Count Palatinate on the Rhine, the king of Bohemia, the landgrave of Thuringia and the duke of Carinthia"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "did not attend",
+     "category": "participation",
+     "target": "Election of Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the archbishop of Cologne and the margraves of Meissen and Brandenburg had not attended"
+    },
+    {
+     "source": "Schwabenspiegel",
+     "predicate": "stated the election rights of",
+     "category": "other",
+     "target": "Seven prince-electors",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 37,
+     "evidence": "The first legal text that states the election rights of the seven electors, the Schwabenspiegel of 1273"
+    },
+    {
+     "source": "Schwabenspiegel",
+     "predicate": "claimed the electors' rights were decreed by",
+     "category": "other",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "it had always been thus, ever since Charlemagne had decreed it so"
+    },
+    {
+     "source": "Seven prince-electors",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 36,
+     "evidence": "in 1273 when this momentous election happened it was broadly acknowledged that there were seven electors"
+    },
+    {
+     "source": "Seven prince-electors",
+     "predicate": "was possibly modelled on",
+     "category": "other",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the legal framework of the electors was modelled on the college of cardinals"
+    },
+    {
+     "source": "Eike von Repgow",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sachsenspiegel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Eike von Repgow in his Sachsenspiegel had stated that there were 6 electors as early as 1237"
+    },
+    {
+     "source": "Werner von Eppstein, Archbishop of Mainz",
+     "predicate": "organised",
+     "category": "participation",
+     "target": "Election of 1273",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 42,
+     "evidence": "archbishop Werner of Mainz and had been under strict instruction by my boss in Rome to organise an election"
+    },
+    {
+     "source": "Werner von Eppstein, Archbishop of Mainz",
+     "predicate": "was archbishop of",
+     "category": "rule_and_office",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "archbishop Werner of Mainz"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "held the Palatinate as",
+     "category": "rule_and_office",
+     "target": "Count Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Wittelsbachs who hold two major principalities, the duchy of Bavaria and the Palatinate"
+    },
+    {
+     "source": "House of Anhalt",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the house of Anhalt who were dukes of Saxony and margraves of Brandenburg"
+    },
+    {
+     "source": "House of Anhalt",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the house of Anhalt who were dukes of Saxony and margraves of Brandenburg"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the king of Bohemia, Ottokar II, the by far richest and most powerful of the imperial princes"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Frederick the Bitten was the grandson of emperor Frederick II"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "was elected king at the same time as",
+     "category": "rule_and_office",
+     "target": "Richard of Cornwall",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 48,
+     "evidence": "since 1257 since he was elected at the same time as Richard of Cornwall"
+    },
+    {
+     "source": "Pope Gregory X",
+     "predicate": "rebuffed the endorsement request of",
+     "category": "alliance_and_politics",
+     "target": "Alfonso X of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He wrote to the pope asking for endorsement. That was immediately rebuffed. Pope Gregory X knew"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He also had taken over the duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He also had taken over the duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He also had taken over the duchies of Austria, Styria and Carinthia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "rescued and expanded the position of",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "he rescued and then expanded the Teutonic Knight’s position in Prussia"
+    },
+    {
+     "source": "Teutonic Order",
+     "predicate": "named after Ottokar the city of",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "had the city of Koenigsberg named after him in gratitude"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was close to",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "he had been very close to Frederick the Bitten, the landgrave of Thuringia and margrave of Meissen"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "saw as the promised emperor",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "The Ghibelline faction in Italy saw him as Frederick III, the promised emperor"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was engaged to the daughter of",
+     "category": "family",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Ottokar was still engaged to Frederick’s daughter"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar",
+      "Ottokar II",
+      "the golden king"
+     ],
+     "type": "PERSON",
+     "description": "Ambitious and powerful king of Bohemia, a candidate for the German crown who protested his removal from the list.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Bitten",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen continuity candidate, ruled out as a candidate for the crown.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Anjou",
+     "aliases": [
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "King of Sicily and count of Provence who took Sicily from Frederick II's heirs and had Konradin executed.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "the old emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor, whose heirs lost Sicily and who may have been godfather of Rudolf of Habsburg.",
+     "dates": []
+    },
+    {
+     "name": "Konradin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last Hohenstaufen prince, executed on the market square of Naples by Charles of Anjou.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": null,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Philipp III of France",
+     "aliases": [
+      "Philipp",
+      "Philipp of France",
+      "le Hardi"
+     ],
+     "type": "PERSON",
+     "description": "King of France, nephew of Charles of Anjou, son of Saint Louis, a crusader keen on the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Saint Louis",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of France and father of Philipp III.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Habsburg",
+     "aliases": [
+      "Rudolf von Habsburg",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Count from the Aargau aged 55, a renowned warrior who was elected king of the Germans in 1273.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Frederick III of Hohenzollern, Burgrave of Nürnberg",
+     "aliases": [
+      "Frederick",
+      "Frederick the burgrave of Nürnberg",
+      "Frederick Burggrave of Nürnberg"
+     ],
+     "type": "PERSON",
+     "description": "Burgrave of Nürnberg of the house of Hohenzollern, Rudolf's friend and honest broker who convinced the electors to choose him.",
+     "dates": []
+    },
+    {
+     "name": "Duke of Bavaria",
+     "aliases": [
+      "Wittelsbach duke of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach duke of Bavaria who wanted the throne but could not win over his brother, the Count Palatine; he replaced Ottokar on the candidate list.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate"
+     ],
+     "type": "PERSON",
+     "description": "Brother of the duke of Bavaria, whose endorsement the duke needed but could not get.",
+     "dates": []
+    },
+    {
+     "name": "Duke of Saxony",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Poorest and most remote of the electors, who briefly considered candidature but gave up.",
+     "dates": []
+    },
+    {
+     "name": "Pope",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who wanted a unanimous vote and a united empire for a crusade, leaning toward Ottokar but leaving the decision to the electors.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Early emperor whose heirs French rulers claimed to be.",
+     "dates": []
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose universal empire is invoked in the counterfactual.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm I",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Descendant of the Hohenzollern who broke the power of the Habsburgs about 600 years later.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenzollern ruler, descendant of Frederick of Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "German princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who elected the king and worried about an emperor who would force them to return imperial lands.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "counts of Habsburg",
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Rudolf, which rose to rule an empire after his election.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenzollern",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Frederick of Nürnberg and ancestor of Frederick the Great and Wilhelm I.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen",
+      "Staufers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty whose lands were dismembered and whose heirs lost Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Crusading order with which Rudolf fought alongside Ottokar.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty ruling Bavaria and the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom taken by Charles of Anjou from the heirs of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Philipp III, gaining Toulouse and Alençon and positioning itself as heir to Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Konradin was executed on the market square.",
+     "dates": []
+    },
+    {
+     "name": "Aargau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region from which Rudolf of Habsburg came.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose burgrave was Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Wittelsbach duchy.",
+     "dates": []
+    },
+    {
+     "name": "Election of Rudolf of Habsburg (1273)",
+     "aliases": [
+      "this election"
+     ],
+     "type": "EVENT",
+     "description": "Unanimous royal election after 18 months of negotiations, making Rudolf von Habsburg king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1272,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Papal institution which feared encirclement by a ruler uniting Sicily and the empire, and was dominated by France from 1303 in the counterfactual.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles of Anjou",
+     "predicate": "took Sicily from the heirs of Frederick II and ruled as king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Charles is the man who had wrestled Sicily from the heirs of Frederick II"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "had executed",
+     "category": "conflict",
+     "target": "Konradin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "had Konradin, the last Hohenstaufen prince executed on the market square of Naples"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was executed in",
+     "category": "place",
+     "target": "Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "executed on the market square of Naples"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Philipp III of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "he had a nephew, king Philipp III of France he decided to champion"
+    },
+    {
+     "source": "Saint Louis",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philipp III of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Philipp, son of Saint Louis and inveterate crusader"
+    },
+    {
+     "source": "Philipp III of France",
+     "predicate": "ruled as king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "king Philipp III of France he decided to champion"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "championed the imperial candidacy of",
+     "category": "alliance_and_politics",
+     "target": "Philipp III of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "he had a nephew, king Philipp III of France he decided to champion"
+    },
+    {
+     "source": "Duke of Bavaria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Count Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "he would have to convince his brother, the Count Palatinate to endorse him"
+    },
+    {
+     "source": "Duke of Bavaria",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Wittelsbach duke of Bavaria had his eye on the throne"
+    },
+    {
+     "source": "Duke of Bavaria",
+     "predicate": "ruled as duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Wittelsbach duke of Bavaria had his eye on the throne"
+    },
+    {
+     "source": "Pope",
+     "predicate": "left the decision to",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "He did have a preference for Ottokar, but in the end he left the decision to the electors."
+    },
+    {
+     "source": "Pope",
+     "predicate": "preferred",
+     "category": "alliance_and_politics",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "He did have a preference for Ottokar"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "elected king",
+     "category": "rule_and_office",
+     "target": "Rudolf of Habsburg",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 61,
+     "evidence": "They did choose a count from the Aargau who had become wealthy"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Aargau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "a count from the Aargau who had become wealthy"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Rudolf of Habsburg"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "ruled as king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Bavaria and the Palatinate would have become satellites of the Bohemian king."
+    },
+    {
+     "source": "Frederick III of Hohenzollern, Burgrave of Nürnberg",
+     "predicate": "convinced the electors to choose",
+     "category": "alliance_and_politics",
+     "target": "Rudolf of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "And he convinced the electors, that Rudolf,a count from the Aargau"
+    },
+    {
+     "source": "Frederick III of Hohenzollern, Burgrave of Nürnberg",
+     "predicate": "was friend of",
+     "category": "alliance_and_politics",
+     "target": "Rudolf of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "And Rudolf’s friend was another Frederick, Frederick the burgrave of Nürnberg."
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "fought as a crusader with",
+     "category": "participation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "having fought with the Teutonic Knights alongside Ottokar"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "was rumoured to be godson of",
+     "category": "family",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "may even be the godson of the old emperor Frederick II"
+    },
+    {
+     "source": "Frederick III of Hohenzollern, Burgrave of Nürnberg",
+     "predicate": "was burgrave of",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Frederick the burgrave of Nürnberg"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "protested against his removal from the list in",
+     "category": "participation",
+     "target": "Election of Rudolf of Habsburg (1273)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Ottokar II protested but the other electors removed him from the list"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "removed Ottokar from the list and replaced him with",
+     "category": "alliance_and_politics",
+     "target": "Duke of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "removed him from the list and replaced him with duke of Bavaria"
+    },
+    {
+     "source": "Election of Rudolf of Habsburg (1273)",
+     "predicate": "made king",
+     "category": "rule_and_office",
+     "target": "Rudolf of Habsburg",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 67,
+     "evidence": "Rudolf von Habsburg was to be king."
+    },
+    {
+     "source": "Frederick III of Hohenzollern, Burgrave of Nürnberg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "had been a member of the house of Hohenzollern"
+    },
+    {
+     "source": "House of Hohenzollern",
+     "predicate": "was ancestral house of",
+     "category": "family",
+     "target": "Frederick the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "an ancestor to Frederick the great and Wilhelm I"
+    },
+    {
+     "source": "House of Hohenzollern",
+     "predicate": "was ancestral house of",
+     "category": "family",
+     "target": "Wilhelm I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "an ancestor to Frederick the great and Wilhelm I"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "began a confrontation with",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The very first step on this journey was the confrontation with Ottokar II"
+    }
+   ]
+  }
+ ]
+}

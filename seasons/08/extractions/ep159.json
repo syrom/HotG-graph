@@ -1,0 +1,1937 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 159,
+ "title": "Episode 159 – The Rise to Imperial Power",
+ "url": "https://historyofthegermans.com/2024/08/imperium/",
+ "published": "2024-08-15",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Karl IV",
+      "Karl",
+      "Karl/Karel/Charles IV"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg king of the Romans, elected unanimously and crowned at Aachen in 1349, who preferred diplomacy to war and was heading toward imperial power.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1349,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Ludwig the Elder",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach margrave of Brandenburg, son of Emperor Ludwig the Bavarian, who reconciled with Karl in 1350 and handed over the imperial regalia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [
+      "emperor Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor, father of Ludwig the Elder, excommunicated by Pope John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "pope John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who excommunicated Ludwig the Bavarian and then the whole Wittelsbach family.",
+     "dates": []
+    },
+    {
+     "name": "False Waldemar",
+     "aliases": [
+      "the false Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "Usurper in the margraviate of Brandenburg who was dropped in the 1350 settlement.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraviate"
+     ],
+     "type": "LOCATION",
+     "description": "Territory returned to Ludwig the Elder in the 1350 reconciliation.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial crown"
+     ],
+     "type": "ARTIFACT",
+     "description": "Regalia including the Holy Lance, the purse of St. Stephen and the imperial crown, handed over by Ludwig the Elder to Karl.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Avignon papal court",
+     "aliases": [
+      "papal court in Avignon"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papal court at Avignon, where Karl promised to use his influence to lift the Wittelsbach excommunication.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Wittelsbach family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the three great imperial families of the 14th century, reconciled with Karl in 1350.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that gained Carinthia and Tyrol and struggled to hold its original homeland against the Swiss.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of three families that took turns on the imperial throne.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht II von Habsburg",
+     "aliases": [
+      "Albrecht II, the lame",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke of Austria, nicknamed the lame, father of Rudolf IV.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf IV von Habsburg",
+     "aliases": [
+      "Rudolf IV, the Founder",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht II, engaged and later married to Karl's daughter Catherine.",
+     "dates": []
+    },
+    {
+     "name": "Catherine of Bohemia",
+     "aliases": [
+      "Catherine"
+     ],
+     "type": "PERSON",
+     "description": "Daughter and heiress of Karl IV, married to Rudolf IV.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy gained by the Habsburgs under Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "County gained by the Habsburgs, rich in silver mining.",
+     "dates": []
+    },
+    {
+     "name": "Swiss Confederation",
+     "aliases": [
+      "eternal Swiss Confederation",
+      "confederation",
+      "three Waldstätten"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that grew from Uri, Schwyz and Nidwalden by adding Lucerne, Zurich, Bern, Zug and Glarus, undermining Habsburg control.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Zurich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Largest Swiss city, joined the confederation in 1351 and was attacked by the Habsburgs and Karl.",
+     "dates": []
+    },
+    {
+     "name": "Lucerne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City formerly in the Habsburg sphere that joined the Waldstätten in 1332.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Morgarten (1315)",
+     "aliases": [
+      "Morgarten"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which three cantons defeated Duke Leopold.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1315,
+       "end_year": 1315
+      }
+     ]
+    },
+    {
+     "name": "Duke Leopold I of Habsburg",
+     "aliases": [
+      "duke Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke defeated by the cantons at Morgarten.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin",
+      "archbishop of Trier, Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier, great uncle of Karl, who died aged 69 in 1354 after 47 years in office and promoted Henry VII and Karl.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Brother of Balduin, raised to the imperial throne.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "LOCATION",
+     "description": "Archbishopric whose cathedral Karl plundered of relics in 1354.",
+     "dates": []
+    },
+    {
+     "name": "Kurverein zu Rhens",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Electors' union fostered by Balduin.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "seven electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seven electors who unanimously elected Karl in 1349.",
+     "dates": []
+    },
+    {
+     "name": "Election of Charles IV (1349)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Unanimous election of Karl and coronation as king of the Romans at Aachen in 1349.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl was crowned king of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which relics from Trier were sent.",
+     "dates": []
+    },
+    {
+     "name": "Cathedral of St. Vitus",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Prague inside royal castle precinct.",
+     "dates": []
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Karl's kingdom, reached by the plague.",
+     "dates": []
+    },
+    {
+     "name": "Plague",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Black Death that reached Bohemia and halted political activity.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Relics of Trier Cathedral",
+     "aliases": [
+      "staff of St. Peter"
+     ],
+     "type": "ARTIFACT",
+     "description": "Staff of St. Peter, part of Virgin Mary's veil, finger of St. Matthew and piece of holy cross taken from Trier to Prague.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles IV",
+     "predicate": "was elected king of the Romans in",
+     "category": "rule_and_office",
+     "target": "Election of Charles IV (1349)",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "unanimously elected by all seven electors and then crowned king of the Romans in Aachen in 1349"
+    },
+    {
+     "source": "Election of Charles IV (1349)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "crowned king of the Romans in Aachen in 1349"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Charles IV (1349)",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "unanimously elected by all seven electors"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Ludwig the Elder",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 9,
+     "evidence": "In 1350 he had reconciled with his last remaining serious adversary, Ludwig the elder"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Ludwig the elder, the son of the emperor Ludwig the Bavarian and margrave of Brandenburg"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "margrave of Brandenburg"
+    },
+    {
+     "source": "Ludwig the Elder",
+     "predicate": "handed over",
+     "category": "alliance_and_politics",
+     "target": "Imperial regalia",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 9,
+     "evidence": "Ludwig handed over the imperial regalia, including the Holy Lance"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "promised to drop",
+     "category": "alliance_and_politics",
+     "target": "False Waldemar",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 9,
+     "evidence": "the current usurper, now dubbed “the false Waldemar” be dropped"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "excommunication pope John XXII had put on Ludwig’s father"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "ultimately over the whole Wittelsbach family 30 years earlier"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "promised to seek lifting of excommunication at",
+     "category": "church",
+     "target": "Avignon papal court",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 10,
+     "evidence": "promised to use his influence at the papal court in Avignon"
+    },
+    {
+     "source": "Plague",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "the plague which had by now reached Bohemia"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "They had gained the duchy of Carinthia and the county of Tyrol."
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "They had gained the duchy of Carinthia and the county of Tyrol."
+    },
+    {
+     "source": "Albrecht II von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf IV von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Albrecht II, the lame and his son Rudolf IV, the Founder"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Morgarten (1315)",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 15,
+     "evidence": "had defeated duke Leopold at Morgarten in 1315"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Duke Leopold I of Habsburg",
+     "start_year": 1315,
+     "end_year": 1315,
+     "paragraph": 15,
+     "evidence": "had defeated duke Leopold at Morgarten in 1315"
+    },
+    {
+     "source": "Lucerne",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Swiss Confederation",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 15,
+     "evidence": "In 1332 the city of Lucerne, until then part of the Habsburg zone of influence had joined"
+    },
+    {
+     "source": "Zurich",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Swiss Confederation",
+     "start_year": 1351,
+     "end_year": 1351,
+     "paragraph": 15,
+     "evidence": "In 1351 Zurich, then and now the largest city in Switzerland joined the confederation."
+    },
+    {
+     "source": "Rudolf IV von Habsburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Catherine of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Rudolf became engaged and later married Catherine, the daughter of Karl"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Catherine of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Catherine, the daughter of Karl and – in the absence of a son – his heiress"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "He offered the Habsburgs to rein in on these obstinate commoners"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "joined the Habsburgs in attacking",
+     "category": "conflict",
+     "target": "Zurich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "He joined the Habsburgs and their army attacking Zurich"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": 1354,
+     "paragraph": 19,
+     "evidence": "Having become archbishop aged 22"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "helped raise to the throne",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "he had lifted two members of his family on to the imperial throne, his brother Henry VII"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "helped raise to the throne",
+     "category": "alliance_and_politics",
+     "target": "Charles IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "his brother Henry VII and now Karl"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "fostered the power of electors at",
+     "category": "alliance_and_politics",
+     "target": "Kurverein zu Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "he had fostered the power of the electors at the Kurverein zu Rhens"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "sent to Prague",
+     "category": "other",
+     "target": "Relics of Trier Cathedral",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 20,
+     "evidence": "were packed up and sent to Prague"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "coerced the new archbishop of",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Trier",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 20,
+     "evidence": "he coerced the new archbishop to hand back the lands"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg king of the Romans who strengthened imperial rule in the 1350s and planned a journey to Rome for his imperial coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1354,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus I of Luxemburg",
+     "aliases": [
+      "Wenceslaus",
+      "Young Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Half-brother of Karl IV who received Luxemburg as a duchy at 18 and married Joanna of Brabant.",
+     "dates": []
+    },
+    {
+     "name": "John of Luxemburg",
+     "aliases": [
+      "the bling king John"
+     ],
+     "type": "PERSON",
+     "description": "Late king of Bohemia and father of Karl and Wenceslaus, whose wishes were that Wenceslaus inherit Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Joanna of Brabant",
+     "aliases": [
+      "Joanna"
+     ],
+     "type": "PERSON",
+     "description": "Eldest daughter and heiress of Duke John of Brabant, who married Wenceslaus of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "John III of Brabant",
+     "aliases": [
+      "duke John of Brabant"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Brabant and father of Joanna, who died in 1356.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory elevated by Karl to a duchy and imperial principality and given to Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "Brabant"
+     ],
+     "type": "LOCATION",
+     "description": "Wealthy western duchy that came under Luxemburg control through Wenceslaus's marriage.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Limburg",
+     "aliases": [
+      "Limburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy inherited together with Brabant by Joanna.",
+     "dates": []
+    },
+    {
+     "name": "Joyeuse Entrée",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Document granting the citizens of Brabant many rights, issued by Wenceslaus and Joanna.",
+     "dates": []
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "the count of Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Territory whose count opposed the Luxemburg acquisition of Brabant.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France",
+      "the king of France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king backed the opposition to Luxemburg in Brabant and whose incursions threatened the empire's western border.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The empire ruled by Karl IV, whose imperial administration was strengthened by 1355.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Diet of Metz (1354)",
+     "aliases": [
+      "imperial diet in the city of Metz"
+     ],
+     "type": "EVENT",
+     "description": "Diet held by Karl in Metz on the French border to rebuild a sense of belonging to the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    },
+    {
+     "name": "Metz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the border with France where Karl held a diet; no emperor had visited since the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Lothringia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western border region on which Karl imposed an imperial peace.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of emperors, the last to have visited Metz before Karl.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern territory controlled by the Luxemburgs that had almost doubled in size since Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II Přemysl",
+     "aliases": [
+      "Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "Earlier king of Bohemia, used as a reference for Bohemia's growth.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "the Luxemburgs",
+      "the house of Luxemburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl IV controlling Bohemia, Luxemburg and Brabant.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Richest and most powerful imperial city, supporter of Karl.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement VI",
+      "Clement"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope who was Karl's mentor, whose relationship with Karl soured by the 1350s and who refused to send cardinals to crown him.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach emperor crowned by the Roman people rather than the pope, whose imperial title Karl never recognised.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs",
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Excommunicated dynasty of Ludwig the Bavarian with whom Karl reconciled.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach count whose daughter Karl married in reconciliation.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papal court in Provence.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "Impoverished city without the papal court, target of Karl's planned coronation journey.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Cola di Rienzi",
+     "aliases": [
+      "Nicola Gabrini"
+     ],
+     "type": "PERSON",
+     "description": "Wine merchant's son who led a revolt in Rome in 1347 as Tribune of the people and later sought allies in Prague.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1347,
+       "end_year": 1347
+      },
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Revolt of Cola di Rienzi (1347)",
+     "aliases": [
+      "public revolt"
+     ],
+     "type": "EVENT",
+     "description": "Public revolt that made Cola di Rienzi leader of Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Colonna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Warring aristocratic faction in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Warring aristocratic faction in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Franciscans of strict poverty",
+     "aliases": [
+      "a community of Franciscan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community following strict poverty promoted by Michael of Cesena and William of Ockham, which hid Cola for 2 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1347,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Promoter of the rule of strict poverty among Franciscans.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Promoter of the rule of strict poverty among Franciscans.",
+     "dates": []
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Celebrated poet who supported Cola di Rienzi.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of Karl IV's court, visited by Cola in 1350.",
+     "dates": []
+    },
+    {
+     "name": "Holy Year of 1350",
+     "aliases": [
+      "holy years in 1300 and in 1350",
+      "Jubilees"
+     ],
+     "type": "EVENT",
+     "description": "Jubilee declared by the popes to bring pilgrims and cash to Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Wenceslaus I of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "his half-brother Wenceslaus had now turned 18"
+    },
+    {
+     "source": "John of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus I of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Wenceslaus was supposed to inherit Luxemburg but Karl had seized it upon their father’s death."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "seized upon their father's death",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Karl had seized it upon their father’s death"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "elevated to a duchy",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Wenceslaus received Luxemburg, which Karl elevated to a duchy and imperial principality"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Wenceslaus received Luxemburg"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Joanna of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Young Wenceslaus then married Joanna, the eldest daughter and heiress"
+    },
+    {
+     "source": "John III of Brabant",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Joanna of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Joanna, the eldest daughter and heiress of the duchies of Brabant and Limburg"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "gained control of",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": 1356,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Wenceslaus and his wife gained control of this exceedingly wealthy part of the world"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Joyeuse Entrée",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "granting the citizens of Brabant a large number of rights in a document called the Joyeuse Entrée"
+    },
+    {
+     "source": "County of Flanders",
+     "predicate": "opposed the Luxemburg acquisition of",
+     "category": "conflict",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "against opposition from the count of Flanders and behind him, the king of France"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Imperial Diet of Metz (1354)",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 22,
+     "evidence": "Karl held an imperial diet in the city of Metz"
+    },
+    {
+     "source": "Imperial Diet of Metz (1354)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Metz",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 22,
+     "evidence": "imperial diet in the city of Metz, right on the border to France"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "imposed an imperial peace on",
+     "category": "rule_and_office",
+     "target": "Lothringia",
+     "start_year": 1354,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Karl imposed an imperial peace on Lothringia"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "In the east the house of Luxemburg controlled Bohemia"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "in the West they ruled the combined duchies of Luxemburg and Brabant"
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Karl could rely on the support of the great imperial cities, in particular the richest and most powerful of them, Nürnberg."
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "was mentor of",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Karl owed the beginnings of his career to his mentor, the pope Clement VI."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Karl reconciled with the excommunicated Wittelsbachs"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married the daughter of",
+     "category": "family",
+     "target": "Count Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "first by marrying the daughter of the Count Palatinate on the Rhine"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "was incensed at",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the pope was incensed"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "refused to send cardinals to crown",
+     "category": "church",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "With Clement VI refusing to send cardinals to crown him"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Revolt of Cola di Rienzi (1347)",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 34,
+     "evidence": "In 1347 he led a public revolt that catapulted him to the leadership of the city"
+    },
+    {
+     "source": "Revolt of Cola di Rienzi (1347)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 34,
+     "evidence": "he led a public revolt that catapulted him to the leadership of the city"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "ruled as Tribune",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 39,
+     "evidence": "His first run as Tribune of the Roman People lasted a mere seven months"
+    },
+    {
+     "source": "Colonna",
+     "predicate": "warred with",
+     "category": "conflict",
+     "target": "Orsini",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "warring aristocratic factions, the Colonna and the Orsini"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "hid with",
+     "category": "membership",
+     "target": "Franciscans of strict poverty",
+     "start_year": 1347,
+     "end_year": 1349,
+     "paragraph": 39,
+     "evidence": "he hid for 2 years in a community of Franciscan"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "promoted the rule of poverty of",
+     "category": "church",
+     "target": "Franciscans of strict poverty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "rule of strict poverty promoted by Michael of Cesena and William of Ockham"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "promoted the rule of poverty of",
+     "category": "church",
+     "target": "Franciscans of strict poverty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "rule of strict poverty promoted by Michael of Cesena and William of Ockham"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "visited the court of",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 40,
+     "evidence": "he showed up at the court of Karl IV in Prague in 1350"
+    },
+    {
+     "source": "Petrarch",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Cola di Rienzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Cola di Rienzi still had supporters in Rome and all across Italy including the celebrated poet Petrarch."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "never recognised the imperial title of",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Karl himself had never recognised Ludwig’s imperial title."
+    },
+    {
+     "source": "Holy Year of 1350",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 36,
+     "evidence": "the popes had declared holy years in 1300 and in 1350 that brought in thousands of pilgrims"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and Holy Roman king who travelled to Rome in 1355 and was crowned emperor on 5 April 1355.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Cola di Rienzi",
+     "aliases": [
+      "Cola",
+      "Rienzi"
+     ],
+     "type": "PERSON",
+     "description": "Plebeian rabble-rouser sent by Innocent VI to Rome in 1354 to oust the aristocrats; he was killed by a mob.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Pope Clement",
+      "Clement"
+     ],
+     "type": "PERSON",
+     "description": "Worldly Avignon pope who died in 1352.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1352,
+       "end_year": 1352
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent VI",
+     "aliases": [
+      "Innocent VI"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Clement VI, a more sober pope in Avignon who sent Rienzi to Rome and dispatched a cardinal to crown Karl.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1352,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who forced the Franciscans and Dominicans to accept gifts and property.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papacy for about 40 years, under French influence.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "Papal capital and site of Karl's peaceful imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Colonna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Roman aristocratic family put on trial by Rienzi.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Roman aristocratic family, archenemy of the Colonna, put on trial by Rienzi.",
+     "dates": []
+    },
+    {
+     "name": "Palazzo Senatorio",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Palace on the Capitoline hill in Rome that the mob set alight to get Rienzi.",
+     "dates": []
+    },
+    {
+     "name": "Richard Wagner",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Composer who made Rienzi's story into his first opera.",
+     "dates": []
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Poet who criticised the pope and begged Karl to bring peace to Italy.",
+     "dates": []
+    },
+    {
+     "name": "St. Bridget of Sweden",
+     "aliases": [
+      "Bridget"
+     ],
+     "type": "PERSON",
+     "description": "Swedish aristocrat who came to Rome in 1350, founded an order of nuns and conveyed a vision criticising Clement.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Franciscans",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Mendicant order respected for poverty, forced by John XXII to accept property.",
+     "dates": []
+    },
+    {
+     "name": "Dominicans",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Mendicant order respected for poverty, forced by John XXII to accept property.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose kings dominated the Avignon papacy.",
+     "dates": []
+    },
+    {
+     "name": "Templars",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order raided at the French king's demand with papal sanction.",
+     "dates": []
+    },
+    {
+     "name": "Venice",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City leading an alliance against Milan that Karl joined.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city ruled by the Visconti, target of a Venetian-led alliance.",
+     "dates": []
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Milan who paid Karl 150,000 gold florins and gave him the iron crown of Lombardy.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that recognised imperial overlordship in exchange for Karl's promised help against Milan.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that made Karl its podesta in exchange for protection against Florence.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where a rebellion endangered Karl and his wife.",
+     "dates": []
+    },
+    {
+     "name": "Imperial coronation of Karl IV (1355)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peaceful coronation of Karl and his wife in Rome on 5 April 1355, performed by the cardinal bishop of Ostia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Cardinal bishop of Ostia",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Unnamed second-ranking papal cardinal sent to Rome to crown Karl.",
+     "dates": []
+    },
+    {
+     "name": "Wittelsbachs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that made peace with Karl.",
+     "dates": []
+    },
+    {
+     "name": "Habsburgs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that made peace with Karl.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Karl's enlarged family possession.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Karl's family possession.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "Brabant"
+     ],
+     "type": "LOCATION",
+     "description": "Karl's family possession.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Constitution of the Holy Roman Empire created by Karl using his power.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire ruled by Karl, who was recognised as emperor.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "had arrested and sent to Avignon",
+     "category": "conflict",
+     "target": "Cola di Rienzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "So Karl had Cola di Rienzi arrested and sent to Avignon."
+    },
+    {
+     "source": "Pope Innocent VI",
+     "predicate": "sent to Rome to oust the aristocrats",
+     "category": "rule_and_office",
+     "target": "Cola di Rienzi",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 44,
+     "evidence": "In 1354 he sent Cola di Rienzi together with a cardinal to Rome"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "put on trial",
+     "category": "conflict",
+     "target": "Colonna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Rienzi made some stirring speeches and put the Colonna and Orsini on trial."
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "put on trial",
+     "category": "conflict",
+     "target": "Orsini",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Rienzi made some stirring speeches and put the Colonna and Orsini on trial."
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "was killed in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Cola di Rienzi fled the building in disguise but was recognised and then horrifically maimed and killed."
+    },
+    {
+     "source": "Richard Wagner",
+     "predicate": "made the story of Rienzi into an opera",
+     "category": "creation",
+     "target": "Cola di Rienzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Richard Wagner made into his first and worst opera"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "forced gifts and property on",
+     "category": "church",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "When John XXII forced them into accepting gifts and property"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "forced gifts and property on",
+     "category": "church",
+     "target": "Dominicans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "When John XXII forced them into accepting gifts and property"
+    },
+    {
+     "source": "Petrarch",
+     "predicate": "criticised the Avignon pope and demanded a return to Rome",
+     "category": "alliance_and_politics",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "One of them was Petrarch and another was St. Bridget of Sweden."
+    },
+    {
+     "source": "St. Bridget of Sweden",
+     "predicate": "came to Rome",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 51,
+     "evidence": "She was a high aristocrat who had come to Rome during the holy year of 1350."
+    },
+    {
+     "source": "St. Bridget of Sweden",
+     "predicate": "relayed a vision rebuking",
+     "category": "church",
+     "target": "Pope Clement VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "God told her to tell Pope Clement"
+    },
+    {
+     "source": "Pope Innocent VI",
+     "predicate": "replaced",
+     "category": "church",
+     "target": "Pope Clement VI",
+     "start_year": 1352,
+     "end_year": 1352,
+     "paragraph": 52,
+     "evidence": "They replaced the worldly pope Clement VI with Innocent VI"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "wrote a letter to",
+     "category": "other",
+     "target": "Petrarch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "He had made that very explicit in a letter he had written to Petrarch."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "joined an alliance led by",
+     "category": "alliance_and_politics",
+     "target": "Venice",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 56,
+     "evidence": "he joined an alliance led by Venice against Milan."
+    },
+    {
+     "source": "Visconti",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "signed a deal with the city’s rulers, the Visconti"
+    },
+    {
+     "source": "Visconti",
+     "predicate": "paid florins and gave the iron crown to",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 56,
+     "evidence": "who handed him 150,000 gold florins and the iron crown of Lombardy"
+    },
+    {
+     "source": "Florence",
+     "predicate": "recognised imperial overlordship of",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 56,
+     "evidence": "he promised help against Milan in exchange for 100,000 florin and recognition of imperial overlordship"
+    },
+    {
+     "source": "Siena",
+     "predicate": "made podesta",
+     "category": "rule_and_office",
+     "target": "Karl IV",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 56,
+     "evidence": "Then he goes to Siena who make Karl their podesta"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "endangered Karl through a rebellion in",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 57,
+     "evidence": "a rebellion in Pisa puts him and his now third wife in mortal danger"
+    },
+    {
+     "source": "Cardinal bishop of Ostia",
+     "predicate": "performed",
+     "category": "participation",
+     "target": "Imperial coronation of Karl IV (1355)",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 60,
+     "evidence": "The cardinal bishop of Ostia, the #2 in the papal hierarchy was dispatched to Rome to do the deed."
+    },
+    {
+     "source": "Pope Innocent VI",
+     "predicate": "dispatched to Rome to crown Karl",
+     "category": "church",
+     "target": "Cardinal bishop of Ostia",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 60,
+     "evidence": "Innocent VI caved in. The cardinal bishop of Ostia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Karl IV (1355)",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 61,
+     "evidence": "he and his wife were crowned following the ancient coronation ordo"
+    },
+    {
+     "source": "Imperial coronation of Karl IV (1355)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 61,
+     "evidence": "for the first time in now 150 years did Rome see a peaceful imperial coronation"
+    },
+    {
+     "source": "Wittelsbachs",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the Wittelsbachs and the Habsburgs had made their peace with him"
+    },
+    {
+     "source": "Habsburgs",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the Wittelsbachs and the Habsburgs had made their peace with him"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "his family possessions, the much enlarged kingdom of Bohemia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the duchies of Luxemburg and Brabant made him the by far richest"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the duchies of Luxemburg and Brabant made him the by far richest"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 63,
+     "evidence": "it was this power he would now use to create what many called the constitution"
+    }
+   ]
+  }
+ ]
+}

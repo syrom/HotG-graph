@@ -1,0 +1,1708 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 142,
+ "title": "Episode 142 – Adolf von Nassau",
+ "url": "https://historyofthegermans.com/2024/03/adolf-von-nassau/",
+ "published": "2024-03-28",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Impecunious count of Nassau chosen as king by the electors after Rudolf's death, later seen as a shadow king.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf von Habsburg",
+      "Rudolf",
+      "king Rudolf I of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King who ruled the realm for 18 years and died in 1291, buried at Speyer.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht",
+      "Albrecht von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Son of Rudolf, duke of Austria, born 1255, passed over by the electors.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "King Wenceslaus II of Bohemia",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, the most powerful prince in the empire, passed over in the election.",
+     "dates": []
+    },
+    {
+     "name": "Edward I of England",
+     "aliases": [
+      "king Edward of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England in whose pay Adolf acted as a mercenary.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig II of Bavaria",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and count Palatine of the Rhine, the only elector Albrecht won over.",
+     "dates": []
+    },
+    {
+     "name": "Duke of Saxony",
+     "aliases": [
+      "the duke of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Elector who wrote to Wenceslaus pledging his vote for 4,500 mark of silver.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "the electors",
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven electors who chose the king and denied the succession from father to son.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop of Mainz, archchancellor in charge of elections, who invited the electors to Frankfurt in November 1291.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop of Cologne, whom Albrecht tried unsuccessfully to win over.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishop of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop opposed by the duke of Saxony in a legal case.",
+     "dates": []
+    },
+    {
+     "name": "Speyer",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Burial place of kings and emperors where Rudolf was interred.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the imperial diet for the election was summoned for May 1292.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Diet of Frankfurt (1292)",
+     "aliases": [
+      "imperial diet in Frankfurt"
+     ],
+     "type": "EVENT",
+     "description": "Electoral diet called by the archbishop of Mainz for May 2nd, 1292 to choose a new king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1292,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Fall of Acre (1291)",
+     "aliases": [
+      "the city of Acre had fallen"
+     ],
+     "type": "EVENT",
+     "description": "Fall of Acre, the last crusader outpost in the Holy Land, to the Muslims.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial principality ruled by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire",
+      "the realm"
+     ],
+     "type": "LOCATION",
+     "description": "The realm whose elective kingship was strengthened by the electors.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "West Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that was formerly elective but became formally hereditary by the end of the 13th century.",
+     "dates": []
+    },
+    {
+     "name": "Philipp II Augustus",
+     "aliases": [
+      "Philipp Augustus"
+     ],
+     "type": "PERSON",
+     "description": "French king under whom the monarchy ceased to be formally elective in the 12th century.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fowler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Elected king in 919, from which the crown was formally elective.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 919,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King who engineered his election through bribery and scheduling.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who to a degree engineered his election.",
+     "dates": []
+    },
+    {
+     "name": "Ruprecht of the Palatinate",
+     "aliases": [
+      "Ruprecht"
+     ],
+     "type": "PERSON",
+     "description": "Later ruler known as Ruprecht \"with the empty pocket\" because he was so poor.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Prince-electors",
+     "predicate": "chose as king",
+     "category": "rule_and_office",
+     "target": "Adolf von Nassau",
+     "start_year": 1292,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the electors chose another, now truly impecunious count, Adolf von Nassau to be king"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "passed over",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "They chose him over Rudolf’s son Albrecht"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "passed over",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "over the overwhelmingly most powerful prince in the empire, King Wenceslaus II of Bohemia"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "served as a mercenary in the pay of",
+     "category": "alliance_and_politics",
+     "target": "Edward I of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Acting as a mercenary in the pay of king Edward of England"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Rudolf’s son Albrecht"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 7,
+     "evidence": "went on his last journey, to Speyer, the burial place of kings and emperors"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "invited the electors to",
+     "category": "rule_and_office",
+     "target": "Imperial Diet of Frankfurt (1292)",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 8,
+     "evidence": "the archbishop of Mainz as archchancellor in charge of elections invites the other electors to an imperial diet in Frankfurt"
+    },
+    {
+     "source": "Imperial Diet of Frankfurt (1292)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 8,
+     "evidence": "an imperial diet in Frankfurt on May 2nd , 1292"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Albrecht, the duke of Austria."
+    },
+    {
+     "source": "Ludwig II of Bavaria",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "was however the only elector he could bring over to his side"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "unsuccessfully courted",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Attempts to get close to the archbishop of Cologne seemingly went nowhere"
+    },
+    {
+     "source": "Duke of Saxony",
+     "predicate": "pledged his vote to",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": 1292,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "he pledged his vote to whoever Wenceslaus chose in exchange for 4,500 mark of silver"
+    },
+    {
+     "source": "Duke of Saxony",
+     "predicate": "was in a legal dispute with",
+     "category": "conflict",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "support in a case he was fighting against the archbishop of Magdeburg"
+    },
+    {
+     "source": "Fall of Acre (1291)",
+     "predicate": "ended the crusader presence in",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 16,
+     "evidence": "in 1291 the city of Acre, the last outpost in the Holy Land itself had fallen"
+    },
+    {
+     "source": "Henry the Fowler",
+     "predicate": "was elected king in",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 10,
+     "evidence": "Since the election of Henry the Fowler in 919"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "engineered his election through",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Konrad III did that and to a degree Frederick Barbarossa."
+    },
+    {
+     "source": "Philipp II Augustus",
+     "predicate": "ruled as the last formally elected king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "had remained at least formally elective until king Philipp Augustus in the 12th century"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "was nicknamed for his poverty and ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "one of them considered so poor he was known as Ruprecht “with the empty pocket”"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht of Habsburg",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke whom the electors refused to choose as king in 1292, and who later reconciled with Adolf of Nassau.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1291,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia, son of Ottokar, who gained the Polish and Hungarian crowns and led a voting block of electors in 1292.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1292,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and father of Wenceslaus II, who claimed to be an independent king after the Nürnberg diet of 1274.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf of Nassau",
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Poor count of Nassau-Weilburg chosen king in 1292 by the electors, who signed many concessions but sought to escape them.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1292,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf of Habsburg",
+      "Rudolf von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Wealthy count who became king and raised his family to imperial princes; predecessor of Adolf.",
+     "dates": []
+    },
+    {
+     "name": "John I of Brabant",
+     "aliases": [
+      "John of Brabant"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Brabant and enemy of the archbishop of Cologne, appointed by Adolf as Vogt for the lower Rhine.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The princes who elected the king and coordinated their votes in blocks, choosing Adolf in 1292.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop and elector who led Adolf's election and extracted promises from him; Adolf fought for him at Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishop and elector who helped choose Adolf and was given two cities in Thuringia.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duke of Saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector duke of Saxony, married to a sister of Albrecht, who voted in a block with Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margrave of Brandenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector margrave of Brandenburg, whose co-ruler was married to a sister of Albrecht, in Wenceslaus's voting block.",
+     "dates": []
+    },
+    {
+     "name": "County Palatine of the Rhine",
+     "aliases": [
+      "count Palatinate on the Rhine",
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector who supported Albrecht in 1292; a new count later married Adolf's daughter and was tied to him by treaties.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French monarchy",
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose monarchy built up power over time, compared with the Empire.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose crown became hereditary in 1198 and was seen as an imperial vassal, with silver found at Kutna Hora.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1198,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the Empire",
+      "regnum Teutonicum",
+      "empire"
+     ],
+     "type": "LOCATION",
+     "description": "The German realm whose royal power was weak but still relevant.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place in Bohemia where silver was found under Wenceslaus II.",
+     "dates": []
+    },
+    {
+     "name": "Nassau-Weilburg",
+     "aliases": [
+      "county of Nassau"
+     ],
+     "type": "LOCATION",
+     "description": "Part of the divided county of Nassau, ruled by Adolf, including Weilburg and Idstein in the Taunus.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Worringen",
+     "aliases": [
+      "battle of Worringen"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Adolf fought on the side of the archbishop of Cologne.",
+     "dates": []
+    },
+    {
+     "name": "Election of Adolf von Nassau (1292)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "The 1292 royal election in which the electors chose Adolf of Nassau instead of Albrecht or Wenceslaus.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1292,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Diet of Nürnberg (1274)",
+     "aliases": [
+      "diet in Nürnberg"
+     ],
+     "type": "EVENT",
+     "description": "Diet whose fall-out saw Ottokar claim to be an independent king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Peace ordinance renewed by Adolf on his travels.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory Wenceslaus might claim back from the Habsburgs, a claim Adolf disregarded after reconciling with Albrecht.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Ottokar’s son Wenceslaus II"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "elected Adolf von Nassau at",
+     "category": "participation",
+     "target": "Election of Adolf von Nassau (1292)",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 40,
+     "evidence": "Mainz and Cologne take the lead and they chose someone broadly linked to both their families, count Adolf of Nassau."
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Adolf von Nassau (1292)",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 40,
+     "evidence": "they chose someone broadly linked to both their families, count Adolf of Nassau."
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "took the lead in",
+     "category": "participation",
+     "target": "Election of Adolf von Nassau (1292)",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 40,
+     "evidence": "Mainz and Cologne take the lead"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "took the lead in",
+     "category": "participation",
+     "target": "Election of Adolf von Nassau (1292)",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 40,
+     "evidence": "Mainz and Cologne take the lead"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "married a sister of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "both Wenceslaus and the duke of Saxony were married to Albrecht’s sisters"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "formed a voting block with",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 36,
+     "evidence": "he had lined up two other electors, the duke of Saxony and the margrave of Brandenburg to vote in a block"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "formed a voting block with",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 36,
+     "evidence": "he had lined up two other electors, the duke of Saxony and the margrave of Brandenburg to vote in a block"
+    },
+    {
+     "source": "County Palatine of the Rhine",
+     "predicate": "planned to vote for",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 39,
+     "evidence": "we have the count Palatinate on the Rhine who is voting for Albrecht"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "fought for the archbishop of Cologne at",
+     "category": "participation",
+     "target": "Battle of Worringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "He had also fought with the Archbishop of Cologne at the battle of Worringen"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "made concessions to",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 43,
+     "evidence": "Adolf promised the archbishop of Cologne to pay him 25,000 mark of silver"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "made concessions to",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 43,
+     "evidence": "Similar arrangements were signed with the archbishop of Mainz who was given two cities in Thuringia"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "made concessions to",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1292,
+     "end_year": 1292,
+     "paragraph": 43,
+     "evidence": "the representatives of the king of Bohemia received the imperial lands around Eger and Pleissen"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "Nassau-Weilburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he was only count of Nassau-Weilburg"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "appointed as Vogt for the lower Rhine",
+     "category": "rule_and_office",
+     "target": "John I of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He entrusted the role of Vogt for the lower Rhine to John of Brabant"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "married his daughter to the ruler of",
+     "category": "family",
+     "target": "County Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "he managed to marry his daughter to the new Count Palatinate on the Rhine"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "renewed",
+     "category": "rule_and_office",
+     "target": "Mainzer Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "heard cases as a judge and renewed the Mainzer Landfrieden"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He reconciled with Albrecht of Habsburg"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "imitated the rise of",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he had seen how count Rudolf von Habsburg raised his family to become imperial princes"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "claimed independence at",
+     "category": "participation",
+     "target": "Diet of Nürnberg (1274)",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 35,
+     "evidence": "the audacity of Ottokar when he claimed to be an independent king"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf",
+      "king Adolf",
+      "Adolf of Nassau"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who bought Wettin claims, was deposed by the electors in 1298 and killed at Göllheim.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Degenerate",
+     "aliases": [
+      "Landgrave Albrecht",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia and margrave of Meissen who fought his family and sold his supposed Wettin inheritance to Adolf.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht of Habsburg",
+      "Albrecht von Habsburg",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria elected king in 1298 by the electors, who defeated Adolf at Göllheim.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1298,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "Wettiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty ruling Meissen, Thuringia and Pleissen, wracked by internal feuds.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose daughter was the wife of Albrecht the Degenerate.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Bitten",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht the Degenerate, who held the Wettin lands and was pushed out by Adolf in 1294.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Diezmann",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Albrecht the Degenerate, who held Wettin lands and was driven out by Adolf in 1294.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Wettin imperial principality, regarded by Wenceslaus of Bohemia as in his zone of influence.",
+     "dates": []
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "Thuringia",
+      "Landgraviate"
+     ],
+     "type": "LOCATION",
+     "description": "Wettin imperial principality that Adolf invaded in 1294.",
+     "dates": []
+    },
+    {
+     "name": "Pleissenland",
+     "aliases": [
+      "land of Pleissen",
+      "Pleissen"
+     ],
+     "type": "LOCATION",
+     "description": "Wettin territory in Albrecht the Degenerate's possessions, in Wenceslaus' perceived zone of influence.",
+     "dates": []
+    },
+    {
+     "name": "Freiberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Site of mines, one of Europe's richest sources of silver, within the Wettin lands.",
+     "dates": []
+    },
+    {
+     "name": "Invasion of Thuringia (1294)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Adolf's royal army invasion that pushed Frederick and Diezmann out of the Wettin lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Edward I of England",
+     "aliases": [
+      "King Edward I of England"
+     ],
+     "type": "PERSON",
+     "description": "English king who fought France and paid Adolf to create a diversion.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm at war with Edward I, whose king also paid Adolf not to attack.",
+     "dates": []
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Ally of Edward I against France.",
+     "dates": []
+    },
+    {
+     "name": "Burgundy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Ally of Edward I against France.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus of Bohemia",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and elector, crowned in Prague in 1297 and wary of Adolf's Thuringian policy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1297,
+       "end_year": 1297
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz",
+      "Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric with interests around Erfurt that led the case against Adolf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Erfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Thuringia where the archbishop of Mainz had important interests.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Wenceslaus II (1297)",
+     "aliases": [
+      "Wenceslaus' much delayed coronation in Prague"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Prague attended by several electors, where deposing Adolf may first have been floated.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1297,
+       "end_year": 1297
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Wenceslaus was crowned in 1297.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duke of saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector duchy whose duke joined the case against Adolf.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraves of Brandenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral margraves who joined the case against Adolf.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric that authorised Mainz to act on its behalf.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral kingdom that authorised Mainz to act on its behalf.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "count palatinate"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector and son-in-law of Adolf who joined the case against him.",
+     "dates": []
+    },
+    {
+     "name": "Deposition of Adolf von Nassau (1298)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Trial in which the electors convicted Adolf and deposed him, electing Albrecht of Habsburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of the planned meeting that did not take place as such.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory from which Albrecht set off in March 1298.",
+     "dates": []
+    },
+    {
+     "name": "Swabia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region crossed by Albrecht and Adolf's armies between Ulm and Breisach.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Battle on 2 July 1298 in which Adolf was killed by Albrecht's men.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Göllheim",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Village near the hill where Albrecht drew up his army.",
+     "dates": []
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "Speyer cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral where Adolf wanted burial and where he now lies.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Later emperor who allowed Adolf's body to be moved to Speyer cathedral.",
+     "dates": []
+    },
+    {
+     "name": "House of Nassau",
+     "aliases": [
+      "counts of Nassau-Weilburg",
+      "house of Nassau"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Adolf's dynasty, which never regained the crown but later produced grand dukes of Luxemburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1890,
+       "end_year": 1890
+      }
+     ]
+    },
+    {
+     "name": "William the Silent",
+     "aliases": [
+      "William of Nassau-Dillenburg",
+      "William of Orange"
+     ],
+     "type": "PERSON",
+     "description": "Cousin-line Nassau born in 1533 who inherited Orange and led the Dutch Protestant rebellion against Spain.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1533,
+       "end_year": 1533
+      }
+     ]
+    },
+    {
+     "name": "Pope",
+     "aliases": [
+      "the pope"
+     ],
+     "type": "PERSON",
+     "description": "placeholder",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "fled to the court of",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he fled to the court of king Adolf"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "They were held by his sons, Frederick the Bitten and Diezmann."
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Diezmann",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "They were held by his sons, Frederick the Bitten and Diezmann."
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "rejected as wife the daughter of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "had rejected his wife, the sole surviving legitimate child of emperor Frederick II"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the House of Wettin collapsed into one of its customary internecine feuds"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "all his vast possessions, the margraviate of Meissen, the Landgraviate of Thuringia"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the margraviate of Meissen, the Landgraviate of Thuringia and the land of Pleissen"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the Landgraviate of Thuringia and the land of Pleissen to his illegitimate son"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "offered to buy Wettin inheritance rights from",
+     "category": "alliance_and_politics",
+     "target": "Albrecht the Degenerate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Adolf treated him kindly and offered to buy his rights on the Wettiner inheritance."
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Invasion of Thuringia (1294)",
+     "start_year": 1294,
+     "end_year": 1294,
+     "paragraph": 49,
+     "evidence": "Adolf invaded at the head of a royal army in 1294"
+    },
+    {
+     "source": "Invasion of Thuringia (1294)",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Frederick the Bitten",
+     "start_year": 1294,
+     "end_year": 1294,
+     "paragraph": 49,
+     "evidence": "pushed Frederick and Diezmann out"
+    },
+    {
+     "source": "Invasion of Thuringia (1294)",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Diezmann",
+     "start_year": 1294,
+     "end_year": 1294,
+     "paragraph": 49,
+     "evidence": "pushed Frederick and Diezmann out"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "paid for a diversion against France",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Adolf was to provide that diversion. The official treaty was all royal alliance and high politics"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "began hostilities with",
+     "category": "conflict",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "King Edward I of England had begun hostilities with France"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "County of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "in alliance with Flanders and Burgundy"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "in alliance with Flanders and Burgundy"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "took money from the king of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "he had also taken money from the king of France as well, this time for not attacking"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "regarded as his zone of influence",
+     "category": "other",
+     "target": "Margraviate of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Meissen and the Pleissenland were areas that Wenceslaus of Bohemia regarded as part of his zone of influence"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "regarded as his zone of influence",
+     "category": "other",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Meissen and the Pleissenland were areas that Wenceslaus of Bohemia regarded as part of his zone of influence"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "had important interests in",
+     "category": "place",
+     "target": "Erfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "important interests in Thuringia around his city of Erfurt"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "replaced the archbishop of Mainz as Landvogt of Thuringia",
+     "category": "conflict",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Adolf replaced him as Landvogt of Thuringia with one of his supporters"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Wenceslaus II (1297)",
+     "start_year": 1297,
+     "end_year": 1297,
+     "paragraph": 55,
+     "evidence": "Wenceslaus’ much delayed coronation in Prague"
+    },
+    {
+     "source": "Coronation of Wenceslaus II (1297)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1297,
+     "end_year": 1297,
+     "paragraph": 55,
+     "evidence": "Wenceslaus’ much delayed coronation in Prague"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "invited Albrecht of Habsburg to voice grievances",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "The archbishop of Mainz had invited Albrecht of Habsburg to voice some grievances"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "opened a case against the king with",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Saxony",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "the archbishop plus the duke of saxony and the margraves of Brandenburg got together to open a case"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "opened a case against the king with",
+     "category": "alliance_and_politics",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "the archbishop plus the duke of saxony and the margraves of Brandenburg got together to open a case"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "authorised to act on its behalf",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "Mainz soon after received authorisation from Cologne and Bohemia to act on their behalf"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "authorised to act on its behalf",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "Mainz soon after received authorisation from Cologne and Bohemia to act on their behalf"
+    },
+    {
+     "source": "Count Palatine of the Rhine",
+     "predicate": "joined the case against",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "even the count palatinate, son-in-law of Adolf joined in"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "led the process of",
+     "category": "participation",
+     "target": "Deposition of Adolf von Nassau (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 56,
+     "evidence": "get together to open a case against the king"
+    },
+    {
+     "source": "Deposition of Adolf von Nassau (1298)",
+     "predicate": "deposed",
+     "category": "rule_and_office",
+     "target": "Adolf von Nassau",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 58,
+     "evidence": "Upon conviction Adolf was deposed"
+    },
+    {
+     "source": "Deposition of Adolf von Nassau (1298)",
+     "predicate": "elected as king",
+     "category": "rule_and_office",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 58,
+     "evidence": "replaced with – drumroll – Albrecht von Habsburg"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "set off from",
+     "category": "place",
+     "target": "Duchy of Austria",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 60,
+     "evidence": "He had set off from Austria in early March 1298"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "marched across",
+     "category": "conflict",
+     "target": "Swabia",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 60,
+     "evidence": "marching all across Swabia, between Ulm and Breisach"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 63,
+     "evidence": "he was felled by one of Albrecht’s men"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "fought and died at",
+     "category": "participation",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 62,
+     "evidence": "Adolf von Nassau who came from the North had to attack uphill"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 63,
+     "evidence": "he was felled by one of Albrecht’s men"
+    },
+    {
+     "source": "Battle of Göllheim (1298)",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Göllheim",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 62,
+     "evidence": "On July 2nd , 1298 Albrecht lined his army up on top of a hill near the village of Göllheim"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "refused to permit burial of Adolf in",
+     "category": "conflict",
+     "target": "Speyer Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Albrecht did not permit the dead king to be buried in Speyer cathedral"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "allowed the transfer of Adolf's body to",
+     "category": "church",
+     "target": "Speyer Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the next emperor Henry VII allowed the transfer and that is where he still lies"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "The counts of Nassau-Weilburg never became kings again."
+    },
+    {
+     "source": "William the Silent",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "The cousins of our king Adolf of Nassau rose even higher. One of them was William of Nassau-Dillenburg"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "was convicted by the pope's rebuke as a sell sword",
+     "category": "church",
+     "target": "Pope",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the pope castigated him for acting not like a king but like a mere sell sword"
+    }
+   ]
+  }
+ ]
+}
