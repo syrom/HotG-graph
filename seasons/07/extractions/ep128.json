@@ -1,0 +1,1264 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 128,
+ "title": "EPISODE 128 – A Chivalric Order",
+ "url": "https://historyofthegermans.com/2023/11/128-2/",
+ "published": "2023-11-30",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Knights of the Hospital of St. Mary of the House of the Germans in Jerusalem",
+      "Hospital of St. Mary of the Germans",
+      "Teutonic Order",
+      "field hospital of the Germans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "German military order that began in 1190 as a field hospital of Bremen and Lübeck merchants at the siege of Acre.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1190,
+       "end_year": 1190
+      },
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First military order, set up in 1119 to protect pilgrims and recognised by the pope in 1139.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1119,
+       "end_year": 1119
+      },
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Knights of St. John",
+      "Hospitallers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order of the hospital of St. John in Jerusalem that gradually turned into a military order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1113,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Peter of Duisburg",
+     "aliases": [
+      "Peter von Duisburg"
+     ],
+     "type": "PERSON",
+     "description": "Priest-brother of the Teutonic Knights who wrote a chronicle of the order in 1326 to 1330.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1326,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Chronicle of Peter of Duisburg",
+     "aliases": [
+      "the chronicle he put together in 1326-1330"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle of the Teutonic Knights that describes the foundation of the order at Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1326,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants helped to found the field hospital before Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants helped to found the field hospital before Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Acre",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Great fortress in the Holy Land where the armies of the Third Crusade gathered and the Teutonic Knights were founded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Siege of Acre",
+     "aliases": [
+      "siege of Acre"
+     ],
+     "type": "EVENT",
+     "description": "Siege during the Third Crusade in which the Teutonic Order began as a field hospital.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1190,
+       "end_year": 1191
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Thuringia",
+     "aliases": [
+      "Konrad",
+      "Landgrave of Thuringia"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia and early grand master who did penance for the destruction of Fritzlar.",
+     "dates": []
+    },
+    {
+     "name": "Fritzlar",
+     "aliases": [
+      "city of Fritzlar"
+     ],
+     "type": "LOCATION",
+     "description": "City captured and destroyed by Konrad of Thuringia, where he later did penance.",
+     "dates": []
+    },
+    {
+     "name": "Nicolaus of Jeroschin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler who told of the penance of Konrad of Thuringia.",
+     "dates": []
+    },
+    {
+     "name": "Chronicle of Nicolaus of Jeroschin",
+     "aliases": [
+      "chronicle by Nicolaus of Jeroschin"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle that tells of the penance of Konrad of Thuringia in Fritzlar.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called for the First Crusade in 1095.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1095
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Crusade of 1095 to 1099 that conquered Jerusalem.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1095,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Holy city conquered by the First Crusade and later lost to Saladin.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [
+      "kingdom of Jerusalem",
+      "crusader state"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader kingdom that struggled to secure its roads.",
+     "dates": []
+    },
+    {
+     "name": "Hugh de Paynes",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "French knight from Champagne who vowed in 1119 to protect pilgrims and founded the Templars.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Baldwin II of Jerusalem",
+     "aliases": [
+      "Baldwin II"
+     ],
+     "type": "PERSON",
+     "description": "King of Jerusalem who gave the Templars quarters on the Temple Mount.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Temple Mount",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Site in Jerusalem of the first quarters of the Templars, near the Al Aqsa Mosque.",
+     "dates": []
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [
+      "St. Bernard of Clairvaux",
+      "Saint Bernard of Clairvaux"
+     ],
+     "type": "PERSON",
+     "description": "Powerful saint who praised the new knighthood of the Templars and encouraged the Second Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1137,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent II",
+     "aliases": [
+      "pope Innocent II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who recognised the Templars as a military religious order in 1139.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1139,
+       "end_year": 1139
+      }
+     ]
+    },
+    {
+     "name": "Hospital of St. John in Jerusalem",
+     "aliases": [
+      "Benedictine monastery of St. John"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hospital for Christian pilgrims rebuilt from 1023 by merchants from Amalfi, origin of the Hospitallers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1023,
+       "end_year": 1113
+      }
+     ]
+    },
+    {
+     "name": "Amalfi",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants obtained the right to rebuild the hospital of St. John.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1023,
+       "end_year": 1023
+      }
+     ]
+    },
+    {
+     "name": "Pope Paschalis II",
+     "aliases": [
+      "pope Paschalis II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who gave the hospital of St. John a new rule in 1113.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1113,
+       "end_year": 1113
+      }
+     ]
+    },
+    {
+     "name": "Raymond du Puy",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "French knight and grand master under whom the Hospitallers turned into a military order.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor during the First Crusade, hostile to Pope Urban II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "King who led the Second Crusade in 1147 and was routed near Dorylaeum.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Second Crusade",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Failed crusade of Konrad III and Louis VII to recover Edessa.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Edessa",
+     "aliases": [
+      "county of Edessa"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader county whose fall caused the Second Crusade.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Dorylaeum",
+     "aliases": [
+      "Dorylaeum"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the army of Konrad III by the sultan of Konya.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Sultanate of Konya",
+     "aliases": [
+      "sultan of Konya",
+      "Konya",
+      "city of Konya"
+     ],
+     "type": "LOCATION",
+     "description": "Turkish realm in Anatolia that routed Konrad III and whose city Barbarossa conquered.",
+     "dates": []
+    },
+    {
+     "name": "Louis VII of France",
+     "aliases": [
+      "Louis VII"
+     ],
+     "type": "PERSON",
+     "description": "King of France with whom Konrad III sought refuge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Damascus",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City attacked without success by the Second Crusade.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "Frederick I, Barbarossa",
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who led a huge army on the Third Crusade and drowned in the river Saleph.",
+     "dates": []
+    },
+    {
+     "name": "Third Crusade",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Crusade of Barbarossa, Philip Augustus and Richard the Lionheart, which besieged Acre.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1190,
+       "end_year": 1191
+      }
+     ]
+    },
+    {
+     "name": "Saleph River",
+     "aliases": [
+      "river Saleph"
+     ],
+     "type": "LOCATION",
+     "description": "River in which Barbarossa drowned.",
+     "dates": []
+    },
+    {
+     "name": "Frederick of Swabia",
+     "aliases": [
+      "duke Frederick of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Son of Barbarossa who led the rest of the imperial army to Acre and may have supported the German hospital.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Philip Augustus of France",
+     "aliases": [
+      "king Philip Augustus of France",
+      "Philip Augustus"
+     ],
+     "type": "PERSON",
+     "description": "King of France on the Third Crusade and arch-enemy of Richard the Lionheart.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of England who insulted the duke of Austria at Acre and was later captured and ransomed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Saladin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Muslim ruler who had taken Jerusalem and most of the crusader state.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "emperor Henry VI",
+      "Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who planned a crusade in 1195 and gave generously to the German hospital.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Pope Celestine III",
+     "aliases": [
+      "pope Celestine III",
+      "Pope Celestine"
+     ],
+     "type": "PERSON",
+     "description": "Pope who took the German hospital under his protection in 1191 and granted it privileges in 1196.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1191,
+       "end_year": 1196
+      }
+     ]
+    },
+    {
+     "name": "Guy of Jerusalem",
+     "aliases": [
+      "King Guy"
+     ],
+     "type": "PERSON",
+     "description": "King who gave the German hospital land and income in Acre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1191,
+       "end_year": 1191
+      }
+     ]
+    },
+    {
+     "name": "Crusade of Henry VI",
+     "aliases": [
+      "a crusade that never happened"
+     ],
+     "type": "EVENT",
+     "description": "Crusade planned by Henry VI from 1195, whose advance guard reached Acre in 1198.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1195,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty whose sponsorship was crucial for the rise of the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "duke of Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose duke was insulted by Richard the Lionheart at Acre.",
+     "dates": []
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Greatest master of the Teutonic Knights, born into a family of ministeriales.",
+     "dates": []
+    },
+    {
+     "name": "Conrad of Würzburg",
+     "aliases": [
+      "Bishop Conrad of Würzburg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop listed by Peter of Duisburg among the princes who praised the hospital.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Peter of Duisburg",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Chronicle of Peter of Duisburg",
+     "start_year": 1326,
+     "end_year": 1330,
+     "paragraph": 6,
+     "evidence": "in the chronicle he put together in 1326-1330"
+    },
+    {
+     "source": "Peter of Duisburg",
+     "predicate": "was a priest-brother of",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Peter von Duisburg a priest-brother of the Teutonic Knights"
+    },
+    {
+     "source": "Chronicle of Peter of Duisburg",
+     "predicate": "described the foundation of",
+     "category": "other",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "described the foundation of the order in the chronicle"
+    },
+    {
+     "source": "Bremen",
+     "predicate": "had merchants who founded",
+     "category": "creation",
+     "target": "Teutonic Knights",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 62,
+     "evidence": "it was some unnamed merchants from Bremen and Lübeck who set up the hospital"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "had merchants who founded",
+     "category": "creation",
+     "target": "Teutonic Knights",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 62,
+     "evidence": "it was some unnamed merchants from Bremen and Lübeck who set up the hospital"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was founded during",
+     "category": "creation",
+     "target": "Siege of Acre",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 60,
+     "evidence": "the year the Teutonic Order is founded, as a field hospital during that famous siege of Acre"
+    },
+    {
+     "source": "Siege of Acre",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Acre",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 6,
+     "evidence": "at a time when the city of Acre was besieged by Christians"
+    },
+    {
+     "source": "Siege of Acre",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 59,
+     "evidence": "Acre is where the armies of the Third Crusade"
+    },
+    {
+     "source": "Konrad of Thuringia",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "an early grand master of the Teutonic Knights, Konrad, the Landgrave of Thuringia"
+    },
+    {
+     "source": "Konrad of Thuringia",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Fritzlar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Konrad had captured and completely destroyed the city of Fritzlar"
+    },
+    {
+     "source": "Konrad of Thuringia",
+     "predicate": "was said to have done penance in",
+     "category": "church",
+     "target": "Fritzlar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "he went to Fritzlar to do penance"
+    },
+    {
+     "source": "Nicolaus of Jeroschin",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Chronicle of Nicolaus of Jeroschin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "according to the chronicle by Nicolaus of Jeroschin"
+    },
+    {
+     "source": "Chronicle of Nicolaus of Jeroschin",
+     "predicate": "told of the penance of",
+     "category": "other",
+     "target": "Konrad of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Here is what happened according to the chronicle by Nicolaus of Jeroschin"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "called for",
+     "category": "church",
+     "target": "First Crusade",
+     "start_year": 1095,
+     "end_year": 1095,
+     "paragraph": 37,
+     "evidence": "Urban II’s call for the First Crusade in 1095"
+    },
+    {
+     "source": "First Crusade",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "But some made it to Jerusalem and even conquered the city"
+    },
+    {
+     "source": "Hugh de Paynes",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Knights Templar",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 41,
+     "evidence": "Hugh de Paynes vowed in 1119 to set up a pilgrim protection service"
+    },
+    {
+     "source": "Baldwin II of Jerusalem",
+     "predicate": "gave quarters to",
+     "category": "alliance_and_politics",
+     "target": "Knights Templar",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 41,
+     "evidence": "Baldwin II was delighted and gave them quarters in a wing of the royal palace"
+    },
+    {
+     "source": "Baldwin II of Jerusalem",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The king of Jerusalem, Baldwin II"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "was first based on",
+     "category": "place",
+     "target": "Temple Mount",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 41,
+     "evidence": "near the Al Aqsa Mosque on the Temple Mount"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "protected pilgrims in",
+     "category": "other",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "permanently manned castles that controlled and secured key pilgrim routes"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "praised",
+     "category": "church",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Two years after Bernard publishes his praise of the Templars"
+    },
+    {
+     "source": "Pope Innocent II",
+     "predicate": "recognised as a military order",
+     "category": "church",
+     "target": "Knights Templar",
+     "start_year": 1139,
+     "end_year": 1139,
+     "paragraph": 47,
+     "evidence": "pope Innocent II recognises them as a military religious order"
+    },
+    {
+     "source": "Amalfi",
+     "predicate": "had merchants who rebuilt",
+     "category": "creation",
+     "target": "Hospital of St. John in Jerusalem",
+     "start_year": 1023,
+     "end_year": 1023,
+     "paragraph": 51,
+     "evidence": "merchants from Amalfi obtained the right to rebuild the hospital"
+    },
+    {
+     "source": "Hospital of St. John in Jerusalem",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "There had been Christian hospitals in Jerusalem since the 7th century"
+    },
+    {
+     "source": "Pope Paschalis II",
+     "predicate": "gave a new rule to",
+     "category": "church",
+     "target": "Hospital of St. John in Jerusalem",
+     "start_year": 1113,
+     "end_year": 1113,
+     "paragraph": 51,
+     "evidence": "In 1113 the hospital congregation was given a new rule by pope Paschalis II"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "grew out of",
+     "category": "creation",
+     "target": "Hospital of St. John in Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Hospitallers gradually transformed into a military order"
+    },
+    {
+     "source": "Raymond du Puy",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Knights Hospitaller",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "It is during his tenure as Grand master that the Hospitallers gradually transformed"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was an enemy of",
+     "category": "conflict",
+     "target": "Pope Urban II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "he is not inclined to help the hateful pope Urban II"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 57,
+     "evidence": "set off in 1147 with a huge army to recapture Edessa"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "encouraged to go on crusade",
+     "category": "church",
+     "target": "Konrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Konrad III – encouraged by the inevitable Bernard of Clairvaux"
+    },
+    {
+     "source": "Second Crusade",
+     "predicate": "aimed to recapture",
+     "category": "conflict",
+     "target": "Edessa",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 57,
+     "evidence": "set off in 1147 with a huge army to recapture Edessa"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Dorylaeum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the imperial army stood no chance against the sultan of Konya"
+    },
+    {
+     "source": "Sultanate of Konya",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Dorylaeum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the imperial army stood no chance against the sultan of Konya"
+    },
+    {
+     "source": "Battle of Dorylaeum",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "That journey ended in Dorylaeum"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "had to seek refuge with Louis VII, the king of France"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "sought refuge with",
+     "category": "alliance_and_politics",
+     "target": "Louis VII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "had to seek refuge with Louis VII, the king of France"
+    },
+    {
+     "source": "Second Crusade",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Damascus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "instead made the stupid decision to attack Damascus"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "One young prince who had been with Konrad during the Second Crusade"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Emperor Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "led an army much larger than his uncle Konrad’s"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Barbarossa led an army much larger than his uncle Konrad’s"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Sultanate of Konya",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "He even conquered the city of Konya"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "drowned in",
+     "category": "place",
+     "target": "Saleph River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the aged emperor took a dip in the river Saleph"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "led by Barbarossa’s son, duke Frederick of Swabia"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Barbarossa’s son, emperor Henry VI"
+    },
+    {
+     "source": "Frederick of Swabia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "urging duke Frederick of Swabia to write to his brother, the emperor Henry VI"
+    },
+    {
+     "source": "Frederick of Swabia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Acre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "duke Frederick of Swabia pressed on further to Acre"
+    },
+    {
+     "source": "Frederick of Swabia",
+     "predicate": "may have supported",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 63,
+     "evidence": "So he may well have given them support"
+    },
+    {
+     "source": "Philip Augustus of France",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Acre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "those of king Philip Augustus of France, Richard the Lionheart of England"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Siege of Acre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "those of king Philip Augustus of France, Richard the Lionheart of England"
+    },
+    {
+     "source": "Philip Augustus of France",
+     "predicate": "was an enemy of",
+     "category": "conflict",
+     "target": "Richard the Lionheart",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "the kingdom of France where his arch-enemy Philip Augustus would have never released him"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "insulted the duke of",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Richard the Lionheart insulted the duke of Austria"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "held for ransom",
+     "category": "conflict",
+     "target": "Richard the Lionheart",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "led to his imprisonment and final ransom by emperor Henry VI"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Jerusalem and the rest of the crusader state had fallen to Saladin"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "took under his protection",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1191,
+     "end_year": 1191,
+     "paragraph": 65,
+     "evidence": "Pope Celestine takes the new hospital under his protection in 1191"
+    },
+    {
+     "source": "Pope Celestine III",
+     "predicate": "granted privileges to",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1196,
+     "end_year": 1196,
+     "paragraph": 65,
+     "evidence": "In 1196 they receive another set of privileges from pope Celestine III"
+    },
+    {
+     "source": "Guy of Jerusalem",
+     "predicate": "gave land and income to",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the hospital receives land and income from King Guy"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "planned",
+     "category": "participation",
+     "target": "Crusade of Henry VI",
+     "start_year": 1195,
+     "end_year": 1195,
+     "paragraph": 65,
+     "evidence": "emperor Henry VI had taken the cross in 1195"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "gave generous donations to",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "the hospital received generous donations from the emperor"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "sponsored",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "This sponsorship by the Hohenstaufen family was crucial"
+    },
+    {
+     "source": "Crusade of Henry VI",
+     "predicate": "sent an advance guard to",
+     "category": "place",
+     "target": "Acre",
+     "start_year": 1198,
+     "end_year": 1198,
+     "paragraph": 65,
+     "evidence": "the advance guard of a crusade that never happened"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "their greatest master, Hermann von Salza, had been Ministeriales"
+    },
+    {
+     "source": "Conrad of Würzburg",
+     "predicate": "was said to have praised",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1190,
+     "end_year": 1190,
+     "paragraph": 61,
+     "evidence": "to Bishop Conrad of Würzburg, all praising the good work being done here"
+    }
+   ]
+  }
+ ]
+}

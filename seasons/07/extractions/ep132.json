@@ -1,0 +1,1738 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 132,
+ "title": "Episode 132 – The Battle on the Ice",
+ "url": "https://historyofthegermans.com/2024/01/battleontheice/",
+ "published": "2024-01-01",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "knight brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that took over the Livonian Sword Brothers and became the dominant force in Livonia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Livonian Order",
+     "aliases": [
+      "the chivalric order in Livonia",
+      "Livonian master"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Livonian branch of the Teutonic Knights under its own master.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land roughly equal to modern Latvia and Estonia, with several centres of power.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Brothers of the Sword",
+     "aliases": [
+      "Livonian Sword Brothers",
+      "Sword Brothers",
+      "Livonian brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order founded by bishop Albrecht of Riga, short of money and destroyed at the river Saule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1222,
+       "end_year": 1236
+      },
+      {
+       "kind": "ended",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Livonians",
+     "aliases": [
+      "Livs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Finnic people after whom Livonia was named.",
+     "dates": []
+    },
+    {
+     "name": "Semigallians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people south of the Daugava who fought the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Curonians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people of Livonia, finally defeated by the order.",
+     "dates": []
+    },
+    {
+     "name": "Estonians",
+     "aliases": [
+      "local Estonian auxiliaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Finnic people of whom many fought as auxiliaries at Lake Peipus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1242,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Selonians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "People of Livonia who went into exile in Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Riga",
+     "aliases": [
+      "bishops of Riga",
+      "archbishop of Riga",
+      "bishop of Riga",
+      "archbishops of Riga"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office that led the conquest of Livonia and at first held two thirds of the land.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht von Buxhoeveden",
+     "aliases": [
+      "bishop Albrecht",
+      "Albrecht von Buxtehude",
+      "Bishop Albrecht",
+      "bishop Albrecht of Riga"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Riga from 1199 to 1229 who led the crusade in Livonia and founded the city and the Sword Brothers.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1199,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Riga",
+     "aliases": [
+      "city of Riga"
+     ],
+     "type": "LOCATION",
+     "description": "City founded in 1201 that became rich from the trade on the Daugava.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Hamburg law",
+     "aliases": [
+      "city laws of Hamburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "City law given to the Hanse merchants of Riga.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse merchants",
+      "Hanse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchants settled in the cities of Livonia who traded with Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Crusade",
+     "aliases": [
+      "crusades into Livonia"
+     ],
+     "type": "EVENT",
+     "description": "Conquest and conversion of Livonia led by the bishops of Riga since the 1180s.",
+     "dates": []
+    },
+    {
+     "name": "Daugava River",
+     "aliases": [
+      "Daugava river",
+      "Daugava"
+     ],
+     "type": "LOCATION",
+     "description": "River lined with fortresses of the Sword Brothers and vital for trade.",
+     "dates": []
+    },
+    {
+     "name": "Tartu",
+     "aliases": [
+      "Dorpat",
+      "Dorpat – modern-day Tartu"
+     ],
+     "type": "LOCATION",
+     "description": "City in Livonia close to Novgorod, seat of a bishop.",
+     "dates": []
+    },
+    {
+     "name": "Revolt of 1222 in Livonia",
+     "aliases": [
+      "a revolt in 1222"
+     ],
+     "type": "EVENT",
+     "description": "Revolt of the peasants squeezed by the Sword Brothers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1222,
+       "end_year": 1222
+      }
+     ]
+    },
+    {
+     "name": "Valdemar II of Denmark",
+     "aliases": [
+      "King Waldemar of Denmark",
+      "king Waldemar",
+      "Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who conquered Northern Estonia.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Danes",
+      "Danish kingdom"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that held Northern Estonia until it sold it to the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Dannebrog",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Danish flag said to have appeared from the heavens during a battle in Estonia.",
+     "dates": []
+    },
+    {
+     "name": "Estonia",
+     "aliases": [
+      "Northern Estonia"
+     ],
+     "type": "LOCATION",
+     "description": "Danish crusader state occupied by the Sword Brothers, returned, and sold to the order in 1365.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "Major city of Danish Estonia.",
+     "dates": []
+    },
+    {
+     "name": "Narva",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Major city of Danish Estonia.",
+     "dates": []
+    },
+    {
+     "name": "Volkwin of the Sword Brothers",
+     "aliases": [
+      "master Folkwin",
+      "master Volkwin"
+     ],
+     "type": "PERSON",
+     "description": "Master of the Sword Brothers who proposed a merger in 1231 and was killed at the river Saule in 1236.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      },
+      {
+       "kind": "death",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who had Livonia inspected and later sent Hermann Balk there.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1231
+      }
+     ]
+    },
+    {
+     "name": "Battle of Saule",
+     "aliases": [
+      "in the mud of the River Saule"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Sword Brothers and Holstein knights by Semigallians and Lithuanians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "Holstein knights",
+      "Holsteiners"
+     ],
+     "type": "LOCATION",
+     "description": "Homeland of the knights who refused to dismount at the river Saule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Mindaugas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the Lithuanians, crowned king in 1252, who turned against the order in 1259.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people who defeated the crusaders at the Saule and at Durbe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of Mindaugas and refuge of Semigallians and Selonians.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who joined the Sword Brothers to the Teutonic Knights; the episode calls him Honorius III by mistake.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Hermann Balk",
+     "aliases": [
+      "Balk"
+     ],
+     "type": "PERSON",
+     "description": "Best man of Hermann von Salza, sent to reorganise Livonia, retired in 1238.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1238
+      }
+     ]
+    },
+    {
+     "name": "Dietrich von Gruningen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Successor of Hermann Balk as Livonian master.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1238,
+       "end_year": 1238
+      }
+     ]
+    },
+    {
+     "name": "Fourth Crusade",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Crusade that conquered Constantinople in 1204.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1204,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Orthodox capital conquered by the Fourth Crusade in 1204.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1204,
+       "end_year": 1204
+      }
+     ]
+    },
+    {
+     "name": "Mongols",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Overlords of most principalities of the Rus by 1239.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Kyivan Rus",
+     "aliases": [
+      "empire of the Kyivan Rus",
+      "Kievan Rus"
+     ],
+     "type": "LOCATION",
+     "description": "Orthodox empire that broke into principalities overrun by the Mongols.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Danyl of Galicia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Prince of what is today western Ukraine who accepted conversion to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Republic of Novgorod",
+     "aliases": [
+      "Novgorod",
+      "great republic of Novgorod"
+     ],
+     "type": "LOCATION",
+     "description": "Rich boyar republic attacked by Swedes and crusaders from 1240.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1243
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Swedes"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose force blocked the Neva and was defeated by Alexander Nevsky.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1240,
+       "end_year": 1240
+      }
+     ]
+    },
+    {
+     "name": "Neva River",
+     "aliases": [
+      "Neva",
+      "Neva river"
+     ],
+     "type": "LOCATION",
+     "description": "River that was the entry point for merchants going to Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Neva",
+     "aliases": [
+      "defeated them on the Neva river"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Alexander Nevsky over the Swedes on July 15th.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1240,
+       "end_year": 1240
+      }
+     ]
+    },
+    {
+     "name": "Alexander Nevsky",
+     "aliases": [
+      "Alexander Yaroslavich",
+      "Nevsky"
+     ],
+     "type": "PERSON",
+     "description": "Second son of the grand prince of Vladimir who defeated the Swedes and the crusaders for Novgorod.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1243
+      }
+     ]
+    },
+    {
+     "name": "Grand Duchy of Vladimir",
+     "aliases": [
+      "grand duke of Vladimir",
+      "grand prince of Vladimir"
+     ],
+     "type": "LOCATION",
+     "description": "Rus principality ruled by the father of Alexander Nevsky.",
+     "dates": []
+    },
+    {
+     "name": "House of Rurik",
+     "aliases": [
+      "Rurik prince"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that provided the overlords of Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Battle on the Ice",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Battle on the frozen Lake Peipus on April 5, 1242, whose scale and meaning are disputed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1242,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Lake Peipus",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Large lake on the border between Estonia and Russia where the Battle on the Ice was fought.",
+     "dates": []
+    },
+    {
+     "name": "Novgorod Chronicle",
+     "aliases": [
+      "Chronicle of Novgorod"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle that reports 400 German dead in the Battle on the Ice.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Rhymed Chronicle",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Chronicle by an unnamed member of the order that reports 20 dead brothers in the Battle on the Ice.",
+     "dates": []
+    },
+    {
+     "name": "William of St. Sabina",
+     "aliases": [
+      "papal legate William of St. Sabina"
+     ],
+     "type": "PERSON",
+     "description": "Papal legate in Livonia who may have coordinated the attack on Novgorod.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1240,
+       "end_year": 1240
+      }
+     ]
+    },
+    {
+     "name": "Crusade against Novgorod",
+     "aliases": [
+      "another crusade set off from Livonia in the direction of Novgorod"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that came within 20 miles of Novgorod and took Pskov.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1240,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Pskov",
+     "aliases": [
+      "city of Pskov"
+     ],
+     "type": "LOCATION",
+     "description": "City south of Novgorod taken by the crusaders and retaken by Alexander Nevsky.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Buxhoeveden",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Bishop of Dorpat and brother of bishop Albrecht, leader of the crusaders in the Battle on the Ice.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1242,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Peace of 1243",
+     "aliases": [
+      "The two sides signed an agreement in 1243"
+     ],
+     "type": "EVENT",
+     "description": "Agreement between Novgorod and Livonia that restored the borders from before 1240.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1243,
+       "end_year": 1243
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Mindaugas",
+     "aliases": [
+      "was crowned as king of Lithuania"
+     ],
+     "type": "EVENT",
+     "description": "Coronation of Mindaugas by a German bishop after he accepted Roman Catholicism.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "Battle of Durbe",
+     "aliases": [
+      "battle of Durbe"
+     ],
+     "type": "EVENT",
+     "description": "Lithuanian victory that also shook the position of the order in Livonia.",
+     "dates": []
+    },
+    {
+     "name": "Gunzelin von Schwerin",
+     "aliases": [
+      "Gunzelin"
+     ],
+     "type": "PERSON",
+     "description": "German adventurer hired by the archbishop of Riga to lead his armies against the order.",
+     "dates": []
+    },
+    {
+     "name": "Montfort",
+     "aliases": [
+      "Starkenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Main fortress of the order in the Holy Land, besieged in 1266 and lost to the Mamluks in 1271.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1271
+      }
+     ]
+    },
+    {
+     "name": "Mamluks",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Rulers of Egypt who took the Starkenburg in 1271.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1271,
+       "end_year": 1271
+      }
+     ]
+    },
+    {
+     "name": "Acre",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Headquarters of the order until 1271; fell in 1291.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Headquarters of the order until 1309.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1271,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Marienburg",
+     "aliases": [
+      "castle of Marienburg"
+     ],
+     "type": "LOCATION",
+     "description": "Magnificent castle in Prussia, seat of the grand master from 1309.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Bishopric of Riga",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Livonian Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the conquest had been led by the bishops and later archbishops of Riga"
+    },
+    {
+     "source": "Livonian Crusade",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "We did cover the crusades into Livonia up until the arrival of the Teutonic Knights"
+    },
+    {
+     "source": "Albrecht von Buxhoeveden",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Riga",
+     "start_year": 1199,
+     "end_year": 1229,
+     "paragraph": 7,
+     "evidence": "Albrecht von Buxhoeveden who held the bishopric for 30 years, from 1199 to 1229"
+    },
+    {
+     "source": "Albrecht von Buxhoeveden",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Livonian Crusade",
+     "start_year": 1199,
+     "end_year": 1229,
+     "paragraph": 7,
+     "evidence": "The man at the centre of this crusade was Albrecht von Buxhoeveden"
+    },
+    {
+     "source": "Albrecht von Buxhoeveden",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Livonian Brothers of the Sword",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "establish his own chivalric order, the Livonian Brothers of the Sword"
+    },
+    {
+     "source": "Albrecht von Buxhoeveden",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Riga",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 11,
+     "evidence": "He founded the city of Riga in 1201"
+    },
+    {
+     "source": "Riga",
+     "predicate": "adopted",
+     "category": "rule_and_office",
+     "target": "Hamburg law",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "gave the Hanse merchants who settled there the city laws of Hamburg"
+    },
+    {
+     "source": "Riga",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Daugava River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "thanks to the trade along the Daugava river became very rich"
+    },
+    {
+     "source": "Livonians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Livonia meant the land of the Livs"
+    },
+    {
+     "source": "Semigallians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Baltic peoples, the Semigallians and Curonians to name the largest groups"
+    },
+    {
+     "source": "Curonians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Baltic peoples, the Semigallians and Curonians to name the largest groups"
+    },
+    {
+     "source": "Estonians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the Finnic peoples, the Estonians and Livonians"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Semigallians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "from where they could control the Semigallians who lived on the southern shore"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "conquered land from",
+     "category": "conflict",
+     "target": "Livonians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "conquered territory from the Livonians and Estonians on the northern shore"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "conquered land from",
+     "category": "conflict",
+     "target": "Estonians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "conquered territory from the Livonians and Estonians on the northern shore"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "built fortresses along",
+     "category": "creation",
+     "target": "Daugava River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "They built a string of fortresses along the Daugava"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "provoked",
+     "category": "conflict",
+     "target": "Revolt of 1222 in Livonia",
+     "start_year": 1222,
+     "end_year": 1222,
+     "paragraph": 20,
+     "evidence": "squeezed their peasants harder and harder which led to a revolt in 1222"
+    },
+    {
+     "source": "Revolt of 1222 in Livonia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Livonia",
+     "start_year": 1222,
+     "end_year": 1222,
+     "paragraph": 20,
+     "evidence": "which led to a revolt in 1222 which was costly to put down"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Waldemar of Denmark had mounted an attack against the Estonians"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Waldemar of Denmark had mounted an attack"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "was said to have received",
+     "category": "other",
+     "target": "Dannebrog",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the iconic Danish flag which had appeared from the heavens during a crucial battle"
+    },
+    {
+     "source": "Albrecht von Buxhoeveden",
+     "predicate": "agreed on zones of influence with",
+     "category": "alliance_and_politics",
+     "target": "Valdemar II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Bishop Albrecht had made a deal with Waldemar delineating their respective spheres of influence"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Sword Brothers took over Estonia"
+    },
+    {
+     "source": "Tallinn",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "its major cities, namely Reval, modern-day Tallinn, and Narva"
+    },
+    {
+     "source": "Narva",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "its major cities, namely Reval, modern-day Tallinn, and Narva"
+    },
+    {
+     "source": "Volkwin of the Sword Brothers",
+     "predicate": "was master of",
+     "category": "rule_and_office",
+     "target": "Livonian Brothers of the Sword",
+     "start_year": 1231,
+     "end_year": 1236,
+     "paragraph": 24,
+     "evidence": "in 1231 master Folkwin of the Sword Brothers proposed a merger"
+    },
+    {
+     "source": "Volkwin of the Sword Brothers",
+     "predicate": "proposed a merger to",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 24,
+     "evidence": "in 1231 master Folkwin of the Sword Brothers proposed a merger with the Teutonic Knights"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "sent inspectors to",
+     "category": "rule_and_office",
+     "target": "Livonia",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 24,
+     "evidence": "Hermann von Salza sent two knights to inspect the situation in Livonia"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 30,
+     "evidence": "As does the master of the Sword Brothers and almost half of the total force"
+    },
+    {
+     "source": "Volkwin of the Sword Brothers",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 30,
+     "evidence": "As does the master of the Sword Brothers and almost half of the total force"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "sent knights to",
+     "category": "participation",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 29,
+     "evidence": "The Holsteiners however refused to get off their horses"
+    },
+    {
+     "source": "Semigallians",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 29,
+     "evidence": "A Semigallian force had appeared and was blocking a ford across the river Saule"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 30,
+     "evidence": "Yes, it is Mindaugas, the great leader of the Lithuanians with a large army"
+    },
+    {
+     "source": "Lithuanians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Saule",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 30,
+     "evidence": "courtesy of the Lithuanians followed by a heroic knightly death in the mud"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "joined to the Teutonic Knights",
+     "category": "church",
+     "target": "Livonian Brothers of the Sword",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "releases them from their vows as Livonian Sword Brothers"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "merged into",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the Livonian Sword Brothers no longer exist but are subsumed into the Teutonic Knights"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "sent to Livonia",
+     "category": "rule_and_office",
+     "target": "Hermann Balk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Hermann von Salza sends his best man, Hermann Balk"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "was master of",
+     "category": "rule_and_office",
+     "target": "Livonian Order",
+     "start_year": null,
+     "end_year": 1238,
+     "paragraph": 33,
+     "evidence": "Hermann Balk retired in 1238 and passes the baton as Livonian master"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "returned to the Danes",
+     "category": "alliance_and_politics",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "He withdraws the Sword Brothers from Northern Estonia and hands it back to the Danes"
+    },
+    {
+     "source": "Dietrich von Gruningen",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Hermann Balk",
+     "start_year": 1238,
+     "end_year": 1238,
+     "paragraph": 33,
+     "evidence": "passes the baton as Livonian master on to Dietrich von Gruningen"
+    },
+    {
+     "source": "Dietrich von Gruningen",
+     "predicate": "was master of",
+     "category": "rule_and_office",
+     "target": "Livonian Order",
+     "start_year": 1238,
+     "end_year": 1238,
+     "paragraph": 33,
+     "evidence": "passes the baton as Livonian master on to Dietrich von Gruningen"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "was a branch of",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "money comes into the chivalric order in Livonia from the vast holdings of the Teutonic Knights"
+    },
+    {
+     "source": "Fourth Crusade",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": 1204,
+     "end_year": 1204,
+     "paragraph": 36,
+     "evidence": "In 1204 the Fourth Crusade had conquered Constantinople"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kyivan Rus",
+     "start_year": null,
+     "end_year": 1239,
+     "paragraph": 36,
+     "evidence": "which by 1239 had largely been overrun by the Mongols"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "blocked",
+     "category": "conflict",
+     "target": "Neva River",
+     "start_year": 1240,
+     "end_year": 1240,
+     "paragraph": 39,
+     "evidence": "They marched down the Finnish coast and blocked the mouth of the Neva River"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of the Neva",
+     "start_year": 1240,
+     "end_year": 1240,
+     "paragraph": 40,
+     "evidence": "recruited an army to confront the Swedes and on July 15th defeated them on the Neva river"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of the Neva",
+     "start_year": 1240,
+     "end_year": 1240,
+     "paragraph": 40,
+     "evidence": "recruited an army to confront the Swedes and on July 15th defeated them on the Neva river"
+    },
+    {
+     "source": "Battle of the Neva",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Neva River",
+     "start_year": 1240,
+     "end_year": 1240,
+     "paragraph": 40,
+     "evidence": "on July 15th defeated them on the Neva river"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "was chosen as prince by",
+     "category": "rule_and_office",
+     "target": "Republic of Novgorod",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 40,
+     "evidence": "In 1236 the chosen prince was Alexander Yaroslavich"
+    },
+    {
+     "source": "Republic of Novgorod",
+     "predicate": "exiled",
+     "category": "conflict",
+     "target": "Alexander Nevsky",
+     "start_year": 1240,
+     "end_year": 1240,
+     "paragraph": 40,
+     "evidence": "he was immediately exiled from the city of Novgorod"
+    },
+    {
+     "source": "Republic of Novgorod",
+     "predicate": "recalled",
+     "category": "alliance_and_politics",
+     "target": "Alexander Nevsky",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 46,
+     "evidence": "hence recalled Alexander Nevsky"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "was a son of the ruler of",
+     "category": "family",
+     "target": "Grand Duchy of Vladimir",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Alexander Yaroslavich, second son of the grand prince of Vladimir"
+    },
+    {
+     "source": "House of Rurik",
+     "predicate": "provided overlords for",
+     "category": "rule_and_office",
+     "target": "Republic of Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "usually whichever Rurik prince was most powerful in the region"
+    },
+    {
+     "source": "William of St. Sabina",
+     "predicate": "may have coordinated",
+     "category": "church",
+     "target": "Crusade against Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "maybe or maybe not coordinated by the papal legate William of St. Sabina"
+    },
+    {
+     "source": "Crusade against Novgorod",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Republic of Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The crusader army drove into Novgorod territory"
+    },
+    {
+     "source": "Crusade against Novgorod",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Pskov",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "place a friendly new governor into the city of Pskov"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "recaptured",
+     "category": "conflict",
+     "target": "Pskov",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 47,
+     "evidence": "Then he moved southwards towards Pskov and took it"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 3,
+     "evidence": "On April 5, 1242 Alexander Nevsky and his men stand on the shore of Lake Peipus"
+    },
+    {
+     "source": "Republic of Novgorod",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "about 6,000 men, mostly professional soldiers from Novgorod"
+    },
+    {
+     "source": "Hermann von Buxhoeveden",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "2,000 men led by the bishop of Dorpat, Hermann von Buxhoeveden"
+    },
+    {
+     "source": "Hermann von Buxhoeveden",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Tartu",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "the bishop of Dorpat, Hermann von Buxhoeveden"
+    },
+    {
+     "source": "Hermann von Buxhoeveden",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Albrecht von Buxhoeveden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Hermann von Buxhoeveden, a brother of bishop Albrecht of Riga"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "the rest is split into Danish knights, crusaders and Teutonic Knights"
+    },
+    {
+     "source": "Estonians",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "They comprise roughly 1,000 Estonian auxiliaries"
+    },
+    {
+     "source": "Kingdom of Denmark",
+     "predicate": "had knights who fought in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 49,
+     "evidence": "the rest is split into Danish knights, crusaders and Teutonic Knights"
+    },
+    {
+     "source": "Battle on the Ice",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Lake Peipus",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 3,
+     "evidence": "On April 5, 1242 Alexander Nevsky and his men stand on the shore of Lake Peipus"
+    },
+    {
+     "source": "Battle on the Ice",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Crusade against Novgorod",
+     "start_year": 1242,
+     "end_year": 1242,
+     "paragraph": 48,
+     "evidence": "Nevsky then led his army to Lake Peipus"
+    },
+    {
+     "source": "Novgorod Chronicle",
+     "predicate": "described",
+     "category": "other",
+     "target": "Battle on the Ice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "The Novgorod Chronicle reports that there was a “great slaughter of Germans and Estonians”"
+    },
+    {
+     "source": "Livonian Rhymed Chronicle",
+     "predicate": "described",
+     "category": "other",
+     "target": "Battle on the Ice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "The Knights’ own chronicler seems to have very different numbers"
+    },
+    {
+     "source": "Livonian Rhymed Chronicle",
+     "predicate": "was written by a member of",
+     "category": "creation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Livonian Rhymed Chronicle written by an unnamed member of the Teutonic Order"
+    },
+    {
+     "source": "Republic of Novgorod",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of 1243",
+     "start_year": 1243,
+     "end_year": 1243,
+     "paragraph": 54,
+     "evidence": "The two sides signed an agreement in 1243 guaranteeing the old borders"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of 1243",
+     "start_year": 1243,
+     "end_year": 1243,
+     "paragraph": 54,
+     "evidence": "The two sides signed an agreement in 1243 guaranteeing the old borders"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "was a loyal vassal of",
+     "category": "alliance_and_politics",
+     "target": "Mongols",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "au contraire he became one of their loyal vassals"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Republic of Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "who all traded extensively with Novgorod where they maintained the Hanse Kontor"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Mindaugas",
+     "start_year": 1252,
+     "end_year": 1252,
+     "paragraph": 60,
+     "evidence": "accepted Roman Catholicism and was crowned as king of Lithuania"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Coronation of Mindaugas",
+     "start_year": 1252,
+     "end_year": 1252,
+     "paragraph": 60,
+     "evidence": "in the presence of the Livonian master"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Lithuania",
+     "start_year": 1252,
+     "end_year": 1252,
+     "paragraph": 60,
+     "evidence": "crowned as king of Lithuania by a German bishop"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "turned against",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 61,
+     "evidence": "The system collapsed in 1259 when Mindaugas’s patience ran out"
+    },
+    {
+     "source": "Battle of Durbe",
+     "predicate": "weakened",
+     "category": "conflict",
+     "target": "Livonian Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the net effect was the same in Livonia as it had been in Prussia"
+    },
+    {
+     "source": "Bishopric of Riga",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The bishop formed an alliance with the now pagan Lithuanians against the order"
+    },
+    {
+     "source": "Bishopric of Riga",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "formed an alliance with the now pagan Lithuanians against the order"
+    },
+    {
+     "source": "Gunzelin von Schwerin",
+     "predicate": "led the armies of",
+     "category": "participation",
+     "target": "Bishopric of Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "hired a German adventurer, Gunzelin von Schwerin to lead his armies"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Riga fell and Gunzelin fled back home"
+    },
+    {
+     "source": "Semigallians",
+     "predicate": "went into exile in",
+     "category": "place",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "The Semigallians and Selonians who survived the conflict went into exile in Lithuania"
+    },
+    {
+     "source": "Selonians",
+     "predicate": "went into exile in",
+     "category": "place",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "The Semigallians and Selonians who survived the conflict went into exile in Lithuania"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Curonians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "The Curonians were indeed defeated"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "bought from Denmark",
+     "category": "rule_and_office",
+     "target": "Estonia",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 64,
+     "evidence": "in 1365 the Danish king sold its holdings to the Teutonic Knights"
+    },
+    {
+     "source": "Mamluks",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Montfort",
+     "start_year": 1271,
+     "end_year": 1271,
+     "paragraph": 65,
+     "evidence": "besieged first in 1266 and then in 1271, when it fell to the Mamluks"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Acre",
+     "start_year": null,
+     "end_year": 1271,
+     "paragraph": 65,
+     "evidence": "the grand master relocated the order’s headquarters from Acre to Venice"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Venice",
+     "start_year": 1271,
+     "end_year": 1309,
+     "paragraph": 65,
+     "evidence": "the grand master relocated the order’s headquarters from Acre to Venice"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Marienburg",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 65,
+     "evidence": "the grand master relocated to Prussia, to the magnificent castle of Marienburg"
+    },
+    {
+     "source": "Danyl of Galicia",
+     "predicate": "was a prince in the former lands of",
+     "category": "rule_and_office",
+     "target": "Kyivan Rus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Some took it like Danyl of Galicia, who ruled over what is today western Ukraine"
+    },
+    {
+     "source": "Kingdom of Denmark",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": 1365,
+     "paragraph": 64,
+     "evidence": "The province was technically part of the Danish kingdom"
+    }
+   ]
+  }
+ ]
+}

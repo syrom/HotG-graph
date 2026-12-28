@@ -1,0 +1,1812 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 130,
+ "title": "EPISODE 130 – The Conquest of Prussia (Part I)",
+ "url": "https://historyofthegermans.com/2023/12/130-2/",
+ "published": "2023-12-15",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "knights",
+      "the order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order that conquered Prussia from 1226 with forts, settlers and crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Masovia",
+     "aliases": [
+      "Duke Konrad",
+      "Duke Conrad",
+      "Conrad of Masovia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Masovia who offered the Kulmerland to the Teutonic Knights after Prussian raids.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1222,
+       "end_year": 1234
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Masovia",
+     "aliases": [
+      "Masovia",
+      "Polish duchies of Masovia"
+     ],
+     "type": "LOCATION",
+     "description": "Polish duchy devastated by the Prussians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1222,
+       "end_year": 1223
+      }
+     ]
+    },
+    {
+     "name": "Kulmerland",
+     "aliases": [
+      "Kulmer Land"
+     ],
+     "type": "LOCATION",
+     "description": "Land offered to the order by Konrad of Masovia and secured by three forts.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [
+      "Old Prussia",
+      "Prussian lands"
+     ],
+     "type": "LOCATION",
+     "description": "Densely forested land between Vistula and Memel with 200,000 to 300,000 people before the conquest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Old Prussians",
+     "aliases": [
+      "Prussians",
+      "Pruzzi",
+      "ancient Prussians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan Baltic people divided into about a dozen tribes who fought the Teutonic Knights.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1206,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Conquest of Prussia",
+     "aliases": [
+      "conquest of Prussia"
+     ],
+     "type": "EVENT",
+     "description": "Conquest of the Prussian lands by the Teutonic Knights that took almost 60 years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1226,
+       "end_year": 1283
+      }
+     ]
+    },
+    {
+     "name": "Vistula River",
+     "aliases": [
+      "Vistula",
+      "Weichsel River",
+      "Vistula River"
+     ],
+     "type": "LOCATION",
+     "description": "River that formed the western border of the Prussian lands and the axis of the conquest.",
+     "dates": []
+    },
+    {
+     "name": "Memel River",
+     "aliases": [
+      "Neman",
+      "Neman or Memel River"
+     ],
+     "type": "LOCATION",
+     "description": "River that formed the eastern border of the Prussian lands.",
+     "dates": []
+    },
+    {
+     "name": "Memel",
+     "aliases": [
+      "Klaipeda"
+     ],
+     "type": "LOCATION",
+     "description": "City at the end of the Curonian Lagoon.",
+     "dates": []
+    },
+    {
+     "name": "Curonians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people who lived beyond the Neman.",
+     "dates": []
+    },
+    {
+     "name": "Vistula Lagoon",
+     "aliases": [
+      "Frisches Haff"
+     ],
+     "type": "LOCATION",
+     "description": "Lagoon that stretches almost from Gdansk to Kaliningrad.",
+     "dates": []
+    },
+    {
+     "name": "Curonian Lagoon",
+     "aliases": [
+      "Kurisches Haff"
+     ],
+     "type": "LOCATION",
+     "description": "Lagoon that stretches up to Memel.",
+     "dates": []
+    },
+    {
+     "name": "Peter of Duisburg",
+     "aliases": [
+      "Peter von Duisburg"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the order who described the religion of the Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Criwe",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Supposed supreme pagan priest of the Prussians, Lithuanians and Livonians, probably invented by Peter of Duisburg.",
+     "dates": []
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people related to the Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Amber Room",
+     "aliases": [
+      "Bernsteinzimmer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Room decorated with 6 tons of amber, given to Peter the Great and lost in Königsberg after 1944.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1944,
+       "end_year": 1944
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Prussia",
+     "aliases": [
+      "King Frederick I of Prussia"
+     ],
+     "type": "PERSON",
+     "description": "King for whom the Amber Room was created.",
+     "dates": []
+    },
+    {
+     "name": "Frederick William I of Prussia",
+     "aliases": [
+      "king Frederick Wilhelm"
+     ],
+     "type": "PERSON",
+     "description": "King of Prussia who gave the Amber Room to Peter the Great.",
+     "dates": []
+    },
+    {
+     "name": "Andreas Schlüter",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Court architect who made the Amber Room.",
+     "dates": []
+    },
+    {
+     "name": "Peter the Great",
+     "aliases": [
+      "Tsar Peter the Great of Russia"
+     ],
+     "type": "PERSON",
+     "description": "Tsar who installed the Amber Room at Tsarskoye Selo.",
+     "dates": []
+    },
+    {
+     "name": "Tsarskoye Selo",
+     "aliases": [
+      "palace of Tsarskoye Selo",
+      "Tsarskoye Selo palace"
+     ],
+     "type": "LOCATION",
+     "description": "Palace near St. Petersburg, home of the Amber Room and of a replica since 2003.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 2003,
+       "end_year": 2003
+      }
+     ]
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [
+      "Königsberg/Kaliningrad",
+      "Kaliningrad"
+     ],
+     "type": "LOCATION",
+     "description": "City whose castle held the stolen Amber Room and was bombed in 1944.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1944,
+       "end_year": 1944
+      }
+     ]
+    },
+    {
+     "name": "Nicolaus of Jeroschin",
+     "aliases": [
+      "Nicolaus von Jeroschin",
+      "Jeroschin"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the order whose account justified the conquest of Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerelia",
+     "aliases": [
+      "Pomerelia"
+     ],
+     "type": "LOCATION",
+     "description": "Polish duchy west of Prussia.",
+     "dates": []
+    },
+    {
+     "name": "House of Piast",
+     "aliases": [
+      "Piast dukes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Polish dynasty that called the crusades of 1222 and 1223.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1222,
+       "end_year": 1223
+      }
+     ]
+    },
+    {
+     "name": "Crusade against the Prussians (1222-1223)",
+     "aliases": [
+      "a crusade the Piast dukes had called in 1222 and 1223"
+     ],
+     "type": "EVENT",
+     "description": "Unsuccessful crusades that provoked the Prussian attacks.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1222,
+       "end_year": 1223
+      }
+     ]
+    },
+    {
+     "name": "Płock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortress on the Vistula, the only one left to Konrad of Masovia.",
+     "dates": []
+    },
+    {
+     "name": "Oliwa Abbey",
+     "aliases": [
+      "Cistercian abbey of Oliva"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great Cistercian abbey burned by the Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who sent the first knights to Prussia and won pope and emperor for the order's claims.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Vogelsang",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "First border castle of the order on the Polish side of the Vistula.",
+     "dates": []
+    },
+    {
+     "name": "Hermann Balk",
+     "aliases": [
+      "Balk"
+     ],
+     "type": "PERSON",
+     "description": "First master of the Teutonic Knights in Prussia, who led the slow and steady conquest from 1230.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1230,
+       "end_year": 1242
+      }
+     ]
+    },
+    {
+     "name": "Thorn",
+     "aliases": [
+      "Toruń",
+      "Toruń/Thorn"
+     ],
+     "type": "LOCATION",
+     "description": "First fort of Hermann Balk in 1231, said to have been built in an oak tree, later a walled city.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1231,
+       "end_year": 1231
+      },
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Drewenz River",
+     "aliases": [
+      "Drewenz river",
+      "Drewenz"
+     ],
+     "type": "LOCATION",
+     "description": "River that flows into the Vistula at Thorn.",
+     "dates": []
+    },
+    {
+     "name": "Marienwerder",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fort founded on the Vistula in 1232.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1232,
+       "end_year": 1232
+      },
+      {
+       "kind": "activity",
+       "start_year": 1232,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Rheden",
+     "aliases": [
+      "Reden"
+     ],
+     "type": "LOCATION",
+     "description": "Fort of 1232 on the Drewenz, one of the three strong brick castles.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1232,
+       "end_year": 1232
+      },
+      {
+       "kind": "activity",
+       "start_year": 1232,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Kulm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that received its rights in 1233 and stayed in the hands of the order during the revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1231,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "emperor Frederick II",
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who confirmed the rights of the order in Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Christian of Prussia",
+     "aliases": [
+      "bishop Christian",
+      "Bishop Christian",
+      "Christian, the bishop of Prussia"
+     ],
+     "type": "PERSON",
+     "description": "Missionary bishop of the Prussians, captured in 1233 and released 5 years later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1233,
+       "end_year": 1238
+      }
+     ]
+    },
+    {
+     "name": "Pope Honorius III",
+     "aliases": [
+      "Pope Honorius"
+     ],
+     "type": "PERSON",
+     "description": "Pope who appointed Christian as bishop to the Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "pope Gregory IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope who confirmed the rights of the order in 1234 and put Prussia under his protection.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1234,
+       "end_year": 1234
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of Rimini",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Charter re-issued in 1235 that guaranteed the order all conquered lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "margrave of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Principality whose margrave supported the campaign of 1236 with crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Pomesanians",
+     "aliases": [
+      "Pomesanian Prussians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe forced to provide river boats to the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Pogesanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe that submitted after it was cut off from the amber coast.",
+     "dates": []
+    },
+    {
+     "name": "Elbing",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City founded by the order at the mouth of the Vistula.",
+     "dates": []
+    },
+    {
+     "name": "Christburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle of the order inland from Elbing.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Brothers of the Sword",
+     "aliases": [
+      "Livonian Sword Brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order in Livonia that was integrated into the Teutonic Order.",
+     "dates": []
+    },
+    {
+     "name": "Riga",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which Hermann Balk sent some of his forces.",
+     "dates": []
+    },
+    {
+     "name": "Kulmer Handfeste",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Charter of 1233 that granted city rights to Kulm and Thorn.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1233,
+       "end_year": 1233
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg law",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "City law on which the rights of Kulm and Thorn were based.",
+     "dates": []
+    },
+    {
+     "name": "Swantopolk of Pomerelia",
+     "aliases": [
+      "duke Swantopolk of Pomerania",
+      "duke Swantopolk of Pomerelia",
+      "Swantopolk"
+     ],
+     "type": "PERSON",
+     "description": "Duke with his capital at Gdansk who allied with the Prussians against the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1242,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Gdansk/Danzig",
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Capital and trading centre of duke Swantopolk.",
+     "dates": []
+    },
+    {
+     "name": "Balga",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortress on the Vistula Lagoon set up in 1239.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Warmians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe suppressed from the fortress of Balga.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Mongols",
+     "aliases": [
+      "Mongol army"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Invaders who defeated Polish and Hungarian armies in 1241.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Battle of Liegnitz",
+     "aliases": [
+      "battle of Liegnitz"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Henry the Pious of Silesia by the Mongols.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Henry the Pious of Silesia",
+     "aliases": [
+      "duke Henry the Pious of Silesia"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose Polish forces were wiped out at Liegnitz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Battle of Mohi",
+     "aliases": [
+      "battle of Mohi"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Hungarian king by the Mongols.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Bela IV of Hungary",
+     "aliases": [
+      "king Bela of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King of Hungary defeated by the Mongols at Mohi.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Republic of Novgorod",
+     "aliases": [
+      "republic of Novgorod"
+     ],
+     "type": "LOCATION",
+     "description": "Republic in conflict with the Teutonic Knights in Livonia.",
+     "dates": []
+    },
+    {
+     "name": "Battle on the Ice",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Defeat of the Teutonic Knights by Alexander Nevsky.",
+     "dates": []
+    },
+    {
+     "name": "Alexander Nevsky",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the forces of Novgorod in the Battle on the Ice.",
+     "dates": []
+    },
+    {
+     "name": "First Prussian revolt",
+     "aliases": [
+      "first Prussian revolt"
+     ],
+     "type": "EVENT",
+     "description": "Revolt of the Prussians with Swantopolk of Pomerelia after the Battle on the Ice.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": null,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Battle of Rheden",
+     "aliases": [
+      "a defeat at Rheden"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Teutonic Knights in 1244.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1244,
+       "end_year": 1244
+      }
+     ]
+    },
+    {
+     "name": "Battle of Krücken",
+     "aliases": [
+      "at Krücken"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Teutonic Knights in 1249.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent IV",
+     "aliases": [
+      "pope Innocent IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called a crusade against Swantopolk and the Prussians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Christburg",
+     "aliases": [
+      "peace of Christburg"
+     ],
+     "type": "EVENT",
+     "description": "Peace of 1249 that gave converted Prussians full rights and limited the power of the order.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "king of Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose king was allowed a crusade against the Samland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Samland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Prussian territory north of the lands of the order.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City promised a share in further conquests.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Konrad of Masovia",
+     "predicate": "offered to the Teutonic Knights",
+     "category": "alliance_and_politics",
+     "target": "Kulmerland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Konrad of Masovia’s offer of the Kulmer Land to the Teutonic Knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Conquest of Prussia",
+     "start_year": 1226,
+     "end_year": 1283,
+     "paragraph": 1,
+     "evidence": "it would take almost 60 years before their new principality of Prussia was fully established"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "resisted",
+     "category": "conflict",
+     "target": "Conquest of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Again and again they rose up, reclaiming their freedom"
+    },
+    {
+     "source": "Conquest of Prussia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "In 1225 when the story of the conquest begins"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 7,
+     "evidence": "the Prussians are settled in the land on the eastern shore of the Vistula"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Vistula River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "on the eastern shore of the Vistula or Weichsel River"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Memel River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "to the Neman or Memel River in the east"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Vistula Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "This shoreline is dominated by two enormous lagoons, the Vistula Lagoon"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Curonian Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "further east the Curonian Lagoon or Kurisches Haff"
+    },
+    {
+     "source": "Memel",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Curonian Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the Curonian Lagoon or Kurisches Haff that goes up to the city of Klaipeda or Memel"
+    },
+    {
+     "source": "Curonians",
+     "predicate": "lived beyond",
+     "category": "place",
+     "target": "Memel River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Beyond the Neman lived the Curonians"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "were related to",
+     "category": "other",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "members of the same linguistic and cultural group as the Lithuanians and Latvians"
+    },
+    {
+     "source": "Peter of Duisburg",
+     "predicate": "described the religion of",
+     "category": "other",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Of their religion the chronicler Peter von Duisburg said"
+    },
+    {
+     "source": "Peter of Duisburg",
+     "predicate": "claimed the existence of",
+     "category": "other",
+     "target": "Criwe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Peter von Duisburg further claims that there was a senior priest figure"
+    },
+    {
+     "source": "Criwe",
+     "predicate": "was said to have been high priest of",
+     "category": "church",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "who exercised ultimate religious authority over Prussians, Lithuanians and Livonians"
+    },
+    {
+     "source": "Amber Room",
+     "predicate": "was created for",
+     "category": "creation",
+     "target": "Frederick I of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "initially created for King Frederick I of Prussia"
+    },
+    {
+     "source": "Andreas Schlüter",
+     "predicate": "made",
+     "category": "creation",
+     "target": "Amber Room",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "this masterpiece by the court architect Andreas Schlüter"
+    },
+    {
+     "source": "Frederick William I of Prussia",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Frederick I of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "His successor, the much less blingy king Frederick Wilhelm"
+    },
+    {
+     "source": "Frederick William I of Prussia",
+     "predicate": "gave away",
+     "category": "alliance_and_politics",
+     "target": "Amber Room",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "gave this masterpiece by the court architect Andreas Schlüter to Tsar Peter the Great"
+    },
+    {
+     "source": "Peter the Great",
+     "predicate": "received",
+     "category": "alliance_and_politics",
+     "target": "Amber Room",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "to Tsar Peter the Great of Russia who installed it"
+    },
+    {
+     "source": "Amber Room",
+     "predicate": "was installed in",
+     "category": "place",
+     "target": "Tsarskoye Selo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "who installed it in the Tsarskoye Selo palace near St. Petersburg"
+    },
+    {
+     "source": "Amber Room",
+     "predicate": "disappeared in",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": 1944,
+     "end_year": 1944,
+     "paragraph": 16,
+     "evidence": "sent back to Königsberg/Kaliningrad where they stored it in cellars underneath the castle"
+    },
+    {
+     "source": "House of Piast",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Crusade against the Prussians (1222-1223)",
+     "start_year": 1222,
+     "end_year": 1223,
+     "paragraph": 21,
+     "evidence": "was a crusade the Piast dukes had called in 1222 and 1223"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Duchy of Masovia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "a brutal border conflict with the Polish duchies of Masovia to the south"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "and Pomerelia to the west"
+    },
+    {
+     "source": "Konrad of Masovia",
+     "predicate": "kept only",
+     "category": "rule_and_office",
+     "target": "Płock",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "only one on the Vistula, known as Płock, was left under his command"
+    },
+    {
+     "source": "Nicolaus of Jeroschin",
+     "predicate": "described the attacks of",
+     "category": "other",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Nicolaus von Jeroschin again"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "burned down",
+     "category": "conflict",
+     "target": "Oliwa Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "burned amongst others, the great Cistercian abbey of Oliva"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "took the fortifications at",
+     "category": "conflict",
+     "target": "Kulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "including the fortifications at Kulm"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "sent seven knights to",
+     "category": "participation",
+     "target": "Conquest of Prussia",
+     "start_year": 1226,
+     "end_year": 1226,
+     "paragraph": 27,
+     "evidence": "send just 7 knights with 70 to 100 squires"
+    },
+    {
+     "source": "Konrad of Masovia",
+     "predicate": "gave the Teutonic Knights a fortress at",
+     "category": "alliance_and_politics",
+     "target": "Vogelsang",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Konrad of Masovia gave them a border fortress on the Polish side of the Vistula River"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Vogelsang",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "They called the castle Vogelsang and here the brothers began the long war"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "sent to Prussia",
+     "category": "rule_and_office",
+     "target": "Hermann Balk",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 30,
+     "evidence": "Hermann von Salza dispatched one of his brothers, a man called Hermann Balk"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "was the first Prussian master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1230,
+     "end_year": 1242,
+     "paragraph": 30,
+     "evidence": "Hermann Balk became the first master of the Teutonic Knights in Prussia"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Conquest of Prussia",
+     "start_year": 1230,
+     "end_year": 1242,
+     "paragraph": 30,
+     "evidence": "would lead the war here and in Livonia for the next 12 years"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Thorn",
+     "start_year": 1231,
+     "end_year": 1231,
+     "paragraph": 37,
+     "evidence": "During his first summer campaign in 1231 he established a fort at Thorn"
+    },
+    {
+     "source": "Thorn",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Vistula River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "at a place where the Drewenz river flows into the Vistula"
+    },
+    {
+     "source": "Thorn",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Drewenz River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "at a place where the Drewenz river flows into the Vistula"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Marienwerder",
+     "start_year": 1232,
+     "end_year": 1232,
+     "paragraph": 38,
+     "evidence": "One 100km along the Vistula where he founds the fort of Marienwerder"
+    },
+    {
+     "source": "Marienwerder",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Vistula River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "One 100km along the Vistula where he founds the fort of Marienwerder"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Rheden",
+     "start_year": 1232,
+     "end_year": 1232,
+     "paragraph": 38,
+     "evidence": "following the Drewenz for about half the distance where he put the next fort at Reden"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "secured",
+     "category": "conflict",
+     "target": "Kulmerland",
+     "start_year": 1232,
+     "end_year": 1232,
+     "paragraph": 38,
+     "evidence": "With these three strategic positions, Balk had secured the Kulmerland"
+    },
+    {
+     "source": "Pope Honorius III",
+     "predicate": "appointed",
+     "category": "church",
+     "target": "Christian of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "This cleric had been appointed as the missionary bishop to the Prussians by Pope Honorius"
+    },
+    {
+     "source": "Christian of Prussia",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "there was someone called Christian, the bishop of Prussia"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Christian of Prussia",
+     "start_year": 1233,
+     "end_year": 1238,
+     "paragraph": 45,
+     "evidence": "bishop Christian was conveniently captured by the Prussians in 1233"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "confirmed the rights of",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1234,
+     "end_year": 1234,
+     "paragraph": 46,
+     "evidence": "In 1234 he persuaded pope Gregory IX to confirm the Order’s rights in the Kulmer Land"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "persuaded",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory IX",
+     "start_year": 1234,
+     "end_year": 1234,
+     "paragraph": 46,
+     "evidence": "In 1234 he persuaded pope Gregory IX to confirm"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of Rimini",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 46,
+     "evidence": "He re-issued the Golden Bull of Rimini"
+    },
+    {
+     "source": "Golden Bull of Rimini",
+     "predicate": "granted Prussia to",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 46,
+     "evidence": "guaranteed the order the ownership of all conquered lands"
+    },
+    {
+     "source": "Margraviate of Meissen",
+     "predicate": "sent crusaders to",
+     "category": "participation",
+     "target": "Conquest of Prussia",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 48,
+     "evidence": "supported by the margrave of Meissen and his army of crusaders"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Pomesanians",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 48,
+     "evidence": "They force the Pomesanian Prussians to provide them with large river boats"
+    },
+    {
+     "source": "Pomesanians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "They force the Pomesanian Prussians to provide them"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Elbing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the mouth of the Vistula where they founded Elbing"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Christburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "From there they moved further inland and established Christburg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Pogesanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "at which point they too submitted to the order"
+    },
+    {
+     "source": "Pogesanians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "That cut the next tribe, the Pogesanians off"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "sent forces to",
+     "category": "participation",
+     "target": "Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Hermann Balk could send some of his forces north to Riga"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "merged into",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the Livonian Sword Brothers who had just been integrated into the Teutonic Order"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Kulmer Handfeste",
+     "start_year": 1233,
+     "end_year": 1233,
+     "paragraph": 50,
+     "evidence": "in 1233 when Hermann Balk issued the Kulmer Handfeste"
+    },
+    {
+     "source": "Kulmer Handfeste",
+     "predicate": "granted city rights to",
+     "category": "rule_and_office",
+     "target": "Kulm",
+     "start_year": 1233,
+     "end_year": 1233,
+     "paragraph": 50,
+     "evidence": "granting city rights to Kulm and Thorn based on Magdeburg law"
+    },
+    {
+     "source": "Kulmer Handfeste",
+     "predicate": "granted city rights to",
+     "category": "rule_and_office",
+     "target": "Thorn",
+     "start_year": 1233,
+     "end_year": 1233,
+     "paragraph": 50,
+     "evidence": "granting city rights to Kulm and Thorn based on Magdeburg law"
+    },
+    {
+     "source": "Kulmer Handfeste",
+     "predicate": "was based on",
+     "category": "creation",
+     "target": "Magdeburg law",
+     "start_year": 1233,
+     "end_year": 1233,
+     "paragraph": 50,
+     "evidence": "granting city rights to Kulm and Thorn based on Magdeburg law"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "had his capital at",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "duke Swantopolk of Pomerania, whose capital and main trading centre was Gdansk/Danzig"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "duke Swantopolk of Pomerelia had had enough of his cousins"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Balga",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 52,
+     "evidence": "In 1239 the crusaders established Balga on the Vistula Lagoon"
+    },
+    {
+     "source": "Balga",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Vistula Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "In 1239 the crusaders established Balga on the Vistula Lagoon"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Warmians",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 52,
+     "evidence": "as a fortress to suppress the Warmians"
+    },
+    {
+     "source": "Warmians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Warmians, another one of the 11 Prussian tribes"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Liegnitz",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 54,
+     "evidence": "they wiped out the Polish forces of duke Henry the Pious of Silesia at the battle of Liegnitz"
+    },
+    {
+     "source": "Henry the Pious of Silesia",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Liegnitz",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 54,
+     "evidence": "they wiped out the Polish forces of duke Henry the Pious of Silesia at the battle of Liegnitz"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mohi",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 54,
+     "evidence": "the forces of king Bela of Hungary at the battle of Mohi"
+    },
+    {
+     "source": "Bela IV of Hungary",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Mohi",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 54,
+     "evidence": "the forces of king Bela of Hungary at the battle of Mohi"
+    },
+    {
+     "source": "Alexander Nevsky",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Alexander Nevsky leading the forces of the Republic defeated an army of the Teutonic Knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Alexander Nevsky leading the forces of the Republic defeated an army of the Teutonic Knights"
+    },
+    {
+     "source": "Republic of Novgorod",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle on the Ice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Alexander Nevsky leading the forces of the Republic"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "launched",
+     "category": "conflict",
+     "target": "First Prussian revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The Prussians also sensed that duke Konrad of Masovia and the other Polish dukes were too weak"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "First Prussian revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "so he allied with the Prussians"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "so he allied with the Prussians"
+    },
+    {
+     "source": "First Prussian revolt",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "What turned the situation from challenging to existential for the Teutonic Knights in Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Rheden",
+     "start_year": 1244,
+     "end_year": 1244,
+     "paragraph": 57,
+     "evidence": "In 1244 the knights suffered a defeat at Rheden"
+    },
+    {
+     "source": "Battle of Rheden",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rheden",
+     "start_year": 1244,
+     "end_year": 1244,
+     "paragraph": 57,
+     "evidence": "In 1244 the knights suffered a defeat at Rheden"
+    },
+    {
+     "source": "Battle of Rheden",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "First Prussian revolt",
+     "start_year": 1244,
+     "end_year": 1244,
+     "paragraph": 57,
+     "evidence": "In 1244 the knights suffered a defeat at Rheden"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Krücken",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 57,
+     "evidence": "and in 1249 at Krücken"
+    },
+    {
+     "source": "Battle of Krücken",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "First Prussian revolt",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 57,
+     "evidence": "and in 1249 at Krücken"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "called a crusade against",
+     "category": "church",
+     "target": "Swantopolk of Pomerelia",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 60,
+     "evidence": "convince pope Innocent IV to call a crusade against Swantopolk and the Prussians"
+    },
+    {
+     "source": "Treaty of Christburg",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "First Prussian revolt",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 65,
+     "evidence": "The peace of Christburg puts an end to the first Prussian revolt"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Christburg",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 62,
+     "evidence": "The complex negotiations ended with the Treaty of Christburg in 1249"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Christburg",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 61,
+     "evidence": "which forced the Prussians to the table as well"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "took part in the negotiations of",
+     "category": "participation",
+     "target": "Treaty of Christburg",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 61,
+     "evidence": "Swantopolk was ready to negotiate"
+    },
+    {
+     "source": "Treaty of Christburg",
+     "predicate": "allowed a crusade by",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Norway",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 62,
+     "evidence": "they had to tolerate a crusade by the king of Norway against the Samland"
+    },
+    {
+     "source": "Samland",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the Samland, the Prussian territory north of their recent acquisitions"
+    },
+    {
+     "source": "Treaty of Christburg",
+     "predicate": "promised a share of conquests to",
+     "category": "alliance_and_politics",
+     "target": "Lübeck",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 62,
+     "evidence": "give the citizens of Lübeck and the Polish princes shares in any further conquests"
+    }
+   ]
+  }
+ ]
+}

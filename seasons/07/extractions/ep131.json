@@ -1,0 +1,1909 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 131,
+ "title": "Episode 131 – The Conquest of Prussia (Part II)",
+ "url": "https://historyofthegermans.com/2023/12/131-2/",
+ "published": "2023-12-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "Teutonic brothers",
+      "the order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that completed the conquest of Prussia after two more decades of revolt and devastation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Old Prussians",
+     "aliases": [
+      "Prussians",
+      "local population"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Baltic people subdued by the order, many of whom were killed, emigrated or assimilated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land of the Old Prussians, under undisputed control of the order after the last revolts.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Conquest of Prussia",
+     "aliases": [
+      "conquest of Prussia"
+     ],
+     "type": "EVENT",
+     "description": "Conquest of the Prussian lands, completed with the defeat of the Nadrovians, Scalovians and Sudovians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1226,
+       "end_year": 1283
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Christburg",
+     "aliases": [
+      "peace of Christburg"
+     ],
+     "type": "EVENT",
+     "description": "Peace of 1249 that ended the first Prussian revolt and gave converted Prussians civil rights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "First Prussian revolt",
+     "aliases": [
+      "first Prussian revolt"
+     ],
+     "type": "EVENT",
+     "description": "Revolt of seven years supported by Swantopolk of Pomerelia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1242,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Swantopolk of Pomerelia",
+     "aliases": [
+      "duke Swantopolk of Pomerelia",
+      "Duke Swantopolk of Pomerelia"
+     ],
+     "type": "PERSON",
+     "description": "Duke who supported the first Prussian revolt to protect the trade of Gdansk.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1269,
+       "end_year": 1269
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig/Gdansk"
+     ],
+     "type": "LOCATION",
+     "description": "Main city of duke Swantopolk.",
+     "dates": []
+    },
+    {
+     "name": "Vistula Lagoon",
+     "aliases": [
+      "Frisches Haff"
+     ],
+     "type": "LOCATION",
+     "description": "Lagoon whose entrance was controlled from the Samland.",
+     "dates": []
+    },
+    {
+     "name": "Curonian Lagoon",
+     "aliases": [
+      "Kurische Haff"
+     ],
+     "type": "LOCATION",
+     "description": "Lagoon divided from the Vistula Lagoon by the Samland.",
+     "dates": []
+    },
+    {
+     "name": "Samland",
+     "aliases": [
+      "Sambia"
+     ],
+     "type": "LOCATION",
+     "description": "Peninsula of great strategic importance between the two lagoons, conquered in 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Sambians",
+     "aliases": [
+      "Sambian people"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe of the Samland that submitted to Ottokar II and later joined the second uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Haakon IV of Norway",
+     "aliases": [
+      "king Haakon of Norway",
+      "king Haakon IV",
+      "Haakon IV",
+      "King Haakon"
+     ],
+     "type": "PERSON",
+     "description": "King of Norway who planned a crusade into the Samland but never came.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that depended on grain from the Hanse cities.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities that supplied Norway with grain and controlled its stockfish trade.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "King Ottokar II of Bohemia",
+      "Ottokar",
+      "King Ottokar of Bohemia",
+      "king Ottokar"
+     ],
+     "type": "PERSON",
+     "description": "Powerful king of Bohemia and duke of Austria who led the crusade into the Samland in 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled by Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Habsburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ambitious rival of Ottokar II for the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Crusade into the Samland",
+     "aliases": [
+      "a surprise attack into Sambia"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of Ottokar II in 1254 that forced the Sambians to submit.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Otto of Brandenburg",
+     "aliases": [
+      "Margrave Otto of Brandenburg"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who served as marshal of Ottokar II on the crusade of 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Heinrich of Kulm",
+     "aliases": [
+      "Bishop Heinrich of Kulm"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who preached for the crusade of 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Anselm of Warmia",
+     "aliases": [
+      "Lord Anselm"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Warmia who preached for the crusade of 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Bruno of Olmütz",
+     "aliases": [
+      "Bishop Bruno of Olmütz"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who preached for the crusade of 1254.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Nicolaus of Jeroschin",
+     "aliases": [
+      "Nicolaus von Jeroschin"
+     ],
+     "type": "PERSON",
+     "description": "Priest of the order who described the conquest of Prussia a hundred years later.",
+     "dates": []
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle built on a hill in the Samland and named in honour of king Ottokar, never taken by the Prussians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Balga",
+     "aliases": [
+      "castle of Balga"
+     ],
+     "type": "LOCATION",
+     "description": "Main fortress on the Vistula Lagoon founded in 1239, later captured in the second uprising.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1239,
+       "end_year": 1239
+      }
+     ]
+    },
+    {
+     "name": "Natangians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe between Balga and the Samland that led the second uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Warmians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe that attacked Balga and joined the second uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Barthians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe that attacked Balga and besieged Bartenstein.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1239,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Kreuzburg",
+     "aliases": [
+      "castle of Kreuzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the order in the land of the Natangians, lost in 1263.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1263,
+       "end_year": 1263
+      }
+     ]
+    },
+    {
+     "name": "Bartenstein",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle in the land of the Barthians that was given up after a siege of four years.",
+     "dates": []
+    },
+    {
+     "name": "Braunsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle and city in Warmia looted in the second uprising.",
+     "dates": []
+    },
+    {
+     "name": "Heilsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle in Warmia abandoned by its starving garrison.",
+     "dates": []
+    },
+    {
+     "name": "Defeat in Natangia (1249)",
+     "aliases": [
+      "took brutal revenge in 1249"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of a force of 54 brothers by the Natangians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Heinrich III of Schwarzburg",
+     "aliases": [
+      "Heinrich III, count of Schwarzburg"
+     ],
+     "type": "PERSON",
+     "description": "Count who campaigned through the pagan parts of Prussia in 1251.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Pogesanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe that fought on alone after 1273 and was devastated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Pomesanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe subdued early that supplied auxiliaries to the order.",
+     "dates": []
+    },
+    {
+     "name": "Nadrovians",
+     "aliases": [
+      "Nadrovia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe conquered from 1274.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Scalovians",
+     "aliases": [
+      "Scalovia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prussian tribe around modern Klaipeda whose land was left deserted.",
+     "dates": []
+    },
+    {
+     "name": "Sudovians",
+     "aliases": [
+      "Sudovia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most powerful Prussian tribe, which resisted for almost a decade before part of it emigrated to Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Baltic people united by Mindaugas who supported the Prussian uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm united by Mindaugas, refuge of many Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Mindaugas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King who united the Lithuanians and converted to Roman Catholicism in 1250.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1219,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Livonian Brothers of the Sword",
+     "aliases": [
+      "Livonian Sword Brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order in Livonia that by the 1250s was integrated into the Teutonic Order.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Order",
+     "aliases": [
+      "Livonian Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Livonian branch of the Teutonic Knights.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Karšuva",
+     "aliases": [
+      "Karšuva"
+     ],
+     "type": "LOCATION",
+     "description": "Castle set up in 1259 deep inside Lithuanian territory.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Dünaburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle of the Livonian knights that cut Lithuania off from Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Durbe",
+     "aliases": [
+      "battle of Durbe"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of an army of the order by the Lithuanians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Volrad Mirabilis",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Commander of Natangia and Warmia who burned his Prussian guests alive at Lenzenburg.",
+     "dates": []
+    },
+    {
+     "name": "Lenzenburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle where Volrad Mirabilis burned the leaders of the neighbouring tribes.",
+     "dates": []
+    },
+    {
+     "name": "Second Prussian uprising",
+     "aliases": [
+      "second Prussian uprising",
+      "second Prussian rebellion"
+     ],
+     "type": "EVENT",
+     "description": "Uprising of thirteen years in which the Prussian tribes chose their own military leaders.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1260,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Henry Monte",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the Natangians, famous for the second Prussian uprising.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Mamluk Sultan Baibars",
+     "aliases": [
+      "Baibars"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who attacked what was left of the crusader states in the 1260s.",
+     "dates": []
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Holy city that fell in 1244.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1244,
+       "end_year": 1244
+      }
+     ]
+    },
+    {
+     "name": "Montfort",
+     "aliases": [
+      "Starkenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Main fortress of the order in the Holy Land.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Pokarwen",
+     "aliases": [
+      "at Pokarwen"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the order by the Natangians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1261,
+       "end_year": 1261
+      }
+     ]
+    },
+    {
+     "name": "Christburg",
+     "aliases": [
+      "city of Christburg"
+     ],
+     "type": "LOCATION",
+     "description": "City burned in the second uprising.",
+     "dates": []
+    },
+    {
+     "name": "Miligedo",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Famous fighter of the garrison of Bartenstein who survived a trap but was killed in the end.",
+     "dates": []
+    },
+    {
+     "name": "County of Jülich",
+     "aliases": [
+      "count of Jülich"
+     ],
+     "type": "LOCATION",
+     "description": "County whose count led the crusaders who relieved Königsberg.",
+     "dates": []
+    },
+    {
+     "name": "Mestwin of Pomerelia",
+     "aliases": [
+      "Mestwin"
+     ],
+     "type": "PERSON",
+     "description": "Son and successor of Swantopolk who allied with the Prussians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1269,
+       "end_year": 1269
+      }
+     ]
+    },
+    {
+     "name": "Marienwerder",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle that fell in the second uprising.",
+     "dates": []
+    },
+    {
+     "name": "Rheden",
+     "aliases": [
+      "Rehden"
+     ],
+     "type": "LOCATION",
+     "description": "Castle that fell in the second uprising.",
+     "dates": []
+    },
+    {
+     "name": "Kulm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that was besieged but held out.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "margrave of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Principality whose margrave led a large crusade in 1272.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1272,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Ragnit",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Main castle of the Scalovians with a fishpond inside its walls.",
+     "dates": []
+    },
+    {
+     "name": "Skumantas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the Sudovians who finally gave up and converted.",
+     "dates": []
+    },
+    {
+     "name": "Kulmer Handfeste",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Laws issued by Hermann Balk in 1233 to attract colonists.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1233,
+       "end_year": 1233
+      }
+     ]
+    },
+    {
+     "name": "Hermann Balk",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Master who issued the Kulmer Handfeste in 1233.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1233,
+       "end_year": 1233
+      }
+     ]
+    },
+    {
+     "name": "Prussian Bible",
+     "aliases": [
+      "a bible in the Prussian language"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bible in the Prussian language published as late as 1700.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1700,
+       "end_year": 1700
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Treaty of Christburg",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "First Prussian revolt",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 1,
+     "evidence": "the peace of Christburg in 1249 to put an end to the first Prussian revolt"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Christburg",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 1,
+     "evidence": "the Teutonic Knights had signed the peace of Christburg in 1249"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "First Prussian revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "with the help of duke Swantopolk of Pomerelia"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "had his main city at",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "his main city, the city of Danzig/Gdansk"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Conquest of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "To complete the story of the conquest we have to go a bit further beyond 1273"
+    },
+    {
+     "source": "Conquest of Prussia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the conquest of Prussia resulted in the killing of a horrifically large number of Prussians"
+    },
+    {
+     "source": "Samland",
+     "predicate": "was located between the lagoons with",
+     "category": "place",
+     "target": "Vistula Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the Frisches Haff or Vistula Lagoon from the Kurische Haff or Curonian Lagoon"
+    },
+    {
+     "source": "Samland",
+     "predicate": "was located between the lagoons with",
+     "category": "place",
+     "target": "Curonian Lagoon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the Frisches Haff or Vistula Lagoon from the Kurische Haff or Curonian Lagoon"
+    },
+    {
+     "source": "Haakon IV of Norway",
+     "predicate": "was allowed a crusade by",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Christburg",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 7,
+     "evidence": "had to promise not to interfere with a planned crusade by king Haakon of Norway into Samland"
+    },
+    {
+     "source": "Haakon IV of Norway",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "a planned crusade by king Haakon of Norway"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "controlled the main export of",
+     "category": "other",
+     "target": "Kingdom of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the Hanse cities which supplied most of the grain and controlled Norway’s main export, stockfish"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Crusade into the Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 12,
+     "evidence": "launched a surprise attack into Sambia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 9,
+     "evidence": "They had secured the support of one of Europe’s most powerful princes, King Ottokar II of Bohemia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Ottokar was not only king of Bohemia but also duke of Austria"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Ottokar was not only king of Bohemia but also duke of Austria"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Rudolf of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "into conflict with another extremely ambitious man, Rudolf of Habsburg"
+    },
+    {
+     "source": "Crusade into the Samland",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Sambians",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 12,
+     "evidence": "persecuted and killed so many of the Sambian people that they offered hostages"
+    },
+    {
+     "source": "Crusade into the Samland",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 9,
+     "evidence": "In 1254 the Teutonic Knights felt both legally and logistically able to take the Samland"
+    },
+    {
+     "source": "Sambians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Samland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "captured a castle there from the Sambians"
+    },
+    {
+     "source": "Otto of Brandenburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Crusade into the Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 11,
+     "evidence": "Margrave Otto of Brandenburg came with him as his marshal on this campaign"
+    },
+    {
+     "source": "Heinrich of Kulm",
+     "predicate": "preached for",
+     "category": "church",
+     "target": "Crusade into the Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 11,
+     "evidence": "Bishop Heinrich of Kulm and a bishop of Warmia called Lord Anselm"
+    },
+    {
+     "source": "Anselm of Warmia",
+     "predicate": "preached for",
+     "category": "church",
+     "target": "Crusade into the Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 11,
+     "evidence": "Bishop Heinrich of Kulm and a bishop of Warmia called Lord Anselm"
+    },
+    {
+     "source": "Bruno of Olmütz",
+     "predicate": "preached for",
+     "category": "church",
+     "target": "Crusade into the Samland",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 11,
+     "evidence": "Bishop Bruno of Olmütz arrived too"
+    },
+    {
+     "source": "Nicolaus of Jeroschin",
+     "predicate": "described",
+     "category": "other",
+     "target": "Crusade into the Samland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Here is Nicolaus von Jeroschin, truly impressed by the man and his army"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "advised the building of",
+     "category": "creation",
+     "target": "Königsberg",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 12,
+     "evidence": "marched on to the hill where Königsberg now stands and advised the brothers to build a castle"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "in his honour called it Königsberg, literally the King’s mount"
+    },
+    {
+     "source": "Königsberg",
+     "predicate": "was named after",
+     "category": "other",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "in his honour called it Königsberg, literally the King’s mount"
+    },
+    {
+     "source": "Königsberg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Samland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "building a new castle on that hill in Samland king Ottokar had indicated"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Balga",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 14,
+     "evidence": "in 1239 when the crusaders established the fort of Balga on the Vistula Lagoon"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Balga",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 14,
+     "evidence": "The Natangians, together with the neighbouring Warmians and Barthians attacked the fort"
+    },
+    {
+     "source": "Warmians",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Balga",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 14,
+     "evidence": "The Natangians, together with the neighbouring Warmians and Barthians attacked the fort"
+    },
+    {
+     "source": "Barthians",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Balga",
+     "start_year": 1239,
+     "end_year": 1239,
+     "paragraph": 14,
+     "evidence": "The Natangians, together with the neighbouring Warmians and Barthians attacked the fort"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Kreuzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the Teutonic Knights erected the castle of Kreuzburg in the land of the Natangians"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Bartenstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Bartenstein, Wiesenburg and Rösselin in the land of the Barthians"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Braunsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Braunsberg and Heilsberg in Warmia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Heilsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Braunsberg and Heilsberg in Warmia"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Defeat in Natangia (1249)",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 15,
+     "evidence": "The Natangians took brutal revenge in 1249"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Defeat in Natangia (1249)",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 15,
+     "evidence": "A contingent of 54 brothers"
+    },
+    {
+     "source": "Heinrich III of Schwarzburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Conquest of Prussia",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 16,
+     "evidence": "in 1251 Heinrich III, count of Schwarzburg, fought the length and breadth of the Prussian lands"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Natangians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Natangians completely gave up their insolence and fighting"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Barthians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "From this time the Pomesanians, Warmians, Barthians and Natangians completely gave up"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Sambians, the Warmians, the Pogesanians, the Barthians and the Natangians"
+    },
+    {
+     "source": "Warmians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Sambians, the Warmians, the Pogesanians, the Barthians and the Natangians"
+    },
+    {
+     "source": "Barthians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Sambians, the Warmians, the Pogesanians, the Barthians and the Natangians"
+    },
+    {
+     "source": "Sambians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Sambians, the Warmians, the Pogesanians, the Barthians and the Natangians"
+    },
+    {
+     "source": "Pogesanians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Sambians, the Warmians, the Pogesanians, the Barthians and the Natangians"
+    },
+    {
+     "source": "Nadrovians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the three Prussian tribes expecting to be next on the list, the Nadrovians, Scalovians and Sudovians"
+    },
+    {
+     "source": "Scalovians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the three Prussian tribes expecting to be next on the list, the Nadrovians, Scalovians and Sudovians"
+    },
+    {
+     "source": "Sudovians",
+     "predicate": "were a tribe of",
+     "category": "membership",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the three Prussian tribes expecting to be next on the list, the Nadrovians, Scalovians and Sudovians"
+    },
+    {
+     "source": "Pomesanians",
+     "predicate": "supplied auxiliaries to",
+     "category": "participation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "they were ready to serve in the order’s forces"
+    },
+    {
+     "source": "Pogesanians",
+     "predicate": "supplied auxiliaries to",
+     "category": "participation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "they were ready to serve in the order’s forces"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "united",
+     "category": "rule_and_office",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Lithuanians had been united by their King, Mindaugas"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Lithuania",
+     "start_year": 1250,
+     "end_year": 1250,
+     "paragraph": 21,
+     "evidence": "by 1250s he had become recognised as the ruler of a territory roughly the size of modern Lithuania"
+    },
+    {
+     "source": "Livonian Brothers of the Sword",
+     "predicate": "merged into",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Livonian Sword Brothers who by now are integrated into the Teutonic Order"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Karšuva",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 23,
+     "evidence": "In 1259 the Livonian and Prussian knights decided to establish a new castle at Karšuva"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Karšuva",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 23,
+     "evidence": "In 1259 the Livonian and Prussian knights decided to establish a new castle at Karšuva"
+    },
+    {
+     "source": "Karšuva",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "a new castle at Karšuva, deep inside Lithuanian territory"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Dünaburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the Livonian Knights also erected Dünaburg"
+    },
+    {
+     "source": "Lithuanians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Durbe",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 25,
+     "evidence": "That entire army was wiped out at the battle of Durbe"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Durbe",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 25,
+     "evidence": "That entire army was wiped out at the battle of Durbe"
+    },
+    {
+     "source": "Volrad Mirabilis",
+     "predicate": "burned his guests in",
+     "category": "conflict",
+     "target": "Lenzenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "he had his guests locked inside the dining hall and set fire to it"
+    },
+    {
+     "source": "Volrad Mirabilis",
+     "predicate": "was a commander of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the commander of Natangia and Warmia invited the leaders of the neighbouring tribes"
+    },
+    {
+     "source": "Volrad Mirabilis",
+     "predicate": "helped to trigger",
+     "category": "conflict",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 27,
+     "evidence": "Either or both of these events triggered the second Prussian uprising in 1260"
+    },
+    {
+     "source": "Battle of Durbe",
+     "predicate": "helped to trigger",
+     "category": "conflict",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 27,
+     "evidence": "Either or both of these events triggered the second Prussian uprising in 1260"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "launched",
+     "category": "conflict",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 27,
+     "evidence": "triggered the second Prussian uprising in 1260"
+    },
+    {
+     "source": "Second Prussian uprising",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 39,
+     "evidence": "By now the situation was even worse than during the previous revolt"
+    },
+    {
+     "source": "Sambians",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "Each of the tribes, the Sambians, the Warmians"
+    },
+    {
+     "source": "Warmians",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "Each of the tribes, the Sambians, the Warmians"
+    },
+    {
+     "source": "Pogesanians",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "the Pogesanians, the Barthians and the Natangians, chose one amongst them"
+    },
+    {
+     "source": "Barthians",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "the Pogesanians, the Barthians and the Natangians, chose one amongst them"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1260,
+     "end_year": 1273,
+     "paragraph": 27,
+     "evidence": "the Pogesanians, the Barthians and the Natangians, chose one amongst them"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "chose as leader",
+     "category": "rule_and_office",
+     "target": "Henry Monte",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 27,
+     "evidence": "The Natangians chose Henry Monte, who became famous throughout this campaign"
+    },
+    {
+     "source": "Henry Monte",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "The Natangians chose Henry Monte, who became famous throughout this campaign"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Second Prussian uprising",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "they could count on the support from Mindaugas"
+    },
+    {
+     "source": "Mamluk Sultan Baibars",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Montfort",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "The order’s main fortress in the Holy Land, the Starkenburg needed reinforcements"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its main fortress at",
+     "category": "place",
+     "target": "Montfort",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "The order’s main fortress in the Holy Land, the Starkenburg"
+    },
+    {
+     "source": "Natangians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pokarwen",
+     "start_year": 1261,
+     "end_year": 1261,
+     "paragraph": 31,
+     "evidence": "inflicted a serious defeat on the order at Pokarwen in 1261"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Pokarwen",
+     "start_year": 1261,
+     "end_year": 1261,
+     "paragraph": 31,
+     "evidence": "inflicted a serious defeat on the order at Pokarwen in 1261"
+    },
+    {
+     "source": "Battle of Pokarwen",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1261,
+     "end_year": 1261,
+     "paragraph": 31,
+     "evidence": "inflicted a serious defeat on the order at Pokarwen in 1261"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Balga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Balga was captured and looted"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Braunsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "so were the castle and city of Braunsberg"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Kreuzburg",
+     "start_year": 1263,
+     "end_year": 1263,
+     "paragraph": 32,
+     "evidence": "Kreuzburg fell in 1263"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "burned down",
+     "category": "conflict",
+     "target": "Christburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The city of Christburg too was burned"
+    },
+    {
+     "source": "Barthians",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Bartenstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "The Barthians attacked with 1,300 men and built three huge siege engines"
+    },
+    {
+     "source": "Miligedo",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Bartenstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "There was one of the defenders, a man called Miligedo"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "besieged without success",
+     "category": "conflict",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the only one of the new forts built since 1249 that withstood a Prussian siege"
+    },
+    {
+     "source": "County of Jülich",
+     "predicate": "had a count who relieved",
+     "category": "conflict",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "thanks to a crusader army led by the count of Jülich"
+    },
+    {
+     "source": "Swantopolk of Pomerelia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Mestwin of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Swantopolk of Pomerelia had died and was succeeded by his son Mestwin"
+    },
+    {
+     "source": "Mestwin of Pomerelia",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Old Prussians",
+     "start_year": 1269,
+     "end_year": 1269,
+     "paragraph": 38,
+     "evidence": "Mestwin resumed his father’s previous policies and allied with the Prussians"
+    },
+    {
+     "source": "Mestwin of Pomerelia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Prussian uprising",
+     "start_year": 1269,
+     "end_year": 1269,
+     "paragraph": 38,
+     "evidence": "Together they attacked the long-pacified regions of Pomesania and even the Kulmerland"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Marienwerder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Marienwerder fell and even Rehden could not hold out"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Rheden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Marienwerder fell and even Rehden could not hold out"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "besieged without success",
+     "category": "conflict",
+     "target": "Kulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Kulm was besieged but held"
+    },
+    {
+     "source": "Margraviate of Meissen",
+     "predicate": "had a margrave who devastated",
+     "category": "conflict",
+     "target": "Warmians",
+     "start_year": 1272,
+     "end_year": 1272,
+     "paragraph": 40,
+     "evidence": "a large crusade led by the margrave of Meissen hit better weather and devastated the lands of the Warmians"
+    },
+    {
+     "source": "Margraviate of Meissen",
+     "predicate": "had a margrave who devastated",
+     "category": "conflict",
+     "target": "Natangians",
+     "start_year": 1272,
+     "end_year": 1272,
+     "paragraph": 40,
+     "evidence": "devastated the lands of the Warmians and Natangians"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "devastated the land of",
+     "category": "conflict",
+     "target": "Pogesanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "launched an attack on Pogesania, devastating the whole country"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "recaptured",
+     "category": "conflict",
+     "target": "Heilsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "During this campaign they also captured the castle at Heilsberg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Nadrovians",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 55,
+     "evidence": "In 1274 the brothers took their main castles and killed the men"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Scalovians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "At the same time the order also conquered Scalovia"
+    },
+    {
+     "source": "Scalovians",
+     "predicate": "had their main castle at",
+     "category": "place",
+     "target": "Ragnit",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Their main castle was Ragnit"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Sudovians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "This war against the Sudovians lasted for almost a decade"
+    },
+    {
+     "source": "Skumantas",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Sudovians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the Sudovians who under their leader Skumantas kept up their resistance"
+    },
+    {
+     "source": "Sudovians",
+     "predicate": "partly emigrated to",
+     "category": "place",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "the remaining Sudovians took what was left of their possessions and emigrated to Lithuania"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "rose again against",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": 1286,
+     "end_year": 1295,
+     "paragraph": 61,
+     "evidence": "two more forlorn attempts to overthrow the Teutonic Knights in 1286 and 1295"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Kulmer Handfeste",
+     "start_year": 1233,
+     "end_year": 1233,
+     "paragraph": 62,
+     "evidence": "the laws that Hermann Balk had issued in 1233"
+    },
+    {
+     "source": "Prussian Bible",
+     "predicate": "was published for",
+     "category": "creation",
+     "target": "Old Prussians",
+     "start_year": 1700,
+     "end_year": 1700,
+     "paragraph": 62,
+     "evidence": "as late as 1700 a bible in the Prussian language was published"
+    }
+   ]
+  }
+ ]
+}
