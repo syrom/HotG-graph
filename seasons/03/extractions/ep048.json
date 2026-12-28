@@ -1,0 +1,2198 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 48,
+ "title": "Episode 48 - Conrad's Conundrum",
+ "url": "https://historyofthegermans.com/2026/01/episode-48-conrads-conundrum/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Conrad III",
+     "aliases": [
+      "Konrad III",
+      "Conrad",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Weak king who took the cross to gain authority.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [
+      "Bernard of Clairvaux",
+      "St. Bernard",
+      "Bernard"
+     ],
+     "type": "PERSON",
+     "description": "Preacher who brought France and Germany into the Second Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion"
+     ],
+     "type": "PERSON",
+     "description": "Young duke of Saxony who claimed Bavaria again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Gertrud of Supplinburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mother of Henry the Lion, married to Henry Jasomirgott and dead by 1144.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1142
+      }
+     ]
+    },
+    {
+     "name": "Henry Jasomirgott",
+     "aliases": [
+      "Henry Jasomirgott"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and margrave of Austria, in constant feuds.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Conrad I of Zähringen",
+     "aliases": [
+      "Konrad von Zähringen",
+      "duke Konrad of Zähringen"
+     ],
+     "type": "PERSON",
+     "description": "Loyal supporter of Conrad III attacked by Barbarossa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "Zähringer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nominal dukes in Baden and German-speaking Switzerland.",
+     "dates": []
+    },
+    {
+     "name": "Zähringen Castle",
+     "aliases": [
+      "castle of Zähringen"
+     ],
+     "type": "LOCATION",
+     "description": "Castle above Freiburg taken by Barbarossa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [
+      "Freiburg"
+     ],
+     "type": "LOCATION",
+     "description": "City below Zähringen Castle where Bernard preached.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "duke Frederick of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Conrad III, dead before the crusade set out.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      },
+      {
+       "kind": "death",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Largest stem duchy, almost independent under the Welf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy fought over by Henry Jasomirgott and Welf VI.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Otto of Freising",
+     "aliases": [
+      "Otto of Freising"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who saw the feuds as a sign of the antichrist and joined the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Albero of Trier",
+     "aliases": [
+      "Albero archbishop of Trier",
+      "Albero"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop in a long feud over St. Maximin's Abbey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "St. Maximin's Abbey",
+     "aliases": [
+      "abbey of St. Maximin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich abbey fought over by Trier and Namur.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "County of Namur",
+     "aliases": [
+      "count of Namur"
+     ],
+     "type": "LOCATION",
+     "description": "County of Albero's enemy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Lower Lothringia",
+     "aliases": [
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose title was by now ceremonial.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishops of Hamburg-Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See in dispute with Henry the Lion over Stade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "County of Stade",
+     "aliases": [
+      "Stade"
+     ],
+     "type": "LOCATION",
+     "description": "Rich inheritance occupied by Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Margrave always at war with someone.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Regensburg",
+     "aliases": [
+      "bishop of Regensburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See in a brutal feud with the duke of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Area laid waste in the feud.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Welf VI",
+     "aliases": [
+      "Welf VI"
+     ],
+     "type": "PERSON",
+     "description": "Uncle of Henry the Lion who claimed Bavaria and took the cross.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Frederick",
+      "young Frederick",
+      "Barbarossa",
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of both Conrad III and Welf VI, who joined the Welf feud and became duke of Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Judith of Bavaria",
+     "aliases": [
+      "Judith"
+     ],
+     "type": "PERSON",
+     "description": "Welf mother of Frederick Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Black",
+     "aliases": [
+      "Henry the Black"
+     ],
+     "type": "PERSON",
+     "description": "Welf duke and grandfather of Frederick Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Proud",
+     "aliases": [
+      "Henry the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Judith.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen",
+      "Waiblinger",
+      "Staufer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that called itself Waiblinger after its matriarch.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Very ancient family of Barbarossa's mother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenbergs",
+      "Babenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Half-brothers favoured by Conrad III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Waiblingen",
+     "aliases": [
+      "Agnes of Waiblingen"
+     ],
+     "type": "PERSON",
+     "description": "Matriarch of the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Father of Agnes of Waiblingen.",
+     "dates": []
+    },
+    {
+     "name": "House of Salian",
+     "aliases": [
+      "Salian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that stressed descent from a maternal line.",
+     "dates": []
+    },
+    {
+     "name": "Gisela of Swabia",
+     "aliases": [
+      "Gertrud, wife of Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Conrad II, who traced her line to Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "First Salian ruler.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Son of Conrad II.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor claimed by the Salians.",
+     "dates": []
+    },
+    {
+     "name": "House of Baux",
+     "aliases": [
+      "counts of le Baux",
+      "lords of the mighty castle"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Lords appointed counts of Provence by Conrad III and beaten.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "County of Provence",
+     "aliases": [
+      "Provence"
+     ],
+     "type": "LOCATION",
+     "description": "County lost to the counts of Barcelona.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "House of Barcelona",
+     "aliases": [
+      "counts of Barcelona"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts who won Provence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Italian communes",
+     "aliases": [
+      "emerging city states"
+     ],
+     "type": "ORGANIZATION",
+     "description": "City states in almost permanent war with each other.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1140,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Nuremberg",
+     "aliases": [
+      "Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "City favoured by Conrad III as his residence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Imperial chancellery",
+     "aliases": [
+      "imperial chancellery"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office re-established to recover royal rights.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1142,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Bertha of Sulzbach",
+     "aliases": [
+      "Bertha"
+     ],
+     "type": "PERSON",
+     "description": "Sister-in-law of Conrad III, adopted as his daughter to marry the Byzantine emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Emperor John II Komnenos",
+     "aliases": [
+      "John II Komnenos",
+      "John II"
+     ],
+     "type": "PERSON",
+     "description": "Capable Byzantine emperor.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Emperor Manuel I Komnenos",
+     "aliases": [
+      "Manuel"
+     ],
+     "type": "PERSON",
+     "description": "Youngest son of John II who unexpectedly became emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Emperor Alexios I Komnenos",
+     "aliases": [
+      "Alexios"
+     ],
+     "type": "PERSON",
+     "description": "Capable Byzantine emperor.",
+     "dates": []
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantium",
+      "Byzantine Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire in revival after the First Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Lands of Matilda",
+     "aliases": [
+      "lands of Matilda of Tuscany",
+      "lands of Matilda"
+     ],
+     "type": "LOCATION",
+     "description": "Italian inheritance that was hard to control.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome",
+      "city of Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City run by a commune that had thrown out the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent II",
+     "aliases": [
+      "Innocent II"
+     ],
+     "type": "PERSON",
+     "description": "Pope beaten and captured by Roger II.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Roger II of Sicily",
+     "aliases": [
+      "Roger of Sicily",
+      "Roger II",
+      "King Roger II of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "King who controlled southern Italy up to the Roman campagna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1139,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pope Lucius II",
+     "aliases": [
+      "Lucius II"
+     ],
+     "type": "PERSON",
+     "description": "Luckless pope driven out by the Romans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Commune of Rome",
+     "aliases": [
+      "commune"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Self-government of the Romans with a new Senate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Giordano Pierleoni",
+     "aliases": [
+      "Giordano Pierleoni"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Roman commune.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Pope Anaclet II, antipope",
+     "aliases": [
+      "Pope Anaclet II"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Giordano Pierleoni.",
+     "dates": []
+    },
+    {
+     "name": "Fall of Edessa",
+     "aliases": [
+      "fall of Edessa"
+     ],
+     "type": "EVENT",
+     "description": "Capture of the crusader city by Zengi, which shocked the West.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "County of Edessa",
+     "aliases": [
+      "Edessa",
+      "county of Edessa"
+     ],
+     "type": "LOCATION",
+     "description": "Exposed crusader state in the north-east.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Principality of Antioch",
+     "aliases": [
+      "Antioch",
+      "principality of Antioch"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader state under Norman rulers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [
+      "Kingdom of Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "Main crusader state.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1099,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "County of Tripoli",
+     "aliases": [
+      "county of Tripoli"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader state on the coast of the Levant.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Zengi",
+     "aliases": [
+      "Zengi"
+     ],
+     "type": "PERSON",
+     "description": "Emir of Mosul who took Edessa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Nur ad-Din",
+     "aliases": [
+      "Nur Ed Din"
+     ],
+     "type": "PERSON",
+     "description": "Son of Zengi who destroyed Edessa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Mandylion of Edessa",
+     "aliases": [
+      "Mandylion"
+     ],
+     "type": "ARTIFACT",
+     "description": "Icon held at Edessa, called the first Greek icon.",
+     "dates": []
+    },
+    {
+     "name": "Melisende of Jerusalem",
+     "aliases": [
+      "Melisende"
+     ],
+     "type": "PERSON",
+     "description": "Queen who asked the pope for help.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1145
+      }
+     ]
+    },
+    {
+     "name": "Pope Eugene III",
+     "aliases": [
+      "Eugenius III",
+      "Pope Eugenius",
+      "Eugenius"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called the crusade while shut out of Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [
+      "First Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that captured Jerusalem.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1096,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Second Crusade",
+     "aliases": [
+      "great campaign"
+     ],
+     "type": "EVENT",
+     "description": "Crusade led by Conrad III and Louis VII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order in the Holy Land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Hospitallers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Military order in the Holy Land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1144,
+       "end_year": 1144
+      }
+     ]
+    },
+    {
+     "name": "Almohads",
+     "aliases": [
+      "Almohads"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New dynasty in Muslim Spain and Morocco.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Louis VII of France",
+     "aliases": [
+      "Louis VII"
+     ],
+     "type": "PERSON",
+     "description": "Pious king who was the first to take up the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Eleanor of Aquitaine",
+     "aliases": [
+      "Eleanor of Aquitaine"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Louis VII, later of Henry II of England.",
+     "dates": []
+    },
+    {
+     "name": "Henry II of England",
+     "aliases": [
+      "Henry II of England"
+     ],
+     "type": "PERSON",
+     "description": "Later husband of Eleanor of Aquitaine.",
+     "dates": []
+    },
+    {
+     "name": "Meeting at Vézelay",
+     "aliases": [
+      "meeting in Vezelay"
+     ],
+     "type": "EVENT",
+     "description": "Sermon of Bernard that set off a rush to take the cross.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Radulf, Cistercian preacher",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Fanatical Cistercian who incited massacres of Jews.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Rhineland massacres of 1146",
+     "aliases": [
+      "massacres of Jews"
+     ],
+     "type": "EVENT",
+     "description": "Attacks on Jews in the Rhineland that Bernard stopped.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City where Bernard ended the pogrom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "type": "LOCATION",
+     "description": "Place of Bernard's first meeting with Conrad.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Speyer",
+     "aliases": [
+      "Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Conrad took the cross at Christmas 1146.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Wendish Crusade",
+     "aliases": [
+      "crusade against the Slavs in the north",
+      "Baltic crusades"
+     ],
+     "type": "EVENT",
+     "description": "Crusade against the Slavs in the north allowed instead of Jerusalem.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Arnold of Brescia",
+     "aliases": [
+      "Arnaldo of Brescia"
+     ],
+     "type": "PERSON",
+     "description": "Preacher holding court in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "Sibylline oracles",
+     "aliases": [
+      "Sibylline oracles"
+     ],
+     "type": "ARTIFACT",
+     "description": "Mix of prophecies that may have led Bernard to choose Conrad.",
+     "dates": []
+    },
+    {
+     "name": "Prester John",
+     "aliases": [
+      "Prester John"
+     ],
+     "type": "PERSON",
+     "description": "Legendary Christian ruler in India and Persia, first mentioned by Otto of Freising.",
+     "dates": []
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "Planned stop on the route of the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Land on the route of the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Steven Runciman",
+     "aliases": [
+      "Steven Runciman"
+     ],
+     "type": "PERSON",
+     "description": "Historian who put the army at 20,000 men.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Gertrud of Supplinburg",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Henry Jasomirgott",
+     "start_year": 1142,
+     "end_year": 1142,
+     "paragraph": 4,
+     "evidence": "Henry’s mother marries the current duke of Bavaria, Henry Jasomirgott, to seal the peace"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1142,
+     "end_year": 1147,
+     "paragraph": 4,
+     "evidence": "the duke of Saxony, Henry the Lion"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1142,
+     "end_year": 1147,
+     "paragraph": 5,
+     "evidence": "Henry Jasomirgott, margrave of Austria and duke of Bavaria"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "even his own brother, duke Frederick of Swabia"
+    },
+    {
+     "source": "Albero of Trier",
+     "predicate": "fought a feud over",
+     "category": "conflict",
+     "target": "St. Maximin's Abbey",
+     "start_year": 1140,
+     "end_year": 1147,
+     "paragraph": 7,
+     "evidence": "the count of Namur over the rich abbey of St. Maximin"
+    },
+    {
+     "source": "Albero of Trier",
+     "predicate": "fought a feud against",
+     "category": "conflict",
+     "target": "County of Namur",
+     "start_year": 1140,
+     "end_year": 1147,
+     "paragraph": 7,
+     "evidence": "a prolonged feud between our friend Albero archbishop of Trier and the count of Namur"
+    },
+    {
+     "source": "Albero of Trier",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "even though Albero was one of Konrad’s closest advisers"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "County of Stade",
+     "start_year": 1144,
+     "end_year": 1147,
+     "paragraph": 8,
+     "evidence": "the young duke Henry the Lion from occupying the lands of Stade"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "claimed",
+     "category": "conflict",
+     "target": "County of Stade",
+     "start_year": 1144,
+     "end_year": 1147,
+     "paragraph": 8,
+     "evidence": "a feud between the archbishops of Hamburg-Bremen and the duke of Saxony over the rich inheritance"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "fought a feud against",
+     "category": "conflict",
+     "target": "Henry the Lion",
+     "start_year": 1144,
+     "end_year": 1147,
+     "paragraph": 8,
+     "evidence": "a feud between the archbishops of Hamburg-Bremen and the duke of Saxony over the rich inheritance"
+    },
+    {
+     "source": "Bishopric of Regensburg",
+     "predicate": "fought a feud against",
+     "category": "conflict",
+     "target": "Henry Jasomirgott",
+     "start_year": 1140,
+     "end_year": 1147,
+     "paragraph": 9,
+     "evidence": "a brutal feud between the bishop of Regensburg and the duke Henry Jasomirgott"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "fought a feud against",
+     "category": "conflict",
+     "target": "Henry Jasomirgott",
+     "start_year": 1142,
+     "end_year": 1147,
+     "paragraph": 10,
+     "evidence": "again between the duke Henry Jasomirgott and Welf VI, uncle of Henry the Lion"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "again between the duke Henry Jasomirgott and Welf VI, uncle of Henry the Lion"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1142,
+     "end_year": 1147,
+     "paragraph": 10,
+     "evidence": "the duchy should now by right be his"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Welf VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Frederick joined his maternal uncle Welf VI in his fight against the duke of Bavaria"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Henry Jasomirgott",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Frederick joined his maternal uncle Welf VI in his fight against the duke of Bavaria"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Conrad’s nephew, Frederick, son of the current duke of Swabia"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "On his father’s side he was a nephew of king Konrad III"
+    },
+    {
+     "source": "Judith of Bavaria",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his mother was Judith, daughter of Henry the Black"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Judith of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his mother was Judith, daughter of Henry the Black"
+    },
+    {
+     "source": "Judith of Bavaria",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Henry the Proud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "sister of Henry the Proud and aunt of Henry the Lion"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "made young Frederick a nephew of Welf VI and a cousin of Henry the Lion"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "made young Frederick a nephew of Welf VI and a cousin of Henry the Lion"
+    },
+    {
+     "source": "Judith of Bavaria",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "She was a Welf which made young Frederick a nephew of Welf VI"
+    },
+    {
+     "source": "Agnes of Waiblingen",
+     "predicate": "gave her name to",
+     "category": "family",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "more often called Waiblinger after their matriarch Agnes of Waiblingen"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Agnes of Waiblingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the daughter of emperor Henry IV and mother of Konrad III"
+    },
+    {
+     "source": "Agnes of Waiblingen",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Conrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the daughter of emperor Henry IV and mother of Konrad III"
+    },
+    {
+     "source": "Gisela of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Conrad II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Gertrud, wife of Konrad II and mother of Henry III"
+    },
+    {
+     "source": "Gisela of Swabia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Gertrud, wife of Konrad II and mother of Henry III"
+    },
+    {
+     "source": "Gisela of Swabia",
+     "predicate": "was descended from",
+     "category": "family",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "who could trace her lineage to Charlemagne"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was the first ruler of",
+     "category": "membership",
+     "target": "House of Salian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the first of the Salian rulers mostly referred to their descent from Gertrud"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "favoured",
+     "category": "alliance_and_politics",
+     "target": "House of Babenberg",
+     "start_year": 1138,
+     "end_year": 1147,
+     "paragraph": 17,
+     "evidence": "Konrad gave huge preference to his half-brothers, the Babenbergs"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Konrad gave huge preference to his half-brothers, the Babenbergs"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Conrad I of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Barbarossa manages to create his own fight with duke Konrad of Zähringen"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Zähringen Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "even took the castle of Zähringen, whose ruins still stand above the city of Freiburg"
+    },
+    {
+     "source": "Conrad I of Zähringen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The Zähringer, nominal dukes in what is today Baden and German-speaking Switzerland"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "had been staunch supporters of king Konrad"
+    },
+    {
+     "source": "Zähringen Castle",
+     "predicate": "was located near",
+     "category": "place",
+     "target": "Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "whose ruins still stand above the city of Freiburg"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "granted the county of Provence to",
+     "category": "rule_and_office",
+     "target": "House of Baux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "He had appointed the lords of the mighty castle and tourist trap extraordinaire of le Baux to be counts of"
+    },
+    {
+     "source": "House of Barcelona",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "House of Baux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The counts of le Baux were beaten, and Provence drifted even further out of the empire"
+    },
+    {
+     "source": "House of Barcelona",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "County of Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The counts of Barcelona disagreed with the king of the Romans and, well they won"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "re-established",
+     "category": "creation",
+     "target": "Imperial chancellery",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "He re-established the imperial chancellery that had gone into disuse under Lothar III"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "promoted",
+     "category": "creation",
+     "target": "Nuremberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Konrad supported the growth of cities, most prominently Nürnberg"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "adopted",
+     "category": "family",
+     "target": "Bertha of Sulzbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Conrad formally adopts Bertha as his daughter"
+    },
+    {
+     "source": "Bertha of Sulzbach",
+     "predicate": "was betrothed to",
+     "category": "family",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "negotiating the engagement of his sister-in-law, Bertha to the youngest of the four sons"
+    },
+    {
+     "source": "Emperor John II Komnenos",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "his youngest, Manuel, assumed the throne after his oldest brothers had died"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "ruled as emperor",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": 1143,
+     "end_year": 1143,
+     "paragraph": 27,
+     "evidence": "Manuel was suddenly emperor"
+    },
+    {
+     "source": "Emperor John II Komnenos",
+     "predicate": "ruled as emperor",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "emperor John II Komnenos, the ruler of Byzantium"
+    },
+    {
+     "source": "Emperor Alexios I Komnenos",
+     "predicate": "ruled as emperor",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The emperors Alexios and John II were extremely competent rulers"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "some time later the two sides agree a formal alliance"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was heir to",
+     "category": "rule_and_office",
+     "target": "Lands of Matilda",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the lands of Matilda were technically the inheritance of Henry the Lion"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Pope Innocent II",
+     "start_year": 1139,
+     "end_year": 1139,
+     "paragraph": 36,
+     "evidence": "he managed to have himself beaten and captured by Roger of Sicily"
+    },
+    {
+     "source": "Pope Innocent II",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Conrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Pope Innocent II had been a supporter of Konrad’s"
+    },
+    {
+     "source": "Commune of Rome",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Pope Lucius II",
+     "start_year": 1144,
+     "end_year": 1144,
+     "paragraph": 37,
+     "evidence": "the citizens of Rome had finally chucked out Innocent II’s successor, pope Lucius II"
+    },
+    {
+     "source": "Commune of Rome",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": 1144,
+     "end_year": 1144,
+     "paragraph": 37,
+     "evidence": "had created their own commune, led by a newly established Senate"
+    },
+    {
+     "source": "Giordano Pierleoni",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Commune of Rome",
+     "start_year": 1144,
+     "end_year": 1144,
+     "paragraph": 37,
+     "evidence": "That commune was led by Giordano Pierleoni, the brother of Pope Anaclet II"
+    },
+    {
+     "source": "Giordano Pierleoni",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Pope Anaclet II, antipope",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "That commune was led by Giordano Pierleoni, the brother of Pope Anaclet II"
+    },
+    {
+     "source": "Zengi",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Fall of Edessa",
+     "start_year": 1144,
+     "end_year": 1144,
+     "paragraph": 44,
+     "evidence": "the emir of Mosul, Zengi attacked"
+    },
+    {
+     "source": "Fall of Edessa",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "County of Edessa",
+     "start_year": 1144,
+     "end_year": 1144,
+     "paragraph": 40,
+     "evidence": "the crusader state of Edessa had fallen to the Muslim emir of Mosul"
+    },
+    {
+     "source": "Zengi",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Nur ad-Din",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Zengi’s son Nur Ed Din returned, broke through the walls"
+    },
+    {
+     "source": "Nur ad-Din",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "County of Edessa",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 44,
+     "evidence": "broke through the walls and then razed the city to the ground"
+    },
+    {
+     "source": "Mandylion of Edessa",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "County of Edessa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "home of the very first Greek icon, the Mandylion"
+    },
+    {
+     "source": "Melisende of Jerusalem",
+     "predicate": "ruled as queen",
+     "category": "rule_and_office",
+     "target": "Kingdom of Jerusalem",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 45,
+     "evidence": "The queen of Jerusalem, Melisende sent envoys to pope Eugenius III"
+    },
+    {
+     "source": "Melisende of Jerusalem",
+     "predicate": "asked for help from",
+     "category": "alliance_and_politics",
+     "target": "Pope Eugene III",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 45,
+     "evidence": "The queen of Jerusalem, Melisende sent envoys to pope Eugenius III"
+    },
+    {
+     "source": "Pope Eugene III",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Lucius II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "pope Eugenius III, successor to the luckless Lucius II"
+    },
+    {
+     "source": "Fall of Edessa",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Second Crusade",
+     "start_year": 1144,
+     "end_year": 1147,
+     "paragraph": 46,
+     "evidence": "as the understanding sinks in that Jerusalem is inherently fragile the cycle of crusades kicks off"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eleanor of Aquitaine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Louis VII is the husband of Eleanor of Aquitaine"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eleanor of Aquitaine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "instead marry king Henry II of England creating the Angevin empire"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "preached at",
+     "category": "participation",
+     "target": "Meeting at Vézelay",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 51,
+     "evidence": "He preached at a meeting in Vezelay in March 1146"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "preached",
+     "category": "church",
+     "target": "Second Crusade",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 53,
+     "evidence": "he goes on preaching the crusade in the German lands"
+    },
+    {
+     "source": "Radulf, Cistercian preacher",
+     "predicate": "incited",
+     "category": "conflict",
+     "target": "Rhineland massacres of 1146",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 52,
+     "evidence": "a fanatical Cistercian by the name of Rudolf began inspiring massacres of Jews"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Rhineland massacres of 1146",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 52,
+     "evidence": "He races over to Cologne and shuts down the pogrom"
+    },
+    {
+     "source": "Rhineland massacres of 1146",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 52,
+     "evidence": "He races over to Cologne and shuts down the pogrom"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "persuaded to take the cross",
+     "category": "church",
+     "target": "Conrad III",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 53,
+     "evidence": "stunned, he gives in and takes the cross"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "took the cross in",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 53,
+     "evidence": "At Christmas 1146 Bernard meets up with Conrad again, this time in Speyer"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "met Bernard of Clairvaux in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 53,
+     "evidence": "In November 1146 he finally meets Conrad in Frankfurt"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "persuaded to take the cross",
+     "category": "church",
+     "target": "Welf VI",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 58,
+     "evidence": "He was there to meet up with Welf VI and Frederick Barbarossa"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "persuaded to take the cross",
+     "category": "church",
+     "target": "Frederick Barbarossa",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 58,
+     "evidence": "He was there to meet up with Welf VI and Frederick Barbarossa"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "he also formally declared his renunciation of the duchy of Bavaria null and void"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "initiated",
+     "category": "church",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "Henry should undertake a crusade against the Slavs in the north"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was assigned to",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "Henry should undertake a crusade against the Slavs in the north"
+    },
+    {
+     "source": "Pope Eugene III",
+     "predicate": "issued a bull for",
+     "category": "church",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "Bernard quickly procured a papal bull from pope Eugenius"
+    },
+    {
+     "source": "Arnold of Brescia",
+     "predicate": "held court in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 60,
+     "evidence": "now a certain Arnaldo of Brescia was holding court"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "may have been influenced by",
+     "category": "other",
+     "target": "Sibylline oracles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "He may have been influenced by the so-called Sibylline oracles"
+    },
+    {
+     "source": "Otto of Freising",
+     "predicate": "was the first to mention",
+     "category": "creation",
+     "target": "Prester John",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Otto is the first to ever mention Prester John"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "in May 1147 Konrad, the weakest king of the Romans to date goes off on his great campaign"
+    },
+    {
+     "source": "Louis VII of France",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "They set off just 3 weeks before King Louis VII of France"
+    },
+    {
+     "source": "Welf VI",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "Many of his great magnates are with him, most prominently Welf VI"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "young Frederick Barbarossa, after his father’s death duke of Swabia"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "Henry Jasomirgott, duke of Bavaria, the duke of Bohemia and the duke of Poland"
+    },
+    {
+     "source": "Otto of Freising",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 63,
+     "evidence": "Many a bishop is with him, including his half-brother, Otto of Freising"
+    },
+    {
+     "source": "Steven Runciman",
+     "predicate": "estimated the size of",
+     "category": "other",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Steven Runciman estimated it to be 20,000 men"
+    },
+    {
+     "source": "County of Tripoli",
+     "predicate": "bordered on",
+     "category": "place",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "The county of Tripoli stretched out north from there"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Kingdom of Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "had prospered and turned into a sort of standing army"
+    },
+    {
+     "source": "Almohads",
+     "predicate": "kept the Spanish kings away from",
+     "category": "conflict",
+     "target": "Second Crusade",
+     "start_year": 1146,
+     "end_year": 1146,
+     "paragraph": 49,
+     "evidence": "just been replaced by a much fiercer and militarily more capable dynasty, the Almohads"
+    },
+    {
+     "source": "Second Crusade",
+     "predicate": "followed the route of",
+     "category": "other",
+     "target": "First Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 64,
+     "evidence": "they retrace the steps of the First Crusade"
+    }
+   ]
+  }
+ ]
+}

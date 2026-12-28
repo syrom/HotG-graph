@@ -1,0 +1,1342 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 67,
+ "title": "Episode 67 – Germany in the Year 1200 - The Peasants",
+ "url": "https://historyofthegermans.com/2026/01/episode-67-germany-in-the-year-1200-the-peasants/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Peasants of Germany around 1200",
+     "aliases": [
+      "peasants",
+      "peasant"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Country people who lived better than 200 years before and probably 200 years later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1200,
+       "end_year": 1200
+      }
+     ]
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [
+      "Sachsenspiegel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Collection of laws and chief source for village life, rents and family law.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1220,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Eike von Repgow",
+     "aliases": [
+      "Eike von Repgow"
+     ],
+     "type": "PERSON",
+     "description": "Compiler of the Sachsenspiegel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1220,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Medieval economic boom",
+     "aliases": [
+      "almost 400-year-long economic boom",
+      "economic boom"
+     ],
+     "type": "EVENT",
+     "description": "Growth driven by climate, farming technology and forest clearing.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 950,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "Black Death"
+     ],
+     "type": "EVENT",
+     "description": "Plague that ended the long boom.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Turning plough",
+     "aliases": [
+      "turning plough"
+     ],
+     "type": "ARTIFACT",
+     "description": "Plough that brings up nutrients from below.",
+     "dates": []
+    },
+    {
+     "name": "Shoulder collar",
+     "aliases": [
+      "shoulder collar"
+     ],
+     "type": "ARTIFACT",
+     "description": "Harness that allowed horses to pull the plough.",
+     "dates": []
+    },
+    {
+     "name": "Three-field system",
+     "aliases": [
+      "three-field system",
+      "three-field approach"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crop rotation that leaves only a third of the land fallow.",
+     "dates": []
+    },
+    {
+     "name": "Johann Friedrich Mayer",
+     "aliases": [
+      "Johann Jakob Meyer"
+     ],
+     "type": "PERSON",
+     "description": "Reformer of crop rotation and fertilisation in the late 18th century.",
+     "dates": []
+    },
+    {
+     "name": "Clearing of the forests",
+     "aliases": [
+      "large-scale clearing of the forests",
+      "forest clearing"
+     ],
+     "type": "EVENT",
+     "description": "Clearing for mines, farms and villages from the middle of the 11th century.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1050,
+       "end_year": 1340
+      }
+     ]
+    },
+    {
+     "name": "Black Forest",
+     "aliases": [
+      "Black Forest"
+     ],
+     "type": "LOCATION",
+     "description": "Forest almost without people before 1100.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1100,
+       "end_year": 1100
+      }
+     ]
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [
+      "Strasbourg"
+     ],
+     "type": "LOCATION",
+     "description": "Old Roman city across the Rhine.",
+     "dates": []
+    },
+    {
+     "name": "Cistercian Order",
+     "aliases": [
+      "Cistercians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monks who opened up forest land.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [
+      "Lüneburg"
+     ],
+     "type": "LOCATION",
+     "description": "Region turned to heath by salt mining and farming.",
+     "dates": []
+    },
+    {
+     "name": "Chris Wickham",
+     "aliases": [
+      "Chris Wickham"
+     ],
+     "type": "PERSON",
+     "description": "Historian who points to better built villages.",
+     "dates": []
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Place where silver coins were minted.",
+     "dates": []
+    },
+    {
+     "name": "Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Region with silver deposits.",
+     "dates": []
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Region with silver deposits.",
+     "dates": []
+    },
+    {
+     "name": "Eastern settlement",
+     "aliases": [
+      "colonisation of the east"
+     ],
+     "type": "EVENT",
+     "description": "Settlement of the lands between Elbe and Oder.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1108,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar III"
+     ],
+     "type": "PERSON",
+     "description": "Duke who began to invite colonists.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1130
+      }
+     ]
+    },
+    {
+     "name": "March of Brandenburg",
+     "aliases": [
+      "margraviate of Brandenburg",
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "March with 2,500 new villages.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1134,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Elbe",
+     "aliases": [
+      "Elbe"
+     ],
+     "type": "LOCATION",
+     "description": "Western edge of the land to be settled.",
+     "dates": []
+    },
+    {
+     "name": "Oder",
+     "aliases": [
+      "Oder River"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern edge of the land to be settled.",
+     "dates": []
+    },
+    {
+     "name": "Slavs between Elbe and Oder",
+     "aliases": [
+      "Slavic peoples",
+      "Slavic population",
+      "local Slavs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Earlier inhabitants, mostly unfree and moved to fishing villages.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1130,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Lokator",
+     "aliases": [
+      "Lokator"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Official who recruited settlers and often became village head.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1134,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Schulze",
+     "aliases": [
+      "Schulze",
+      "Burmester"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Village head who held the lower court and ran the commons.",
+     "dates": []
+    },
+    {
+     "name": "Kossäten",
+     "aliases": [
+      "Kossäten"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Free labourers without land of their own.",
+     "dates": []
+    },
+    {
+     "name": "Flanders",
+     "aliases": [
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Distant home of some settlers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1134,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities that bought the grain of the landlords.",
+     "dates": []
+    },
+    {
+     "name": "Wendish Crusade",
+     "aliases": [
+      "Wendish Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Badly prepared war with the Slavs that cost colonists their lives.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Calefurnia",
+     "aliases": [
+      "Calefurnia"
+     ],
+     "type": "PERSON",
+     "description": "Lady said to have angered the emperor so that women lost their voice in court.",
+     "dates": []
+    },
+    {
+     "name": "Town air makes you free",
+     "aliases": [
+      "Stadtluft macht frei"
+     ],
+     "type": "ARTIFACT",
+     "description": "Custom freeing a serf after a year and a day in a city.",
+     "dates": []
+    },
+    {
+     "name": "German cities",
+     "aliases": [
+      "German cities",
+      "foundation cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities that rose from 150 to 3,000 in number.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Italian communes",
+     "aliases": [
+      "Italian cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cities led by aristocrats.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "One of the few Roman cities in Germany.",
+     "dates": []
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Roman city and seat of a bishop.",
+     "dates": []
+    },
+    {
+     "name": "Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "LOCATION",
+     "description": "Roman city.",
+     "dates": []
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "Roman city.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Roman city.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion"
+     ],
+     "type": "PERSON",
+     "description": "Founder of Munich and lord of Brunswick.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [
+      "Munich"
+     ],
+     "type": "LOCATION",
+     "description": "City founded to take trade from Freising.",
+     "dates": []
+    },
+    {
+     "name": "Freising",
+     "aliases": [
+      "Freising"
+     ],
+     "type": "LOCATION",
+     "description": "City that lost its trade to Munich.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "Trading centre built by Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Berlin",
+     "aliases": [
+      "Berlin"
+     ],
+     "type": "LOCATION",
+     "description": "City that grew without a plan.",
+     "dates": []
+    },
+    {
+     "name": "Freiburg im Breisgau",
+     "aliases": [
+      "Freiburg im Breisgau",
+      "Freiburg"
+     ],
+     "type": "LOCATION",
+     "description": "City of the dukes of Zähringen with early privileges.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1120,
+       "end_year": 1120
+      }
+     ]
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "dukes of Zähringen",
+      "Zähringer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Busy founders of cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1120,
+       "end_year": 1120
+      }
+     ]
+    },
+    {
+     "name": "Conrad I of Zähringen",
+     "aliases": [
+      "Conrad"
+     ],
+     "type": "PERSON",
+     "description": "Brother of the duke who set up a market at Freiburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1120,
+       "end_year": 1120
+      }
+     ]
+    },
+    {
+     "name": "Berthold III of Zähringen",
+     "aliases": [
+      "then duke of Zähringen"
+     ],
+     "type": "PERSON",
+     "description": "Duke at the time of the foundation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1120,
+       "end_year": 1120
+      }
+     ]
+    },
+    {
+     "name": "Freiburg foundation charter",
+     "aliases": [
+      "document that sets out the terms of the foundation",
+      "foundation document"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter of rights, which some scholars think is partly a later fake.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1120,
+       "end_year": 1120
+      }
+     ]
+    },
+    {
+     "name": "Bern",
+     "aliases": [
+      "Bern"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer.",
+     "dates": []
+    },
+    {
+     "name": "Fribourg",
+     "aliases": [
+      "Fribourg"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer.",
+     "dates": []
+    },
+    {
+     "name": "Villingen",
+     "aliases": [
+      "Villingen"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer.",
+     "dates": []
+    },
+    {
+     "name": "Weilheim",
+     "aliases": [
+      "Weilheim"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer.",
+     "dates": []
+    },
+    {
+     "name": "Imperial ministeriales",
+     "aliases": [
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unfree knights with a say in the bishops' cities.",
+     "dates": []
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [
+      "Brunswick"
+     ],
+     "type": "LOCATION",
+     "description": "City that grew around a palace.",
+     "dates": []
+    },
+    {
+     "name": "Dankwarderode Castle",
+     "aliases": [
+      "Henry the Lion’s palace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace at the heart of Brunswick.",
+     "dates": []
+    },
+    {
+     "name": "Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "City at the seat of a margrave.",
+     "dates": []
+    },
+    {
+     "name": "Nuremberg",
+     "aliases": [
+      "Nuremberg"
+     ],
+     "type": "LOCATION",
+     "description": "City around an imperial castle, later at odds with its burgrave.",
+     "dates": []
+    },
+    {
+     "name": "Conrad III",
+     "aliases": [
+      "Konrad III"
+     ],
+     "type": "PERSON",
+     "description": "King whose favourite castle was Nuremberg.",
+     "dates": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "Paris"
+     ],
+     "type": "LOCATION",
+     "description": "Capital with no equivalent in the empire.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Eike von Repgow",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Sachsenspiegel",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 15,
+     "evidence": "the compilation of Germanic laws written down in 1220 by Eike von Repgow"
+    },
+    {
+     "source": "Sachsenspiegel",
+     "predicate": "describes the life of",
+     "category": "creation",
+     "target": "Peasants of Germany around 1200",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 15,
+     "evidence": "we have a fairly detailed picture of how these new villages were set up"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "ended",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 4,
+     "evidence": "lasted until 1348, the year the Black Death descended upon Europe"
+    },
+    {
+     "source": "Medieval economic boom",
+     "predicate": "improved the life of",
+     "category": "other",
+     "target": "Peasants of Germany around 1200",
+     "start_year": 1200,
+     "end_year": 1200,
+     "paragraph": 13,
+     "evidence": "an improvement in their living conditions"
+    },
+    {
+     "source": "Turning plough",
+     "predicate": "drove",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the turning plough that not only breaks the earth"
+    },
+    {
+     "source": "Shoulder collar",
+     "predicate": "drove",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "much faster horses thanks to the shoulder collar"
+    },
+    {
+     "source": "Three-field system",
+     "predicate": "drove",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "The three-field system replaces the two-field system"
+    },
+    {
+     "source": "Johann Friedrich Mayer",
+     "predicate": "reformed",
+     "category": "creation",
+     "target": "Three-field system",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "promoted a reform of crop rotation and fertilisation in the late 18th century"
+    },
+    {
+     "source": "Clearing of the forests",
+     "predicate": "drove",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the next big boost to growth, widespread forest clearing"
+    },
+    {
+     "source": "Clearing of the forests",
+     "predicate": "opened up",
+     "category": "place",
+     "target": "Black Forest",
+     "start_year": 1100,
+     "end_year": 1100,
+     "paragraph": 6,
+     "evidence": "was almost completely uninhabited before 1100"
+    },
+    {
+     "source": "Black Forest",
+     "predicate": "is near",
+     "category": "place",
+     "target": "Strasbourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the Black Forest, just across the river from the ancient Roman city of Strasbourg"
+    },
+    {
+     "source": "Cistercian Order",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Clearing of the forests",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "specifically the Cistercians who were looking for seclusion"
+    },
+    {
+     "source": "Clearing of the forests",
+     "predicate": "opened up",
+     "category": "place",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the poor soil around Lüneburg in the north was once covered in forests"
+    },
+    {
+     "source": "Chris Wickham",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Peasants of Germany around 1200",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Chris Wickham points to archaeology to make the point that villages"
+    },
+    {
+     "source": "Goslar",
+     "predicate": "minted silver for",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Silver coins were minted in Goslar"
+    },
+    {
+     "source": "Saxony",
+     "predicate": "supplied silver for",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "more silver deposits were found in Saxony and Bohemia"
+    },
+    {
+     "source": "Bohemia",
+     "predicate": "supplied silver for",
+     "category": "other",
+     "target": "Medieval economic boom",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "more silver deposits were found in Saxony and Bohemia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "began",
+     "category": "rule_and_office",
+     "target": "Eastern settlement",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 14,
+     "evidence": "Beginning with Lothar III the Saxon dukes invited colonists to settle"
+    },
+    {
+     "source": "Eastern settlement",
+     "predicate": "reached from",
+     "category": "place",
+     "target": "Elbe",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 14,
+     "evidence": "the lands between the Elbe and the Oder River"
+    },
+    {
+     "source": "Eastern settlement",
+     "predicate": "reached to",
+     "category": "place",
+     "target": "Oder",
+     "start_year": 1130,
+     "end_year": 1130,
+     "paragraph": 14,
+     "evidence": "the lands between the Elbe and the Oder River"
+    },
+    {
+     "source": "Eastern settlement",
+     "predicate": "displaced",
+     "category": "conflict",
+     "target": "Slavs between Elbe and Oder",
+     "start_year": 1130,
+     "end_year": 1320,
+     "paragraph": 24,
+     "evidence": "the former Slavic population who were sometimes relocated wholesale"
+    },
+    {
+     "source": "Eastern settlement",
+     "predicate": "founded villages in",
+     "category": "creation",
+     "target": "March of Brandenburg",
+     "start_year": 1134,
+     "end_year": 1320,
+     "paragraph": 16,
+     "evidence": "the authorities will found 2,500 villages in the margraviate of Brandenburg alone"
+    },
+    {
+     "source": "Eastern settlement",
+     "predicate": "offered better terms to",
+     "category": "other",
+     "target": "Peasants of Germany around 1200",
+     "start_year": 1130,
+     "end_year": 1320,
+     "paragraph": 15,
+     "evidence": "these colonists were offered generous terms"
+    },
+    {
+     "source": "Lokator",
+     "predicate": "recruited settlers for",
+     "category": "rule_and_office",
+     "target": "Eastern settlement",
+     "start_year": 1134,
+     "end_year": 1320,
+     "paragraph": 17,
+     "evidence": "The Lokator will then go out and recruit peasant families"
+    },
+    {
+     "source": "Lokator",
+     "predicate": "recruited settlers from",
+     "category": "place",
+     "target": "Flanders",
+     "start_year": 1134,
+     "end_year": 1320,
+     "paragraph": 17,
+     "evidence": "peasant families from as far away as Flanders or Southern Germany"
+    },
+    {
+     "source": "Lokator",
+     "predicate": "usually became",
+     "category": "rule_and_office",
+     "target": "Schulze",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "The Lokator would usually become the Burmester or Schulze"
+    },
+    {
+     "source": "Schulze",
+     "predicate": "judged",
+     "category": "rule_and_office",
+     "target": "Peasants of Germany around 1200",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he would dispense the lower justice and generally organise village life"
+    },
+    {
+     "source": "Kossäten",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Eastern settlement",
+     "start_year": 1134,
+     "end_year": 1320,
+     "paragraph": 17,
+     "evidence": "a number of landless free labourers, so-called Kossäten"
+    },
+    {
+     "source": "Peasants of Germany around 1200",
+     "predicate": "used",
+     "category": "other",
+     "target": "Three-field system",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The three-field approach meant that the land was divided into three parcels"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "bought grain from",
+     "category": "other",
+     "target": "March of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "they could sell those to the Hanse cities nearby"
+    },
+    {
+     "source": "Wendish Crusade",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Slavs between Elbe and Oder",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 26,
+     "evidence": "badly prepared wars with the local Slavs such as the Wendish Crusade"
+    },
+    {
+     "source": "Wendish Crusade",
+     "predicate": "endangered",
+     "category": "conflict",
+     "target": "Eastern settlement",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 26,
+     "evidence": "an unsurprisingly large number of massacres of the colonists"
+    },
+    {
+     "source": "Sachsenspiegel",
+     "predicate": "told the story of",
+     "category": "creation",
+     "target": "Calefurnia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "a lady called Calefurnia had angered the emperor so much"
+    },
+    {
+     "source": "German cities",
+     "predicate": "lived by the custom",
+     "category": "rule_and_office",
+     "target": "Town air makes you free",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "most prevalent in central Europe and in particular in Germany"
+    },
+    {
+     "source": "Italian communes",
+     "predicate": "are contrasted with",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "the key difference between German and Italian cities in the 13th century"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "belonged to the Roman origins of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Cologne, Mainz, Trier, Augsburg, Regensburg and a few more"
+    },
+    {
+     "source": "Mainz",
+     "predicate": "belonged to the Roman origins of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Cologne, Mainz, Trier, Augsburg, Regensburg and a few more"
+    },
+    {
+     "source": "Trier",
+     "predicate": "belonged to the Roman origins of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Cologne, Mainz, Trier, Augsburg, Regensburg and a few more"
+    },
+    {
+     "source": "Augsburg",
+     "predicate": "belonged to the Roman origins of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Cologne, Mainz, Trier, Augsburg, Regensburg and a few more"
+    },
+    {
+     "source": "Regensburg",
+     "predicate": "belonged to the Roman origins of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Cologne, Mainz, Trier, Augsburg, Regensburg and a few more"
+    },
+    {
+     "source": "Berlin",
+     "predicate": "is an example of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "sometimes it is all a bit organic as was the case with Berlin"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Henry the Lion founded Munich because he wanted to steal the commercial traffic"
+    },
+    {
+     "source": "Munich",
+     "predicate": "took trade from",
+     "category": "conflict",
+     "target": "Freising",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "he wanted to steal the commercial traffic from Freising"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Lübeck to build a trading centre in his newly acquired territories"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Freiburg im Breisgau",
+     "start_year": 1120,
+     "end_year": 1120,
+     "paragraph": 44,
+     "evidence": "Freiburg was founded by the dukes of Zähringen"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Bern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bern, the capital of Switzerland, Fribourg, Villingen and Weilheim"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Fribourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bern, the capital of Switzerland, Fribourg, Villingen and Weilheim"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Villingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bern, the capital of Switzerland, Fribourg, Villingen and Weilheim"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Weilheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bern, the capital of Switzerland, Fribourg, Villingen and Weilheim"
+    },
+    {
+     "source": "Conrad I of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Freiburg im Breisgau",
+     "start_year": 1120,
+     "end_year": 1120,
+     "paragraph": 46,
+     "evidence": "I, Conrad, am establishing a market on my property, namely Freiburg"
+    },
+    {
+     "source": "Conrad I of Zähringen",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Freiburg foundation charter",
+     "start_year": 1120,
+     "end_year": 1120,
+     "paragraph": 46,
+     "evidence": "I, Conrad, am establishing a market on my property, namely Freiburg"
+    },
+    {
+     "source": "Conrad I of Zähringen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Conrad, the brother of the then duke of Zähringen"
+    },
+    {
+     "source": "Conrad I of Zähringen",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Berthold III of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Conrad, the brother of the then duke of Zähringen"
+    },
+    {
+     "source": "Berthold III of Zähringen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Conrad, the brother of the then duke of Zähringen"
+    },
+    {
+     "source": "Freiburg foundation charter",
+     "predicate": "granted rights to",
+     "category": "rule_and_office",
+     "target": "Freiburg im Breisgau",
+     "start_year": 1120,
+     "end_year": 1120,
+     "paragraph": 45,
+     "evidence": "a document that sets out the terms of the foundation of the city"
+    },
+    {
+     "source": "Freiburg foundation charter",
+     "predicate": "is kept in",
+     "category": "place",
+     "target": "Freiburg im Breisgau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The archives of Freiburg hold a document"
+    },
+    {
+     "source": "Freiburg foundation charter",
+     "predicate": "contained the custom",
+     "category": "rule_and_office",
+     "target": "Town air makes you free",
+     "start_year": 1120,
+     "end_year": 1120,
+     "paragraph": 57,
+     "evidence": "a serf lives in the city of Freiburg for a year and a day"
+    },
+    {
+     "source": "Imperial ministeriales",
+     "predicate": "held important positions in",
+     "category": "rule_and_office",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Only in the big episcopal centres of Cologne, Mainz etc. did the ministeriales hold important positions"
+    },
+    {
+     "source": "Imperial ministeriales",
+     "predicate": "held important positions in",
+     "category": "rule_and_office",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Only in the big episcopal centres of Cologne, Mainz etc. did the ministeriales hold important positions"
+    },
+    {
+     "source": "Dankwarderode Castle",
+     "predicate": "was the seed of",
+     "category": "creation",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Brunswick around Henry the Lion’s palace"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Dankwarderode Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Brunswick around Henry the Lion’s palace"
+    },
+    {
+     "source": "Meissen",
+     "predicate": "is an example of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Meissen, the seat of its margrave"
+    },
+    {
+     "source": "Nuremberg",
+     "predicate": "is an example of",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "by the 13th century the city and the burgrave were permanently at loggerheads"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "favoured",
+     "category": "place",
+     "target": "Nuremberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "once favourite castle of Konrad III"
+    },
+    {
+     "source": "Paris",
+     "predicate": "is contrasted with",
+     "category": "other",
+     "target": "German cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "The empire famously had no capital, so there was no equivalent of Paris"
+    }
+   ]
+  }
+ ]
+}

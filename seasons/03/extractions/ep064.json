@@ -1,0 +1,2297 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 64,
+ "title": "Episode 64 - The Heirs of Troy",
+ "url": "https://historyofthegermans.com/2026/01/episode-64-the-heirs-of-troy/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who claimed descent from Troy and took the cross in 1188.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1177,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Santa Maria delle Grazie",
+     "aliases": [
+      "Santa Maria delle Grazie"
+     ],
+     "type": "ARTIFACT",
+     "description": "Convent in Milan with the Last Supper.",
+     "dates": []
+    },
+    {
+     "name": "Leonardo's Last Supper",
+     "aliases": [
+      "Last Supper"
+     ],
+     "type": "ARTIFACT",
+     "description": "Painting wrongly placed in Sant'Ambrogio a week before.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Ally of the emperor against the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1185,
+       "end_year": 1186
+      }
+     ]
+    },
+    {
+     "name": "Pippin the Short",
+     "aliases": [
+      "Pepin the Short",
+      "Pepin"
+     ],
+     "type": "PERSON",
+     "description": "Mayor of the palace who asked the pope for the crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 750,
+       "end_year": 750
+      }
+     ]
+    },
+    {
+     "name": "Pope Zachary",
+     "aliases": [
+      "pope Zachary",
+      "Pope Zachary"
+     ],
+     "type": "PERSON",
+     "description": "Pope who allowed Pepin to become king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 750,
+       "end_year": 750
+      }
+     ]
+    },
+    {
+     "name": "Childeric III",
+     "aliases": [
+      "Childeric III",
+      "Childeric"
+     ],
+     "type": "PERSON",
+     "description": "Last Merovingian king, shorn and sent to a monastery.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 750,
+       "end_year": 750
+      }
+     ]
+    },
+    {
+     "name": "House of Merovech",
+     "aliases": [
+      "Merovingians",
+      "Merovingian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Frankish royal family claimed as ancestors.",
+     "dates": []
+    },
+    {
+     "name": "Charles Martel",
+     "aliases": [
+      "Charles Martel"
+     ],
+     "type": "PERSON",
+     "description": "Father of Pepin.",
+     "dates": []
+    },
+    {
+     "name": "Clovis I",
+     "aliases": [
+      "Clovis"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Frankish realm.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Son of Pepin crowned by the pope.",
+     "dates": []
+    },
+    {
+     "name": "Pope Leo III",
+     "aliases": [
+      "Pope Leo III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who crowned Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Einhard",
+     "aliases": [
+      "Einhard"
+     ],
+     "type": "PERSON",
+     "description": "Writer who played down the papal coronation.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who had his son crowned in his lifetime.",
+     "dates": []
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who left out the imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Lechfeld",
+     "aliases": [
+      "battle of the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Victory after which the soldiers hailed Otto as emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Reims",
+     "aliases": [
+      "Reims"
+     ],
+     "type": "LOCATION",
+     "description": "Place where French kings were crowned.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution that claimed the right to make emperors.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1177,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [
+      "Alexander III",
+      "Pope Alexander III"
+     ],
+     "type": "PERSON",
+     "description": "Pope before whom the emperor had knelt.",
+     "dates": []
+    },
+    {
+     "name": "Submission of Barbarossa in Venice",
+     "aliases": [
+      "prostration before Alexander III in Venice"
+     ],
+     "type": "EVENT",
+     "description": "Act that seemed to accept the pope as overlord.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1177,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "Rainald von Dassel",
+     "aliases": [
+      "Rainald von Dassel"
+     ],
+     "type": "PERSON",
+     "description": "Author of the older theory of a holy empire.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Empire once said to be holy in itself.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Constantine the Great",
+     "aliases": [
+      "emperor Constantine"
+     ],
+     "type": "PERSON",
+     "description": "Emperor said to have passed power to the pope.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who begged forgiveness from Gregory VII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Pope Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope of Canossa.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey of Viterbo",
+     "aliases": [
+      "Godfrey of Viterbo",
+      "Godfrey"
+     ],
+     "type": "PERSON",
+     "description": "Imperial cleric who traced the emperors back to Troy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1177,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Viterbo",
+     "aliases": [
+      "Viterbo"
+     ],
+     "type": "LOCATION",
+     "description": "Home of Godfrey.",
+     "dates": []
+    },
+    {
+     "name": "Speculum Regum",
+     "aliases": [
+      "Speculum Regum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Mirror of kings.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1183,
+       "end_year": 1183
+      }
+     ]
+    },
+    {
+     "name": "Memoria Seculorum",
+     "aliases": [
+      "Memoria Seculorum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle of the world.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1185,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Gesta Friderici of Godfrey of Viterbo",
+     "aliases": [
+      "Gesta Frederici"
+     ],
+     "type": "ARTIFACT",
+     "description": "Deeds of Barbarossa in prose and verse.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1181,
+       "end_year": 1181
+      }
+     ]
+    },
+    {
+     "name": "Trojan descent of the emperors",
+     "aliases": [
+      "came from the ancient city of Troy",
+      "heir of Troy"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theory that one family had held the empire since Troy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1177,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Troy",
+     "aliases": [
+      "Troy"
+     ],
+     "type": "LOCATION",
+     "description": "Ancient city claimed as origin.",
+     "dates": []
+    },
+    {
+     "name": "Aeneas",
+     "aliases": [
+      "Aeneas"
+     ],
+     "type": "PERSON",
+     "description": "Trojan hero claimed as ancestor.",
+     "dates": []
+    },
+    {
+     "name": "Virgil",
+     "aliases": [
+      "Virgil"
+     ],
+     "type": "PERSON",
+     "description": "Poet of the Roman founding story.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Conrad II"
+     ],
+     "type": "PERSON",
+     "description": "Salian link in the family tree.",
+     "dates": []
+    },
+    {
+     "name": "House of Salian",
+     "aliases": [
+      "Salians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family through which descent was traced.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen",
+      "House of Waiblingen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Newcomers who claimed the oldest blood.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1177,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "King Henry VI",
+      "Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Son the popes refused to crown emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Son crowned emperor in his father's lifetime.",
+     "dates": []
+    },
+    {
+     "name": "Pope Adrian IV",
+     "aliases": [
+      "Pope Hadrian IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who had set terms for a coronation.",
+     "dates": []
+    },
+    {
+     "name": "Pope Lucius III",
+     "aliases": [
+      "Lucius III",
+      "Pope Lucius",
+      "Lucius"
+     ],
+     "type": "PERSON",
+     "description": "Old pope living in Verona who stalled over the coronation.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1181,
+       "end_year": 1185
+      },
+      {
+       "kind": "death",
+       "start_year": 1185,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "type": "LOCATION",
+     "description": "Residence of the popes, whose citizens barred the cathedral.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Peace of Constance (1183)",
+     "aliases": [
+      "Peace of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Peace that tied Verona to the emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1183,
+       "end_year": 1183
+      }
+     ]
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [
+      "Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League to which Verona belonged.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1184
+      }
+     ]
+    },
+    {
+     "name": "Lands of Matilda",
+     "aliases": [
+      "lands of Matilda of Tuscany",
+      "lands of Matilda"
+     ],
+     "type": "LOCATION",
+     "description": "Lands still disputed between pope and emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1184
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Matilda of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Countess who had named both pope and emperor her heir.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Kingdom of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose union with the empire the pope feared.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1186
+      }
+     ]
+    },
+    {
+     "name": "Cathars",
+     "aliases": [
+      "Cathars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement condemned as heretical.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1184
+      }
+     ]
+    },
+    {
+     "name": "Waldensians",
+     "aliases": [
+      "Waldensians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement condemned as heretical.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1184
+      }
+     ]
+    },
+    {
+     "name": "Arnoldists",
+     "aliases": [
+      "Arnoldins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement condemned as heretical.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1184
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archbishop of Trier",
+      "archbishopric of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See with two elected candidates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1183,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Trier election dispute",
+     "aliases": [
+      "canons had separately elected two different candidates"
+     ],
+     "type": "EVENT",
+     "description": "Double election decided by the pope against the emperor's rights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1183,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Settlement giving the emperor a say in disputed elections.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1122,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Philipp of Cologne",
+     "aliases": [
+      "archbishop Philipp of Cologne",
+      "Philipp of Cologne",
+      "Phillip"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop in open opposition.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1184,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban III",
+     "aliases": [
+      "Urban III",
+      "Urban"
+     ],
+     "type": "PERSON",
+     "description": "Milanese pope who wanted to excommunicate the emperor and died.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1185,
+       "end_year": 1187
+      },
+      {
+       "kind": "death",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Milan",
+     "aliases": [
+      "archbishop of Milan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See Urban III refused to give up.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1185,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Wedding of Henry VI and Constance",
+     "aliases": [
+      "great wedding of Henry VI and Constance of Sicily"
+     ],
+     "type": "EVENT",
+     "description": "Wedding at which the patriarch of Aquileia stood in.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1186,
+       "end_year": 1186
+      }
+     ]
+    },
+    {
+     "name": "Empress Constance",
+     "aliases": [
+      "Constance of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "Bride of Henry VI.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1186,
+       "end_year": 1186
+      }
+     ]
+    },
+    {
+     "name": "Gottfried of Aquileia",
+     "aliases": [
+      "patriarch of Aquileia"
+     ],
+     "type": "PERSON",
+     "description": "Patriarch who crowned Henry king of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1186,
+       "end_year": 1186
+      }
+     ]
+    },
+    {
+     "name": "Ferrara",
+     "aliases": [
+      "Ferrara"
+     ],
+     "type": "LOCATION",
+     "description": "City where Urban III died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Ferrara Cathedral",
+     "aliases": [
+      "cathedral of Ferrara"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral chosen for the excommunication.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Saladin",
+     "aliases": [
+      "Salah-ed-Din",
+      "Saladin"
+     ],
+     "type": "PERSON",
+     "description": "Vizier of Egypt who won at Hattin and took Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "aliases": [
+      "Kingdom of Jerusalem",
+      "Outre-Mer"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader kingdom that lost its army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Damascus",
+     "aliases": [
+      "Damascus"
+     ],
+     "type": "LOCATION",
+     "description": "City under Saladin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Aleppo",
+     "aliases": [
+      "Aleppo"
+     ],
+     "type": "LOCATION",
+     "description": "City under Saladin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Tiberias",
+     "aliases": [
+      "Tiberias"
+     ],
+     "type": "LOCATION",
+     "description": "City attacked to lure the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Raymond III of Tripoli",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Count who advised against the march.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Guy of Lusignan",
+     "aliases": [
+      "Guy de Lusignan"
+     ],
+     "type": "PERSON",
+     "description": "King who led his army into the desert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Sepphoris",
+     "aliases": [
+      "Sepphoris"
+     ],
+     "type": "LOCATION",
+     "description": "Camp of the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Battle of Hattin",
+     "aliases": [
+      "Hattin"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of the crusader army in July 1187.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Hattin",
+     "aliases": [
+      "Hattin"
+     ],
+     "type": "LOCATION",
+     "description": "Springs in Galilee.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "True Cross",
+     "aliases": [
+      "Holy Cross"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relic lost at Hattin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Knights Templar"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose prisoners were executed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "City taken on 2 October 1187.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Fall of Jerusalem (1187)",
+     "aliases": [
+      "Jerusalem was taken on October 2nd",
+      "fall of Jerusalem"
+     ],
+     "type": "EVENT",
+     "description": "Loss of the holy city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Ibn al-Athir",
+     "aliases": [
+      "Ibn-al-Athir"
+     ],
+     "type": "PERSON",
+     "description": "Muslim chronicler of the conquest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Acre",
+     "aliases": [
+      "Acre"
+     ],
+     "type": "LOCATION",
+     "description": "City that fell to Saladin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Tyre",
+     "aliases": [
+      "Tyre"
+     ],
+     "type": "LOCATION",
+     "description": "Only city that held out.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Conrad of Montferrat",
+     "aliases": [
+      "Conrad of Montferrat"
+     ],
+     "type": "PERSON",
+     "description": "Commander who saved Tyre.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VIII",
+     "aliases": [
+      "Gregory VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called for a crusade and ended old quarrels.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1187,
+       "end_year": 1187
+      }
+     ]
+    },
+    {
+     "name": "Third Crusade",
+     "aliases": [
+      "Third Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade called after the fall of Jerusalem.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1189,
+       "end_year": 1192
+      }
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "Richard the Lionheart"
+     ],
+     "type": "PERSON",
+     "description": "First monarch to take the cross.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1187,
+       "end_year": 1189
+      }
+     ]
+    },
+    {
+     "name": "Philip II of France",
+     "aliases": [
+      "Philippe Augustus"
+     ],
+     "type": "PERSON",
+     "description": "King who took the cross next.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Frederick VI of Swabia",
+     "aliases": [
+      "youngest son Frederick, duke of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Son who took the cross with his father.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Diet of Christ",
+     "aliases": [
+      "diet of Christ"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at Mainz where the emperor took the cross.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City of the diet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Jewish community of Mainz",
+     "aliases": [
+      "Jewish community",
+      "Jews"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community protected by the emperor in person.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Joseph ha Cohen",
+     "aliases": [
+      "Joseph ha Cohen"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Jewish community who rode beside the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Second Crusade",
+     "aliases": [
+      "Second Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Earlier crusade with attacks on Jews.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1149
+      }
+     ]
+    },
+    {
+     "name": "Book of Revelation",
+     "aliases": [
+      "Book of Revelation",
+      "Apocalypse"
+     ],
+     "type": "ARTIFACT",
+     "description": "Text behind the hope for a thousand years of bliss.",
+     "dates": []
+    },
+    {
+     "name": "Imperial prophecy",
+     "aliases": [
+      "imperial prophecy"
+     ],
+     "type": "ARTIFACT",
+     "description": "Belief that a last emperor will lay down his crown in Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Holy Sepulchre",
+     "aliases": [
+      "Holy Sepulchre"
+     ],
+     "type": "ARTIFACT",
+     "description": "Place where the last emperor is to lay down his crown.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Leonardo's Last Supper",
+     "predicate": "is kept in",
+     "category": "place",
+     "target": "Santa Maria delle Grazie",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the refectory of the Dominican convent of Santa Maria delle Grazie"
+    },
+    {
+     "source": "Santa Maria delle Grazie",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the church of St. Ambrogio in Milan. As it happens, it is not"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "sent envoys to",
+     "category": "alliance_and_politics",
+     "target": "Pope Zachary",
+     "start_year": 750,
+     "end_year": 750,
+     "paragraph": 2,
+     "evidence": "Pepin the Short, mayor of the palace sent an ambassador to pope Zachary"
+    },
+    {
+     "source": "Pope Zachary",
+     "predicate": "allowed the crowning of",
+     "category": "church",
+     "target": "Pippin the Short",
+     "start_year": 750,
+     "end_year": 750,
+     "paragraph": 4,
+     "evidence": "By my apostolic authority I bid that you be crowned King of the Franks"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Childeric III",
+     "start_year": 750,
+     "end_year": 750,
+     "paragraph": 5,
+     "evidence": "Childeric III was shorn of his auburn locks and ended up in a monastery"
+    },
+    {
+     "source": "Childeric III",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Merovech",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "Pepin held all the power in the Merovingian realm, but he was not king"
+    },
+    {
+     "source": "Charles Martel",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Pippin the Short",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Unlike his father, Charles Martel, Pepin found this lack"
+    },
+    {
+     "source": "Clovis I",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Merovech",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "a descendant of Clovis and his grandfather, the legendary sea monster Merovech"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Pepin’s son Charlemagne reinforced it"
+    },
+    {
+     "source": "Pope Leo III",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "he accepted the imperial crown from Pope Leo III in Rome"
+    },
+    {
+     "source": "Einhard",
+     "predicate": "played down the coronation of",
+     "category": "creation",
+     "target": "Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "tried to minimise the damage by claiming the crown was put on the emperor’s head"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Otto’s chronicler Widukind does not even mention the imperial coronation"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "is said to have been hailed emperor at",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 6,
+     "evidence": "the soldiers had hailed the Saxon king as emperor on the field"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "knelt at",
+     "category": "participation",
+     "target": "Submission of Barbarossa in Venice",
+     "start_year": 1177,
+     "end_year": 1177,
+     "paragraph": 9,
+     "evidence": "had ended in his prostration before Alexander III in Venice"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "shaped the ideology of",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Rainald von Dassel had developed the idea of the Holy Roman Empire"
+    },
+    {
+     "source": "Emperor Constantine the Great",
+     "predicate": "is said to have given imperial power to",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "had been translated to the pope by the emperor Constantine"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "begged forgiveness from",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "as had Henry IV done when he begged for forgiveness from Pope Gregory VII"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Frederick Barbarossa",
+     "start_year": 1177,
+     "end_year": 1188,
+     "paragraph": 17,
+     "evidence": "Godfrey of Viterbo, a member of the imperial chancellery"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Viterbo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Godfrey came from the Italian city of Viterbo"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Speculum Regum",
+     "start_year": 1183,
+     "end_year": 1183,
+     "paragraph": 18,
+     "evidence": "The Speculum Regum, the mirror of kings"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Memoria Seculorum",
+     "start_year": 1185,
+     "end_year": 1185,
+     "paragraph": 18,
+     "evidence": "the Memoria Seculorum, the chronicle of the world"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Gesta Friderici of Godfrey of Viterbo",
+     "start_year": 1181,
+     "end_year": 1181,
+     "paragraph": 18,
+     "evidence": "the Gesta Frederici, the history of the deeds of Frederick Barbarossa"
+    },
+    {
+     "source": "Godfrey of Viterbo",
+     "predicate": "made up",
+     "category": "creation",
+     "target": "Trojan descent of the emperors",
+     "start_year": 1177,
+     "end_year": 1188,
+     "paragraph": 19,
+     "evidence": "it has been held by the same family since the very beginning"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "traced the emperors back to",
+     "category": "creation",
+     "target": "Troy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "who in turn came from the ancient city of Troy, as Aeneas did"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "claimed as ancestor",
+     "category": "creation",
+     "target": "Aeneas",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "who in turn came from the ancient city of Troy, as Aeneas did"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "claimed as ancestor",
+     "category": "creation",
+     "target": "Clovis I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "one of whose descendants was obviously Clovis"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "claimed as ancestor",
+     "category": "creation",
+     "target": "Emperor Conrad II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "through the Salians and specifically Conrad II back to the Carolingians"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "raised the rank of",
+     "category": "creation",
+     "target": "House of Hohenstaufen",
+     "start_year": 1177,
+     "end_year": 1188,
+     "paragraph": 20,
+     "evidence": "the latest incarnation was the family of Barbarossa"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "claimed descent through",
+     "category": "creation",
+     "target": "House of Salian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "traces his lineage back through the Salians"
+    },
+    {
+     "source": "Trojan descent of the emperors",
+     "predicate": "claimed descent through",
+     "category": "creation",
+     "target": "House of Merovech",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "by some other linkage to the Merovingians"
+    },
+    {
+     "source": "Virgil",
+     "predicate": "told the story of",
+     "category": "creation",
+     "target": "Aeneas",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "as Virgil tells us culminated in the Julio-Claudian dynasty"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the coronation of King Henry VI, the son of Barbarossa"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "had crowned as emperor",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Otto the Great had his son Otto II crowned not just king, but emperor as well"
+    },
+    {
+     "source": "Pope Adrian IV",
+     "predicate": "set conditions for",
+     "category": "church",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "had to accept all sorts of conditions from Pope Hadrian IV"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Alexander III",
+     "start_year": 1181,
+     "end_year": 1181,
+     "paragraph": 25,
+     "evidence": "The current pope, who had succeeded Alexander III, was Lucius III"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "refused to crown",
+     "category": "conflict",
+     "target": "Emperor Henry VI",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 25,
+     "evidence": "Lucius III refused to crown Henry VI"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Verona",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 26,
+     "evidence": "He did in fact reside in the city of Verona"
+    },
+    {
+     "source": "Verona",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1184,
+     "end_year": 1184,
+     "paragraph": 27,
+     "evidence": "Verona was a member of the Lombard League"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "was bound to the emperor by",
+     "category": "alliance_and_politics",
+     "target": "Peace of Constance (1183)",
+     "start_year": 1183,
+     "end_year": 1183,
+     "paragraph": 27,
+     "evidence": "tied by the Peace of Constance to Barbarossa"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "left behind",
+     "category": "rule_and_office",
+     "target": "Lands of Matilda",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 28,
+     "evidence": "The inheritance of the formidable countess who had passed in 1115"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Lands of Matilda",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 31,
+     "evidence": "Barbarossa insisted on his rights to the lands of Matilda"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Lands of Matilda",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 28,
+     "evidence": "Pope and emperor both had been named sole heir of her vast territories"
+    },
+    {
+     "source": "Milan",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": 1185,
+     "end_year": 1185,
+     "paragraph": 31,
+     "evidence": "signed an agreement with Milan for them to help enforce them"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "feared the inheritance of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Sicily",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 32,
+     "evidence": "the future emperor Henry VI would inherit the Kingdom of Sicily"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "condemned",
+     "category": "church",
+     "target": "Cathars",
+     "start_year": 1184,
+     "end_year": 1184,
+     "paragraph": 33,
+     "evidence": "Lucius III condemned the Cathars, Paternians, Waldensians"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "condemned",
+     "category": "church",
+     "target": "Waldensians",
+     "start_year": 1184,
+     "end_year": 1184,
+     "paragraph": 33,
+     "evidence": "Lucius III condemned the Cathars, Paternians, Waldensians"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "condemned",
+     "category": "church",
+     "target": "Arnoldists",
+     "start_year": 1184,
+     "end_year": 1184,
+     "paragraph": 33,
+     "evidence": "Josephines, Pasagians, and Arnoldins"
+    },
+    {
+     "source": "Trier election dispute",
+     "predicate": "was about",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": 1183,
+     "end_year": 1188,
+     "paragraph": 35,
+     "evidence": "a suitable new archbishop of Trier"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "intervened in",
+     "category": "church",
+     "target": "Trier election dispute",
+     "start_year": 1183,
+     "end_year": 1185,
+     "paragraph": 35,
+     "evidence": "Pope Lucius disregarded both of these provisions and invested one of the candidates"
+    },
+    {
+     "source": "Trier election dispute",
+     "predicate": "broke the rules of",
+     "category": "church",
+     "target": "Concordat of Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Under the Concordat of Worms, it was the emperor’s prerogative"
+    },
+    {
+     "source": "Pope Lucius III",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Philipp of Cologne",
+     "start_year": 1184,
+     "end_year": 1185,
+     "paragraph": 36,
+     "evidence": "Lucius’ support for the archbishop Philipp of Cologne"
+    },
+    {
+     "source": "Philipp of Cologne",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Frederick Barbarossa",
+     "start_year": 1184,
+     "end_year": 1188,
+     "paragraph": 36,
+     "evidence": "whose opposition to Barbarossa was coming out in the open"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Lucius III",
+     "start_year": 1185,
+     "end_year": 1185,
+     "paragraph": 38,
+     "evidence": "His successor was Urban III, a member of the aristocracy of Milan"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "His successor was Urban III, a member of the aristocracy of Milan"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "held the see of",
+     "category": "church",
+     "target": "Archbishopric of Milan",
+     "start_year": 1185,
+     "end_year": 1187,
+     "paragraph": 39,
+     "evidence": "He had been archbishop of Milan before"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Philipp of Cologne",
+     "start_year": 1185,
+     "end_year": 1187,
+     "paragraph": 38,
+     "evidence": "he pushed Philipp of Cologne on in his rebellion"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "refused to crown",
+     "category": "conflict",
+     "target": "Emperor Henry VI",
+     "start_year": 1185,
+     "end_year": 1187,
+     "paragraph": 38,
+     "evidence": "kept blocking Henry VI’s coronation"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "Frederick Barbarossa",
+     "start_year": 1185,
+     "end_year": 1187,
+     "paragraph": 40,
+     "evidence": "He tried to book the cathedral of Verona to excommunicate Barbarossa"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Constance",
+     "start_year": 1186,
+     "end_year": 1186,
+     "paragraph": 39,
+     "evidence": "the great wedding of Henry VI and Constance of Sicily"
+    },
+    {
+     "source": "Gottfried of Aquileia",
+     "predicate": "crowned Henry VI at",
+     "category": "church",
+     "target": "Wedding of Henry VI and Constance",
+     "start_year": 1186,
+     "end_year": 1186,
+     "paragraph": 39,
+     "evidence": "called upon the patriarch of Aquileia"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was married at",
+     "category": "participation",
+     "target": "Wedding of Henry VI and Constance",
+     "start_year": 1186,
+     "end_year": 1186,
+     "paragraph": 39,
+     "evidence": "the great wedding of Henry VI and Constance of Sicily"
+    },
+    {
+     "source": "Verona",
+     "predicate": "barred from its cathedral",
+     "category": "conflict",
+     "target": "Pope Urban III",
+     "start_year": 1186,
+     "end_year": 1187,
+     "paragraph": 40,
+     "evidence": "they blocked the entrance to the cathedral"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "chose for the excommunication",
+     "category": "church",
+     "target": "Ferrara Cathedral",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 41,
+     "evidence": "he alighted on the magnificent newly erected cathedral of Ferrara"
+    },
+    {
+     "source": "Pope Urban III",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Ferrara",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 42,
+     "evidence": "he keeled over and died"
+    },
+    {
+     "source": "Ferrara Cathedral",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Ferrara",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he alighted on the magnificent newly erected cathedral of Ferrara"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Damascus",
+     "start_year": 1180,
+     "end_year": 1187,
+     "paragraph": 44,
+     "evidence": "had brought Damascus and Aleppo under his control"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Aleppo",
+     "start_year": 1180,
+     "end_year": 1187,
+     "paragraph": 44,
+     "evidence": "had brought Damascus and Aleppo under his control"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Tiberias",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 47,
+     "evidence": "Saladin began by attacking the city of Tiberias on the Sea of Galilee"
+    },
+    {
+     "source": "Raymond III of Tripoli",
+     "predicate": "advised",
+     "category": "rule_and_office",
+     "target": "Guy of Lusignan",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 47,
+     "evidence": "including the count who held the city of Tiberias, counselled against"
+    },
+    {
+     "source": "Raymond III of Tripoli",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Tiberias",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 47,
+     "evidence": "including the count who held the city of Tiberias, counselled against"
+    },
+    {
+     "source": "Guy of Lusignan",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Jerusalem",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 47,
+     "evidence": "the king, Guy de Lusignan, concluded it could"
+    },
+    {
+     "source": "Guy of Lusignan",
+     "predicate": "set out from",
+     "category": "place",
+     "target": "Sepphoris",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 48,
+     "evidence": "they left their camp at Sepphoris and marched towards Tiberias"
+    },
+    {
+     "source": "Guy of Lusignan",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Hattin",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 49,
+     "evidence": "they had to surrender"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Hattin",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 49,
+     "evidence": "Saladin’s troops outnumbered the exhausted fighters"
+    },
+    {
+     "source": "Battle of Hattin",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Hattin",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 43,
+     "evidence": "near a place called Hattin in Galilee"
+    },
+    {
+     "source": "True Cross",
+     "predicate": "was lost at",
+     "category": "church",
+     "target": "Battle of Hattin",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 49,
+     "evidence": "had been carried before the army fell into the hands of the enemy"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Hattin",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 49,
+     "evidence": "the Knights Templar were executed"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Acre",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 50,
+     "evidence": "Acre, Nablus, Jaffa, Toron, Beirut and Ascalon had all fallen by September"
+    },
+    {
+     "source": "Saladin",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Fall of Jerusalem (1187)",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 50,
+     "evidence": "Jerusalem was taken on October 2nd"
+    },
+    {
+     "source": "Fall of Jerusalem (1187)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 50,
+     "evidence": "Jerusalem was taken on October 2nd"
+    },
+    {
+     "source": "Ibn al-Athir",
+     "predicate": "reported on",
+     "category": "creation",
+     "target": "Fall of Jerusalem (1187)",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 50,
+     "evidence": "The chronicler Ibn-al-Athir reports"
+    },
+    {
+     "source": "Conrad of Montferrat",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Tyre",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 51,
+     "evidence": "had just arrived under the command of Conrad of Montferrat"
+    },
+    {
+     "source": "Fall of Jerusalem (1187)",
+     "predicate": "is said to have caused the death of",
+     "category": "church",
+     "target": "Pope Urban III",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 52,
+     "evidence": "Urban III allegedly died from shock"
+    },
+    {
+     "source": "Pope Gregory VIII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Urban III",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 52,
+     "evidence": "His successor, Gregory VIII completely reoriented church policy"
+    },
+    {
+     "source": "Pope Gregory VIII",
+     "predicate": "called for",
+     "category": "church",
+     "target": "Third Crusade",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 53,
+     "evidence": "he promised anyone who would undertake the journey to Jerusalem"
+    },
+    {
+     "source": "Pope Gregory VIII",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Trier election dispute",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 54,
+     "evidence": "Gregory VIII quickly ended the dispute over the succession"
+    },
+    {
+     "source": "Pope Gregory VIII",
+     "predicate": "ordered to make peace",
+     "category": "church",
+     "target": "Philipp of Cologne",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 54,
+     "evidence": "Philipp of Cologne was ordered to reconcile with Barbarossa"
+    },
+    {
+     "source": "Fall of Jerusalem (1187)",
+     "predicate": "led to",
+     "category": "church",
+     "target": "Third Crusade",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 68,
+     "evidence": "The shock of the loss of Jerusalem reconciled the kings of France and England"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "took the cross for",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": 1187,
+     "end_year": 1187,
+     "paragraph": 55,
+     "evidence": "The first European monarch to take the cross was Richard the Lionheart"
+    },
+    {
+     "source": "Philip II of France",
+     "predicate": "took the cross for",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 55,
+     "evidence": "Philippe Augustus, king of France was next"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "took the cross at",
+     "category": "participation",
+     "target": "Diet of Christ",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 56,
+     "evidence": "took the cross at the so-called diet of Christ in Mainz in 1188"
+    },
+    {
+     "source": "Frederick VI of Swabia",
+     "predicate": "took the cross at",
+     "category": "participation",
+     "target": "Diet of Christ",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 56,
+     "evidence": "Barbarossa and his youngest son Frederick, duke of Swabia"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick VI of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Barbarossa and his youngest son Frederick, duke of Swabia"
+    },
+    {
+     "source": "Diet of Christ",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 56,
+     "evidence": "the so-called diet of Christ in Mainz in 1188"
+    },
+    {
+     "source": "Diet of Christ",
+     "predicate": "prepared",
+     "category": "church",
+     "target": "Third Crusade",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 56,
+     "evidence": "took the cross at the so-called diet of Christ in Mainz in 1188"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "protected",
+     "category": "rule_and_office",
+     "target": "Jewish community of Mainz",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 57,
+     "evidence": "making clear that the Jews were under his personal protection"
+    },
+    {
+     "source": "Joseph ha Cohen",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Jewish community of Mainz",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 57,
+     "evidence": "Joseph ha Cohen, a leader of the Jewish community"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "rode through Mainz with",
+     "category": "alliance_and_politics",
+     "target": "Joseph ha Cohen",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 57,
+     "evidence": "riding through the streets of Mainz together with Joseph ha Cohen"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": 1147,
+     "end_year": 1149,
+     "paragraph": 57,
+     "evidence": "Barbarossa, who had been on the Second Crusade knew about this"
+    },
+    {
+     "source": "Imperial prophecy",
+     "predicate": "grew out of",
+     "category": "creation",
+     "target": "Book of Revelation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "he will bring about the prophecy of Apocalypse 20"
+    },
+    {
+     "source": "Imperial prophecy",
+     "predicate": "was applied to",
+     "category": "church",
+     "target": "Frederick Barbarossa",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 68,
+     "evidence": "Their great hope was Barbarossa, the Holy Roman Emperor"
+    },
+    {
+     "source": "Imperial prophecy",
+     "predicate": "was to be fulfilled at",
+     "category": "church",
+     "target": "Holy Sepulchre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "That emperor will go to the Holy Sepulchre in Jerusalem"
+    },
+    {
+     "source": "Holy Sepulchre",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "That emperor will go to the Holy Sepulchre in Jerusalem"
+    }
+   ]
+  }
+ ]
+}

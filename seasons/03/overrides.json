@@ -1,0 +1,423 @@
+{
+  "merge": [
+    {
+      "into": "Iconium",
+      "names": [
+        "Konya"
+      ]
+    },
+    {
+      "into": "Freiburg im Breisgau",
+      "names": [
+        "Freiburg"
+      ]
+    },
+    {
+      "into": "Kyffhäuser Monument",
+      "names": [
+        "Kyffhäuser Memorial"
+      ]
+    },
+    {
+      "into": "Staufer exhibition (1977)",
+      "names": [
+        "Exhibition \"Die Zeit der Staufer\""
+      ]
+    },
+    {
+      "into": "Slavic revolt of 983",
+      "names": [
+        "Slavic uprising of 983"
+      ]
+    },
+    {
+      "into": "Eastern settlement",
+      "names": [
+        "Eastern expansion"
+      ]
+    },
+    {
+      "into": "Santa Maria in Turri",
+      "names": [
+        "St. Maria in Turri"
+      ]
+    },
+    {
+      "into": "Fulda Abbey",
+      "names": [
+        "Abbey of Fulda"
+      ]
+    },
+    {
+      "into": "Duchy of Merania",
+      "names": [
+        "Merania"
+      ]
+    },
+    {
+      "into": "Burgundy",
+      "names": [
+        "Kingdom of Burgundy"
+      ]
+    },
+    {
+      "into": "March of Brandenburg",
+      "names": [
+        "Margraviate of Brandenburg"
+      ]
+    },
+    {
+      "into": "Emperor William I",
+      "names": [
+        "Emperor Wilhelm I"
+      ]
+    },
+    {
+      "into": "Emperor Otto I",
+      "names": [
+        "Otto the Great"
+      ]
+    },
+    {
+      "into": "King Henry the Fowler",
+      "names": [
+        "Henry the Fowler"
+      ]
+    },
+    {
+      "into": "Rupert of Nassau",
+      "names": [
+        "Count of Nassau"
+      ]
+    },
+    {
+      "into": "Conrad of Babenberg, archbishop of Salzburg",
+      "names": [
+        "Conrad of Babenberg, bishop of Passau"
+      ]
+    }
+  ],
+  "rename": {
+    "Slavic revolt of 983": "Slavic rebellion of 983",
+    "Eastern settlement": "German eastward settlement",
+    "Emperor Wilhelm II": "Emperor William II",
+    "Conrad of Babenberg, archbishop of Salzburg": "Conrad of Babenberg"
+  },
+  "drop": [
+    "Salic law",
+    "Reims",
+    "Gregory of Tours",
+    "Augustine of Hippo"
+  ],
+  "same_relation": [
+    {
+      "source": "Cappenberg Head",
+      "predicate": "depicts",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "shows"
+      ]
+    },
+    {
+      "source": "Legend of the sleeping emperor",
+      "predicate": "is told of",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "tells of"
+      ]
+    },
+    {
+      "source": "Code of Justinian",
+      "predicate": "was the basis of",
+      "target": "Laws of Roncaglia",
+      "also": [
+        "was the model of"
+      ]
+    },
+    {
+      "source": "Code of Justinian",
+      "predicate": "was named as a basis of",
+      "target": "Holy Roman Empire",
+      "also": [
+        "gave authority to"
+      ]
+    },
+    {
+      "source": "Donation of Constantine",
+      "predicate": "was used to claim",
+      "target": "Papal States",
+      "also": [
+        "was the claim to"
+      ]
+    },
+    {
+      "source": "Genoa",
+      "predicate": "brought gifts to",
+      "target": "Assembly of Roncaglia (1154)",
+      "also": [
+        "sent gifts to"
+      ]
+    },
+    {
+      "source": "Genoa",
+      "predicate": "supported",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "was friendly to"
+      ]
+    },
+    {
+      "source": "Pisa",
+      "predicate": "supported",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "was friendly to"
+      ]
+    },
+    {
+      "source": "Lombard League",
+      "predicate": "resisted",
+      "target": "Laws of Roncaglia",
+      "also": [
+        "rejected"
+      ]
+    },
+    {
+      "source": "Lombard League",
+      "predicate": "agreed",
+      "target": "Peace of Constance (1183)",
+      "also": [
+        "was bound to the emperor by"
+      ]
+    },
+    {
+      "source": "Lombard League",
+      "predicate": "wanted to go back to the dues of",
+      "target": "Emperor Henry V",
+      "also": [
+        "offered the rights of"
+      ]
+    },
+    {
+      "source": "Adolf Hitler",
+      "predicate": "ordered",
+      "target": "Operation Barbarossa",
+      "also": [
+        "named"
+      ]
+    },
+    {
+      "source": "Albrecht the Bear",
+      "predicate": "led",
+      "target": "Saxon war against Henry the Lion",
+      "also": [
+        "fought in"
+      ]
+    },
+    {
+      "source": "Albrecht the Bear",
+      "predicate": "fought against",
+      "target": "Richenza of Northeim",
+      "also": [
+        "undermined"
+      ]
+    },
+    {
+      "source": "Albero of Trier",
+      "predicate": "fought a feud over",
+      "target": "St. Maximin's Abbey",
+      "also": [
+        "claimed"
+      ]
+    },
+    {
+      "source": "Frederick Barbarossa",
+      "predicate": "issued",
+      "target": "Laws of Roncaglia",
+      "also": [
+        "prepared"
+      ]
+    },
+    {
+      "source": "Frederick Barbarossa",
+      "predicate": "swore",
+      "target": "Oath of Würzburg",
+      "also": [
+        "was bound by"
+      ]
+    },
+    {
+      "source": "Frederick Barbarossa",
+      "predicate": "gained by marriage",
+      "target": "County of Burgundy",
+      "also": [
+        "held through marriage"
+      ]
+    },
+    {
+      "source": "Henry II of Liège",
+      "predicate": "governed",
+      "target": "Milan",
+      "also": [
+        "squeezed the people of"
+      ]
+    },
+    {
+      "source": "Henry the Lion",
+      "predicate": "resided in",
+      "target": "Dankwarderode Castle",
+      "also": [
+        "returned to"
+      ]
+    },
+    {
+      "source": "Henry the Lion",
+      "predicate": "conquered",
+      "target": "Mecklenburg",
+      "also": [
+        "gained control of"
+      ]
+    },
+    {
+      "source": "Henry the Lion",
+      "predicate": "conquered",
+      "target": "Pomerania",
+      "also": [
+        "gained control of"
+      ]
+    },
+    {
+      "source": "Henry the Lion",
+      "predicate": "founded",
+      "target": "Lübeck",
+      "also": [
+        "built up"
+      ]
+    },
+    {
+      "source": "Henry the Lion",
+      "predicate": "took part in",
+      "target": "Wendish Crusade",
+      "also": [
+        "was assigned to"
+      ]
+    },
+    {
+      "source": "John B. Freed",
+      "predicate": "wrote a biography of",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "wrote about"
+      ]
+    },
+    {
+      "source": "Louis VII of France",
+      "predicate": "led",
+      "target": "Second Crusade",
+      "also": [
+        "took part in"
+      ]
+    },
+    {
+      "source": "Louis VII of France",
+      "predicate": "threatened to take",
+      "target": "Constantinople",
+      "also": [
+        "called off an attack on"
+      ]
+    },
+    {
+      "source": "Otto of Freising",
+      "predicate": "took part in",
+      "target": "Second Crusade",
+      "also": [
+        "led the pilgrims on"
+      ]
+    },
+    {
+      "source": "Philipp of Cologne",
+      "predicate": "rebelled against",
+      "target": "Frederick Barbarossa",
+      "also": [
+        "fell out with"
+      ]
+    },
+    {
+      "source": "Pope Alexander III",
+      "predicate": "spoke out at",
+      "target": "Diet of Besançon",
+      "also": [
+        "provoked the princes at"
+      ]
+    },
+    {
+      "source": "Emperor Manuel I Komnenos",
+      "predicate": "ordered",
+      "target": "Byzantine expedition to Puglia",
+      "also": [
+        "sent"
+      ]
+    },
+    {
+      "source": "Matilda of Tuscany",
+      "predicate": "owned",
+      "target": "Lands of Matilda",
+      "also": [
+        "left behind"
+      ]
+    },
+    {
+      "source": "Welf VI",
+      "predicate": "ruled as duke",
+      "target": "Duchy of Spoleto",
+      "also": [
+        "was given"
+      ]
+    },
+    {
+      "source": "Welf VI",
+      "predicate": "held as a fief",
+      "target": "Lands of Matilda",
+      "also": [
+        "was given"
+      ]
+    },
+    {
+      "source": "Welf VI",
+      "predicate": "fought against",
+      "target": "Henry Jasomirgott",
+      "also": [
+        "fought a feud against"
+      ]
+    }
+  ],
+  "dates": {
+    "Edward the Confessor": {},
+    "Saint Stephen of Hungary": {},
+    "Emperor Henry II": {},
+    "King Henry the Fowler": {},
+    "Knut Görich": {},
+    "Mike Corradi": {},
+    "Steven Runciman": {},
+    "Vicelin": {},
+    "Premonstratensian Order": {},
+    "Monument to the Battle of the Nations": {},
+    "House of Hohenstaufen": {
+      "start": 1125,
+      "end": 1268
+    },
+    "Cappenberg Head": {
+      "start": 1155,
+      "end": 1171
+    },
+    "Holy Roman Empire": {
+      "start": 1155,
+      "end": 1188
+    },
+    "Imperial prophecy": {
+      "start": 1188,
+      "end": 1250
+    },
+    "Hohenstaufen Castle": {}
+  }
+}

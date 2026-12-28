@@ -1,0 +1,1871 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 58,
+ "title": "Episode 58 - The Lombard League",
+ "url": "https://historyofthegermans.com/2026/01/episode-58-the-lombard-league/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose tax collectors drove even loyal cities into revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [
+      "Lombard League",
+      "League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Union of nearly all northern Italian cities against the emperor.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Razed city whose people were led home in 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1171
+      }
+     ]
+    },
+    {
+     "name": "Laws of Roncaglia",
+     "aliases": [
+      "Laws of Roncaglia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Laws that had to be turned into an administration.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Rainald von Dassel",
+     "aliases": [
+      "Rainald von Dassel"
+     ],
+     "type": "PERSON",
+     "description": "General legate and viceroy of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      },
+      {
+       "kind": "death",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Only monarchy with something like an administration.",
+     "dates": []
+    },
+    {
+     "name": "Code of Justinian",
+     "aliases": [
+      "Justinian code"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law book without a manual for its limits.",
+     "dates": []
+    },
+    {
+     "name": "Imperial administration of Italy",
+     "aliases": [
+      "imperial administration",
+      "Barbarossa’s government"
+     ],
+     "type": "ORGANIZATION",
+     "description": "System of podestas, legates and vicars that collapsed in a month.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1162,
+       "end_year": 1162
+      },
+      {
+       "kind": "ended",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Podestà",
+     "aliases": [
+      "podestas",
+      "podesta"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Governors of the cities, some elected, some dictators.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Imperial legates in Italy",
+     "aliases": [
+      "imperial legates",
+      "general legate",
+      "legates"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Envoys with the full authority of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Imperial vicar",
+     "aliases": [
+      "Vicarius",
+      "imperial vicar"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Head of the judiciary and court of appeal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Lodi",
+     "aliases": [
+      "Lodi"
+     ],
+     "type": "LOCATION",
+     "description": "City refounded by the emperor that joined the League after a brief siege.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Cremona",
+     "aliases": [
+      "Cremona"
+     ],
+     "type": "LOCATION",
+     "description": "Loyal city from which the revolt started.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "City that stayed loyal out of fear of Milan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Ravenna",
+     "aliases": [
+      "Ravenna"
+     ],
+     "type": "LOCATION",
+     "description": "City where the envoy led elections.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoa"
+     ],
+     "type": "LOCATION",
+     "description": "Maritime republic left alone by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [
+      "Pisa"
+     ],
+     "type": "LOCATION",
+     "description": "Untaxed and still loyal maritime republic.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Four Doctors of Bologna",
+     "aliases": [
+      "four great doctors of law"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Authors of the list of regalia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Regalia",
+     "aliases": [
+      "regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial rights on which taxation was built.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Lex tributum",
+     "aliases": [
+      "Lex Tributum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law behind the new poll taxes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Domesday Book",
+     "aliases": [
+      "Domesday Book"
+     ],
+     "type": "ARTIFACT",
+     "description": "English register of wealth that Barbarossa lacked.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [
+      "Brescia"
+     ],
+     "type": "LOCATION",
+     "description": "Defeated city that helped to lead the Milanese home.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1171
+      }
+     ]
+    },
+    {
+     "name": "Piacenza",
+     "aliases": [
+      "Piacenza"
+     ],
+     "type": "LOCATION",
+     "description": "City plundered by its podestà.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Bergamo",
+     "aliases": [
+      "Bergamo"
+     ],
+     "type": "LOCATION",
+     "description": "City that helped to lead the Milanese home.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1171
+      }
+     ]
+    },
+    {
+     "name": "Ferrara",
+     "aliases": [
+      "Ferrara"
+     ],
+     "type": "LOCATION",
+     "description": "City that got concessions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Mantua",
+     "aliases": [
+      "Mantua"
+     ],
+     "type": "LOCATION",
+     "description": "City of the pact of 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1164,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Treviso",
+     "aliases": [
+      "Treviso"
+     ],
+     "type": "LOCATION",
+     "description": "City that got concessions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion"
+     ],
+     "type": "PERSON",
+     "description": "Prince who did not come along in 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Henry Jasomirgott",
+     "aliases": [
+      "Henry Jasomirgott"
+     ],
+     "type": "PERSON",
+     "description": "Prince who did not come along in 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Prince who did not come along in 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Mercenaries of Barbarossa",
+     "aliases": [
+      "mercenaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Costly soldiers who made up for missing princes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Henry II of Liège",
+     "aliases": [
+      "bishop of Liège"
+     ],
+     "type": "PERSON",
+     "description": "Governor who squeezed the Milanese.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Arnold of Dorstadt",
+     "aliases": [
+      "Arnold of Dorstadt",
+      "Von Dorstadt"
+     ],
+     "type": "PERSON",
+     "description": "Podestà of Piacenza who plundered the city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Dorstadt Abbey",
+     "aliases": [
+      "abbey of Dorstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey paid for with plunder from Piacenza.",
+     "dates": []
+    },
+    {
+     "name": "Monza",
+     "aliases": [
+      "Monza"
+     ],
+     "type": "LOCATION",
+     "description": "Place of an imperial palace with a vast new kitchen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Otto I of Bavaria",
+     "aliases": [
+      "Otto von Wittelsbach",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Holder of the castle of Garda.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Garda Castle",
+     "aliases": [
+      "castle of Garda",
+      "Garda"
+     ],
+     "type": "LOCATION",
+     "description": "Castle that watched Verona and the Brenner.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "empress Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Empress once imprisoned at Garda.",
+     "dates": []
+    },
+    {
+     "name": "Brenner Pass",
+     "aliases": [
+      "Brenner Pass"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass watched from Garda.",
+     "dates": []
+    },
+    {
+     "name": "Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "type": "LOCATION",
+     "description": "City that led the first league.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Padua",
+     "aliases": [
+      "Padua"
+     ],
+     "type": "LOCATION",
+     "description": "Founding member of the League of Verona.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Vicenza",
+     "aliases": [
+      "Vicenza"
+     ],
+     "type": "LOCATION",
+     "description": "Founding member of the League of Verona.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "Republic that backed the League of Verona and Alexander III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Emperor Manuel I Komnenos",
+     "aliases": [
+      "Emperor Manuel",
+      "Manuel"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who undermined Barbarossa in Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [
+      "Alexander III"
+     ],
+     "type": "PERSON",
+     "description": "Pope in Rome during the campaign.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1164,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Ancona",
+     "aliases": [
+      "Ancona"
+     ],
+     "type": "LOCATION",
+     "description": "Main ally of Byzantium on the Italian mainland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "League of Verona",
+     "aliases": [
+      "League of Verona"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First league of Italian cities against the emperor.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Siege of Verona (1164)",
+     "aliases": [
+      "attack Verona"
+     ],
+     "type": "EVENT",
+     "description": "Siege abandoned after five days.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Cardinal Boso",
+     "aliases": [
+      "Cardinal Boso"
+     ],
+     "type": "PERSON",
+     "description": "Supporter of Alexander III who wrote about the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Lodi (1166)",
+     "aliases": [
+      "great assembly in Lodi"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which the emperor heard complaints and did nothing.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1166,
+       "end_year": 1166
+      }
+     ]
+    },
+    {
+     "name": "Foundation of the Lombard League",
+     "aliases": [
+      "formed the Lombard League",
+      "met for a colloquium"
+     ],
+     "type": "EVENT",
+     "description": "Pact of four cities in spring 1167.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Pontida Abbey",
+     "aliases": [
+      "monastery of Pontida"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery where the League is said to have been formed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Crema",
+     "aliases": [
+      "Crema"
+     ],
+     "type": "LOCATION",
+     "description": "City that was never to be rebuilt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Return of the Milanese (1167)",
+     "aliases": [
+      "led the citizens back into their devastated city"
+     ],
+     "type": "EVENT",
+     "description": "Homecoming of the Milanese on 27 April 1167.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Porta Romana",
+     "aliases": [
+      "Porta Romana"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rebuilt gate with a relief of the homecoming.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1171,
+       "end_year": 1171
+      }
+     ]
+    },
+    {
+     "name": "Trezzo Castle",
+     "aliases": [
+      "castle of Trezzo",
+      "Trezzo"
+     ],
+     "type": "LOCATION",
+     "description": "Castle that held the key to Lombardy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Parma",
+     "aliases": [
+      "Parma"
+     ],
+     "type": "LOCATION",
+     "description": "City that surrendered and joined.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Bologna",
+     "aliases": [
+      "Bologna"
+     ],
+     "type": "LOCATION",
+     "description": "City that joined the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Novara",
+     "aliases": [
+      "Novara"
+     ],
+     "type": "LOCATION",
+     "description": "City that joined last.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Vercelli",
+     "aliases": [
+      "Vercelli"
+     ],
+     "type": "LOCATION",
+     "description": "City that joined last.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Barbarossa's march on Rome (1167)",
+     "aliases": [
+      "very large army"
+     ],
+     "type": "EVENT",
+     "description": "Campaign to Rome during which Lombardy was lost.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1166,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "Goal of the army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Epidemic before Rome (1167)",
+     "aliases": [
+      "dysentery took hold"
+     ],
+     "type": "EVENT",
+     "description": "Epidemic that ended all plans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Lucca",
+     "aliases": [
+      "Lucca"
+     ],
+     "type": "LOCATION",
+     "description": "Tuscan city that was to send soldiers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Pontremoli",
+     "aliases": [
+      "Pontremoli"
+     ],
+     "type": "LOCATION",
+     "description": "Small town that blocked the emperor's way.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Beatrice of Burgundy",
+     "aliases": [
+      "empress Beatrix"
+     ],
+     "type": "PERSON",
+     "description": "Empress who shielded her sons from arrows.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Susa",
+     "aliases": [
+      "Susa"
+     ],
+     "type": "LOCATION",
+     "description": "Town where the emperor was nearly murdered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1168,
+       "end_year": 1168
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 11,
+     "evidence": "Barbarossa’s government had three main elements"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "carried out",
+     "category": "rule_and_office",
+     "target": "Laws of Roncaglia",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 7,
+     "evidence": "This administration was to implement the Laws of Roncaglia"
+    },
+    {
+     "source": "Code of Justinian",
+     "predicate": "was the model of",
+     "category": "creation",
+     "target": "Laws of Roncaglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The laws that had been modelled on the Roman law of the Byzantine Empire"
+    },
+    {
+     "source": "Podestà",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 11,
+     "evidence": "The first were the consuls and podestas of the cities"
+    },
+    {
+     "source": "Imperial legates in Italy",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 12,
+     "evidence": "The other institution was the imperial legates"
+    },
+    {
+     "source": "Imperial vicar",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 15,
+     "evidence": "His job was to be the head of the judiciary"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "visited",
+     "category": "participation",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Rainald von Dassel had been to England recently"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "governed as general legate",
+     "category": "rule_and_office",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1163,
+     "paragraph": 30,
+     "evidence": "He leaves Rainald von Dassel as general legate for Italy behind"
+    },
+    {
+     "source": "Four Doctors of Bologna",
+     "predicate": "drew up the list of",
+     "category": "creation",
+     "target": "Regalia",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 18,
+     "evidence": "had produced a comprehensive list of all the imperial regalia"
+    },
+    {
+     "source": "Lex tributum",
+     "predicate": "was part of",
+     "category": "creation",
+     "target": "Laws of Roncaglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "had another set of provisions, one being the “Lex Tributum”"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "taxed",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 21,
+     "evidence": "the cities that had just been defeated, Milan, Brescia, Piacenza"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "taxed",
+     "category": "conflict",
+     "target": "Brescia",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 21,
+     "evidence": "the cities that had just been defeated, Milan, Brescia, Piacenza"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "taxed",
+     "category": "conflict",
+     "target": "Piacenza",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 21,
+     "evidence": "the cities that had just been defeated, Milan, Brescia, Piacenza"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "taxed",
+     "category": "conflict",
+     "target": "Lodi",
+     "start_year": 1164,
+     "end_year": 1166,
+     "paragraph": 42,
+     "evidence": "the imperial tax collectors did not just claim what was Caesar’s"
+    },
+    {
+     "source": "Domesday Book",
+     "predicate": "had no equivalent in",
+     "category": "other",
+     "target": "Imperial administration of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "nor did he commission the equivalent of a Domesday Book"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 23,
+     "evidence": "Henry the Lion did not come along in 1167"
+    },
+    {
+     "source": "Henry Jasomirgott",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 23,
+     "evidence": "nor did Henry Jasomirgott or Albrecht the Bear"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 23,
+     "evidence": "nor did Henry Jasomirgott or Albrecht the Bear"
+    },
+    {
+     "source": "Mercenaries of Barbarossa",
+     "predicate": "served",
+     "category": "participation",
+     "target": "Frederick Barbarossa",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 23,
+     "evidence": "To make up for the shortfall Barbarossa now has to hire mercenaries"
+    },
+    {
+     "source": "Henry II of Liège",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 30,
+     "evidence": "outside the now empty city and are administered by the bishop of Liège"
+    },
+    {
+     "source": "Henry II of Liège",
+     "predicate": "squeezed the people of",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 32,
+     "evidence": "The bishop squeezed the Milanese hard"
+    },
+    {
+     "source": "Arnold of Dorstadt",
+     "predicate": "was podestà of",
+     "category": "rule_and_office",
+     "target": "Piacenza",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 31,
+     "evidence": "Arnold of Dorstadt who was put in charge of Piacenza"
+    },
+    {
+     "source": "Arnold of Dorstadt",
+     "predicate": "plundered",
+     "category": "conflict",
+     "target": "Piacenza",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 31,
+     "evidence": "Von Dorstadt systematically plundered the finances of the city"
+    },
+    {
+     "source": "Arnold of Dorstadt",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Dorstadt Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "used his cash to fund the abbey of Dorstadt in his hometown"
+    },
+    {
+     "source": "Otto I of Bavaria",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Garda Castle",
+     "start_year": 1162,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "had received the castle of Garda as his personal fief"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was imprisoned in",
+     "category": "conflict",
+     "target": "Garda Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "was once the prison for the empress Adelheid"
+    },
+    {
+     "source": "Garda Castle",
+     "predicate": "kept watch over",
+     "category": "conflict",
+     "target": "Verona",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 33,
+     "evidence": "keep an eye on the city of Verona and the Brenner Pass"
+    },
+    {
+     "source": "Garda Castle",
+     "predicate": "kept watch over",
+     "category": "place",
+     "target": "Brenner Pass",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 33,
+     "evidence": "keep an eye on the city of Verona and the Brenner Pass"
+    },
+    {
+     "source": "Venice",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "League of Verona",
+     "start_year": 1163,
+     "end_year": 1164,
+     "paragraph": 36,
+     "evidence": "they had received pledges of support from Venice"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "League of Verona",
+     "start_year": 1163,
+     "end_year": 1164,
+     "paragraph": 36,
+     "evidence": "from none other than Emperor Manuel in Constantinople"
+    },
+    {
+     "source": "Venice",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Pope Alexander III",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 36,
+     "evidence": "Venice had declared for Alexander III in the deepening schism"
+    },
+    {
+     "source": "Pope Alexander III",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Manuel I Komnenos",
+     "start_year": 1163,
+     "end_year": 1166,
+     "paragraph": 37,
+     "evidence": "discussing a reconciliation of the Eastern and Latin churches with Alexander III"
+    },
+    {
+     "source": "Emperor Manuel I Komnenos",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Ancona",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 37,
+     "evidence": "the main ally of Byzantium on the Italian mainland"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Ancona",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 37,
+     "evidence": "kept attacking the city of Ancona"
+    },
+    {
+     "source": "Verona",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "League of Verona",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 38,
+     "evidence": "In early 1164 Verona, Padua and Vicenza formed the League of Verona"
+    },
+    {
+     "source": "Padua",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "League of Verona",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 38,
+     "evidence": "In early 1164 Verona, Padua and Vicenza formed the League of Verona"
+    },
+    {
+     "source": "Vicenza",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "League of Verona",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 38,
+     "evidence": "In early 1164 Verona, Padua and Vicenza formed the League of Verona"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Verona (1164)",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 39,
+     "evidence": "Barbarossa had no other option than to attack Verona"
+    },
+    {
+     "source": "Siege of Verona (1164)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Verona",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 39,
+     "evidence": "Barbarossa had no other option than to attack Verona"
+    },
+    {
+     "source": "League of Verona",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Verona (1164)",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 39,
+     "evidence": "What mattered was that the League of Verona had prevailed"
+    },
+    {
+     "source": "Imperial legates in Italy",
+     "predicate": "granted concessions to",
+     "category": "alliance_and_politics",
+     "target": "Ferrara",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 40,
+     "evidence": "grant concessions to cities like Ferrara, Mantua and Treviso"
+    },
+    {
+     "source": "Imperial legates in Italy",
+     "predicate": "granted concessions to",
+     "category": "alliance_and_politics",
+     "target": "Mantua",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 40,
+     "evidence": "grant concessions to cities like Ferrara, Mantua and Treviso"
+    },
+    {
+     "source": "Imperial legates in Italy",
+     "predicate": "granted concessions to",
+     "category": "alliance_and_politics",
+     "target": "Treviso",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 40,
+     "evidence": "grant concessions to cities like Ferrara, Mantua and Treviso"
+    },
+    {
+     "source": "Cardinal Boso",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Frederick Barbarossa",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 41,
+     "evidence": "According to Cardinal Boso, a supporter of pope Alexander III"
+    },
+    {
+     "source": "Cardinal Boso",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Pope Alexander III",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 41,
+     "evidence": "According to Cardinal Boso, a supporter of pope Alexander III"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Assembly of Lodi (1166)",
+     "start_year": 1166,
+     "end_year": 1166,
+     "paragraph": 44,
+     "evidence": "He held a great assembly in Lodi"
+    },
+    {
+     "source": "Assembly of Lodi (1166)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lodi",
+     "start_year": 1166,
+     "end_year": 1166,
+     "paragraph": 44,
+     "evidence": "He held a great assembly in Lodi"
+    },
+    {
+     "source": "Foundation of the Lombard League",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 47,
+     "evidence": "promised to defend each other against the tyrant and so formed the Lombard League"
+    },
+    {
+     "source": "Foundation of the Lombard League",
+     "predicate": "is said to have taken place at",
+     "category": "place",
+     "target": "Pontida Abbey",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 47,
+     "evidence": "invited all other Lombard leaders to the monastery of Pontida"
+    },
+    {
+     "source": "Cremona",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 48,
+     "evidence": "Mantua, Brescia and Bergamo and most importantly, Cremona, met for a colloquium"
+    },
+    {
+     "source": "Mantua",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 48,
+     "evidence": "Mantua, Brescia and Bergamo and most importantly, Cremona, met for a colloquium"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 48,
+     "evidence": "Mantua, Brescia and Bergamo and most importantly, Cremona, met for a colloquium"
+    },
+    {
+     "source": "Bergamo",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 48,
+     "evidence": "Mantua, Brescia and Bergamo and most importantly, Cremona, met for a colloquium"
+    },
+    {
+     "source": "League of Verona",
+     "predicate": "was the model of",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 48,
+     "evidence": "They agreed a pact of mutual support, modelled on the League of Verona"
+    },
+    {
+     "source": "Milan",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 49,
+     "evidence": "applied to join as soon as they heard"
+    },
+    {
+     "source": "Crema",
+     "predicate": "was promised to",
+     "category": "rule_and_office",
+     "target": "Cremona",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 49,
+     "evidence": "Crema would never be rebuilt and its lands were to be granted to Cremona"
+    },
+    {
+     "source": "Bergamo",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Return of the Milanese (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 51,
+     "evidence": "first an army from Bergamo, then one from Brescia and finally from Cremona"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Return of the Milanese (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 51,
+     "evidence": "first an army from Bergamo, then one from Brescia and finally from Cremona"
+    },
+    {
+     "source": "Cremona",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Return of the Milanese (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 51,
+     "evidence": "first an army from Bergamo, then one from Brescia and finally from Cremona"
+    },
+    {
+     "source": "Return of the Milanese (1167)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 51,
+     "evidence": "they led the citizens back into their devastated city"
+    },
+    {
+     "source": "Porta Romana",
+     "predicate": "depicts",
+     "category": "creation",
+     "target": "Return of the Milanese (1167)",
+     "start_year": 1171,
+     "end_year": 1171,
+     "paragraph": 52,
+     "evidence": "a relief and a plaque on the rebuilt Porta Romana depicting their return"
+    },
+    {
+     "source": "Porta Romana",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1171,
+     "end_year": 1171,
+     "paragraph": 52,
+     "evidence": "a relief and a plaque on the rebuilt Porta Romana depicting their return"
+    },
+    {
+     "source": "Lodi",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "Lodi joined the Lombard League"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Trezzo Castle",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "The League then besieged the mighty castle of Trezzo"
+    },
+    {
+     "source": "Piacenza",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "Piacenza was next to sign a treaty of friendship"
+    },
+    {
+     "source": "Parma",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "Parma surrendered and joined, as did Bologna"
+    },
+    {
+     "source": "Bologna",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "Parma surrendered and joined, as did Bologna"
+    },
+    {
+     "source": "League of Verona",
+     "predicate": "merged with",
+     "category": "alliance_and_politics",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 53,
+     "evidence": "the League of Verona and the Lombard League joined together"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "brought down",
+     "category": "conflict",
+     "target": "Imperial administration of Italy",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 54,
+     "evidence": "Within a month the imperial administration in Italy had completely disintegrated"
+    },
+    {
+     "source": "Pavia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 54,
+     "evidence": "Only Pavia, Novara and Vercelli remained loyal to the emperor"
+    },
+    {
+     "source": "Novara",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 63,
+     "evidence": "At that point even Novara and Vercelli joined the League"
+    },
+    {
+     "source": "Vercelli",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 63,
+     "evidence": "At that point even Novara and Vercelli joined the League"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1166,
+     "end_year": 1168,
+     "paragraph": 56,
+     "evidence": "This army however was directed at the city of Rome"
+    },
+    {
+     "source": "Barbarossa's march on Rome (1167)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Rome",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 56,
+     "evidence": "This army however was directed at the city of Rome"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "died in",
+     "category": "participation",
+     "target": "Epidemic before Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 61,
+     "evidence": "amongst them Rainald von Dassel, the man who helped design his policies"
+    },
+    {
+     "source": "Epidemic before Rome (1167)",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 61,
+     "evidence": "dysentery took hold"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 62,
+     "evidence": "Pisa, a city still loyal as no taxes had been levied there"
+    },
+    {
+     "source": "Lucca",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 62,
+     "evidence": "using soldiers from Pisa, Lucca and other Tuscan cities"
+    },
+    {
+     "source": "Pontremoli",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 62,
+     "evidence": "Even they had joined the Lombard League"
+    },
+    {
+     "source": "Pontremoli",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Beatrice of Burgundy",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 62,
+     "evidence": "She had to protect them from flying arrows with her shield"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "put under the imperial ban",
+     "category": "conflict",
+     "target": "Lombard League",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 63,
+     "evidence": "declared the imperial ban over the cities of the Lombard League"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "escaped from",
+     "category": "conflict",
+     "target": "Susa",
+     "start_year": 1168,
+     "end_year": 1168,
+     "paragraph": 64,
+     "evidence": "the rush to Susa where he was nearly murdered"
+    },
+    {
+     "source": "Genoa",
+     "predicate": "was left free by",
+     "category": "rule_and_office",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 11,
+     "evidence": "Genoa and Pisa that were so powerful that the administration operated without"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "was left free by",
+     "category": "rule_and_office",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 11,
+     "evidence": "Genoa and Pisa that were so powerful that the administration operated without"
+    },
+    {
+     "source": "Ravenna",
+     "predicate": "was governed by",
+     "category": "rule_and_office",
+     "target": "Imperial administration of Italy",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 11,
+     "evidence": "variations on the theme like Ravenna"
+    },
+    {
+     "source": "Imperial administration of Italy",
+     "predicate": "kept a palace at",
+     "category": "place",
+     "target": "Monza",
+     "start_year": 1162,
+     "end_year": 1167,
+     "paragraph": 32,
+     "evidence": "100 carts of firewood to the imperial palace at Monza"
+    }
+   ]
+  }
+ ]
+}

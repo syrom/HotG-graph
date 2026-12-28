@@ -2,10 +2,11 @@
 
 A browsable knowledge graph of the [History of the Germans](https://historyofthegermans.com) podcast by Dirk Hoffmann-Becking. It turns episode transcripts into people, organizations, places, events and artifacts, and the relations between them. Every relation carries a short quote from the episode it came from.
 
-Each season is its own graph, because each covers a fairly closed period or subject. Eight seasons are done:
+Each season is its own graph, because each covers a fairly closed period or subject. Nine seasons are done:
 
 | Season | Episodes | Entities | Relations |
 |---|---|---|---|
+| 3, "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)" | 43 to 67 | 943 | 2,018 |
 | 4, "Friedrich II and the Late Hohenstaufen (1190-1258)" | 70 to 93 | 924 | 1,887 |
 | 5, "Saxony and Eastern Expansion (772-1400)" | 95 to 108 | 752 | 1,418 |
 | 6, "The Hanseatic League (1143-1669)" | 109 to 127 | 637 | 1,301 |
@@ -15,11 +16,11 @@ Each season is its own graph, because each covers a fairly closed period or subj
 | 10, "The Holy Roman Empire in the 15th Century" | 185 to 202 | 824 | 1,442 |
 | 11, "The Fall and Rise of the House of Habsburg" | 203 to 237 | 908 | 1,703 |
 
-Season 8 was extracted by a model, seasons 4, 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
+Season 8 was extracted by a model, seasons 3, 4, 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
 
 ## Results
 
-| File in `seasons/04/` to `seasons/11/` | Content |
+| File in `seasons/03/` to `seasons/11/` | Content |
 |---|---|
 | `hotg-season-NN.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
 | `hotg-season-NN.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
@@ -47,7 +48,7 @@ Then check the merged names in the folder's `registry.json`, put corrections in 
 
 ### Without model access
 
-Seasons 4, 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
+Seasons 3, 4, 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
 
 ```bash
 python -m hotg_graph.pipeline --season 9 --only corpus
@@ -109,6 +110,16 @@ python -m hotg_graph.pipeline --season 8 --no-profile
 ```
 
 ## Known limits
+
+### Season 3
+
+- Perplexity Computer read the transcripts and merged the names. There is no test set, so the number of missing relations is unknown. Season 8's scores do not apply.
+- No historian has reviewed it.
+- 175 entries have no year. 7 people have both birth and death years, some of them calculated from ages in the podcast.
+- Two pairs of entries have no link to the rest: Rudolf of Rheinfelden with the assembly of Forchheim, and the House of Schauenburg with Holstein. All other entries form one connected graph.
+- Episode 66 is about the afterlife of the Barbarossa myth, so the graph also holds people and events of the 19th to 21st centuries.
+- One detail is missing: that Henry the Lion went to Jerusalem in 1172 rather than help prepare a new Italian campaign (episode 62). The pilgrimage itself is in the graph. The paragraph mentions Patreon in passing, and such paragraphs are left out.
+- Clear slips in the podcast were corrected, and several uncertain points were kept. [docs/DECISIONS.md](docs/DECISIONS.md) lists them.
 
 ### Season 4
 

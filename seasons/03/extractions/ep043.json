@@ -1,0 +1,1673 @@
+{
+ "season": 3,
+ "season_title": "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)",
+ "episode": 43,
+ "title": "Episode 43 - All Change, All Change",
+ "url": "https://historyofthegermans.com/2026/01/episode-43-all-change-all-change/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Kyffhäuser",
+     "aliases": [
+      "Kyffhäuser Mountain"
+     ],
+     "type": "LOCATION",
+     "description": "Mountain in whose grotto Barbarossa is said to sleep.",
+     "dates": []
+    },
+    {
+     "name": "Kyffhäuser Memorial",
+     "aliases": [
+      "Kyffhäuser memorial"
+     ],
+     "type": "ARTIFACT",
+     "description": "Monument of 1896, 81 metres high, linking Barbarossa and William I.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1890,
+       "end_year": 1896
+      }
+     ]
+    },
+    {
+     "name": "Legend of the sleeping emperor",
+     "aliases": [
+      "emperor Frederick Barbarossa sleeps with his army"
+     ],
+     "type": "ARTIFACT",
+     "description": "Legend that the emperor sleeps in a mountain until the right hour comes.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa",
+      "emperor Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who drowned on crusade and became a national symbol.",
+     "dates": []
+    },
+    {
+     "name": "Emperor William I",
+     "aliases": [
+      "Emperor William I",
+      "Barba Blanca"
+     ],
+     "type": "PERSON",
+     "description": "Emperor under whom Germany was unified.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1896,
+       "end_year": 1896
+      }
+     ]
+    },
+    {
+     "name": "Otto von Bismarck",
+     "aliases": [
+      "Otto von Bismarck"
+     ],
+     "type": "PERSON",
+     "description": "Chancellor who unified Germany with William I.",
+     "dates": []
+    },
+    {
+     "name": "Operation Barbarossa",
+     "aliases": [
+      "Operation Barbarossa"
+     ],
+     "type": "EVENT",
+     "description": "Codename of Hitler's invasion of the Soviet Union.",
+     "dates": []
+    },
+    {
+     "name": "Adolf Hitler",
+     "aliases": [
+      "Hitler"
+     ],
+     "type": "PERSON",
+     "description": "Dictator who named the invasion of the Soviet Union after Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Exhibition \"Die Zeit der Staufer\"",
+     "aliases": [
+      "Die Zeit der Staufer"
+     ],
+     "type": "EVENT",
+     "description": "Exhibition on the Hohenstaufen in Stuttgart with 675,000 visitors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1977,
+       "end_year": 1977
+      }
+     ]
+    },
+    {
+     "name": "Stuttgart",
+     "aliases": [
+      "Stuttgart"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Hohenstaufen exhibition of 1977.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1977,
+       "end_year": 1977
+      }
+     ]
+    },
+    {
+     "name": "Cappenberg Head",
+     "aliases": [
+      "Kappenberg Kopf"
+     ],
+     "type": "ARTIFACT",
+     "description": "Portrait bust of Frederick Barbarossa, star of the 1977 exhibition.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "stupor mundi"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Barbarossa, the most popular Hohenstaufen by 1977.",
+     "dates": []
+    },
+    {
+     "name": "Gregory of Tours",
+     "aliases": [
+      "Gregory of Tours"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the 6th century.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Emperor Henry V",
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Last Salian emperor, who died in Utrecht in 1125 without naming a successor.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "House of Salian",
+     "aliases": [
+      "Salian dynasty",
+      "Salians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled for 100 years and ended with Henry V.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Utrecht",
+     "aliases": [
+      "Utrecht"
+     ],
+     "type": "LOCATION",
+     "description": "City where Henry V died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the pope"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that now claimed to be the emperor's overlord.",
+     "dates": []
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Agreement brought about by the princes that supposedly ended the Investiture Controversy.",
+     "dates": []
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Long struggle between emperors and popes.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Salian emperor who kept a Peace of God.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of England, empress",
+     "aliases": [
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Daughter and heir of Henry I of England and wife of Henry V.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Henry I of England",
+     "aliases": [
+      "Henry I, King of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England and father of the empress Matilda.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "Frederick of Hohenstaufen",
+      "Frederick of Hohenstaufen, Duke of Swabia",
+      "Duke Frederick of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia, nephew and heir of Henry V, who misjudged the election of 1125.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1121,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Conrad III",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Younger brother of Duke Frederick who fought for Henry V.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Trifels Castle",
+     "aliases": [
+      "castle of Trifels",
+      "Trifels"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where the imperial regalia were kept.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "crown regalia",
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Insignia kept for whoever the princes would elect.",
+     "dates": []
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "enormous cathedral of Speyer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial place of Henry V and symbol of Salian ambitions.",
+     "dates": []
+    },
+    {
+     "name": "Royal election of 1125",
+     "aliases": [
+      "24 bishops including the archbishops"
+     ],
+     "type": "EVENT",
+     "description": "Election at Mainz at which the princes chose Lothar of Supplinburg over Frederick of Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "city of Mainz",
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City of the royal election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Otto of Bamberg",
+     "aliases": [
+      "Bishop Otto of Bamberg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop, former chancellor and missionary in Pomerania, invited to the election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Mainz",
+     "aliases": [
+      "Adalbert of Mainz",
+      "Adalbert, the archbishop of Mainz",
+      "archbishop Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop, once chancellor of Henry V and then his foe, who steered the election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most senior see in Germany, which managed royal elections.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Becket",
+     "aliases": [
+      "Thomas à Becket"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop with whom Adalbert is compared.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg",
+      "Lothar",
+      "emperor Lothar III"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony and leader of the opposition, elected king in 1125 at the age of 50.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1075,
+       "end_year": 1075
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy outside imperial control since 1115.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Salian emperor overthrown by his son, who made the Hohenstaufen dukes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Coup of Henry V against Henry IV",
+     "aliases": [
+      "Henry V’s coup",
+      "coup d’état against Henry IV"
+     ],
+     "type": "EVENT",
+     "description": "Rebellion of the son against the father.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1105,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto von Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble whose lands passed to Lothar through his wife.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Welfesholz",
+     "aliases": [
+      "battle of Westenholz"
+     ],
+     "type": "EVENT",
+     "description": "Severe defeat of Henry V by Lothar.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "House of Wettin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family given the march of Meissen by Lothar.",
+     "dates": []
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "House of Ascania"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family given the march of Lusatia by Lothar.",
+     "dates": []
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March awarded to the Wettins.",
+     "dates": []
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lausitz"
+     ],
+     "type": "LOCATION",
+     "description": "March awarded to the Ascanians.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Black",
+     "aliases": [
+      "Henry the Black, Duke of Bavaria",
+      "Duke Henry of Bavaria",
+      "Henry the Black"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and head of the Welf, whose vote decided the election of 1125.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1121,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf",
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the oldest families of the realm, dukes of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy made an inheritable possession of the Welf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1098,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Empress from the Welf family of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Welf V",
+     "aliases": [
+      "Welf V"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry the Black, married at 18 to Matilda of Tuscany.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Countess Matilda of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Countess of the Canossa family, 44 when she married Welf V.",
+     "dates": []
+    },
+    {
+     "name": "Ravensburg",
+     "aliases": [
+      "Ravensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the Welf lands in Swabia.",
+     "dates": []
+    },
+    {
+     "name": "Elizabeth II",
+     "aliases": [
+      "Queen Elizabeth II of England"
+     ],
+     "type": "PERSON",
+     "description": "Queen descended from the Welf.",
+     "dates": []
+    },
+    {
+     "name": "Leopold III of Austria",
+     "aliases": [
+      "Margrave Leopold of Austria",
+      "Count Leopold of Austria",
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Babenberg margrave and candidate in 1125, who declined the crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "House of Babenberg",
+      "Babenbergs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that built up the Eastern March into a rich country.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "March of Austria",
+     "aliases": [
+      "Eastern March",
+      "Eastern Marches"
+     ],
+     "type": "LOCATION",
+     "description": "March on the Hungarian border given to the Babenbergs in 976.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 976,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Waiblingen",
+     "aliases": [
+      "Agnes of Waiblingen",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Henry IV and mother of both the Hohenstaufen brothers and many Babenbergs, who died aged 71.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Swabia",
+     "aliases": [
+      "first Hohenstaufen duke of Swabia",
+      "The elder Frederick"
+     ],
+     "type": "PERSON",
+     "description": "First Hohenstaufen duke of Swabia, loyal commander of Henry IV.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "House of Hohenstaufen",
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of modest origin raised by the Salians, which called itself Waiblingen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy split into three, one part under the Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Hohenstaufen Castle",
+     "aliases": [
+      "castle of Stauff"
+     ],
+     "type": "LOCATION",
+     "description": "Ancestral castle near Göppingen.",
+     "dates": []
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "Zähringer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Swabian family opposed to Henry IV and the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibellines",
+      "imperial party"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial party in Italy, named after Waiblingen.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Anti-imperial party in Italy, named after the Welf.",
+     "dates": []
+    },
+    {
+     "name": "Alsace",
+     "aliases": [
+      "Alsace"
+     ],
+     "type": "LOCATION",
+     "description": "Region largely held by the Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Judith of Bavaria",
+     "aliases": [
+      "Judith"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Henry the Black, married to Frederick of Swabia in 1121.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1121,
+       "end_year": 1121
+      }
+     ]
+    },
+    {
+     "name": "Gertrud of Supplinburg",
+     "aliases": [
+      "Gertrud"
+     ],
+     "type": "PERSON",
+     "description": "Only child of Lothar and richest heiress in the land.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Proud",
+     "aliases": [
+      "Henry the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry the Black, who married Gertrud.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Place chosen for Lothar's coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "is set in",
+     "category": "place",
+     "target": "Kyffhäuser",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "In a grotto underneath it, legend says, the emperor Frederick Barbarossa sleeps"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "tells of",
+     "category": "other",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "In a grotto underneath it, legend says, the emperor Frederick Barbarossa sleeps"
+    },
+    {
+     "source": "Kyffhäuser Memorial",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Kyffhäuser",
+     "start_year": 1896,
+     "end_year": 1896,
+     "paragraph": 2,
+     "evidence": "over these ruins stands an 81m tall tower, the Kyffhäuser memorial"
+    },
+    {
+     "source": "Kyffhäuser Memorial",
+     "predicate": "commemorates",
+     "category": "creation",
+     "target": "Emperor William I",
+     "start_year": 1896,
+     "end_year": 1896,
+     "paragraph": 2,
+     "evidence": "to commemorate not Barbarossa, the red beard, but Barba Blanca, the White Beard, Emperor William I"
+    },
+    {
+     "source": "Kyffhäuser Memorial",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Frederick Barbarossa",
+     "start_year": 1896,
+     "end_year": 1896,
+     "paragraph": 2,
+     "evidence": "you find the emperor Barbarossa shown in his grotto"
+    },
+    {
+     "source": "Otto von Bismarck",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Emperor William I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "who together with his chancellor, Otto von Bismarck, had unified Germany"
+    },
+    {
+     "source": "Operation Barbarossa",
+     "predicate": "was named after",
+     "category": "other",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Operation Barbarossa, the codename of Hitler’s invasion of the Soviet Union"
+    },
+    {
+     "source": "Adolf Hitler",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Operation Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "the codename of Hitler’s invasion of the Soviet Union"
+    },
+    {
+     "source": "Exhibition \"Die Zeit der Staufer\"",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Stuttgart",
+     "start_year": 1977,
+     "end_year": 1977,
+     "paragraph": 4,
+     "evidence": "675,000 people visited the Alte Schloss in Stuttgart"
+    },
+    {
+     "source": "Exhibition \"Die Zeit der Staufer\"",
+     "predicate": "was about",
+     "category": "other",
+     "target": "House of Hohenstaufen",
+     "start_year": 1977,
+     "end_year": 1977,
+     "paragraph": 4,
+     "evidence": "“Die Zeit der Staufer” (the Time of the Hohenstaufen in English)"
+    },
+    {
+     "source": "Cappenberg Head",
+     "predicate": "was shown at",
+     "category": "creation",
+     "target": "Exhibition \"Die Zeit der Staufer\"",
+     "start_year": 1977,
+     "end_year": 1977,
+     "paragraph": 4,
+     "evidence": "this episode’s artwork as its star exhibit"
+    },
+    {
+     "source": "Cappenberg Head",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the Kappenberg Kopf, the image of emperor Frederick Barbarossa"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "no longer Barbarossa but his grandson Frederick II, the stupor mundi"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Salian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "With him the Salian dynasty comes to an end"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Utrecht",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 24,
+     "evidence": "last of the Salians still lies dying in Utrecht in May 1125"
+    },
+    {
+     "source": "Concordat of Worms",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Investiture Controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "brought about the Concordat of Worms that supposedly ended the Investiture Controversy"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda of England, empress",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 24,
+     "evidence": "the empress, Matilda, only daughter and heir of Henry I, King of England"
+    },
+    {
+     "source": "Henry I of England",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Matilda of England, empress",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Matilda, only daughter and heir of Henry I, King of England"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "his oldest nephew Frederick of Hohenstaufen, Duke of Swabia"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "made his heir",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 25,
+     "evidence": "his nephew, whom he made the heir of his personal possessions"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Trifels Castle",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 25,
+     "evidence": "He ordered the crown regalia to be brought to the secure castle of Trifels"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 26,
+     "evidence": "the funeral of Henry V in the enormous cathedral of Speyer"
+    },
+    {
+     "source": "Royal election of 1125",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 26,
+     "evidence": "come to the city of Mainz on St. Bartholomew’s Day, the 24th of August"
+    },
+    {
+     "source": "Otto of Bamberg",
+     "predicate": "was invited to",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 27,
+     "evidence": "the one for Bishop Otto of Bamberg, a former chancellor of the emperor"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "presided over",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 44,
+     "evidence": "Adalbert, the archbishop of Mainz was in charge of proceedings"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 33,
+     "evidence": "his reward for loyal service, the seat of the archbishop of Mainz"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "He used to be the chancellor, closest friend and adviser of emperor Henry V"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "turned against",
+     "category": "conflict",
+     "target": "Emperor Henry V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "he became one of the emperor’s most implacable foes"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "is compared with",
+     "category": "other",
+     "target": "Thomas Becket",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Similar to the more famous Thomas à Becket, Adalbert rapidly changed perspective"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1106,
+     "end_year": 1125,
+     "paragraph": 34,
+     "evidence": "He had been made Duke of Saxony by Henry V in 1106"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "made duke",
+     "category": "rule_and_office",
+     "target": "Emperor Lothar III",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "He had been made Duke of Saxony by Henry V in 1106"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Coup of Henry V against Henry IV",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "as a reward for joining the coup d’état against Henry IV"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "overthrew",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1105,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "as a reward for joining the coup d’état against Henry IV"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Coup of Henry V against Henry IV",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 41,
+     "evidence": "The Hohenstaufen success nearly came unstuck during Henry V’s coup"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "inherited the lands of",
+     "category": "family",
+     "target": "Otto of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "possession of the extensive lands of our old friend Otto von Northeim"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 34,
+     "evidence": "In 1115 he inflicted a severe defeat upon the emperor"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 34,
+     "evidence": "In 1115 he inflicted a severe defeat upon the emperor"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "gave the march of Meissen to",
+     "category": "rule_and_office",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "award the important marches of Meissen and Lausitz to the House of Wettin and the House of Ascania"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "gave the march of Lusatia to",
+     "category": "rule_and_office",
+     "target": "House of Ascania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "award the important marches of Meissen and Lausitz to the House of Wettin and the House of Ascania"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "award the important marches of Meissen and Lausitz to the House of Wettin and the House of Ascania"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "award the important marches of Meissen and Lausitz to the House of Wettin and the House of Ascania"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 35,
+     "evidence": "Almost as important and as powerful as Lothar was Henry the Black, Duke of Bavaria"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Henry was the head of the House of Welf"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "My favourite empress, Adelheid was a Welf"
+    },
+    {
+     "source": "Welf V",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry the Black",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Henry the Black’s brother was the 18-year-old Welf V"
+    },
+    {
+     "source": "Welf V",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Welf V who had married the then 44-year-old Countess Matilda of Tuscany"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "held lands around",
+     "category": "place",
+     "target": "Ravensburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the family lands on the eastern side of Swabia centred around Ravensburg"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made Bavaria an inheritable fief of",
+     "category": "rule_and_office",
+     "target": "House of Welf",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 35,
+     "evidence": "as part of the deal Henry IV made Bavaria an inheritable fief of the Welf family"
+    },
+    {
+     "source": "Elizabeth II",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "another great female monarch is a Welf, my sovereign lord, Queen Elizabeth II"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Babenberg",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 31,
+     "evidence": "Margrave Leopold of Austria, head of the House of Babenberg"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Austria",
+     "start_year": 976,
+     "end_year": 1125,
+     "paragraph": 36,
+     "evidence": "They were given the Eastern Marches in 976"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Agnes of Waiblingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "rewarded with marriage to none other than Agnes, the emperor’s sister"
+    },
+    {
+     "source": "Agnes of Waiblingen",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Emperor Henry V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "none other than Agnes, the emperor’s sister"
+    },
+    {
+     "source": "Agnes of Waiblingen",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Frederick was the oldest son of the aforementioned Agnes"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Agnes of Waiblingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "She had been 14 when she was married to the first Hohenstaufen duke of Swabia"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "His eldest son, the Frederick of Hohenstaufen who is now camped outside Mainz"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Agnes of Waiblingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "gave him his oldest and as it turned out, only surviving daughter in marriage"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made duke",
+     "category": "rule_and_office",
+     "target": "Frederick I of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "he made him Duke of Swabia and gave him his oldest"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "he made him Duke of Swabia and gave him his oldest"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "This marriage had been the making of the House of Hohenstaufen"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "took its name from",
+     "category": "place",
+     "target": "Hohenstaufen Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "after their ancestral castle of Stauff near Göppingen"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "gave its name to",
+     "category": "other",
+     "target": "Ghibellines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the only way an Italian can say Waiblingen"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "gave its name to",
+     "category": "other",
+     "target": "Guelphs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "the name of Welf remained the symbol of anti-imperial, pro-papacy policies"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "were rivals of",
+     "category": "conflict",
+     "target": "Ghibellines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "identify either as Guelph or as Ghibelline long after the emperors had stopped coming down to Rome"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Henry IV picked him to fight his civil war against the Welf and another Swabian family, the Zähringer"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "kidnapped",
+     "category": "conflict",
+     "target": "Frederick II of Swabia",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 41,
+     "evidence": "Henry V had him kidnapped right when the rebellion began"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He and his younger brother Konrad were running military campaigns for Henry V"
+    },
+    {
+     "source": "Conrad III",
+     "predicate": "fought for",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He and his younger brother Konrad were running military campaigns for Henry V"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 24,
+     "evidence": "his oldest nephew Frederick of Hohenstaufen, Duke of Swabia"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "held lands in",
+     "category": "rule_and_office",
+     "target": "Alsace",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 41,
+     "evidence": "held Northern Swabia, most of Alsace as well as lands in Franconia"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 45,
+     "evidence": "The two closest relatives of the deceased emperor, Frederick of Hohenstaufen and Leopold of Austria"
+    },
+    {
+     "source": "Leopold III of Austria",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 45,
+     "evidence": "The two closest relatives of the deceased emperor, Frederick of Hohenstaufen and Leopold of Austria"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 55,
+     "evidence": "worthy blessed duke of Saxony, Lothar, to be their king"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "decided",
+     "category": "participation",
+     "target": "Royal election of 1125",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 53,
+     "evidence": "he enters the assembly to effectively make the decision"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Judith of Bavaria",
+     "start_year": 1121,
+     "end_year": 1121,
+     "paragraph": 54,
+     "evidence": "In 1121 Frederick had married Judith, Henry the Black’s daughter"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Judith of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "In 1121 Frederick had married Judith, Henry the Black’s daughter"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "betrayed",
+     "category": "conflict",
+     "target": "Frederick II of Swabia",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 56,
+     "evidence": "The Hohenstaufen will never forgive the Welf for this betrayal"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "was the rival of",
+     "category": "conflict",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The Hohenstaufen will never forgive the Welf for this betrayal"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "offering his daughter Gertrud, his only child in marriage"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "What we do know is that Henry the Proud married Gertrud"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Proud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "in marriage to Henry’s son, Henry the Proud"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "planned his coronation at",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 58,
+     "evidence": "Lothar scheduled his coronation for Christmas 1125 in Aachen"
+    }
+   ]
+  }
+ ]
+}
