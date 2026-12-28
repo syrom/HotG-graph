@@ -1,0 +1,2662 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 191,
+ "title": "Episode 191 – The Margraviate of Baden",
+ "url": "https://historyofthegermans.com/2025/04/191/",
+ "published": "2025-04-24",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Margraviate of Baden",
+     "aliases": [
+      "margraviate of Baden",
+      "Margraviate of Baden",
+      "margraves of Baden",
+      "Baden"
+     ],
+     "type": "LOCATION",
+     "description": "Small margraviate in south-west Germany that grew under Napoleon to a state of over 900,000 people.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1813
+      }
+     ]
+    },
+    {
+     "name": "House of Baden",
+     "aliases": [
+      "House of Baden"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cadet branch of the Zähringer, known for its loyalty to the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "dukes of Zähringen",
+      "Zähringen dukes",
+      "Zähringer",
+      "Zähringen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal family that founded Berne and Freiburg and died out in 1218.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1218,
+       "end_year": 1218
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "House of Hohenstaufen",
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial family and dukes of Swabia, extinct in 1268.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that gained much of the lands of the Zähringer and Hohenstaufen and later held Further Austria.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "duchy of Swabia",
+      "stem duchy of Swabia",
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy that broke up into 101 territories.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Württemberg",
+     "aliases": [
+      "dukes of Württemberg",
+      "Württemberg"
+     ],
+     "type": "LOCATION",
+     "description": "Largest territory in Swabia, with a quarter of the population.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Berne",
+     "aliases": [
+      "Berne"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer.",
+     "dates": []
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [
+      "Freiburg in Germany",
+      "Freiburg"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by the Zähringer that later placed itself under the Habsburgs and came to Baden in the time of Napoleon.",
+     "dates": []
+    },
+    {
+     "name": "Pforzheim",
+     "aliases": [
+      "Pforzheim"
+     ],
+     "type": "LOCATION",
+     "description": "Only town of the margraviate in the 15th century, later a centre of jewellery and watches.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1767
+      }
+     ]
+    },
+    {
+     "name": "Weinordnung of 1495",
+     "aliases": [
+      "Weinordnung of 1495"
+     ],
+     "type": "ARTIFACT",
+     "description": "Order against the dilution of wine in Baden.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1495,
+       "end_year": 1495
+      }
+     ]
+    },
+    {
+     "name": "Hermann III of Baden",
+     "aliases": [
+      "Hermann III"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who fought for Konrad of Hohenstaufen and joined the second crusade.",
+     "dates": []
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [
+      "Konrad of Hohenstaufen"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen king in the civil war against Lothar III.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "emperor Lothar III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor opposed by the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Second Crusade",
+     "aliases": [
+      "second crusade"
+     ],
+     "type": "EVENT",
+     "description": "Ill-fated crusade joined by Hermann III.",
+     "dates": []
+    },
+    {
+     "name": "Hermann IV of Baden",
+     "aliases": [
+      "Hermann IV"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who fought with Barbarossa in Italy and died on the third crusade.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa",
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor followed by Hermann IV.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Legnano",
+     "aliases": [
+      "battle of Legnano"
+     ],
+     "type": "EVENT",
+     "description": "Catastrophic battle in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Third Crusade",
+     "aliases": [
+      "an ill-fated crusade, the third one"
+     ],
+     "type": "EVENT",
+     "description": "Crusade on which Hermann IV died.",
+     "dates": []
+    },
+    {
+     "name": "Hermann V of Baden",
+     "aliases": [
+      "Hermann V"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who fought for Philip of Swabia and joined Frederick II in 1212.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1212
+      }
+     ]
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Philip of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen king in the civil wars.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor joined by Hermann V at Constance in 1212.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1212,
+       "end_year": 1212
+      }
+     ]
+    },
+    {
+     "name": "Friedrich I of Baden",
+     "aliases": [
+      "margrave Friedrich I",
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Young margrave with a claim to Austria who was beheaded with his friend Konradin.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1249,
+       "end_year": 1249
+      },
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Konradin",
+     "aliases": [
+      "Konradin"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia and last Hohenstaufen, beheaded in Naples.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Battle of Tagliacozzo",
+     "aliases": [
+      "battle of Tagliacozzo"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Konradin and Friedrich of Baden.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Naples",
+     "aliases": [
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "City where Konradin and Friedrich were beheaded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Konradin and Friedrich of Baden by Tischbein",
+     "aliases": [
+      "Tischbein’s picture"
+     ],
+     "type": "ARTIFACT",
+     "description": "Painting of 1784 that shows the two friends hearing their death sentence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1784,
+       "end_year": 1784
+      }
+     ]
+    },
+    {
+     "name": "Johann Heinrich Wilhelm Tischbein",
+     "aliases": [
+      "Tischbein"
+     ],
+     "type": "PERSON",
+     "description": "Painter of the scene of Konradin and Friedrich.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1784,
+       "end_year": 1784
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "king Ottokar of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia who had occupied the duchy of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy claimed by Friedrich of Baden through his Babenberger grandfather.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Stiftsfehde",
+     "aliases": [
+      "Mainzer Stiftsfehde"
+     ],
+     "type": "EVENT",
+     "description": "Feud between two archbishops of Mainz in which Baden and Württemberg were beaten by the Palatinate.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1461,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archdiocese"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most senior electorate, fought over by two rivals and losing land to Hesse.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Dietrich Schenk von Erbach",
+     "aliases": [
+      "Dietrich Schenk von Erbach"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz for 25 years.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1434,
+       "end_year": 1459
+      },
+      {
+       "kind": "death",
+       "start_year": 1459,
+       "end_year": 1459
+      }
+     ]
+    },
+    {
+     "name": "Diether von Isenburg",
+     "aliases": [
+      "Diether von Isenburg",
+      "Isenburg"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz deposed by Pius II for refusing to pay a double fee.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1459,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Adolf von Nassau, archbishop of Mainz",
+     "aliases": [
+      "Adolf von Nassau"
+     ],
+     "type": "PERSON",
+     "description": "Rival made archbishop by Pius II, who took Mainz and ended its freedom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1459,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "Pius II",
+      "Aeneas Silvio Piccolomini",
+      "Piccolomini"
+     ],
+     "type": "PERSON",
+     "description": "Pope who demanded a double fee and deposed Isenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1459,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Hesse",
+     "aliases": [
+      "landgraves of Hesse"
+     ],
+     "type": "LOCATION",
+     "description": "Neighbour that gained much land from Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "Palatinate",
+      "Count Palatine",
+      "Electors Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Overbearing neighbour of Baden, whose lands on the right bank went to Baden in 1803.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Frederick the Victorious",
+     "aliases": [
+      "Friedrich der Siegreiche",
+      "Frederick the Victorious",
+      "Friedrich of the Palatinate"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine who beat his neighbours at Seckenheim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Karl I of Baden",
+     "aliases": [
+      "Karl I",
+      "Karl von Baden"
+     ],
+     "type": "PERSON",
+     "description": "Margrave captured at Seckenheim, who paid a huge ransom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Ulrich V of Württemberg",
+     "aliases": [
+      "Duke Ulrich V of Württemberg",
+      "duke Ulrich of Württemberg"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Württemberg and commander at Seckenheim, captured in single combat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Nix von Hoheneck",
+     "aliases": [
+      "Nix von Hoheneck"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Speyer allied with Adolf von Nassau.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Johann II of Baden, archbishop of Trier",
+     "aliases": [
+      "One of his brothers was the archbishop of Trier"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and brother of Karl I.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Georg of Baden, bishop of Metz",
+     "aliases": [
+      "bishop of Metz"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Metz and brother of Karl I, captured at Seckenheim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Battle of Seckenheim",
+     "aliases": [
+      "village of Seckenheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Frederick the Victorious captured three princes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Hans von Gemmingen",
+     "aliases": [
+      "Hans von Gemmingen"
+     ],
+     "type": "PERSON",
+     "description": "Knight who beat Ulrich of Württemberg in single combat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "LOCATION",
+     "description": "City whose militia decided the battle, part of Baden from 1803.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Sack of Mainz",
+     "aliases": [
+      "His soldiers poured in, killed a lot of people"
+     ],
+     "type": "EVENT",
+     "description": "Capture of the city by Adolf von Nassau, who expelled 800 citizens.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "city of Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City that lost its status as a free imperial city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Johannes Gutenberg",
+     "aliases": [
+      "Johannes Gutenberg"
+     ],
+     "type": "PERSON",
+     "description": "Printer expelled from Mainz with 800 citizens.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Johann Fust",
+     "aliases": [
+      "Johann Fust"
+     ],
+     "type": "PERSON",
+     "description": "Printer whose brother was killed in the sack of Mainz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "County of Sponheim",
+     "aliases": [
+      "county of Sponheim"
+     ],
+     "type": "LOCATION",
+     "description": "County along the Nahe acquired by Baden, partly lost after Seckenheim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1462,
+       "end_year": 1462
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Baden-Baden",
+     "aliases": [
+      "Baden-Baden"
+     ],
+     "type": "LOCATION",
+     "description": "One of the two halves of the divided margraviate, ended in 1771.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1771,
+       "end_year": 1771
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Baden-Durlach",
+     "aliases": [
+      "Baden-Durlach"
+     ],
+     "type": "LOCATION",
+     "description": "One of the two halves of the divided margraviate, which inherited the other in 1771.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1600,
+       "end_year": 1771
+      }
+     ]
+    },
+    {
+     "name": "Ludwig Wilhelm of Baden-Baden",
+     "aliases": [
+      "Ludwig Wilhelm",
+      "Ludwig",
+      "Türkenlouis"
+     ],
+     "type": "PERSON",
+     "description": "Margrave and imperial field marshal in the wars against the Ottomans, called Türkenlouis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1683,
+       "end_year": 1691
+      }
+     ]
+    },
+    {
+     "name": "Siege of Vienna (1683)",
+     "aliases": [
+      "siege of Vienna in 1683"
+     ],
+     "type": "EVENT",
+     "description": "Ottoman siege at which Ludwig Wilhelm fought.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1683,
+       "end_year": 1683
+      }
+     ]
+    },
+    {
+     "name": "Great Turkish War",
+     "aliases": [
+      "Great Turkish War"
+     ],
+     "type": "EVENT",
+     "description": "War that won Hungary for the Habsburgs.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1683,
+       "end_year": 1699
+      }
+     ]
+    },
+    {
+     "name": "Battle of Slankamen",
+     "aliases": [
+      "battle of Slankamen"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Ludwig Wilhelm that secured Hungary.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1691,
+       "end_year": 1691
+      }
+     ]
+    },
+    {
+     "name": "Prince Eugene of Savoy",
+     "aliases": [
+      "Prince Eugene of Savoy",
+      "Eugene"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of Ludwig Wilhelm who won the battle of Zenta.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Zenta",
+     "aliases": [
+      "battle of Zenta"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Prince Eugene that ended the Great Turkish War.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1697,
+       "end_year": 1697
+      }
+     ]
+    },
+    {
+     "name": "War of the Palatinate Succession",
+     "aliases": [
+      "war of the Palatinate Succession",
+      "War of the Palatinate Succession"
+     ],
+     "type": "EVENT",
+     "description": "War in which French troops devastated south-west Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1688,
+       "end_year": 1697
+      }
+     ]
+    },
+    {
+     "name": "Rastatt Palace",
+     "aliases": [
+      "palace of Rastatt"
+     ],
+     "type": "ARTIFACT",
+     "description": "First great Baroque palace in Germany on the model of Versailles.",
+     "dates": []
+    },
+    {
+     "name": "Eduard Fortunat of Baden",
+     "aliases": [
+      "Eduard Fortunat",
+      "Eduard the Unfortunate"
+     ],
+     "type": "PERSON",
+     "description": "Indebted margrave who tried to make gold and planned to poison his cousins.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1565,
+       "end_year": 1565
+      },
+      {
+       "kind": "death",
+       "start_year": 1600,
+       "end_year": 1600
+      }
+     ]
+    },
+    {
+     "name": "Christoph II of Baden-Rodemachern",
+     "aliases": [
+      "Christoph"
+     ],
+     "type": "PERSON",
+     "description": "Margrave with little income who married Cecilia of Sweden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1564,
+       "end_year": 1564
+      },
+      {
+       "kind": "death",
+       "start_year": 1575,
+       "end_year": 1575
+      }
+     ]
+    },
+    {
+     "name": "Rodemachern",
+     "aliases": [
+      "Rodemachern",
+      "Rodemack"
+     ],
+     "type": "LOCATION",
+     "description": "Tiny seat of a side line of the House of Baden, now in France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1564,
+       "end_year": 1564
+      }
+     ]
+    },
+    {
+     "name": "Cecilia of Sweden",
+     "aliases": [
+      "Cecilia of Sweden",
+      "Cecilia"
+     ],
+     "type": "PERSON",
+     "description": "Swedish princess and mother of Eduard Fortunat, who ran up debts and employed pirates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1564,
+       "end_year": 1564
+      }
+     ]
+    },
+    {
+     "name": "Eric XIV of Sweden",
+     "aliases": [
+      "king Eric XIV"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden and brother of Cecilia; the episode calls him her father by mistake.",
+     "dates": []
+    },
+    {
+     "name": "John III of Sweden",
+     "aliases": [
+      "King John"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden whom his sister Cecilia tried to have killed.",
+     "dates": []
+    },
+    {
+     "name": "Elizabeth I of England",
+     "aliases": [
+      "Elizabeth I"
+     ],
+     "type": "PERSON",
+     "description": "Queen who was godmother of Eduard Fortunat and paid the debts of his father.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1565,
+       "end_year": 1565
+      }
+     ]
+    },
+    {
+     "name": "Fugger family",
+     "aliases": [
+      "Fuggers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bankers who refused to buy the margraviate of Baden-Baden.",
+     "dates": []
+    },
+    {
+     "name": "Welser family",
+     "aliases": [
+      "Welsers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bankers to whom Eduard Fortunat owed money.",
+     "dates": []
+    },
+    {
+     "name": "Maria von Eicken",
+     "aliases": [
+      "Maria von Eicken"
+     ],
+     "type": "PERSON",
+     "description": "Wealthy lady of lower rank who married Eduard Fortunat.",
+     "dates": []
+    },
+    {
+     "name": "Yburg",
+     "aliases": [
+      "Yburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle near Baden-Baden where Eduard Fortunat had alchemists at work.",
+     "dates": []
+    },
+    {
+     "name": "Karl III Wilhelm of Baden-Durlach",
+     "aliases": [
+      "Karl III Wilhelm",
+      "Karl III"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who founded Karlsruhe and offered its settlers freedom.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1709,
+       "end_year": 1738
+      },
+      {
+       "kind": "death",
+       "start_year": 1738,
+       "end_year": 1738
+      }
+     ]
+    },
+    {
+     "name": "Karlsruhe",
+     "aliases": [
+      "Karlsruhe"
+     ],
+     "type": "LOCATION",
+     "description": "City built from scratch with 32 roads leading out from the palace tower.",
+     "dates": []
+    },
+    {
+     "name": "Balthasar Neumann",
+     "aliases": [
+      "Balthasar Neumann"
+     ],
+     "type": "PERSON",
+     "description": "Greatest German Baroque architect, hired by the bishop of Speyer.",
+     "dates": []
+    },
+    {
+     "name": "Bruchsal Palace",
+     "aliases": [
+      "residence at Bruchsal"
+     ],
+     "type": "ARTIFACT",
+     "description": "Residence of the bishop of Speyer.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Speyer",
+     "aliases": [
+      "bishop of Speyer",
+      "prince-bishoprics of Speyer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prince-bishopric dissolved in 1803 in favour of Baden.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1803,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Karl Friedrich of Baden",
+     "aliases": [
+      "Karl Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Enlightened margrave who reunited Baden, banned torture and serfdom and became elector.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1728,
+       "end_year": 1728
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1738,
+       "end_year": 1811
+      },
+      {
+       "kind": "death",
+       "start_year": 1811,
+       "end_year": 1811
+      }
+     ]
+    },
+    {
+     "name": "Karoline Luise of Hesse-Darmstadt",
+     "aliases": [
+      "his wife straightened him out"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Karl Friedrich, who corresponded with Voltaire and received Goethe and Herder.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1751,
+       "end_year": 1751
+      }
+     ]
+    },
+    {
+     "name": "Voltaire",
+     "aliases": [
+      "Voltaire"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher who corresponded with the margravine of Baden.",
+     "dates": []
+    },
+    {
+     "name": "Johann Wolfgang von Goethe",
+     "aliases": [
+      "Goethe"
+     ],
+     "type": "PERSON",
+     "description": "Poet received at the court of Karlsruhe.",
+     "dates": []
+    },
+    {
+     "name": "Pierre Du Pont de Nemours",
+     "aliases": [
+      "Pierre Du Pont de Nemours"
+     ],
+     "type": "PERSON",
+     "description": "French economist who was briefly chief minister of Baden.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund von Reitzenstein",
+     "aliases": [
+      "Sigismund von Reitzenstein",
+      "Reitzenstein"
+     ],
+     "type": "PERSON",
+     "description": "Lawyer and envoy in Paris who gained huge territories for Baden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1788,
+       "end_year": 1813
+      }
+     ]
+    },
+    {
+     "name": "Napoleon Bonaparte",
+     "aliases": [
+      "Napoleon"
+     ],
+     "type": "PERSON",
+     "description": "French ruler who reordered the German states and made Baden a middle-sized state.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1796,
+       "end_year": 1813
+      }
+     ]
+    },
+    {
+     "name": "War of the First Coalition",
+     "aliases": [
+      "War of the First Coalition"
+     ],
+     "type": "EVENT",
+     "description": "War in which Baden made a separate peace with France in 1796.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1796,
+       "end_year": 1796
+      }
+     ]
+    },
+    {
+     "name": "Reichsdeputationshauptschluss",
+     "aliases": [
+      "Reichsdeputationshauptschluss"
+     ],
+     "type": "EVENT",
+     "description": "Reordering of the empire that gave Baden the Palatinate on the right bank and the electorate.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1803,
+       "end_year": 1803
+      }
+     ]
+    },
+    {
+     "name": "Stephanie de Beauharnais",
+     "aliases": [
+      "Stephanie de Beauharnais"
+     ],
+     "type": "PERSON",
+     "description": "Adopted stepdaughter of Napoleon who married the heir of Baden in 1807.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1807,
+       "end_year": 1807
+      }
+     ]
+    },
+    {
+     "name": "Karl of Baden",
+     "aliases": [
+      "heir of Baden",
+      "new margrave"
+     ],
+     "type": "PERSON",
+     "description": "Heir of Karl Friedrich who left Napoleon in 1813 but refused to divorce Stephanie.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1807,
+       "end_year": 1813
+      }
+     ]
+    },
+    {
+     "name": "Battle of Leipzig",
+     "aliases": [
+      "battle of Leipzig"
+     ],
+     "type": "EVENT",
+     "description": "Battle after which Baden changed sides.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1813,
+       "end_year": 1813
+      }
+     ]
+    },
+    {
+     "name": "Alexander I of Russia",
+     "aliases": [
+      "Tsar Alexander of Russia",
+      "Tsar Alexander"
+     ],
+     "type": "PERSON",
+     "description": "Tsar whose wife from Baden spoke up for her brother.",
+     "dates": []
+    },
+    {
+     "name": "Kaspar Hauser",
+     "aliases": [
+      "Kaspar Hauser"
+     ],
+     "type": "PERSON",
+     "description": "Young man who appeared in Nürnberg in 1828 and was claimed by some to be the true heir of Baden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1828,
+       "end_year": 1828
+      }
+     ]
+    },
+    {
+     "name": "Further Austria",
+     "aliases": [
+      "Further Austria",
+      "Breisgau"
+     ],
+     "type": "LOCATION",
+     "description": "Austrian lands in the south-west, given to Baden.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich I of Württemberg",
+     "aliases": [
+      "Friedrich was an extraordinarily tall"
+     ],
+     "type": "PERSON",
+     "description": "Enormous duke of Württemberg disliked by Napoleon.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "House of Baden",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "If the House of Baden was not hugely successful in promoting economic activity"
+    },
+    {
+     "source": "House of Baden",
+     "predicate": "was a side branch of",
+     "category": "family",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "They were one of the cadet branches of the dukes of Zähringen"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Berne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "There they founded important cities, namely Berne, Freiburg in Germany and Fribourg in Switzerland"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "There they founded important cities, namely Berne, Freiburg in Germany and Fribourg in Switzerland"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "took over lands of",
+     "category": "rule_and_office",
+     "target": "House of Zähringen",
+     "start_year": 1218,
+     "end_year": 1218,
+     "paragraph": 10,
+     "evidence": "amongst the mighty cities like Zurich, Berne and Basel, the Habsburgs"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": 1268,
+     "paragraph": 9,
+     "evidence": "the Hohenstaufen duchy of Swabia"
+    },
+    {
+     "source": "Freiburg",
+     "predicate": "placed itself under the protection of",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "had kicked out its local count and put itself under the protection of the Habsburgs"
+    },
+    {
+     "source": "Duchy of Württemberg",
+     "predicate": "was the largest territory in",
+     "category": "place",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The dukes of Württemberg were by far the biggest"
+    },
+    {
+     "source": "Pforzheim",
+     "predicate": "was the main residence of",
+     "category": "place",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Pforzheim, which in the 15th century was one of the main residences of the margraves"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Weinordnung of 1495",
+     "start_year": 1495,
+     "end_year": 1495,
+     "paragraph": 25,
+     "evidence": "Then there is the Weinordnung of 1495, that prohibited the dilution of wine"
+    },
+    {
+     "source": "House of Baden",
+     "predicate": "was loyal to",
+     "category": "alliance_and_politics",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "loyalty, specifically loyalty to the House of Hohenstaufen"
+    },
+    {
+     "source": "Hermann III of Baden",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Margrave Hermann III fought with Konrad of Hohenstaufen"
+    },
+    {
+     "source": "Hermann III of Baden",
+     "predicate": "fought for",
+     "category": "conflict",
+     "target": "Konrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Margrave Hermann III fought with Konrad of Hohenstaufen in his civil war against emperor Lothar III"
+    },
+    {
+     "source": "Hermann III of Baden",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "followed him on the ill-fated second crusade"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Lothar III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Konrad of Hohenstaufen in his civil war against emperor Lothar III"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "followed him on the ill-fated second crusade"
+    },
+    {
+     "source": "Hermann III of Baden",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hermann IV of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "His son, Margrave Hermann IV accompanied Barbarossa to Italy"
+    },
+    {
+     "source": "Hermann IV of Baden",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "His son, Margrave Hermann IV accompanied Barbarossa to Italy"
+    },
+    {
+     "source": "Hermann IV of Baden",
+     "predicate": "fought for",
+     "category": "conflict",
+     "target": "Emperor Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "His son, Margrave Hermann IV accompanied Barbarossa to Italy"
+    },
+    {
+     "source": "Hermann IV of Baden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Legnano",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "fought with him before Milan and at the catastrophic battle of Legnano"
+    },
+    {
+     "source": "Hermann IV of Baden",
+     "predicate": "died on",
+     "category": "participation",
+     "target": "Third Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "on an ill-fated crusade, the third one"
+    },
+    {
+     "source": "Hermann V of Baden",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Hermann IV of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The next margrave, Hermann V fought for Philip of Swabia"
+    },
+    {
+     "source": "Hermann V of Baden",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The next margrave, Hermann V fought for Philip of Swabia"
+    },
+    {
+     "source": "Hermann V of Baden",
+     "predicate": "fought for",
+     "category": "conflict",
+     "target": "Philip of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "The next margrave, Hermann V fought for Philip of Swabia"
+    },
+    {
+     "source": "Hermann V of Baden",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 28,
+     "evidence": "joined the Frederick II when he showed up at Constance in 1212"
+    },
+    {
+     "source": "Friedrich I of Baden",
+     "predicate": "was the best friend of",
+     "category": "other",
+     "target": "Konradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 29,
+     "evidence": "Barely 18 he followed his best friend and liege lord, Konradin"
+    },
+    {
+     "source": "Friedrich I of Baden",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 30,
+     "evidence": "Friedrich was not only the heir to the margraviate of Baden"
+    },
+    {
+     "source": "Friedrich I of Baden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Tagliacozzo",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 29,
+     "evidence": "Beaten at the battle of Tagliacozzo in 1268 they were imprisoned together"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was defeated at",
+     "category": "conflict",
+     "target": "Battle of Tagliacozzo",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 29,
+     "evidence": "Beaten at the battle of Tagliacozzo in 1268 they were imprisoned together"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Konradin, duke of Swabia and grandson of Frederick II"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Konradin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Konradin, duke of Swabia and grandson of Frederick II"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was the last of",
+     "category": "family",
+     "target": "House of Hohenstaufen",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 11,
+     "evidence": "in 1268 the House of Hohenstaufen fell under the executioner’s axe"
+    },
+    {
+     "source": "Friedrich I of Baden",
+     "predicate": "was executed in",
+     "category": "conflict",
+     "target": "Naples",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 30,
+     "evidence": "ended with young Friedrich decapitated on the market square of Naples"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was executed in",
+     "category": "conflict",
+     "target": "Naples",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 29,
+     "evidence": "the king of Sicily had condemned them both to death"
+    },
+    {
+     "source": "Friedrich I of Baden",
+     "predicate": "had a claim to",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the grandson of the last Babenberger duke of Austria"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "king Ottokar of Bohemia had already occupied the duchy"
+    },
+    {
+     "source": "Johann Heinrich Wilhelm Tischbein",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "Konradin and Friedrich of Baden by Tischbein",
+     "start_year": 1784,
+     "end_year": 1784,
+     "paragraph": 29,
+     "evidence": "Tischbein painted the scene in 1784"
+    },
+    {
+     "source": "Konradin and Friedrich of Baden by Tischbein",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Friedrich I of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the golden boy in Tischbein’s picture was in play to become duke of Austria"
+    },
+    {
+     "source": "Konradin and Friedrich of Baden by Tischbein",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Konradin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Legend has it that the two friends were playing chess"
+    },
+    {
+     "source": "Dietrich Schenk von Erbach",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1434,
+     "end_year": 1459,
+     "paragraph": 37,
+     "evidence": "the archbishop of Mainz, Dietrich Schenk von Erbach passed away"
+    },
+    {
+     "source": "Landgraviate of Hesse",
+     "predicate": "took land from",
+     "category": "conflict",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "lost again lands and rights to the landgraves of Hesse"
+    },
+    {
+     "source": "Diether von Isenburg",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Dietrich Schenk von Erbach",
+     "start_year": 1459,
+     "end_year": 1459,
+     "paragraph": 38,
+     "evidence": "Diether von Isenburg gained the upper hand, 4 against 3 votes"
+    },
+    {
+     "source": "Diether von Isenburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1459,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Diether von Isenburg gained the upper hand, 4 against 3 votes"
+    },
+    {
+     "source": "Diether von Isenburg",
+     "predicate": "was defeated by",
+     "category": "conflict",
+     "target": "Frederick the Victorious",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "not realising that his opponent was none other than Friedrich der Siegreiche"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Diether von Isenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Pius II deposed him and promoted his erstwhile rival"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "promoted",
+     "category": "church",
+     "target": "Adolf von Nassau, archbishop of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "promoted his erstwhile rival, Adolf von Nassau to the archiepiscopal throne"
+    },
+    {
+     "source": "Adolf von Nassau, archbishop of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1461,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "promoted his erstwhile rival, Adolf von Nassau to the archiepiscopal throne"
+    },
+    {
+     "source": "Adolf von Nassau, archbishop of Mainz",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Diether von Isenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "We now have again two contenders for the most senior prince-electorship in the empire"
+    },
+    {
+     "source": "Diether von Isenburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Mainzer Stiftsfehde",
+     "start_year": 1461,
+     "end_year": 1462,
+     "paragraph": 43,
+     "evidence": "Isenburg secured the support from the city of Mainz"
+    },
+    {
+     "source": "Adolf von Nassau, archbishop of Mainz",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Mainzer Stiftsfehde",
+     "start_year": 1461,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "Adolf von Nassau too is busy offering generous rewards to nobles"
+    },
+    {
+     "source": "Frederick the Victorious",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Diether von Isenburg",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 43,
+     "evidence": "the help of his erstwhile enemy, Friedrich der Siegreiche of the Palatinate"
+    },
+    {
+     "source": "Mainz",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Diether von Isenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Isenburg secured the support from the city of Mainz"
+    },
+    {
+     "source": "Ulrich V of Württemberg",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau, archbishop of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "Duke Ulrich V of Württemberg signed up"
+    },
+    {
+     "source": "Nix von Hoheneck",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau, archbishop of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "the bishop of Speyer, Nix von Hoheneck signed up"
+    },
+    {
+     "source": "Nix von Hoheneck",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Speyer",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "the bishop of Speyer, Nix von Hoheneck signed up"
+    },
+    {
+     "source": "Karl I of Baden",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau, archbishop of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 46,
+     "evidence": "Karl von Baden had an alliance of Württemberg, Trier, Speyer, Metz and half of Mainz"
+    },
+    {
+     "source": "Karl I of Baden",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "This margrave, Karl I, was a sensible, calculating man"
+    },
+    {
+     "source": "Johann II of Baden, archbishop of Trier",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Karl I of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "One of his brothers was the archbishop of Trier, and another the bishop of Metz"
+    },
+    {
+     "source": "Georg of Baden, bishop of Metz",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Karl I of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "One of his brothers was the archbishop of Trier, and another the bishop of Metz"
+    },
+    {
+     "source": "Ulrich V of Württemberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Württemberg",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 44,
+     "evidence": "Duke Ulrich V of Württemberg signed up"
+    },
+    {
+     "source": "Battle of Seckenheim",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Mainzer Stiftsfehde",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 47,
+     "evidence": "when they came to the village of Seckenheim, now a part of Mannheim"
+    },
+    {
+     "source": "Frederick the Victorious",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Seckenheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "Ulrich was defeated and taken prisoner, as were margrave Karl von Baden and his brother"
+    },
+    {
+     "source": "Karl I of Baden",
+     "predicate": "was captured at",
+     "category": "conflict",
+     "target": "Battle of Seckenheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "Ulrich was defeated and taken prisoner, as were margrave Karl von Baden and his brother"
+    },
+    {
+     "source": "Georg of Baden, bishop of Metz",
+     "predicate": "was captured at",
+     "category": "conflict",
+     "target": "Battle of Seckenheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "as were margrave Karl von Baden and his brother, the bishop of Metz"
+    },
+    {
+     "source": "Ulrich V of Württemberg",
+     "predicate": "was captured at",
+     "category": "conflict",
+     "target": "Battle of Seckenheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "Ulrich was defeated and taken prisoner, as were margrave Karl von Baden and his brother"
+    },
+    {
+     "source": "Hans von Gemmingen",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ulrich V of Württemberg",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "He was then called up for single combat by a knight called Hans von Gemmingen"
+    },
+    {
+     "source": "Frederick the Victorious",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 45,
+     "evidence": "Friedrich of the Palatinate was also involved in another, equally sizeable feud in Bavaria"
+    },
+    {
+     "source": "Heidelberg",
+     "predicate": "sent its militia to",
+     "category": "conflict",
+     "target": "Battle of Seckenheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 48,
+     "evidence": "the militia of Heidelberg who targeted the horses and fought the knights on foot"
+    },
+    {
+     "source": "Karl I of Baden",
+     "predicate": "gave up parts of",
+     "category": "rule_and_office",
+     "target": "County of Sponheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 49,
+     "evidence": "Karl von Baden had to hand over parts of his county of Sponheim"
+    },
+    {
+     "source": "Karl I of Baden",
+     "predicate": "had to take as a Palatine fief",
+     "category": "rule_and_office",
+     "target": "Pforzheim",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 49,
+     "evidence": "take his city of Pforzheim as a Palatine fief"
+    },
+    {
+     "source": "Adolf von Nassau, archbishop of Mainz",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Sack of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 50,
+     "evidence": "Adolf von Nassau managed to convince some citizens to open the gates to his army"
+    },
+    {
+     "source": "Sack of Mainz",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Mainzer Stiftsfehde",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 50,
+     "evidence": "The true loser in all that was the city of Mainz"
+    },
+    {
+     "source": "Sack of Mainz",
+     "predicate": "ended the freedom of",
+     "category": "conflict",
+     "target": "Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 50,
+     "evidence": "The city was stripped of its autonomy and rights"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "was expelled in",
+     "category": "conflict",
+     "target": "Sack of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 50,
+     "evidence": "Adolf called up 800 citizens, including Johannes Gutenberg and told them to leave"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "lost his brother in",
+     "category": "conflict",
+     "target": "Sack of Mainz",
+     "start_year": 1462,
+     "end_year": 1462,
+     "paragraph": 50,
+     "evidence": "including the brother of Johann Fust, the printer"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "was divided into",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "once they divided their already small lands even further, into Baden-Baden and Baden-Durlach"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "was divided into",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Durlach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "once they divided their already small lands even further, into Baden-Baden and Baden-Durlach"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Ludwig Wilhelm, margrave of Baden-Baden"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "served",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "he spent his entire life in the service of the Austrian Habsburgs"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Siege of Vienna (1683)",
+     "start_year": 1683,
+     "end_year": 1683,
+     "paragraph": 52,
+     "evidence": "He fought at the siege of Vienna in 1683"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "commanded in",
+     "category": "participation",
+     "target": "Great Turkish War",
+     "start_year": 1689,
+     "end_year": 1689,
+     "paragraph": 52,
+     "evidence": "supreme commander in the Great Turkish War in 1689"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Slankamen",
+     "start_year": 1691,
+     "end_year": 1691,
+     "paragraph": 52,
+     "evidence": "In 1691 he won the battle of Slankamen"
+    },
+    {
+     "source": "Battle of Slankamen",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Great Turkish War",
+     "start_year": 1691,
+     "end_year": 1691,
+     "paragraph": 52,
+     "evidence": "In 1691 he won the battle of Slankamen that secured Hungary for the Habsburgs"
+    },
+    {
+     "source": "Prince Eugene of Savoy",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Zenta",
+     "start_year": 1697,
+     "end_year": 1697,
+     "paragraph": 52,
+     "evidence": "Prince Eugene of Savoy, who promptly won the battle of Zenta"
+    },
+    {
+     "source": "Battle of Zenta",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Great Turkish War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the battle of Zenta that ended the Great Turkish War"
+    },
+    {
+     "source": "Prince Eugene of Savoy",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Ludwig Wilhelm of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "handed over command in Hungary to his cousin, Prince Eugene of Savoy"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Palatinate Succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "To save his lands he transferred to the Palatinate front"
+    },
+    {
+     "source": "War of the Palatinate Succession",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "destroyed Ludwig’s home in Baden-Baden"
+    },
+    {
+     "source": "Ludwig Wilhelm of Baden-Baden",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Rastatt Palace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "enough for him to build the vast palace of Rastatt"
+    },
+    {
+     "source": "Christoph II of Baden-Rodemachern",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eduard Fortunat of Baden",
+     "start_year": 1565,
+     "end_year": 1565,
+     "paragraph": 57,
+     "evidence": "Let’s start with his father. Christoph, margrave of Baden-Rodemachern"
+    },
+    {
+     "source": "Christoph II of Baden-Rodemachern",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Rodemachern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Christoph agreed to get an annual pension and a few villages around Rodemachern"
+    },
+    {
+     "source": "Christoph II of Baden-Rodemachern",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Cecilia of Sweden",
+     "start_year": 1564,
+     "end_year": 1564,
+     "paragraph": 57,
+     "evidence": "In 1564 he married Cecilia of Sweden"
+    },
+    {
+     "source": "Cecilia of Sweden",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Eduard Fortunat of Baden",
+     "start_year": 1565,
+     "end_year": 1565,
+     "paragraph": 59,
+     "evidence": "which explains why Eduard Fortunat was born in London"
+    },
+    {
+     "source": "Eric XIV of Sweden",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Cecilia of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "he married Cecilia of Sweden, daughter of king Eric XIV"
+    },
+    {
+     "source": "Cecilia of Sweden",
+     "predicate": "tried to have killed",
+     "category": "conflict",
+     "target": "John III of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "she tried to have her brother, King John, killed"
+    },
+    {
+     "source": "John III of Sweden",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Cecilia of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "she tried to have her brother, King John, killed"
+    },
+    {
+     "source": "Elizabeth I of England",
+     "predicate": "was godmother of",
+     "category": "family",
+     "target": "Eduard Fortunat of Baden",
+     "start_year": 1565,
+     "end_year": 1565,
+     "paragraph": 59,
+     "evidence": "why Elizabeth I was his godmother"
+    },
+    {
+     "source": "Elizabeth I of England",
+     "predicate": "paid the debts of",
+     "category": "other",
+     "target": "Christoph II of Baden-Rodemachern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "He was only released when Elizabeth I covered his debts"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "when young Eduard inherits the much bigger margraviate of Baden-Baden"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "owed money to",
+     "category": "other",
+     "target": "Fugger family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "goes straight out to the big bankers, the Fuggers and Welsers"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "owed money to",
+     "category": "other",
+     "target": "Welser family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "goes straight out to the big bankers, the Fuggers and Welsers"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "offered to sell his margraviate to",
+     "category": "other",
+     "target": "Fugger family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "he asks the Fuggers whether they want to buy the margraviate"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Maria von Eicken",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "In Brussels our not very fortunate Eduard Fortunat meets Maria von Eicken"
+    },
+    {
+     "source": "Margraviate of Baden-Durlach",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "the margraves of Baden-Durlach to occupy his territory"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "employed alchemists at",
+     "category": "other",
+     "target": "Yburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "at Yburg near Baden-Baden. Turns out making gold is hard"
+    },
+    {
+     "source": "Eduard Fortunat of Baden",
+     "predicate": "planned to poison the rulers of",
+     "category": "conflict",
+     "target": "Margraviate of Baden-Durlach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "to poison the Baden-Durlach cousins and take over their margraviate in return"
+    },
+    {
+     "source": "Karl III Wilhelm of Baden-Durlach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Durlach",
+     "start_year": 1709,
+     "end_year": 1738,
+     "paragraph": 77,
+     "evidence": "When Karl III of Baden-Durlach, the founder of Karlsruhe died in 1738"
+    },
+    {
+     "source": "Karl III Wilhelm of Baden-Durlach",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Karlsruhe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "he called it Karl’s rest, Karlsruhe in German"
+    },
+    {
+     "source": "Balthasar Neumann",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Bruchsal Palace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "hired the greatest of German Baroque architects, Balthasar Neumann to build his residence at Bruchsal"
+    },
+    {
+     "source": "Bruchsal Palace",
+     "predicate": "was the residence of",
+     "category": "place",
+     "target": "Bishopric of Speyer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "the bishop of Speyer had hired the greatest of German Baroque architects"
+    },
+    {
+     "source": "Karl III Wilhelm of Baden-Durlach",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Karl Friedrich of Baden",
+     "start_year": 1738,
+     "end_year": 1738,
+     "paragraph": 77,
+     "evidence": "the title went to his grandson, Karl Friedrich who was just 10 years old"
+    },
+    {
+     "source": "Karl Friedrich of Baden",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Karoline Luise of Hesse-Darmstadt",
+     "start_year": 1751,
+     "end_year": 1751,
+     "paragraph": 77,
+     "evidence": "In 1751 he got married and it seems his wife straightened him out"
+    },
+    {
+     "source": "Karoline Luise of Hesse-Darmstadt",
+     "predicate": "corresponded with",
+     "category": "other",
+     "target": "Voltaire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "She herself corresponded with Voltaire, received Herder, Goethe, Klopstock, Gluck and Wieland at her court"
+    },
+    {
+     "source": "Karoline Luise of Hesse-Darmstadt",
+     "predicate": "received",
+     "category": "other",
+     "target": "Johann Wolfgang von Goethe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "She herself corresponded with Voltaire, received Herder, Goethe, Klopstock, Gluck and Wieland at her court"
+    },
+    {
+     "source": "Pierre Du Pont de Nemours",
+     "predicate": "was chief minister of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "Pierre Du Pont de Nemours briefly acted as chief minister for Baden"
+    },
+    {
+     "source": "Karl Friedrich of Baden",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Durlach",
+     "start_year": 1738,
+     "end_year": 1771,
+     "paragraph": 77,
+     "evidence": "the title went to his grandson, Karl Friedrich who was just 10 years old"
+    },
+    {
+     "source": "Karl Friedrich of Baden",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden-Baden",
+     "start_year": 1771,
+     "end_year": 1771,
+     "paragraph": 80,
+     "evidence": "his lands are reunited with those of his cousin"
+    },
+    {
+     "source": "Karl Friedrich of Baden",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Baden",
+     "start_year": 1771,
+     "end_year": 1811,
+     "paragraph": 87,
+     "evidence": "When Karl Friedrich died in 1811, his state had over 900,000 inhabitants"
+    },
+    {
+     "source": "Karlsruhe",
+     "predicate": "was the residence of",
+     "category": "place",
+     "target": "Karl Friedrich of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "Karlsruhe became another of the centres of enlightened absolutism in the German lands"
+    },
+    {
+     "source": "Sigismund von Reitzenstein",
+     "predicate": "served",
+     "category": "membership",
+     "target": "Margraviate of Baden",
+     "start_year": 1788,
+     "end_year": 1813,
+     "paragraph": 82,
+     "evidence": "joined the Baden administration in 1788"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "made a separate peace in",
+     "category": "conflict",
+     "target": "War of the First Coalition",
+     "start_year": 1796,
+     "end_year": 1796,
+     "paragraph": 84,
+     "evidence": "Baden signs a ceasefire with France"
+    },
+    {
+     "source": "Sigismund von Reitzenstein",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Napoleon Bonaparte",
+     "start_year": 1796,
+     "end_year": 1806,
+     "paragraph": 87,
+     "evidence": "returned to Paris in 1806 and negotiated the real coup"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "gained land in",
+     "category": "participation",
+     "target": "Reichsdeputationshauptschluss",
+     "start_year": 1803,
+     "end_year": 1803,
+     "paragraph": 86,
+     "evidence": "in 1803 in the Reichsdeputationshauptschluss the rewards poured in"
+    },
+    {
+     "source": "Reichsdeputationshauptschluss",
+     "predicate": "dissolved",
+     "category": "conflict",
+     "target": "Bishopric of Speyer",
+     "start_year": 1803,
+     "end_year": 1803,
+     "paragraph": 86,
+     "evidence": "Baden received territory of the dissolved prince-bishoprics of Speyer and Strasbourg"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "received the right-bank lands of",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1803,
+     "end_year": 1803,
+     "paragraph": 86,
+     "evidence": "the whole of the Palatinate on the right bank of the Rhine, including Mannheim and Heidelberg"
+    },
+    {
+     "source": "Napoleon Bonaparte",
+     "predicate": "adopted",
+     "category": "family",
+     "target": "Stephanie de Beauharnais",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "Stephanie de Beauharnais, Napoleon’s adopted stepdaughter"
+    },
+    {
+     "source": "Karl of Baden",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Stephanie de Beauharnais",
+     "start_year": 1807,
+     "end_year": 1807,
+     "paragraph": 87,
+     "evidence": "a marriage between the heir of Baden and Stephanie de Beauharnais"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Further Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "Baden received the Breisgau, former Austrian lands in the southwest"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Further Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 95,
+     "evidence": "the largest landowner in the south of what is now Baden were the Habsburgs"
+    },
+    {
+     "source": "Margraviate of Baden",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "former Austrian lands in the southwest, including the city of Freiburg"
+    },
+    {
+     "source": "Karl of Baden",
+     "predicate": "changed sides after",
+     "category": "conflict",
+     "target": "Battle of Leipzig",
+     "start_year": 1813,
+     "end_year": 1813,
+     "paragraph": 88,
+     "evidence": "he convinced the new margrave to withdraw his troops and join the anti-French coalition"
+    },
+    {
+     "source": "Alexander I of Russia",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Karl of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "Baden was saved by his sister, wife of Tsar Alexander of Russia"
+    },
+    {
+     "source": "Kaspar Hauser",
+     "predicate": "was rumoured to be the son of",
+     "category": "family",
+     "target": "Stephanie de Beauharnais",
+     "start_year": 1828,
+     "end_year": 1828,
+     "paragraph": 90,
+     "evidence": "Kaspar Hauser, was in fact the son of Stephanie de Beauharnais"
+    },
+    {
+     "source": "Karl Friedrich of Baden",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Karl of Baden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 96,
+     "evidence": "his granddaughter being the wife of Tsar Alexander"
+    },
+    {
+     "source": "Friedrich I of Württemberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Württemberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "the current duke, Friedrich had joined the Second Coalition"
+    },
+    {
+     "source": "Napoleon Bonaparte",
+     "predicate": "disliked",
+     "category": "conflict",
+     "target": "Friedrich I of Württemberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "Napoleon did not like him"
+    }
+   ]
+  }
+ ]
+}

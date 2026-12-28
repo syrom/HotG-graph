@@ -1,0 +1,2167 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 198,
+ "title": "Episode 198 – How Holland Was Lost to the Holy Roman Empire (Part 1)",
+ "url": "https://historyofthegermans.com/2025/06/198/",
+ "published": "2025-06-19",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "County of Holland",
+     "aliases": [
+      "county of Holland",
+      "Holland"
+     ],
+     "type": "LOCATION",
+     "description": "Richest of three counties under one ruler, inherited by the Wittelsbachs in 1345.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1299,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "County of Zeeland",
+     "aliases": [
+      "county of Zeeland",
+      "Seeland",
+      "Zeeland"
+     ],
+     "type": "LOCATION",
+     "description": "County held together with Holland and Hainault.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "County of Hainault",
+     "aliases": [
+      "Hainault",
+      "Hennegau"
+     ],
+     "type": "LOCATION",
+     "description": "County held together with Holland and Zeeland and governed by Margaret of Burgundy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire",
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire that lost the Low Countries step by step and formally in 1648.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 925,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Peace of Westphalia",
+     "aliases": [
+      "Peace of Westphalia"
+     ],
+     "type": "EVENT",
+     "description": "Peace with which the Netherlands formally left the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1648,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who gained Lothringia by diplomacy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 925,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Lower Lorraine",
+     "aliases": [
+      "duchy of Lower Lothringia",
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy that once covered most of the Low Countries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 925,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [
+      "county of Flanders",
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Richest county of Northern Europe, mostly part of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "duchy of Brabant",
+      "Brabant"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy around Brussels and Antwerp that passed to the house of Burgundy in 1406.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1288,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Limburg",
+     "aliases": [
+      "duchy of Limburg",
+      "Limburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy joined with Brabant since 1288.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1288,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Luxemburg",
+     "aliases": [
+      "duchy of Luxemburg",
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Home of the ruling imperial family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Liège",
+     "aliases": [
+      "prince-bishop of Liège",
+      "Liège/Lüttich"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Prince-bishopric with a large territory next to Holland and Brabant.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "Edward III"
+     ],
+     "type": "PERSON",
+     "description": "King of England who claimed Holland for his wife.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Philippa of Hainault",
+     "aliases": [
+      "Philippa"
+     ],
+     "type": "PERSON",
+     "description": "Younger aunt of the last count of Holland and queen of England.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Hainault",
+     "aliases": [
+      "the elder one, Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Elder aunt of the last count of Holland and wife of Ludwig the Bavarian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ludwig the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave Holland, Zeeland and Hainault to his own sons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "William V of Holland",
+     "aliases": [
+      "his brother William"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ludwig the Bavarian who was locked up for 30 years because of a mental illness.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Albert I of Holland",
+     "aliases": [
+      "Albert"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach count of Holland who agreed the double wedding of Cambrai.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charles IV",
+     "aliases": [
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Rival of Ludwig the Bavarian who won the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "House of Wittelsbach",
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that gained three counties and lost the imperial crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Brieg",
+     "aliases": [
+      "Margaret of Brieg"
+     ],
+     "type": "PERSON",
+     "description": "Wife of count Albert, who demanded a double wedding.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Philip the Bold",
+     "aliases": [
+      "Philip the Bold",
+      "Philip of Burgundy",
+      "Philip"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy who aimed to bring the Low Countries under his family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1404
+      },
+      {
+       "kind": "death",
+       "start_year": 1404,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "duchy of Burgundy",
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that gained one land after another in the Low Countries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Flanders",
+     "aliases": [
+      "Margaret, countess of Flanders"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Flanders and wife of Philip the Bold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Double Wedding of Cambrai",
+     "aliases": [
+      "double wedding of Cambrai"
+     ],
+     "type": "EVENT",
+     "description": "Marriages that joined the houses of Burgundy and Holland, with 20,000 guests.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Cambrai",
+     "aliases": [
+      "Cambrai"
+     ],
+     "type": "LOCATION",
+     "description": "City where the double wedding was agreed and celebrated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "William VI of Holland",
+     "aliases": [
+      "count William VI of Holland",
+      "William of Holland",
+      "count William",
+      "William"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holland who wanted his daughter to inherit and died of a dog bite.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1365,
+       "end_year": 1365
+      },
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1417
+      },
+      {
+       "kind": "death",
+       "start_year": 1417,
+       "end_year": 1417
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Burgundy, Countess of Holland",
+     "aliases": [
+      "Margaret of Burgundy",
+      "Marguerite"
+     ],
+     "type": "PERSON",
+     "description": "Eldest daughter of Philip the Bold and governor of Hainault.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1374,
+       "end_year": 1374
+      },
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "John the Fearless",
+     "aliases": [
+      "John the Fearless"
+     ],
+     "type": "PERSON",
+     "description": "Reckless duke of Burgundy, killed on the bridge of Montereau.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Bavaria",
+     "aliases": [
+      "their daughter, who for the purposes of maximum confusion was also called Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of count Albert and wife of John the Fearless.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Joanna of Brabant",
+     "aliases": [
+      "Joanna of Brabant",
+      "Joanna"
+     ],
+     "type": "PERSON",
+     "description": "Childless duchess who promised Brabant to a son of Philip the Bold.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1325,
+       "end_year": 1325
+      },
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1406
+      },
+      {
+       "kind": "death",
+       "start_year": 1406,
+       "end_year": 1406
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus I of Luxemburg",
+     "aliases": [
+      "duke Wenceslaus of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Luxemburg, half-brother of Charles IV and husband of Joanna.",
+     "dates": []
+    },
+    {
+     "name": "Ruprecht of the Palatinate",
+     "aliases": [
+      "Ruprecht of the Palatinate"
+     ],
+     "type": "PERSON",
+     "description": "King unable to stop the transfer of Brabant.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1406
+      }
+     ]
+    },
+    {
+     "name": "Anthony of Brabant",
+     "aliases": [
+      "Anthony"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Philip the Bold and duke of Brabant, killed at Agincourt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1415
+      },
+      {
+       "kind": "death",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Charles VI of France",
+     "aliases": [
+      "king Charles VI of France",
+      "Charles VI"
+     ],
+     "type": "PERSON",
+     "description": "Mad king of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Isabeau of Bavaria",
+     "aliases": [
+      "Isabeau of Bavaria",
+      "Isabeau"
+     ],
+     "type": "PERSON",
+     "description": "Queen of France who sided with Philip the Good.",
+     "dates": []
+    },
+    {
+     "name": "Louis of Orléans",
+     "aliases": [
+      "Louis of Orleans"
+     ],
+     "type": "PERSON",
+     "description": "Brother of the king, murdered in Paris.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1407,
+       "end_year": 1407
+      }
+     ]
+    },
+    {
+     "name": "Murder of Louis of Orléans",
+     "aliases": [
+      "in 1407 he had Louis of Orleans murdered in the open"
+     ],
+     "type": "EVENT",
+     "description": "Murder that led to a French civil war.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1407,
+       "end_year": 1407
+      }
+     ]
+    },
+    {
+     "name": "Battle of Nicopolis",
+     "aliases": [
+      "battle of Nikopol"
+     ],
+     "type": "EVENT",
+     "description": "Battle known for the disastrous attack of John the Fearless.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Bernard VII of Armagnac",
+     "aliases": [
+      "count Bernard of Armagnac",
+      "count of Armagnac"
+     ],
+     "type": "PERSON",
+     "description": "Cruel leader of the Armagnacs, killed in Paris.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1407,
+       "end_year": 1418
+      },
+      {
+       "kind": "death",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Battle of Agincourt",
+     "aliases": [
+      "battle of Agincourt"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the French by the English.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Massacre of Paris (1418)",
+     "aliases": [
+      "entered Paris and staged a massacre"
+     ],
+     "type": "EVENT",
+     "description": "Massacre of the Armagnacs by the Burgundians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Murder of John the Fearless",
+     "aliases": [
+      "lured John onto the bridge of Montereau"
+     ],
+     "type": "EVENT",
+     "description": "Murder that drove Burgundy to the side of England.",
+     "dates": []
+    },
+    {
+     "name": "Charles VII of France",
+     "aliases": [
+      "the dauphin Charles VII"
+     ],
+     "type": "PERSON",
+     "description": "Dauphin who had John the Fearless killed.",
+     "dates": []
+    },
+    {
+     "name": "Philip the Good",
+     "aliases": [
+      "Philip the Good of Burgundy",
+      "Philip the Good"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy, patient and cunning, who joined with England.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Henry V of England",
+     "aliases": [
+      "king Henry V of England",
+      "King Henry V"
+     ],
+     "type": "PERSON",
+     "description": "King of England made heir to France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Troyes",
+     "aliases": [
+      "Treaty of Troyes"
+     ],
+     "type": "EVENT",
+     "description": "Treaty that made Henry V heir to the French crown.",
+     "dates": []
+    },
+    {
+     "name": "Francis I of France",
+     "aliases": [
+      "king François I of France"
+     ],
+     "type": "PERSON",
+     "description": "King who was shown the skull of John the Fearless.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Othée",
+     "aliases": [
+      "battle of Othée"
+     ],
+     "type": "EVENT",
+     "description": "Victory of the princes over the citizens of Liège.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1408,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Liège",
+     "aliases": [
+      "Liège"
+     ],
+     "type": "LOCATION",
+     "description": "City that kept driving out its bishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "John the Pitiless",
+     "aliases": [
+      "John the Pitiless",
+      "John of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Bishop-elect of Liège who left the church to fight his niece for Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Jacqueline of Bavaria",
+     "aliases": [
+      "Jacqueline of Bavaria",
+      "Jacqueline"
+     ],
+     "type": "PERSON",
+     "description": "Countess of Holland, Zeeland and Hainault who fought for her inheritance and married four times.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1401,
+       "end_year": 1401
+      },
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "John, Duke of Touraine",
+     "aliases": [
+      "John, duke of Touraine"
+     ],
+     "type": "PERSON",
+     "description": "Son of Charles VI and first husband of Jacqueline, presumably poisoned.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1398,
+       "end_year": 1398
+      },
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1417
+      },
+      {
+       "kind": "death",
+       "start_year": 1417,
+       "end_year": 1417
+      }
+     ]
+    },
+    {
+     "name": "John IV of Brabant",
+     "aliases": [
+      "duke of Brabant",
+      "John of Brabant"
+     ],
+     "type": "PERSON",
+     "description": "Second husband of Jacqueline, weak and easily led.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1404,
+       "end_year": 1404
+      },
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "emperor Sigismund",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who claimed the right to decide the succession in Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Elisabeth of Görlitz",
+     "aliases": [
+      "Elisabeth of Görlitz"
+     ],
+     "type": "PERSON",
+     "description": "Niece of Sigismund and heiress of Luxemburg, married to Anthony and then to John the Pitiless.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Pope Martin V",
+     "aliases": [
+      "pope Martin V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who first blocked the marriage of Jacqueline.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "Council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Church council closed by Sigismund in 1418.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Cods",
+     "aliases": [
+      "Cods"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Faction in Holland close to the cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1417,
+       "end_year": 1417
+      }
+     ]
+    },
+    {
+     "name": "Hooks",
+     "aliases": [
+      "Hooks"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Faction in Holland close to the landed nobility.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1417,
+       "end_year": 1417
+      }
+     ]
+    },
+    {
+     "name": "Siege of Dordrecht",
+     "aliases": [
+      "They put Dordrecht under siege"
+     ],
+     "type": "EVENT",
+     "description": "Failed siege of John the Pitiless by Jacqueline and the Hooks.",
+     "dates": []
+    },
+    {
+     "name": "Dordrecht",
+     "aliases": [
+      "Dordrecht"
+     ],
+     "type": "LOCATION",
+     "description": "City that withstood the siege.",
+     "dates": []
+    },
+    {
+     "name": "Humphrey, Duke of Gloucester",
+     "aliases": [
+      "Humphrey of Gloucester",
+      "Humphrey"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry V and third husband of Jacqueline.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1421,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Duke Humfrey's Library",
+     "aliases": [
+      "Duke Humfrey’s Library"
+     ],
+     "type": "ARTIFACT",
+     "description": "Library in Oxford that goes back to the books of Humphrey.",
+     "dates": []
+    },
+    {
+     "name": "University of Oxford",
+     "aliases": [
+      "University of Oxford"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that received Humphrey's books.",
+     "dates": []
+    },
+    {
+     "name": "Bart van Loo",
+     "aliases": [
+      "Bart van Loo"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the dukes of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War between France and England that shaped events in Holland.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Lower Lorraine",
+     "start_year": 925,
+     "end_year": 925,
+     "paragraph": 1,
+     "evidence": "Henry the Fowler acquired Lothringia for east Francia in 925"
+    },
+    {
+     "source": "Lower Lorraine",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "it was one of the great stem duchies, the duchy of Lower Lothringia"
+    },
+    {
+     "source": "Peace of Westphalia",
+     "predicate": "formally separated from the Netherlands",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": 1648,
+     "end_year": 1648,
+     "paragraph": 8,
+     "evidence": "until the Peace of Westphalia in 1648 that is"
+    },
+    {
+     "source": "Duchy of Brabant",
+     "predicate": "was the successor of",
+     "category": "rule_and_office",
+     "target": "Lower Lorraine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the duchy of Brabant, which was the formal successor to the duchy of Lower Lothringia"
+    },
+    {
+     "source": "Duchy of Limburg",
+     "predicate": "was joined with",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": 1288,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "since 1288 it also comprised the duchy of Limburg"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Philippa of Hainault",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Philippa who was married to Edward III, king of England"
+    },
+    {
+     "source": "Margaret of Hainault",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the elder one, Margaret, had been married to Ludwig the Bavarian"
+    },
+    {
+     "source": "Philippa of Hainault",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Margaret of Hainault",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "All the family now consisted of were his two aunts"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 20,
+     "evidence": "when Edward III tried his luck again a few years later he did not get through"
+    },
+    {
+     "source": "Margaret of Hainault",
+     "predicate": "took possession of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "When the nobles of Holland asked for Margaret to come up and take possession"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "gave to his sons",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 22,
+     "evidence": "this award of the counties of Hainault, Holland and Seeland to his own sons"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William V of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "his sons, specifically two of the younger ones, William and Albert"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albert I of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "his sons, specifically two of the younger ones, William and Albert"
+    },
+    {
+     "source": "William V of Holland",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Albert, who had taken over when his brother William succumbed to severe mental illness"
+    },
+    {
+     "source": "Albert I of Holland",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "William V of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Albert, who had taken over when his brother William succumbed to severe mental illness"
+    },
+    {
+     "source": "Albert I of Holland",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 24,
+     "evidence": "Representing Holland, Seeland and Hainault were Albert and his wife, Margaret of Brieg"
+    },
+    {
+     "source": "Emperor Charles IV",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "This struggle ended with victory for Karl IV and the loss of the imperial crown"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1345,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the Wittelsbachs are broadly recognised as the lords of the three counties"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Zeeland",
+     "start_year": 1345,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the Wittelsbachs are broadly recognised as the lords of the three counties"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Hainault",
+     "start_year": 1345,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the Wittelsbachs are broadly recognised as the lords of the three counties"
+    },
+    {
+     "source": "Albert I of Holland",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Brieg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Representing Holland, Seeland and Hainault were Albert and his wife, Margaret of Brieg"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": 1404,
+     "paragraph": 24,
+     "evidence": "duke of Burgundy, and his wife, Margaret, countess of Flanders"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "duke of Burgundy, and his wife, Margaret, countess of Flanders"
+    },
+    {
+     "source": "Margaret of Flanders",
+     "predicate": "brought in as heiress",
+     "category": "rule_and_office",
+     "target": "County of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the incredibly wealthy county of Flanders, the inheritance of his wife"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "arranged",
+     "category": "participation",
+     "target": "Double Wedding of Cambrai",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 37,
+     "evidence": "That was a prize Philip of Burgundy believed was worth having"
+    },
+    {
+     "source": "Margaret of Brieg",
+     "predicate": "arranged",
+     "category": "participation",
+     "target": "Double Wedding of Cambrai",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 29,
+     "evidence": "Margaret of Brieg felt emboldened to throw a curveball"
+    },
+    {
+     "source": "Joanna of Brabant",
+     "predicate": "took part in the talks for",
+     "category": "participation",
+     "target": "Double Wedding of Cambrai",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 34,
+     "evidence": "the third party that sat around this table in Cambrai, Joanna of Brabant"
+    },
+    {
+     "source": "Double Wedding of Cambrai",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cambrai",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 38,
+     "evidence": "on April 12th , 1385, these consequential weddings were celebrated over eight days"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Double Wedding of Cambrai",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 38,
+     "evidence": "with 20,000 guests, including king Charles VI of France"
+    },
+    {
+     "source": "William VI of Holland",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Burgundy, Countess of Holland",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 61,
+     "evidence": "the marriage between William of Holland and Margaret of Burgundy"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Bavaria",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 30,
+     "evidence": "the heir to Burgundy marries the eldest available daughter of the count of Holland"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Burgundy, Countess of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the heir of Holland marries the eldest daughter of the duke of Burgundy"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "that of Philip’s heir, John the Fearless, to their daughter"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Anthony of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "under that of his younger son Anthony"
+    },
+    {
+     "source": "Albert I of Holland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William VI of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "to marry Albert’s eldest son and heir, William"
+    },
+    {
+     "source": "Albert I of Holland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "to their daughter, who for the purposes of maximum confusion was also called Margaret"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "William VI of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "John of Bavaria, the brother of count William VI of Holland, Seeland and Hainault"
+    },
+    {
+     "source": "Joanna of Brabant",
+     "predicate": "was duchess of",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": null,
+     "end_year": 1406,
+     "paragraph": 35,
+     "evidence": "Joanna had inherited the duchy from her father"
+    },
+    {
+     "source": "Joanna of Brabant",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Wenceslaus I of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "her last husband, the duke Wenceslaus of Luxemburg, had just died"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Emperor Charles IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "her husband was the emperor’s half-brother, Wenceslaus, duke of Luxembourg"
+    },
+    {
+     "source": "Wenceslaus I of Luxemburg",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "her husband was the emperor’s half-brother, Wenceslaus, duke of Luxembourg"
+    },
+    {
+     "source": "Joanna of Brabant",
+     "predicate": "promised her duchy to a son of",
+     "category": "alliance_and_politics",
+     "target": "Philip the Bold",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 36,
+     "evidence": "She offered the duchy of Brabant to Philip’s second son"
+    },
+    {
+     "source": "Anthony of Brabant",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Joanna of Brabant",
+     "start_year": 1406,
+     "end_year": 1406,
+     "paragraph": 40,
+     "evidence": "But 2 years later, as planned, Brabant went to Philip’s younger son"
+    },
+    {
+     "source": "Anthony of Brabant",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": 1406,
+     "end_year": 1415,
+     "paragraph": 44,
+     "evidence": "the duchy of Brabant came under Burgundian control"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "could not prevent the loss of",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": 1406,
+     "end_year": 1406,
+     "paragraph": 43,
+     "evidence": "in no way able to stand up to the wealthy Burgundian duke"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Isabeau of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the follow-on wedding of that self-same French King Charles VI to Isabeau of Bavaria"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Philip the Bold",
+     "start_year": 1404,
+     "end_year": 1404,
+     "paragraph": 45,
+     "evidence": "Philip’s successor as duke of Burgundy and count of Flanders was John the Fearless"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": 1404,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Philip’s successor as duke of Burgundy and count of Flanders was John the Fearless"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Nicopolis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he of the disastrous attack at the battle of Nikopol"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Murder of Louis of Orléans",
+     "start_year": 1407,
+     "end_year": 1407,
+     "paragraph": 46,
+     "evidence": "in 1407 he had Louis of Orleans murdered in the open, on the streets of Paris"
+    },
+    {
+     "source": "Louis of Orléans",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Louis of Orléans",
+     "start_year": 1407,
+     "end_year": 1407,
+     "paragraph": 46,
+     "evidence": "in 1407 he had Louis of Orleans murdered in the open, on the streets of Paris"
+    },
+    {
+     "source": "Louis of Orléans",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the mad king’s brother Louis of Orleans"
+    },
+    {
+     "source": "Bernard VII of Armagnac",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "led by the psychopathically cruel count Bernard of Armagnac"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Massacre of Paris (1418)",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 49,
+     "evidence": "the Burgundians under John the Fearless entered Paris and staged a massacre"
+    },
+    {
+     "source": "Bernard VII of Armagnac",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Massacre of Paris (1418)",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 49,
+     "evidence": "a massacre during which the count of Armagnac was skinned alive"
+    },
+    {
+     "source": "Charles VII of France",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Murder of John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "lured John onto the bridge of Montereau and watched as his henchmen"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "planted an axe into the head of the duke of Burgundy"
+    },
+    {
+     "source": "Murder of John the Fearless",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "This murder pushed the son of John the Fearless, Philip the Good, over the edge"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Good",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the son of John the Fearless, Philip the Good"
+    },
+    {
+     "source": "Philip the Good",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Together they signed the Treaty of Troyes with king Henry V of England"
+    },
+    {
+     "source": "Isabeau of Bavaria",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Together they signed the Treaty of Troyes with king Henry V of England"
+    },
+    {
+     "source": "Henry V of England",
+     "predicate": "signed",
+     "category": "participation",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Together they signed the Treaty of Troyes with king Henry V of England"
+    },
+    {
+     "source": "Philip the Good",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Henry V of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "even though King Henry V was an ally of Philip the Good of Burgundy"
+    },
+    {
+     "source": "Isabeau of Bavaria",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Charles VII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the queen Isabeau declared that her only surviving son, the dauphin Charles VII, was a bastard"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "visited the grave of",
+     "category": "other",
+     "target": "John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the king François I of France visited the grave of John the Fearless"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "was bishop-elect of",
+     "category": "church",
+     "target": "Bishopric of Liège",
+     "start_year": 1390,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "John, as I mentioned had managed to get himself elected prince-bishop of Liège"
+    },
+    {
+     "source": "Liège",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "John the Pitiless",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 56,
+     "evidence": "They threw him out for good and elected a new bishop"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Othée",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 57,
+     "evidence": "the butchers, bakers and candlestick makers of Liège did not stand a chance"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Othée",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 57,
+     "evidence": "John, bishop-elect of Liège returned triumphant into his capital"
+    },
+    {
+     "source": "William VI of Holland",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Othée",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 57,
+     "evidence": "The two Johns and William of Holland had decided that they would not take any prisoners"
+    },
+    {
+     "source": "Liège",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Othée",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 57,
+     "evidence": "the butchers, bakers and candlestick makers of Liège did not stand a chance"
+    },
+    {
+     "source": "Margaret of Burgundy, Countess of Holland",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "County of Hainault",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "he installed her as governor of his county of Hainault"
+    },
+    {
+     "source": "William VI of Holland",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": null,
+     "end_year": 1417,
+     "paragraph": 54,
+     "evidence": "the brother of count William VI of Holland, Seeland and Hainault"
+    },
+    {
+     "source": "William VI of Holland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jacqueline of Bavaria",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 63,
+     "evidence": "Jacqueline’s father, count William of Holland had resigned himself"
+    },
+    {
+     "source": "Margaret of Burgundy, Countess of Holland",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Jacqueline of Bavaria",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 61,
+     "evidence": "They did produce only one surviving child, after 16 years of marriage, a daughter"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "did not support the claim of",
+     "category": "conflict",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "he was asked whether he did not have a suitable brother or cousin"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "John, Duke of Touraine",
+     "start_year": 1415,
+     "end_year": 1417,
+     "paragraph": 65,
+     "evidence": "The two only married in 1415 after the pope had given his dispensation"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John, Duke of Touraine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "to one of the younger sons of King Charles VI, the Mad, of France"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "suggested the marriage of",
+     "category": "alliance_and_politics",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "John’s nephew, the duke of Brabant, who was called again, John, was in need of a bride"
+    },
+    {
+     "source": "Anthony of Brabant",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John IV of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "This John’s father, Anthony had died at the battle of Agincourt"
+    },
+    {
+     "source": "Anthony of Brabant",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Agincourt",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 71,
+     "evidence": "This John’s father, Anthony had died at the battle of Agincourt"
+    },
+    {
+     "source": "Battle of Agincourt",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 47,
+     "evidence": "give the English a chance to comprehensively rout the French at Agincourt in 1415"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "John IV of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "which had made John the Fearless the guardian of little John of Brabant"
+    },
+    {
+     "source": "John IV of Brabant",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Brabant",
+     "start_year": 1415,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "John’s nephew, the duke of Brabant, who was called again, John"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "John IV of Brabant",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 77,
+     "evidence": "to go to little John of Brabant and his bride, the formidable Jacqueline"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "closed",
+     "category": "church",
+     "target": "Council of Constance",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 74,
+     "evidence": "He had just closed the Council of Constance that had brought an end to the schism"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Elisabeth of Görlitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "He married his niece, Elisabeth of Görlitz to Anthony"
+    },
+    {
+     "source": "Elisabeth of Görlitz",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Anthony of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "He married his niece, Elisabeth of Görlitz to Anthony"
+    },
+    {
+     "source": "Elisabeth of Görlitz",
+     "predicate": "brought in as heiress",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Elisabeth brought with her another big piece of the jigsaw, the duchy of Luxemburg"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "William VI of Holland",
+     "start_year": 1417,
+     "end_year": 1417,
+     "paragraph": 82,
+     "evidence": "They had to progress through all of Jacqueline’s lands, collect oaths of allegiance"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was countess of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1417,
+     "end_year": null,
+     "paragraph": 103,
+     "evidence": "Jacqueline, countess of Holland, Seeland and Hainault married Humphrey"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was countess of",
+     "category": "rule_and_office",
+     "target": "County of Hainault",
+     "start_year": 1417,
+     "end_year": null,
+     "paragraph": 103,
+     "evidence": "Jacqueline, countess of Holland, Seeland and Hainault married Humphrey"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was countess of",
+     "category": "rule_and_office",
+     "target": "County of Zeeland",
+     "start_year": 1417,
+     "end_year": null,
+     "paragraph": 103,
+     "evidence": "Jacqueline, countess of Holland, Seeland and Hainault married Humphrey"
+    },
+    {
+     "source": "Hooks",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Jacqueline and her father had been aligned with the Hooks"
+    },
+    {
+     "source": "Cods",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "John the Pitiless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 85,
+     "evidence": "he lined up with the Cods"
+    },
+    {
+     "source": "Cods",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Hooks",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Holland had been riven between two factions, the Cods and the Hooks for decades"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 85,
+     "evidence": "One of them was Jacqueline’s uncle, John the Pitiless, the bishop-elect of Liège"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Görlitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "marry his recently widowed niece Elisabeth of Görlitz and get enfeoffed with the three counties"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "enfeoffed with Holland",
+     "category": "rule_and_office",
+     "target": "John the Pitiless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "marry his recently widowed niece Elisabeth of Görlitz and get enfeoffed with the three counties"
+    },
+    {
+     "source": "Pope Martin V",
+     "predicate": "blocked the marriage of",
+     "category": "church",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "to block the marriage of Jacqueline and John"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "influenced",
+     "category": "church",
+     "target": "Pope Martin V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 88,
+     "evidence": "to lean on pope Martin V, the man he had more or less lifted to the papal throne"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Siege of Dordrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "Jacqueline and her Hooks pursued John the Pitiless behind the walls of Dordrecht"
+    },
+    {
+     "source": "John IV of Brabant",
+     "predicate": "abandoned",
+     "category": "conflict",
+     "target": "Siege of Dordrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 90,
+     "evidence": "After 6 weeks John and his Brabanters returned home"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "withstood",
+     "category": "conflict",
+     "target": "Siege of Dordrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "Jacqueline and her Hooks pursued John the Pitiless behind the walls of Dordrecht"
+    },
+    {
+     "source": "Siege of Dordrecht",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Dordrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "They put Dordrecht under siege"
+    },
+    {
+     "source": "Philip the Good",
+     "predicate": "mediated between John the Pitiless and",
+     "category": "alliance_and_politics",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "He convinced her that she had to allow John the Pitiless to keep"
+    },
+    {
+     "source": "John the Pitiless",
+     "predicate": "was governor of",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "make him governor of the rest of the counties of Holland and Seeland for five years"
+    },
+    {
+     "source": "Humphrey, Duke of Gloucester",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry V of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 100,
+     "evidence": "she was welcomed by the king’s younger brother, the dashing Humphrey of Gloucester"
+    },
+    {
+     "source": "Jacqueline of Bavaria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Humphrey, Duke of Gloucester",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 103,
+     "evidence": "in September 1422, Jacqueline, countess of Holland, Seeland and Hainault married Humphrey"
+    },
+    {
+     "source": "Humphrey, Duke of Gloucester",
+     "predicate": "left his books to",
+     "category": "creation",
+     "target": "Duke Humfrey's Library",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 101,
+     "evidence": "He kept a huge library by the standards of the time"
+    },
+    {
+     "source": "Duke Humfrey's Library",
+     "predicate": "is part of",
+     "category": "place",
+     "target": "University of Oxford",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 101,
+     "evidence": "which he left to the University of Oxford"
+    },
+    {
+     "source": "Bart van Loo",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Jacqueline of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The historian Bart van Loo described her as follows"
+    },
+    {
+     "source": "Bart van Loo",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Philip the Bold",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The historian Bart van Loo wrote that"
+    }
+   ]
+  }
+ ]
+}

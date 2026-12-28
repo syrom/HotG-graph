@@ -1,0 +1,401 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 185,
+ "title": "The Empire in the 15th Century - Season Opener",
+ "url": "https://historyofthegermans.com/2025/03/season10/",
+ "published": "2025-03-13",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire that entered its most challenging phase in the 15th century, while its emperors were mostly absent.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "emperor Sigismund",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who spent his time mostly in Hungary and Bohemia and helped to end the Great Western Schism.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "Frederick III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor with an extremely long reign who was mostly in his personal territories.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Charles IV",
+     "aliases": [
+      "emperor Karl IV",
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Great 14th century emperor who gave away much of the old kingdom of the Arelat.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Arelat",
+     "aliases": [
+      "Arelat"
+     ],
+     "type": "LOCATION",
+     "description": "Old kingdom largely given away by Charles IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom in which the emperors spent much of their time.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom in which the emperors spent much of their time.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Conqueror slowly advancing up the Balkans, still 800 km from Vienna.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City 800 km away from the Ottoman advance.",
+     "dates": []
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "Great Western Schism"
+     ],
+     "type": "EVENT",
+     "description": "Division of the Catholic Church between two and then three competing popes.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "Council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council that ended the Great Western Schism but failed to reform the church.",
+     "dates": []
+    },
+    {
+     "name": "Council of Basel",
+     "aliases": [
+      "successor council at Basel"
+     ],
+     "type": "EVENT",
+     "description": "Successor council that also failed to reform the church.",
+     "dates": []
+    },
+    {
+     "name": "Catholic Church",
+     "aliases": [
+      "Catholic Church",
+      "church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church burdened by the schism and in need of reform.",
+     "dates": []
+    },
+    {
+     "name": "Hussites",
+     "aliases": [
+      "Hussites",
+      "Bohemian reformers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian reformers whose revolution lasted 16 years and could not be defeated militarily.",
+     "dates": []
+    },
+    {
+     "name": "Johannes Gutenberg",
+     "aliases": [
+      "Gutenberg"
+     ],
+     "type": "PERSON",
+     "description": "Inventor of the printing press.",
+     "dates": []
+    },
+    {
+     "name": "Printing press",
+     "aliases": [
+      "printing press"
+     ],
+     "type": "ARTIFACT",
+     "description": "Technology that undermined the authority of the Catholic Church and helped the rise of modern science.",
+     "dates": []
+    },
+    {
+     "name": "Neil Postman",
+     "aliases": [
+      "Neil Postman"
+     ],
+     "type": "PERSON",
+     "description": "Author who linked printing to the invention of childhood.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Stiftsfehde",
+     "aliases": [
+      "Mainzer Stiftsfehde"
+     ],
+     "type": "EVENT",
+     "description": "One of the great wars of the period inside the empire.",
+     "dates": []
+    },
+    {
+     "name": "Soester Fehde",
+     "aliases": [
+      "Soester Stiftsfehde"
+     ],
+     "type": "EVENT",
+     "description": "One of the great wars of the period inside the empire.",
+     "dates": []
+    },
+    {
+     "name": "Bavarian War",
+     "aliases": [
+      "Bavarian War"
+     ],
+     "type": "EVENT",
+     "description": "One of the great wars of the period inside the empire.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princely family given as an example of how not to divide an inheritance.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Charles IV",
+     "predicate": "gave away much of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Arelat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "The great 14th century emperor Karl IV had already given away much of the old kingdom of the Arelat"
+    },
+    {
+     "source": "Emperor Charles IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Sigismund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "his son Sigismund was in no position to halt the erosion"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "The emperors Sigismund and Frederick III may have been blessed with extremely long reigns"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "The emperors Sigismund and Frederick III may have been blessed with extremely long reigns"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "spent much of his time in",
+     "category": "place",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "They spent their time mostly abroad, in Hungary and Bohemia"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "spent much of his time in",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "They spent their time mostly abroad, in Hungary and Bohemia"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Now a more patient and more persistent conqueror was slowly advancing up the Balkans, the Ottomans"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "advanced towards",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "They were still 800 km from Vienna"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "had ended at the Council of Constance thanks in no small part to the efforts of emperor Sigismund"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "helped to end",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "had ended at the Council of Constance thanks in no small part to the efforts of emperor Sigismund"
+    },
+    {
+     "source": "Great Western Schism",
+     "predicate": "divided",
+     "category": "church",
+     "target": "Catholic Church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the Great Western Schism that had burdened the Catholic Church first with two and then three competing popes"
+    },
+    {
+     "source": "Council of Basel",
+     "predicate": "succeeded",
+     "category": "other",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "its successor council at Basel had failed to deliver on its second task"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "revolted in",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "tipped the Bohemian reformers into a revolution"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "invented",
+     "category": "creation",
+     "target": "Printing press",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Gutenberg invented the printing press"
+    },
+    {
+     "source": "Printing press",
+     "predicate": "undermined the authority of",
+     "category": "church",
+     "target": "Catholic Church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "a technology that would undermine the authority of the Catholic Church"
+    },
+    {
+     "source": "Neil Postman",
+     "predicate": "wrote about the effects of",
+     "category": "other",
+     "target": "Printing press",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "if Neil Postman is to be believed – lead to the invention of childhood"
+    },
+    {
+     "source": "Mainzer Stiftsfehde",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "these were the Bavarian War, the Mainzer Stiftsfehde"
+    },
+    {
+     "source": "Soester Fehde",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the War of the Princes and the Soester Stiftsfehde"
+    },
+    {
+     "source": "Bavarian War",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "these were the Bavarian War, the Mainzer Stiftsfehde"
+    }
+   ]
+  }
+ ]
+}

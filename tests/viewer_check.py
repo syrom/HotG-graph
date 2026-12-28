@@ -151,11 +151,12 @@ def main():
         page.click("#closeTime")
         assert state(page) == {**start, "selected": None}, state(page)
 
-        # an entry without links is still reachable
-        lone = page.evaluate("hotg.nodes.find(n => n.connections === 0).label")
-        page.fill("#q", lone)
-        page.keyboard.press("Enter")
-        assert state(page)["selected"] == lone, (lone, state(page))
+        # an entry without links, if the season has one, is still reachable
+        lone = page.evaluate("hotg.nodes.find(n => n.connections === 0)?.label ?? null")
+        if lone:
+            page.fill("#q", lone)
+            page.keyboard.press("Enter")
+            assert state(page)["selected"] == lone, (lone, state(page))
         page.click("#reset")
 
         m = b.new_page(viewport={"width": 375, "height": 740}, has_touch=True, is_mobile=True)

@@ -1,0 +1,1306 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 195,
+ "title": "Episode 195 – Engraving the German Renaissance",
+ "url": "https://historyofthegermans.com/2025/05/195/",
+ "published": "2025-05-22",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Fugger Chapel",
+     "aliases": [
+      "Fugger chapel",
+      "This chapel in St. Anne"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial chapel of the Fuggers that joins Italian, Flemish and German art, agreed in 1506 and completed in 1518.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1506,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "St. Anne's Church in Augsburg",
+     "aliases": [
+      "church of St. Anne",
+      "St. Anne"
+     ],
+     "type": "ARTIFACT",
+     "description": "Carmelite church in Augsburg with the Fugger chapel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1506,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "City between the markets of Italy and Flanders, full of goldsmiths and artists.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1506,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "Fugger family",
+     "aliases": [
+      "House of Fugger",
+      "Fuggers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bankers who built their own burial chapel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1500,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "Jakob Fugger",
+     "aliases": [
+      "Jakob Fugger",
+      "Jakob"
+     ],
+     "type": "PERSON",
+     "description": "Banker who had lived in Venice and commissioned the chapel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1505,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "Ulrich Fugger",
+     "aliases": [
+      "Ulrich"
+     ],
+     "type": "PERSON",
+     "description": "Elder brother of Jakob, remembered in the chapel.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1510,
+       "end_year": 1510
+      }
+     ]
+    },
+    {
+     "name": "Georg Fugger",
+     "aliases": [
+      "Georg"
+     ],
+     "type": "PERSON",
+     "description": "Elder brother of Jakob, remembered in the chapel.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1506,
+       "end_year": 1506
+      }
+     ]
+    },
+    {
+     "name": "Raymond Fugger",
+     "aliases": [
+      "Raymond"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Jakob, remembered in the chapel.",
+     "dates": []
+    },
+    {
+     "name": "Hieronymus Fugger",
+     "aliases": [
+      "Hieronymus"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Jakob, remembered in the chapel.",
+     "dates": []
+    },
+    {
+     "name": "Hans Daucher",
+     "aliases": [
+      "Hans Daucher"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor of the lamentation of Christ in the Fugger chapel.",
+     "dates": []
+    },
+    {
+     "name": "Lamentation of Christ in the Fugger Chapel",
+     "aliases": [
+      "lamentation of Christ"
+     ],
+     "type": "ARTIFACT",
+     "description": "Marble group with the expressive gestures of German wood sculpture.",
+     "dates": []
+    },
+    {
+     "name": "Fondaco dei Tedeschi",
+     "aliases": [
+      "Fondaco dei Tedeschi"
+     ],
+     "type": "ARTIFACT",
+     "description": "House of the German merchants in Venice, rebuilt with money from Jakob Fugger.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1505,
+       "end_year": 1505
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "City of Renaissance palaces in which Jakob Fugger had lived.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1505,
+       "end_year": 1505
+      }
+     ]
+    },
+    {
+     "name": "Tilman Riemenschneider",
+     "aliases": [
+      "Tilman Riemenschneider",
+      "Riemenschneider"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor from Würzburg known for expressive, unpainted figures.",
+     "dates": []
+    },
+    {
+     "name": "Würzburg",
+     "aliases": [
+      "Würzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Home of Riemenschneider and near the birthplace of Celtis.",
+     "dates": []
+    },
+    {
+     "name": "Hans Holbein the Elder",
+     "aliases": [
+      "Hans Holbein the Elder",
+      "the elder Holbein"
+     ],
+     "type": "PERSON",
+     "description": "Painter who had been to the Netherlands.",
+     "dates": []
+    },
+    {
+     "name": "Hans Holbein the Younger",
+     "aliases": [
+      "the Holbein who came to England"
+     ],
+     "type": "PERSON",
+     "description": "Painter who came to England.",
+     "dates": []
+    },
+    {
+     "name": "Holbein and the Renaissance in the North",
+     "aliases": [
+      "Holbein and the Renaissance in the North"
+     ],
+     "type": "EVENT",
+     "description": "Exhibition in the Städel in Frankfurt about Holbein the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Städel Museum",
+     "aliases": [
+      "Städel museum",
+      "Städel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Museum in Frankfurt.",
+     "dates": []
+    },
+    {
+     "name": "Hans Burgkmair",
+     "aliases": [
+      "Burgkmair"
+     ],
+     "type": "PERSON",
+     "description": "Painter who had been apprenticed in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht Dürer",
+     "aliases": [
+      "Albrecht Dürer",
+      "Dürer"
+     ],
+     "type": "PERSON",
+     "description": "Greatest artist of the German Renaissance, who had been to Italy and the Netherlands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1491,
+       "end_year": 1491
+      }
+     ]
+    },
+    {
+     "name": "Young Hare",
+     "aliases": [
+      "Albrecht Dürer’s young hare"
+     ],
+     "type": "ARTIFACT",
+     "description": "Picture of a hare by Dürer.",
+     "dates": []
+    },
+    {
+     "name": "The Rhinoceros",
+     "aliases": [
+      "woodcut of a Rhinoceros"
+     ],
+     "type": "ARTIFACT",
+     "description": "Woodcut by Dürer of an animal he had never seen.",
+     "dates": []
+    },
+    {
+     "name": "Knight, Death and the Devil",
+     "aliases": [
+      "Ritter, Tod und Teufel",
+      "Knight, Death and the Devil"
+     ],
+     "type": "ARTIFACT",
+     "description": "Engraving by Dürer.",
+     "dates": []
+    },
+    {
+     "name": "Melencolia I",
+     "aliases": [
+      "Melencolia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Engraving by Dürer.",
+     "dates": []
+    },
+    {
+     "name": "Hugo van der Goes",
+     "aliases": [
+      "Hugo van der Goes"
+     ],
+     "type": "PERSON",
+     "description": "Flemish painter who showed shepherds as real people.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Portinari Altarpiece",
+     "aliases": [
+      "Adoration of the Shepherds"
+     ],
+     "type": "ARTIFACT",
+     "description": "Flemish altarpiece sent to Florence, where it caused a stir.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Tommaso Portinari",
+     "aliases": [
+      "Tommaso Portinari"
+     ],
+     "type": "PERSON",
+     "description": "Branch manager of the Medici Bank in Bruges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Medici Bank",
+     "aliases": [
+      "Medici Bank"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Florentine bank harmed by the lending of its branch in Bruges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "type": "LOCATION",
+     "description": "City that received the Portinari altarpiece.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1483,
+       "end_year": 1483
+      }
+     ]
+    },
+    {
+     "name": "Hans Memling",
+     "aliases": [
+      "Hans Memling"
+     ],
+     "type": "PERSON",
+     "description": "Great painter of Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Last Judgement by Hans Memling",
+     "aliases": [
+      "Hans Memling’s Last Judgement"
+     ],
+     "type": "ARTIFACT",
+     "description": "Example of the depth of colour of oil painting.",
+     "dates": []
+    },
+    {
+     "name": "Caravaggio",
+     "aliases": [
+      "Caravaggio"
+     ],
+     "type": "PERSON",
+     "description": "Italian painter who gave his figures calloused feet.",
+     "dates": []
+    },
+    {
+     "name": "Germania",
+     "aliases": [
+      "Germania"
+     ],
+     "type": "ARTIFACT",
+     "description": "Work of Tacitus on the Germans that survived in a single copy in Hersfeld.",
+     "dates": []
+    },
+    {
+     "name": "Tacitus",
+     "aliases": [
+      "Tacitus"
+     ],
+     "type": "PERSON",
+     "description": "Roman writer who had never been to Germany.",
+     "dates": []
+    },
+    {
+     "name": "Hersfeld Abbey",
+     "aliases": [
+      "monastery of Hersfeld"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery in which the only copy of the Germania was found.",
+     "dates": []
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "Aeneas Silvio Piccolomini",
+      "pope Pius II",
+      "Piccolomini"
+     ],
+     "type": "PERSON",
+     "description": "Pope who spent over 20 years in Germany and used Tacitus to describe its progress.",
+     "dates": []
+    },
+    {
+     "name": "Giannantonio Campano",
+     "aliases": [
+      "Giannantonio Campano"
+     ],
+     "type": "PERSON",
+     "description": "Italian churchman who flattered the Germans in speeches and insulted them in letters.",
+     "dates": []
+    },
+    {
+     "name": "Conrad Celtis",
+     "aliases": [
+      "Conrad Celtis",
+      "Celtis"
+     ],
+     "type": "PERSON",
+     "description": "Poet known as the Arch-humanist, who called on the Germans to study their own history.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1487,
+       "end_year": 1487
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "emperor Friedrich III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who crowned Celtis poet laureate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1487,
+       "end_year": 1487
+      }
+     ]
+    },
+    {
+     "name": "Emperor Maximilian I",
+     "aliases": [
+      "emperor Maximilian",
+      "Maximilian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who used national sentiment for his politics.",
+     "dates": []
+    },
+    {
+     "name": "University of Ingolstadt",
+     "aliases": [
+      "University of Ingolstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University where Celtis gave a famous speech.",
+     "dates": []
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University at which Celtis studied or taught.",
+     "dates": []
+    },
+    {
+     "name": "University of Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University attended by Celtis and Schongauer.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1465,
+       "end_year": 1465
+      }
+     ]
+    },
+    {
+     "name": "Germania Illustrata",
+     "aliases": [
+      "Germania Illustrata"
+     ],
+     "type": "ARTIFACT",
+     "description": "Planned comprehensive history of the Germans.",
+     "dates": []
+    },
+    {
+     "name": "Hrotsvita of Gandersheim",
+     "aliases": [
+      "Hrotsvita of Gandersheim"
+     ],
+     "type": "PERSON",
+     "description": "First female German writer, rediscovered by Celtis.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose life Hrotsvita described.",
+     "dates": []
+    },
+    {
+     "name": "Engraving",
+     "aliases": [
+      "the art of engraving",
+      "Engraving",
+      "engraving"
+     ],
+     "type": "ARTIFACT",
+     "description": "Technique of printing images from cut metal plates, developed on the Upper Rhine around 1430.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1430,
+       "end_year": 1430
+      }
+     ]
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [
+      "Strasbourg"
+     ],
+     "type": "LOCATION",
+     "description": "Probable birthplace of engraving and a centre of sculpture.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1430,
+       "end_year": 1430
+      }
+     ]
+    },
+    {
+     "name": "Martin Schongauer",
+     "aliases": [
+      "Martin Schongauer",
+      "Schongauer"
+     ],
+     "type": "PERSON",
+     "description": "Greatest of the early engravers, who lived in Colmar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1465,
+       "end_year": 1491
+      },
+      {
+       "kind": "death",
+       "start_year": 1491,
+       "end_year": 1491
+      }
+     ]
+    },
+    {
+     "name": "Colmar",
+     "aliases": [
+      "Colmar"
+     ],
+     "type": "LOCATION",
+     "description": "City in Alsace where Schongauer worked.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1465,
+       "end_year": 1491
+      }
+     ]
+    },
+    {
+     "name": "Dominican Altar in Colmar",
+     "aliases": [
+      "altar of the Dominicans"
+     ],
+     "type": "ARTIFACT",
+     "description": "Altar painted by Schongauer.",
+     "dates": []
+    },
+    {
+     "name": "Temptation of St. Anthony by Schongauer",
+     "aliases": [
+      "temptation of St. Anthony"
+     ],
+     "type": "ARTIFACT",
+     "description": "Masterpiece of engraving copied by Michelangelo.",
+     "dates": []
+    },
+    {
+     "name": "Michelangelo",
+     "aliases": [
+      "Michelangelo"
+     ],
+     "type": "PERSON",
+     "description": "Artist whose first success was a copy after Schongauer.",
+     "dates": []
+    },
+    {
+     "name": "Giorgio Vasari",
+     "aliases": [
+      "Vasari"
+     ],
+     "type": "PERSON",
+     "description": "Writer who recorded how Michelangelo copied Schongauer.",
+     "dates": []
+    },
+    {
+     "name": "Hieronymus Bosch",
+     "aliases": [
+      "Hieronymus Bosch"
+     ],
+     "type": "PERSON",
+     "description": "Painter inspired by the monsters of Schongauer.",
+     "dates": []
+    },
+    {
+     "name": "A.M. Hind",
+     "aliases": [
+      "A.M. Hind"
+     ],
+     "type": "PERSON",
+     "description": "Art historian who praised Schongauer.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Jakob Fugger",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "Fugger Chapel",
+     "start_year": 1506,
+     "end_year": 1506,
+     "paragraph": 8,
+     "evidence": "In 1506 the Fuggers signed an agreement with the nuns"
+    },
+    {
+     "source": "Fugger family",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "Fugger Chapel",
+     "start_year": 1506,
+     "end_year": 1506,
+     "paragraph": 8,
+     "evidence": "In 1506 the Fuggers signed an agreement with the nuns"
+    },
+    {
+     "source": "Fugger Chapel",
+     "predicate": "is part of",
+     "category": "place",
+     "target": "St. Anne's Church in Augsburg",
+     "start_year": 1518,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "This chapel in St. Anne is one of Germany’s most significant Renaissance buildings"
+    },
+    {
+     "source": "St. Anne's Church in Augsburg",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the church of the Carmelite nuns of St. Anne in Augsburg"
+    },
+    {
+     "source": "Fugger family",
+     "predicate": "had its seat in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "they were citizens of Augsburg in the German lands"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "is remembered in",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "their younger brother Jakob and his nephews Raymond and Hieronymus"
+    },
+    {
+     "source": "Ulrich Fugger",
+     "predicate": "is remembered in",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "you can see the epitaphs of the Fugger family, Ulrich and Georg"
+    },
+    {
+     "source": "Georg Fugger",
+     "predicate": "is remembered in",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "you can see the epitaphs of the Fugger family, Ulrich and Georg"
+    },
+    {
+     "source": "Raymond Fugger",
+     "predicate": "is remembered in",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "their younger brother Jakob and his nephews Raymond and Hieronymus"
+    },
+    {
+     "source": "Hieronymus Fugger",
+     "predicate": "is remembered in",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "their younger brother Jakob and his nephews Raymond and Hieronymus"
+    },
+    {
+     "source": "Ulrich Fugger",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Jakob Fugger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Jakob and his brothers Ulrich and Georg"
+    },
+    {
+     "source": "Georg Fugger",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Jakob Fugger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Jakob and his brothers Ulrich and Georg"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Raymond Fugger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "their younger brother Jakob and his nephews Raymond and Hieronymus"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Hieronymus Fugger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "their younger brother Jakob and his nephews Raymond and Hieronymus"
+    },
+    {
+     "source": "Hans Daucher",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Lamentation of Christ in the Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Hans Daucher, the artist of the lamentation in the Fugger chapel"
+    },
+    {
+     "source": "Lamentation of Christ in the Fugger Chapel",
+     "predicate": "is part of",
+     "category": "place",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "then there is the central sculptural group of the lamentation of Christ"
+    },
+    {
+     "source": "Hans Burgkmair",
+     "predicate": "worked on",
+     "category": "creation",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "some, like Burgkmair had apprenticed to painters in Italy"
+    },
+    {
+     "source": "Hans Holbein the Elder",
+     "predicate": "worked on",
+     "category": "creation",
+     "target": "Fugger Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "others, like Hans Holbein the Elder, had gone to the Netherlands"
+    },
+    {
+     "source": "Hans Holbein the Elder",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hans Holbein the Younger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "That is the elder Holbein, the father of the Holbein who came to England"
+    },
+    {
+     "source": "Holbein and the Renaissance in the North",
+     "predicate": "showed works of",
+     "category": "creation",
+     "target": "Hans Holbein the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "entitled Holbein and the Renaissance in the North"
+    },
+    {
+     "source": "Holbein and the Renaissance in the North",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Städel Museum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "I went to an exhibition at the Städel museum in Frankfurt"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Jakob Fugger had lived in Venice for several years"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "financed",
+     "category": "creation",
+     "target": "Fondaco dei Tedeschi",
+     "start_year": 1505,
+     "end_year": 1505,
+     "paragraph": 24,
+     "evidence": "he had funded the rebuilding of the Fondaco dei Tedeschi in 1505"
+    },
+    {
+     "source": "Fondaco dei Tedeschi",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Venice",
+     "start_year": 1505,
+     "end_year": 1505,
+     "paragraph": 24,
+     "evidence": "Jakob Fugger had lived in Venice for several years"
+    },
+    {
+     "source": "Tilman Riemenschneider",
+     "predicate": "worked in",
+     "category": "place",
+     "target": "Würzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Tilman Riemenschneider, a sculptor from Würzburg"
+    },
+    {
+     "source": "Hugo van der Goes",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "Portinari Altarpiece",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the Adoration of the Shepherds by Hugo van der Goes, caused a stir"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "sent to Florence",
+     "category": "creation",
+     "target": "Portinari Altarpiece",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 17,
+     "evidence": "sent a Flemish altarpiece to Florence"
+    },
+    {
+     "source": "Portinari Altarpiece",
+     "predicate": "was sent to",
+     "category": "place",
+     "target": "Florence",
+     "start_year": 1483,
+     "end_year": 1483,
+     "paragraph": 17,
+     "evidence": "sent a Flemish altarpiece to Florence"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "worked for",
+     "category": "membership",
+     "target": "Medici Bank",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Tommaso Portinari, the branch manager of the Medici Bank in Bruges"
+    },
+    {
+     "source": "Hugo van der Goes",
+     "predicate": "influenced",
+     "category": "creation",
+     "target": "Caravaggio",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "until they broke through in the calloused feet of Caravaggio’s Madonna of Loreto"
+    },
+    {
+     "source": "Hans Memling",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "Last Judgement by Hans Memling",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "for instance in the Ghent altarpiece or Hans Memling’s Last Judgement"
+    },
+    {
+     "source": "Tacitus",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Germania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the only surviving copy of Tacitus’ Germania"
+    },
+    {
+     "source": "Germania",
+     "predicate": "was found in",
+     "category": "place",
+     "target": "Hersfeld Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "a surprise find in the monastery of Hersfeld"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "drew on",
+     "category": "creation",
+     "target": "Germania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The first to use Tacitus to define Germany and the Germans"
+    },
+    {
+     "source": "Giannantonio Campano",
+     "predicate": "angered",
+     "category": "conflict",
+     "target": "Conrad Celtis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "in particular the Italians writing nasty letters"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "was born near",
+     "category": "place",
+     "target": "Würzburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "he was the son of a vintner from near Würzburg"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "crowned as poet laureate",
+     "category": "rule_and_office",
+     "target": "Conrad Celtis",
+     "start_year": 1487,
+     "end_year": 1487,
+     "paragraph": 33,
+     "evidence": "in 1487 was crowned poet laureate by the emperor Friedrich III"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Ingolstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "He gave a famous speech when he took up a post at the University of Ingolstadt"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "studied or taught at",
+     "category": "membership",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "He studied and then taught in Cologne, Buda, Heidelberg, Padua"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "studied or taught at",
+     "category": "membership",
+     "target": "University of Leipzig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Erfurt, Rostock, Leipzig and Krakow"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "started",
+     "category": "creation",
+     "target": "Germania Illustrata",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "He gathers other humanists to write the Germania Illustrata"
+    },
+    {
+     "source": "Conrad Celtis",
+     "predicate": "rediscovered",
+     "category": "creation",
+     "target": "Hrotsvita of Gandersheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "he rediscovers Hrotsvita of Gandersheim, the first female German writer"
+    },
+    {
+     "source": "Hrotsvita of Gandersheim",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the first female German writer who had produced a life of Otto the Great"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "lent money to",
+     "category": "other",
+     "target": "Emperor Maximilian I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "for Jakob Fugger, banker to Maximilian"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Young Hare",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "showing a young hare, Albrecht Dürer’s young hare to be precise"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "The Rhinoceros",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the woodcut of a Rhinoceros, an animal Dürer had never seen"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Knight, Death and the Devil",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Melencolia, Knight, Death and the Devil, St. Jerome in his Study"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Melencolia I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Melencolia, Knight, Death and the Devil, St. Jerome in his Study"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "perfected",
+     "category": "creation",
+     "target": "Engraving",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Albrecht Dürer brought Renaissance engraving to its highest achievement"
+    },
+    {
+     "source": "Engraving",
+     "predicate": "probably began in",
+     "category": "place",
+     "target": "Strasbourg",
+     "start_year": 1430,
+     "end_year": 1430,
+     "paragraph": 47,
+     "evidence": "probably around 1430 and most likely on the upper Rhine, Strasbourg probably"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "mastered",
+     "category": "creation",
+     "target": "Engraving",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "The greatest of the early engravers, Martin Schongauer"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Colmar",
+     "start_year": null,
+     "end_year": 1491,
+     "paragraph": 66,
+     "evidence": "who spent all his life in the mid-sized city of Colmar"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Leipzig",
+     "start_year": 1465,
+     "end_year": 1465,
+     "paragraph": 64,
+     "evidence": "In 1465, aged maybe 12-15 he went to study in Leipzig"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "Dominican Altar in Colmar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "including the altar of the Dominicans that is one of my family’s perennial favourites"
+    },
+    {
+     "source": "Dominican Altar in Colmar",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Colmar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "On his return he settled down in Colmar as an engraver and painter"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Temptation of St. Anthony by Schongauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Schongauer’s masterpiece is an image of the temptation of St. Anthony"
+    },
+    {
+     "source": "Michelangelo",
+     "predicate": "copied",
+     "category": "creation",
+     "target": "Temptation of St. Anthony by Schongauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Michelangelo drew it with his pen in such a way that it was not recognised as his"
+    },
+    {
+     "source": "Giorgio Vasari",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Michelangelo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Vasari records that Michelangelo had his first breakthrough"
+    },
+    {
+     "source": "Martin Schongauer",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "Hieronymus Bosch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "that would give Hieronymus Bosch some inspiration"
+    },
+    {
+     "source": "A.M. Hind",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Martin Schongauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "A.M. Hind argues that quote"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "travelled to",
+     "category": "place",
+     "target": "Colmar",
+     "start_year": 1491,
+     "end_year": 1491,
+     "paragraph": 67,
+     "evidence": "who had travelled to Colmar to meet the famous engraver and learn from him"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "admired",
+     "category": "creation",
+     "target": "Martin Schongauer",
+     "start_year": 1491,
+     "end_year": 1491,
+     "paragraph": 67,
+     "evidence": "very much to Albrecht Dürer’s chagrin"
+    }
+   ]
+  }
+ ]
+}
