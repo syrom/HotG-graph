@@ -1,0 +1,2473 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 134,
+ "title": "Episode 134 – Tannenberg / Grunwald / Zalgiris",
+ "url": "https://historyofthegermans.com/2024/01/tannenberg/",
+ "published": "2024-01-18",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "Teutonic Knight",
+      "brothers of the House of St. Mary of the Germans in Jerusalem"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that lost its purpose when Lithuania was converted and was crushed at Tannenberg in 1410.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1307,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Prussian Rhysen",
+     "aliases": [
+      "Lithuanian crusades",
+      "Preussenreisen",
+      "Rhyse"
+     ],
+     "type": "EVENT",
+     "description": "Crusades against the Lithuanians that gave the order money and a reason to exist.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich crusading order suppressed by the king of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Suppression of the Knights Templar",
+     "aliases": [
+      "suppression of the Knights Templar",
+      "suppression of the Templars"
+     ],
+     "type": "EVENT",
+     "description": "Arrest, trial and burning of the Templars in Paris and confiscation of their assets.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Paris",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Headquarters of the grand master of the Templars.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "King Philip IV of France",
+      "Philip IV"
+     ],
+     "type": "PERSON",
+     "description": "King in debt to the Templars who had the order destroyed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope allegedly slapped in the face at Anagni by soldiers in the pay of Philip IV.",
+     "dates": []
+    },
+    {
+     "name": "Slap of Anagni",
+     "aliases": [
+      "slap of Anagni"
+     ],
+     "type": "EVENT",
+     "description": "Alleged assault on Pope Boniface VIII that brought down the imperial papacy.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Residence of the popes under French control.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who ordered the monarchs of Europe to apprehend the Templars.",
+     "dates": []
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Hospitallers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Crusading order that went to Cyprus and Rhodes and so escaped persecution.",
+     "dates": []
+    },
+    {
+     "name": "Rhodes",
+     "aliases": [
+      "island of Rhodes"
+     ],
+     "type": "LOCATION",
+     "description": "Island turned into a fortress by the Hospitallers.",
+     "dates": []
+    },
+    {
+     "name": "Halicarnassus",
+     "aliases": [
+      "Bodrum"
+     ],
+     "type": "LOCATION",
+     "description": "Foothold of the Hospitallers on the mainland, modern-day Bodrum.",
+     "dates": []
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Latin state to which the Hospitallers went after the loss of the Holy Land.",
+     "dates": []
+    },
+    {
+     "name": "Roger Bacon",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Franciscan friar who accused the Teutonic Order of wanting to enslave the pagans.",
+     "dates": []
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Churchman whose idea of conversion by fire and sword was criticised by the scholastics.",
+     "dates": []
+    },
+    {
+     "name": "Humbert of Romans",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Former general of the Dominican order who spoke for peaceful conversion in 1274.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Second Council of Lyon",
+     "aliases": [
+      "Council of Lyon"
+     ],
+     "type": "EVENT",
+     "description": "Church council at which the crusades against the pagans were questioned.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1274,
+       "end_year": 1274
+      }
+     ]
+    },
+    {
+     "name": "Dominican Order",
+     "aliases": [
+      "Dominican order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order of friars once led by Humbert of Romans.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Riga",
+     "aliases": [
+      "archbishop of Riga"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office in Livonia that accused the order before the pope.",
+     "dates": []
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land where bishops, cities and the order were almost constantly in conflict.",
+     "dates": []
+    },
+    {
+     "name": "Pope Benedict XI",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who replaced the archbishop of Riga and sent a harsh indictment to the order.",
+     "dates": []
+    },
+    {
+     "name": "Marienburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat to which the grand masters moved to be far from any monarch.",
+     "dates": []
+    },
+    {
+     "name": "Mindaugas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler who united the Lithuanian tribes and was murdered in a coup.",
+     "dates": []
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [
+      "grand principality of Lithuania"
+     ],
+     "type": "LOCATION",
+     "description": "Grand principality that by 1430 reached from the Baltic to the Black Sea.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1321,
+       "end_year": 1430
+      }
+     ]
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Pagan people with a strong light cavalry, converted in 1386.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1321,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Gediminas",
+     "aliases": [
+      "Grand Prince Gediminas"
+     ],
+     "type": "PERSON",
+     "description": "Grand Prince of Lithuania who captured Kyiv in 1321.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1321,
+       "end_year": 1321
+      }
+     ]
+    },
+    {
+     "name": "Kyiv",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City captured by Gediminas in 1321.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1321,
+       "end_year": 1321
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland",
+      "Poles"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom reunited by the Piast dukes and joined with Lithuania in 1386.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "House of Piast",
+     "aliases": [
+      "Piast dynasty",
+      "Piast dukes",
+      "Piasts"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Founding dynasty of Poland whose dukes reunited the country.",
+     "dates": []
+    },
+    {
+     "name": "Mieszko I",
+     "aliases": [
+      "Mieszko"
+     ],
+     "type": "PERSON",
+     "description": "Founder of Poland in the 10th century.",
+     "dates": []
+    },
+    {
+     "name": "Boleslaw the Brave",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Polish ruler who made Poland a powerful entity and defeated the emperor Henry II.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "emperor Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor defeated by Boleslaw the Brave.",
+     "dates": []
+    },
+    {
+     "name": "Boleslav III of Poland",
+     "aliases": [
+      "Boleslaw Wrymouth",
+      "Wrymouth"
+     ],
+     "type": "PERSON",
+     "description": "King after whose death in 1138 Poland was divided among his five sons.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraves of Brandenburg",
+      "Brandenburg",
+      "Brandenburgers"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate that expanded eastwards and took Gdansk in 1271 and again in 1308.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1271,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemians",
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that competed with the Piasts for Silesia, Krakow and the Polish crown.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region contested between Bohemia and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Masovia",
+     "aliases": [
+      "duke of Mazovia",
+      "dukes of Mazovia"
+     ],
+     "type": "LOCATION",
+     "description": "Polish duchy whose duke called in the Teutonic Knights in 1226.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1226
+      }
+     ]
+    },
+    {
+     "name": "Mongol invasion of Poland",
+     "aliases": [
+      "Mongols invaded in 1241",
+      "Mongol invasion"
+     ],
+     "type": "EVENT",
+     "description": "Invasion in which the Polish dukes were defeated.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Mongols",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Invaders who attacked Poland in 1241, 1259 and 1287.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1287
+      }
+     ]
+    },
+    {
+     "name": "Battle of Legnica",
+     "aliases": [
+      "battle of Legnica"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Polish dukes by the Mongols in April 1241.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Przemysl II of Poland",
+     "aliases": [
+      "Przemysl II"
+     ],
+     "type": "PERSON",
+     "description": "Duke who joined Greater Poland and Pomerelia and was crowned king in 1295.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1295,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Wladyslaw the Elbow-High",
+     "aliases": [
+      "Wladyslaw the Short",
+      "Wladyslaw"
+     ],
+     "type": "PERSON",
+     "description": "Duke who drove the Bohemians out of Poland and was crowned king in 1320.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1320,
+       "end_year": 1333
+      },
+      {
+       "kind": "activity",
+       "start_year": 1306,
+       "end_year": 1306
+      },
+      {
+       "kind": "death",
+       "start_year": 1333,
+       "end_year": 1333
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "King Wenceslaus II of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia crowned king of Poland in Gniezno in 1300.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus III of Bohemia",
+     "aliases": [
+      "king Wenceslaus III"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia whom papal strategy aimed to replace.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French dynasty that replaced the Árpáds in Hungary.",
+     "dates": []
+    },
+    {
+     "name": "House of Arpad",
+     "aliases": [
+      "Árpáds"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty replaced by the Anjou in Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary",
+      "Hungarians"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that helped Wladyslaw against Bohemia and was later joined with Poland under one king.",
+     "dates": []
+    },
+    {
+     "name": "Krakow",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Poland and place of its coronations.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Gniezno",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Centre of Greater Poland where Wenceslaus II was crowned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Casimir III the Great",
+     "aliases": [
+      "Kazimierz the Great",
+      "Kazimierz"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland who rebuilt, fortified and enlarged his kingdom.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1333,
+       "end_year": 1370
+      },
+      {
+       "kind": "death",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg law",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "City law granted by Casimir to Polish cities.",
+     "dates": []
+    },
+    {
+     "name": "University of Krakow",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University founded under Casimir the Great.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Halicz",
+     "aliases": [
+      "duchy of Halicz"
+     ],
+     "type": "LOCATION",
+     "description": "Principality in modern-day western Ukraine taken over by Casimir.",
+     "dates": []
+    },
+    {
+     "name": "Louis I the Great of Hungary",
+     "aliases": [
+      "King Louis of Hungary",
+      "Louis"
+     ],
+     "type": "PERSON",
+     "description": "Nephew and heir of Casimir who left Poland to be run by his mother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Elisabeth of Poland",
+     "aliases": [
+      "Elisabeth"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Casimir and mother of Louis who ran Poland for her son.",
+     "dates": []
+    },
+    {
+     "name": "Mary of Hungary",
+     "aliases": [
+      "Maria"
+     ],
+     "type": "PERSON",
+     "description": "Older daughter of Louis who had married Sigismund of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Husband of Mary, rejected as ruler by the Polish lords.",
+     "dates": []
+    },
+    {
+     "name": "Jadwiga of Poland",
+     "aliases": [
+      "Hedwig",
+      "Jadwiga"
+     ],
+     "type": "PERSON",
+     "description": "Younger daughter of Louis, crowned king of Poland in 1384 and married to Jogaila.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1384,
+       "end_year": 1399
+      },
+      {
+       "kind": "death",
+       "start_year": 1399,
+       "end_year": 1399
+      }
+     ]
+    },
+    {
+     "name": "Wilhelm of Habsburg",
+     "aliases": [
+      "Habsburg prince"
+     ],
+     "type": "PERSON",
+     "description": "Austrian prince first betrothed to Jadwiga.",
+     "dates": []
+    },
+    {
+     "name": "Władysław II Jagiełło",
+     "aliases": [
+      "Jogaila",
+      "Jagiello"
+     ],
+     "type": "PERSON",
+     "description": "Grand Prince of Lithuania who was baptised, married Jadwiga and became king of Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Marriage of Jadwiga and Jogaila",
+     "aliases": [
+      "marriage of Jadwiga and Jogaila"
+     ],
+     "type": "EVENT",
+     "description": "Marriage that joined Poland and Lithuania and took away the purpose of the order.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Baptism of Jogaila",
+     "aliases": [
+      "Three days later he was baptised"
+     ],
+     "type": "EVENT",
+     "description": "Conversion of the Lithuanian grand prince in Krakow.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Union of Poland and Lithuania, at times the largest state in Europe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Mestwin II of Pomerelia",
+     "aliases": [
+      "Mestwin II"
+     ],
+     "type": "PERSON",
+     "description": "Last duke of Pomerelia, who made the king of Poland his heir.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Pomerelia",
+     "aliases": [
+      "Pomerelia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy with the capital Danzig, taken by the order and claimed by Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1294,
+       "end_year": 1343
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Port at the mouth of the Vistula taken by the order in 1308.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1271,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Teutonic takeover of Danzig",
+     "aliases": [
+      "took his army to Danzig and drove the Brandenburgers out"
+     ],
+     "type": "EVENT",
+     "description": "Expulsion of the Brandenburgers from Danzig, after which the order stayed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Revolt of Danzig (1308)",
+     "aliases": [
+      "A revolt broke out that was brutally suppressed"
+     ],
+     "type": "EVENT",
+     "description": "Rising of the citizens of Danzig against the order; the number of dead is debated.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich von Ploetzke",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who drove the Brandenburgers out of Danzig in 1308.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Vistula River",
+     "aliases": [
+      "Vistula"
+     ],
+     "type": "LOCATION",
+     "description": "Great Polish river with Danzig at its mouth.",
+     "dates": []
+    },
+    {
+     "name": "Aldona of Lithuania",
+     "aliases": [
+      "Aldona"
+     ],
+     "type": "PERSON",
+     "description": "Lithuanian princess who married Casimir the Great in 1326.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1326,
+       "end_year": 1326
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Blind knight and king who supported the order against Wladyslaw in 1329.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1329,
+       "end_year": 1329
+      }
+     ]
+    },
+    {
+     "name": "Polish-Teutonic War",
+     "aliases": [
+      "War broke out in 1328"
+     ],
+     "type": "EVENT",
+     "description": "War between Wladyslaw and the order that was settled in 1343.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1328,
+       "end_year": 1343
+      }
+     ]
+    },
+    {
+     "name": "Kulm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town of the order attacked by Wladyslaw in 1328.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1328,
+       "end_year": 1328
+      }
+     ]
+    },
+    {
+     "name": "Battle of Plowce",
+     "aliases": [
+      "battle of Plowce"
+     ],
+     "type": "EVENT",
+     "description": "Unusually fierce battle that Wladyslaw technically won.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1331,
+       "end_year": 1331
+      }
+     ]
+    },
+    {
+     "name": "Settlement of 1343",
+     "aliases": [
+      "It took until 1343 before all parties involved"
+     ],
+     "type": "EVENT",
+     "description": "Solution that left Pomerelia formally Polish but under the order.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1343,
+       "end_year": 1343
+      }
+     ]
+    },
+    {
+     "name": "Vytautas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Rival of Jogaila who controlled Lithuania by 1398 and led the flank attack at Tannenberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Vilnius",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Jogaila, besieged for five weeks in 1390.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Siege of Vilnius",
+     "aliases": [
+      "attacked Vilnius"
+     ],
+     "type": "EVENT",
+     "description": "Attack of the order and Vytautas on Vilnius that failed after five weeks.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Henry IV of England",
+     "aliases": [
+      "Henry Bolingbroke",
+      "king Henry IV of England"
+     ],
+     "type": "PERSON",
+     "description": "Future king of England who fought before Vilnius in 1390.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Peace of 1398",
+     "aliases": [
+      "it took until 1398 for both sides to make peace"
+     ],
+     "type": "EVENT",
+     "description": "Peace between the order and the Lithuanians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1398,
+       "end_year": 1398
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Jungingen",
+     "aliases": [
+      "Ulrich von Jungingen",
+      "Jungingen"
+     ],
+     "type": "PERSON",
+     "description": "Grand master who sought war with Poland and Lithuania and was killed at Tannenberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      },
+      {
+       "kind": "death",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Samogitia",
+     "aliases": [
+      "Samogitians"
+     ],
+     "type": "LOCATION",
+     "description": "Region whose uprising the order blamed on Vytautas.",
+     "dates": []
+    },
+    {
+     "name": "Samogitian uprising",
+     "aliases": [
+      "uprising in Samogitia"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that ended ten years of relative calm.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "king Wenceslaus of Bohemia",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King asked to act as arbiter who sided fully with the order.",
+     "dates": []
+    },
+    {
+     "name": "Plock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Jogaila gathered his army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Gilgenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Burned town whose ruins enraged the grand master.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "State of the order, surrounded by Poland and Lithuania after 1386.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Battle of Tannenberg",
+     "aliases": [
+      "Tannenberg",
+      "Grunwald",
+      "Žalgiris"
+     ],
+     "type": "EVENT",
+     "description": "Crushing defeat of the Teutonic Knights by the Poles and Lithuanians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Philip IV of France",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Suppression of the Knights Templar",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 10,
+     "evidence": "why Philip IV got away with destroying an organisation"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "was in debt to",
+     "category": "other",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "he was also heavily in debt to the Knights Templar"
+    },
+    {
+     "source": "Knights Templar",
+     "predicate": "was destroyed in",
+     "category": "conflict",
+     "target": "Suppression of the Knights Templar",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 5,
+     "evidence": "in Paris in 1307. That event was the suppression of the Knights Templar"
+    },
+    {
+     "source": "Suppression of the Knights Templar",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Paris",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 5,
+     "evidence": "in Paris in 1307. That event was the suppression of the Knights Templar"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "ordered the arrest of",
+     "category": "church",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "issue an order to all monarchs in Europe to apprehend the Templars"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "was said to have ordered",
+     "category": "conflict",
+     "target": "Slap of Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "soldiers in the pay of Philip IV allegedly slapped Pope Boniface VIII in the face"
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "was said to have been the victim of",
+     "category": "participation",
+     "target": "Slap of Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "soldiers in the pay of Philip IV allegedly slapped Pope Boniface VIII in the face"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "went to",
+     "category": "place",
+     "target": "Cyprus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Cyprus was still standing and that is where the Hospitallers went"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Rhodes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "They then conquered the island of Rhodes which they turned into a massive fortress"
+    },
+    {
+     "source": "Knights Hospitaller",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Halicarnassus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "They even maintained a foothold on the mainland at Halicarnassus"
+    },
+    {
+     "source": "Roger Bacon",
+     "predicate": "criticised",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "especially the brothers of the Teutonic Order desire to reduce them to slavery"
+    },
+    {
+     "source": "Roger Bacon",
+     "predicate": "opposed the ideas of",
+     "category": "church",
+     "target": "Bernard of Clairvaux",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "took umbrage at Bernard’s notion that conversion by fire and sword was doing God’s work"
+    },
+    {
+     "source": "Humbert of Romans",
+     "predicate": "spoke at",
+     "category": "participation",
+     "target": "Second Council of Lyon",
+     "start_year": 1274,
+     "end_year": 1274,
+     "paragraph": 17,
+     "evidence": "In 1274 at the Council of Lyon Humbert of Romans"
+    },
+    {
+     "source": "Humbert of Romans",
+     "predicate": "had been general of",
+     "category": "church",
+     "target": "Dominican Order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Humbert of Romans, the former general of the Dominican order"
+    },
+    {
+     "source": "Archbishopric of Riga",
+     "predicate": "accused before the pope",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "“ savagery, cruelty and tyranny” as the archbishop of Riga wrote"
+    },
+    {
+     "source": "Archbishopric of Riga",
+     "predicate": "held power in",
+     "category": "church",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "in Livonia the bishops, in particular the archbishop of Riga were powerful"
+    },
+    {
+     "source": "Pope Benedict XI",
+     "predicate": "reprimanded",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "sent a harsh indictment to the order, demanding they sort themselves out"
+    },
+    {
+     "source": "Pope Benedict XI",
+     "predicate": "replaced the head of",
+     "category": "church",
+     "target": "Archbishopric of Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "he replaced the archbishop of Riga"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Marienburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "moved to Marienburg to be far away from any monarch"
+    },
+    {
+     "source": "Mindaugas",
+     "predicate": "united",
+     "category": "rule_and_office",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "After Mindaugas had united the various Lithuanian tribes"
+    },
+    {
+     "source": "Gediminas",
+     "predicate": "was grand prince of",
+     "category": "rule_and_office",
+     "target": "Lithuania",
+     "start_year": 1321,
+     "end_year": 1321,
+     "paragraph": 24,
+     "evidence": "In 1321 the Grand Prince Gediminas captured Kyiv itself"
+    },
+    {
+     "source": "Gediminas",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Kyiv",
+     "start_year": 1321,
+     "end_year": 1321,
+     "paragraph": 24,
+     "evidence": "In 1321 the Grand Prince Gediminas captured Kyiv itself"
+    },
+    {
+     "source": "House of Piast",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Poland had been founded by the Piast dynasty"
+    },
+    {
+     "source": "Mieszko I",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Piast",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Poland had been founded by the Piast dynasty, Mieszko and Boleslaw the Brave"
+    },
+    {
+     "source": "Boleslaw the Brave",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Piast",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Poland had been founded by the Piast dynasty, Mieszko and Boleslaw the Brave"
+    },
+    {
+     "source": "Boleslaw the Brave",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "under the latter became a hugely powerful entity"
+    },
+    {
+     "source": "Boleslaw the Brave",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "amongst other things defeated the emperor Henry II"
+    },
+    {
+     "source": "Boleslav III of Poland",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": 1138,
+     "paragraph": 29,
+     "evidence": "happened after the death of King Boleslaw Wrymouth in 1138"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Gdansk",
+     "start_year": 1271,
+     "end_year": 1271,
+     "paragraph": 29,
+     "evidence": "the margraves of Brandenburg who expanded eastwards and northwards into Pomerania and even took Gdansk in 1271"
+    },
+    {
+     "source": "Duchy of Masovia",
+     "predicate": "called for help from",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1226,
+     "end_year": 1226,
+     "paragraph": 29,
+     "evidence": "the duke of Mazovia called in the Teutonic Knights in 1226"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Kingdom of Poland",
+     "start_year": 1241,
+     "end_year": 1287,
+     "paragraph": 30,
+     "evidence": "They were attacked again in 1259 and 1287, sacking Lublin, Sandomierz, Bytom and even Krakow"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Legnica",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 30,
+     "evidence": "they were comprehensively defeated at the battle of Legnica/Liegnitz in April 1241"
+    },
+    {
+     "source": "Battle of Legnica",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Mongol invasion of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 30,
+     "evidence": "they were comprehensively defeated at the battle of Legnica/Liegnitz in April 1241"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Mongol invasion of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 30,
+     "evidence": "The real shock to the system came when the Mongols invaded in 1241"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "sacked",
+     "category": "conflict",
+     "target": "Krakow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "sacking Lublin, Sandomierz, Bytom and even Krakow"
+    },
+    {
+     "source": "Przemysl II of Poland",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1295,
+     "end_year": 1295,
+     "paragraph": 33,
+     "evidence": "the first ruler in a while who was crowned king of Poland in 1295"
+    },
+    {
+     "source": "Przemysl II of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "bringing together Wielkopolska (Greater Poland around Gniezno) and Pomerelia"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1300,
+     "end_year": 1300,
+     "paragraph": 33,
+     "evidence": "When King Wenceslaus II of Bohemia was crowned King of Poland in Gniezno in 1300"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Gniezno",
+     "start_year": 1300,
+     "end_year": 1300,
+     "paragraph": 33,
+     "evidence": "When King Wenceslaus II of Bohemia was crowned King of Poland in Gniezno in 1300"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Przemysl II of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "His successor Wladyslaw the Short from the line of the dukes of Mazovia"
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "House of Arpad",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "In Hungary the dynasty of the Árpáds was replaced by the Anjou"
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "In Hungary the dynasty of the Árpáds was replaced by the Anjou"
+    },
+    {
+     "source": "Wenceslaus III of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "The plan was to also replace king Wenceslaus III in Bohemia and in Poland"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "expelled from Poland",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "with Hungarian help Wladyslaw the Short was able to throw the Bohemians out of Poland"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Wladyslaw the Elbow-High",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "with Hungarian help Wladyslaw the Short was able to throw the Bohemians out"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1320,
+     "end_year": 1320,
+     "paragraph": 34,
+     "evidence": "In 1320 he was solemnly crowned king of Poland in Krakow"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Krakow",
+     "start_year": 1320,
+     "end_year": 1320,
+     "paragraph": 34,
+     "evidence": "In 1320 he was solemnly crowned king of Poland in Krakow"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Wladyslaw the Elbow-High",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His son, Kazimierz the Great (1333 to 1370) took over"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1333,
+     "end_year": 1370,
+     "paragraph": 35,
+     "evidence": "His son, Kazimierz the Great (1333 to 1370) took over"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "granted to cities",
+     "category": "rule_and_office",
+     "target": "Magdeburg law",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "granted city rights under Magdeburg law"
+    },
+    {
+     "source": "University of Krakow",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Krakow",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 38,
+     "evidence": "The University of Krakow was founded in 1364"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "promoted",
+     "category": "creation",
+     "target": "University of Krakow",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 38,
+     "evidence": "Kazimierz also pushed for education"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "fought over Silesia with",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 39,
+     "evidence": "namely the Bohemians over Silesia and did score a major victory in 1345"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "contested",
+     "category": "conflict",
+     "target": "Silesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Others were the Bohemians who targeted Silesia"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Duchy of Halicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Kazimierz took over the duchy of Halicz"
+    },
+    {
+     "source": "Louis I the Great of Hungary",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Casimir III the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "he gave his kingdom to his nephew, King Louis of Hungary"
+    },
+    {
+     "source": "Louis I the Great of Hungary",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 40,
+     "evidence": "Louis himself came up to Krakow to be crowned"
+    },
+    {
+     "source": "Louis I the Great of Hungary",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "his nephew, King Louis of Hungary"
+    },
+    {
+     "source": "Elisabeth of Poland",
+     "predicate": "ran the government of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "left the country to be run by Elisabeth, his mother"
+    },
+    {
+     "source": "Elisabeth of Poland",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Louis I the Great of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Elisabeth, his mother, the sister of Kazimierz"
+    },
+    {
+     "source": "Elisabeth of Poland",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Casimir III the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Elisabeth, his mother, the sister of Kazimierz"
+    },
+    {
+     "source": "Mary of Hungary",
+     "predicate": "was daughter of",
+     "category": "family",
+     "target": "Louis I the Great of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "his older daughter Maria who had married Sigismund of Luxemburg"
+    },
+    {
+     "source": "Mary of Hungary",
+     "predicate": "married",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "his older daughter Maria who had married Sigismund of Luxemburg"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Mary of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "So they brought her sister, Hedwig or better known by her Polish name, Jadwiga"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "was daughter of",
+     "category": "family",
+     "target": "Louis I the Great of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "His two daughters became Europe’s most desirable heiresses"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "was betrothed to",
+     "category": "family",
+     "target": "Wilhelm of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Hedwig was to marry Wilhelm of Habsburg"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1384,
+     "end_year": 1384,
+     "paragraph": 42,
+     "evidence": "crowned her king, not queen, of Poland in 1384"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Krakow",
+     "start_year": 1384,
+     "end_year": 1384,
+     "paragraph": 42,
+     "evidence": "Jadwiga to Krakow and in an act of inspired gender-bending crowned her king"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "was grand prince of",
+     "category": "rule_and_office",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Jogaila, the Grand Prince of Lithuania"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "married",
+     "category": "family",
+     "target": "Jadwiga of Poland",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 47,
+     "evidence": "on the 18th he married Jadwiga and on March 4 he was crowned king of Poland"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Marriage of Jadwiga and Jogaila",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 64,
+     "evidence": "until the marriage of Jadwiga and Jogaila in 1386"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Marriage of Jadwiga and Jogaila",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 64,
+     "evidence": "until the marriage of Jadwiga and Jogaila in 1386"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "was baptised at",
+     "category": "church",
+     "target": "Baptism of Jogaila",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 47,
+     "evidence": "Three days later he was baptised"
+    },
+    {
+     "source": "Baptism of Jogaila",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Krakow",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 47,
+     "evidence": "On February 12th Jogaila arrived in Krakow. Three days later he was baptised"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1386,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "on March 4 he was crowned king of Poland"
+    },
+    {
+     "source": "Marriage of Jadwiga and Jogaila",
+     "predicate": "led to",
+     "category": "alliance_and_politics",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 48,
+     "evidence": "This is the beginning of the Polish-Lithuanian Commonwealth"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "This is the beginning of the Polish-Lithuanian Commonwealth"
+    },
+    {
+     "source": "Lithuania",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "This is the beginning of the Polish-Lithuanian Commonwealth"
+    },
+    {
+     "source": "Mestwin II of Pomerelia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": 1294,
+     "paragraph": 53,
+     "evidence": "Mestwin II, the last duke of Pomerelia died in 1294"
+    },
+    {
+     "source": "Mestwin II of Pomerelia",
+     "predicate": "left his lands to",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": 1294,
+     "end_year": 1294,
+     "paragraph": 53,
+     "evidence": "Mestwin had no heirs and made the king of Poland his heir"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "recovered",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 53,
+     "evidence": "he also took Pomerelia with its capital Danzig back under his control"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "took Pomerelia with its capital Danzig back under his control"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 53,
+     "evidence": "They were successful and occupied almost all of the territory"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "asked for help from",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 53,
+     "evidence": "He suggested they ask the Teutonic Knights for help"
+    },
+    {
+     "source": "Heinrich von Ploetzke",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 54,
+     "evidence": "In 1308 the grand master Heinrich von Ploetzke took his army to Danzig"
+    },
+    {
+     "source": "Heinrich von Ploetzke",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Teutonic takeover of Danzig",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 54,
+     "evidence": "the grand master Heinrich von Ploetzke took his army to Danzig and drove the Brandenburgers out"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Teutonic takeover of Danzig",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 54,
+     "evidence": "took his army to Danzig and drove the Brandenburgers out"
+    },
+    {
+     "source": "Teutonic takeover of Danzig",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 54,
+     "evidence": "took his army to Danzig and drove the Brandenburgers out"
+    },
+    {
+     "source": "Revolt of Danzig (1308)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "A revolt broke out that was brutally suppressed"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "suppressed",
+     "category": "conflict",
+     "target": "Revolt of Danzig (1308)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "A revolt broke out that was brutally suppressed"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "bought the rights to Pomerelia from",
+     "category": "alliance_and_politics",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "They bought the rights to Pomerelia from the margraves of Brandenburg and formed an alliance"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "They bought the rights to Pomerelia from the margraves of Brandenburg and formed an alliance"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Pomerelia was still part of the Polish kingdom but that the Teutonic Knights were in charge"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "accused before the pope",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1320,
+     "end_year": 1339,
+     "paragraph": 59,
+     "evidence": "In 1320 and in 1339 the Poles accused the order of unlawfully waging war against Christians"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Vistula River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Danzig stands at the mouth of the great Polish river, the Vistula"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "married",
+     "category": "family",
+     "target": "Aldona of Lithuania",
+     "start_year": 1326,
+     "end_year": 1326,
+     "paragraph": 61,
+     "evidence": "in 1326 when Wladyslaw’s successor, Kazimierz the Great married Aldona"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Polish-Teutonic War",
+     "start_year": 1328,
+     "end_year": 1333,
+     "paragraph": 63,
+     "evidence": "War broke out in 1328 when Wladyslaw the Short attacked Kulm"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Polish-Teutonic War",
+     "start_year": 1328,
+     "end_year": 1343,
+     "paragraph": 63,
+     "evidence": "War broke out in 1328 when Wladyslaw the Short attacked Kulm"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Kulm",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 63,
+     "evidence": "War broke out in 1328 when Wladyslaw the Short attacked Kulm"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": 1329,
+     "end_year": 1329,
+     "paragraph": 63,
+     "evidence": "In 1329 the order struck back supported by forces of king John of Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "One of them was king John of Bohemia, the famous blind knight"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Wladyslaw the Short now allied with the Hungarians and Lithuanians"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Plowce",
+     "start_year": 1331,
+     "end_year": 1331,
+     "paragraph": 63,
+     "evidence": "Technically Wladyslaw did win the battle and had 65 knight brothers executed"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Plowce",
+     "start_year": 1331,
+     "end_year": 1331,
+     "paragraph": 63,
+     "evidence": "Technically Wladyslaw did win the battle and had 65 knight brothers executed"
+    },
+    {
+     "source": "Battle of Plowce",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Polish-Teutonic War",
+     "start_year": 1331,
+     "end_year": 1331,
+     "paragraph": 63,
+     "evidence": "which led to the battle of Plowce in 1331"
+    },
+    {
+     "source": "Settlement of 1343",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "Polish-Teutonic War",
+     "start_year": 1343,
+     "end_year": 1343,
+     "paragraph": 63,
+     "evidence": "It took until 1343 before all parties involved"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "agreed to",
+     "category": "alliance_and_politics",
+     "target": "Settlement of 1343",
+     "start_year": 1343,
+     "end_year": 1343,
+     "paragraph": 63,
+     "evidence": "the Knights, the kings of Poland, Hungary and Bohemia and the Grand Prince of Lithuania"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "agreed to",
+     "category": "alliance_and_politics",
+     "target": "Settlement of 1343",
+     "start_year": 1343,
+     "end_year": 1343,
+     "paragraph": 63,
+     "evidence": "the Knights, the kings of Poland, Hungary and Bohemia and the Grand Prince of Lithuania"
+    },
+    {
+     "source": "Vytautas",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Władysław II Jagiełło",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Jogaila had a rival for the role of Grand Prince, Vytautas"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Vytautas",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "with the order’s support threw out many of Jogaila’s vassals"
+    },
+    {
+     "source": "Vytautas",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Lithuania",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 65,
+     "evidence": "it was Vytautas, not Jogaila who was in control of Lithuania"
+    },
+    {
+     "source": "Vytautas",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Siege of Vilnius",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 65,
+     "evidence": "In 1390 the Teutonic Knights supported by Vytautas attacked Vilnius"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Siege of Vilnius",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 65,
+     "evidence": "In 1390 the Teutonic Knights supported by Vytautas attacked Vilnius"
+    },
+    {
+     "source": "Henry IV of England",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Siege of Vilnius",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 65,
+     "evidence": "It was also the fight that Henry Bolingbroke the future king Henry IV of England took part in"
+    },
+    {
+     "source": "Siege of Vilnius",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vilnius",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 65,
+     "evidence": "In 1390 the Teutonic Knights supported by Vytautas attacked Vilnius"
+    },
+    {
+     "source": "Siege of Vilnius",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Prussian Rhysen",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 65,
+     "evidence": "That was one of the few Rhyse that were actual proper military undertakings"
+    },
+    {
+     "source": "Vilnius",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Jogaila was reduced to his capital Vilnius and the surrounding lands"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of 1398",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 65,
+     "evidence": "it took until 1398 for both sides to make peace"
+    },
+    {
+     "source": "Lithuanians",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of 1398",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 65,
+     "evidence": "it took until 1398 for both sides to make peace"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": 1410,
+     "paragraph": 66,
+     "evidence": "gave the Grand Master of the Teutonic Knights, Ulrich von Jungingen the impression"
+    },
+    {
+     "source": "Samogitian uprising",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Samogitia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "an uprising in Samogitia that the Teutonic Knights blamed on Vytautas"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "accused of supporting the Samogitians",
+     "category": "conflict",
+     "target": "Vytautas",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "demanded that Vytautas and Jogaila immediately cease any further support to the Samogitians"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "sided as arbiter with",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Wenceslaus sided fully with the order, adding more fuel to the flames"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "brought before king Wenceslaus of Bohemia who was asked to act as arbiter"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "gathered his army at",
+     "category": "place",
+     "target": "Plock",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 71,
+     "evidence": "Jogaila gathered his army at Plock, south of Kulm"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Prussia",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 75,
+     "evidence": "Jogaila’s forces crossed the Vistula river and began an invasion of Prussia"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "passed through",
+     "category": "place",
+     "target": "Gilgenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 76,
+     "evidence": "When they came to the burning ruins of the town of Gilgenberg the grand master lost his cool"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 78,
+     "evidence": "The grand master and his chief officers lay dead"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 78,
+     "evidence": "almost half the entire force of the Teutonic Knights had perished"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 78,
+     "evidence": "all-out attack on the position where they assumed Jogaila was standing"
+    },
+    {
+     "source": "Vytautas",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 78,
+     "evidence": "forces commanded by Vytautas attacked the knights’ flank"
+    },
+    {
+     "source": "Lithuanians",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 73,
+     "evidence": "the Poles and Lithuanians outnumbered the order’s forces two to one"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 73,
+     "evidence": "the Poles and Lithuanians outnumbered the order’s forces two to one"
+    }
+   ]
+  }
+ ]
+}

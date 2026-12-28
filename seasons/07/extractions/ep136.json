@@ -1,0 +1,1315 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 136,
+ "title": "Episode 136 – 13 Years of War",
+ "url": "https://historyofthegermans.com/2024/02/136-2/",
+ "published": "2024-02-01",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that lost the richest part of Prussia in a war of 13 years against its own subjects.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Paul von Rusdorf",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who suffered two major defeats and filled offices with relatives and friends.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1422,
+       "end_year": 1441
+      }
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [
+      "Poland-Lithuania"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose sovereignty over Samogitia the order had to recognise.",
+     "dates": []
+    },
+    {
+     "name": "Samogitia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region over which the order had to recognise Lithuanian sovereignty.",
+     "dates": []
+    },
+    {
+     "name": "Prussian Rhysen",
+     "aliases": [
+      "Rhysen"
+     ],
+     "type": "EVENT",
+     "description": "Crusading journeys that had completely disappeared by 1413.",
+     "dates": []
+    },
+    {
+     "name": "Konrad von Erlichshausen",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Grand master who kept the peace with Poland and tightened discipline.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1441,
+       "end_year": 1449
+      },
+      {
+       "kind": "death",
+       "start_year": 1449,
+       "end_year": 1449
+      }
+     ]
+    },
+    {
+     "name": "Ludwig von Erlichshausen",
+     "aliases": [
+      "Erlichshausen",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Grand master who fought and lost the war against the Prussian League.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1449,
+       "end_year": 1467
+      },
+      {
+       "kind": "death",
+       "start_year": 1467,
+       "end_year": 1467
+      }
+     ]
+    },
+    {
+     "name": "Sejm",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Polish council of noblemen and bishops that controlled taxation.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland",
+      "kingdom of Poland",
+      "Poles"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that took the Prussian League as vassals and gained Pomerelia and western Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1441,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Casimir IV of Poland",
+     "aliases": [
+      "Casimir IV",
+      "Casimir",
+      "King Casimir"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland who accepted the Prussian League as vassals and fled from Konitz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "Prussian League",
+     "aliases": [
+      "the league",
+      "the League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of the trading cities and the nobility of Prussia against the order.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1440,
+       "end_year": 1440
+      },
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig",
+      "city of Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Richest city of the league, which bought the Marienburg and gained wide freedoms.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Elbing",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city of the league whose burghers tore down the castle of the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Thorn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city of the league whose castle was torn down except for the toilet tower.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Network of merchants to which the great Prussian cities belonged; mediator of the peace.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1464,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Kulmerland",
+     "aliases": [
+      "Kulmer Land"
+     ],
+     "type": "LOCATION",
+     "description": "Region of Polish knights who had become vassals of the order.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerelia",
+     "aliases": [
+      "Pomerelia"
+     ],
+     "type": "LOCATION",
+     "description": "Region taken by the rebels in 1454 and ceded by the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land divided after the war into a rich Polish part and the poor part of the order.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Complaints of the Prussian League",
+     "aliases": [
+      "a list of 66 specific complaints"
+     ],
+     "type": "ARTIFACT",
+     "description": "List of 66 complaints against the order sent to the emperor in 1453.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1453,
+       "end_year": 1453
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick III",
+     "aliases": [
+      "emperor Frederick III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who declared the Prussian League illegal in 1454.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1453,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Wilhelm vom Stein",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Commander of Thorn accused of having drowned honourable citizens.",
+     "dates": []
+    },
+    {
+     "name": "Pfundzoll",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Duty on ships and their cargo, claimed by the grand master against the will of the cities.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottoman Turks"
+     ],
+     "type": "LOCATION",
+     "description": "Power against which the pope wanted to unite Poland and the order.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of Rimini",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Imperial charter used by the lawyers of the order against the league.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "pope Gregory IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope whose letter of 1234 the order cited.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1234,
+       "end_year": 1234
+      }
+     ]
+    },
+    {
+     "name": "Letter of secession",
+     "aliases": [
+      "letter of secession"
+     ],
+     "type": "ARTIFACT",
+     "description": "Letter in which the league left the order and became vassals of the Polish king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Thirteen Years' War",
+     "aliases": [
+      "13 Years of War"
+     ],
+     "type": "EVENT",
+     "description": "Civil war in Prussia between the order and the Prussian League supported by Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1454,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Marienburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle besieged in 1454, pawned to mercenaries and sold to Danzig in 1457.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "Siege of Marienburg (1454)",
+     "aliases": [
+      "which they besieged from late March onwards"
+     ],
+     "type": "EVENT",
+     "description": "Siege of the Marienburg by the Prussian League.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Konitz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Strategic town where the mercenaries entered Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Battle of Konitz",
+     "aliases": [
+      "disaster of Konitz"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of king Casimir by Bohemian mercenaries and the garrison of Konitz.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "House of Plauen",
+     "aliases": [
+      "von Plauen family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that provided the defender of Konitz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Hussite Wars",
+     "aliases": [
+      "Hussite wars"
+     ],
+     "type": "EVENT",
+     "description": "Wars in which the Bohemians perfected the wagon fort.",
+     "dates": []
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "New headquarters of the order and capital of its part of Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Neumark",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land of the order that was pawned or sold.",
+     "dates": []
+    },
+    {
+     "name": "Sale of the Marienburg",
+     "aliases": [
+      "to buy the Marienburg"
+     ],
+     "type": "EVENT",
+     "description": "Sale of the pawned castle by the mercenaries with money from Danzig.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1457,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "Vistula River",
+     "aliases": [
+      "Vistula river",
+      "Vistula"
+     ],
+     "type": "LOCATION",
+     "description": "Trade river that the league controlled after the purchase of the Marienburg.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Ermland",
+     "aliases": [
+      "bishop of Ermland",
+      "Ermland"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric that turned neutral and then became a Polish vassal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "Aeneas Silvio Piccolomini",
+      "Piccolomini",
+      "pope Pius II"
+     ],
+     "type": "PERSON",
+     "description": "Humanist and future pope who kept Ermland neutral as its bishop.",
+     "dates": []
+    },
+    {
+     "name": "Second Peace of Thorn",
+     "aliases": [
+      "peace of Thorn"
+     ],
+     "type": "EVENT",
+     "description": "Peace in which the order ceded Pomerelia and western Prussia and swore allegiance to Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Christburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place founded by the order and given up in 1466.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    },
+    {
+     "name": "Royal Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Rich part of Prussia under the Polish crown with its centre in Danzig.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1466,
+       "end_year": 1466
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Paul von Rusdorf",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1422,
+     "end_year": 1441,
+     "paragraph": 3,
+     "evidence": "Paul von Rusdorf who had been grand master from 1422 to 1441"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "gave up claims to",
+     "category": "alliance_and_politics",
+     "target": "Samogitia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "forced to recognise Lithuanian sovereignty over Samogitia"
+    },
+    {
+     "source": "Lithuania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Samogitia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "forced to recognise Lithuanian sovereignty over Samogitia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost the income from",
+     "category": "other",
+     "target": "Prussian Rhysen",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 4,
+     "evidence": "One great income stream had completely disappeared by 1413, and that was the Rhysen"
+    },
+    {
+     "source": "Konrad von Erlichshausen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1441,
+     "end_year": 1449,
+     "paragraph": 6,
+     "evidence": "When Konrad von Erlichshausen took over as grand master in 1441"
+    },
+    {
+     "source": "Konrad von Erlichshausen",
+     "predicate": "kept peace with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": 1441,
+     "end_year": 1449,
+     "paragraph": 7,
+     "evidence": "Konrad avoided war with Poland throughout his tenure"
+    },
+    {
+     "source": "Sejm",
+     "predicate": "limited the power of",
+     "category": "rule_and_office",
+     "target": "Casimir IV of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "able to curtail the ability of the king to wage war"
+    },
+    {
+     "source": "Sejm",
+     "predicate": "was the council of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "royal power in Poland was severely constrained by the Sejm"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Under the new king, Casimir IV it had control over taxation"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Prussian League",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 10,
+     "evidence": "It brought the great trading cities such as Danzig, Elbing and Thorn together"
+    },
+    {
+     "source": "Elbing",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Prussian League",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 10,
+     "evidence": "It brought the great trading cities such as Danzig, Elbing and Thorn together"
+    },
+    {
+     "source": "Thorn",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Prussian League",
+     "start_year": 1440,
+     "end_year": 1440,
+     "paragraph": 10,
+     "evidence": "It brought the great trading cities such as Danzig, Elbing and Thorn together"
+    },
+    {
+     "source": "Kulmerland",
+     "predicate": "had knights who joined",
+     "category": "membership",
+     "target": "Prussian League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Polish knights who had lived in the Kulmer Land or in Pomerelia"
+    },
+    {
+     "source": "Duchy of Pomerelia",
+     "predicate": "had knights who joined",
+     "category": "membership",
+     "target": "Prussian League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Polish knights who had lived in the Kulmer Land or in Pomerelia"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Complaints of the Prussian League",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 13,
+     "evidence": "the Prussian League wrote up a list of 66 specific complaints against the order"
+    },
+    {
+     "source": "Complaints of the Prussian League",
+     "predicate": "was sent to",
+     "category": "other",
+     "target": "Emperor Frederick III",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 13,
+     "evidence": "sent it to the emperor Frederick III"
+    },
+    {
+     "source": "Complaints of the Prussian League",
+     "predicate": "accused",
+     "category": "other",
+     "target": "Teutonic Knights",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 13,
+     "evidence": "a list of 66 specific complaints against the order"
+    },
+    {
+     "source": "Complaints of the Prussian League",
+     "predicate": "accused",
+     "category": "other",
+     "target": "Wilhelm vom Stein",
+     "start_year": 1453,
+     "end_year": 1453,
+     "paragraph": 16,
+     "evidence": "Wilhelm vom Stein who is accused of having drowned some honourable citizens"
+    },
+    {
+     "source": "Wilhelm vom Stein",
+     "predicate": "was commander of",
+     "category": "rule_and_office",
+     "target": "Thorn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "There is the Komtur of Thorn, Wilhelm vom Stein"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the pressure from the order forced the cities, in particular the city of Danzig to decide"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Pfundzoll",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "This specific duty was originally created by the Hanse"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "demanded for itself",
+     "category": "rule_and_office",
+     "target": "Pfundzoll",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "When the Grand Master demanded the Pfundzoll for himself, the cities were pushed into a corner"
+    },
+    {
+     "source": "Pfundzoll",
+     "predicate": "was levied in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "anyone going in or out of Danzig harbour"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Konrad von Erlichshausen",
+     "start_year": 1449,
+     "end_year": 1449,
+     "paragraph": 26,
+     "evidence": "His successor was his brother Ludwig von Erlichshausen"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Konrad von Erlichshausen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "His successor was his brother Ludwig von Erlichshausen"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1449,
+     "end_year": 1467,
+     "paragraph": 50,
+     "evidence": "Erlichshausen survived the peace of Thorn by one year"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "asked for the dissolution of",
+     "category": "conflict",
+     "target": "Prussian League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "demanding they order the dissolution of the Prussian League"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "petitioned",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "He put a petition to the emperor and the pope"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "cited against the league",
+     "category": "other",
+     "target": "Golden Bull of Rimini",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "his lawyers produced copies of the Golden Bull of Rimini"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "gave Prussia to",
+     "category": "church",
+     "target": "Teutonic Knights",
+     "start_year": 1234,
+     "end_year": 1234,
+     "paragraph": 29,
+     "evidence": "the letter from pope Gregory IX in 1234"
+    },
+    {
+     "source": "Emperor Frederick III",
+     "predicate": "declared illegal",
+     "category": "rule_and_office",
+     "target": "Prussian League",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 30,
+     "evidence": "In 1454 he declared the Prussian League illegal"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "sent",
+     "category": "creation",
+     "target": "Letter of secession",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 32,
+     "evidence": "They sent a letter of secession to the grand master"
+    },
+    {
+     "source": "Letter of secession",
+     "predicate": "was addressed to",
+     "category": "other",
+     "target": "Ludwig von Erlichshausen",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 32,
+     "evidence": "They sent a letter of secession to the grand master"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "became a vassal of",
+     "category": "alliance_and_politics",
+     "target": "Casimir IV of Poland",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 32,
+     "evidence": "they had taken an oath as vassals of the king of Poland"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1466,
+     "paragraph": 41,
+     "evidence": "This was after all a civil war within Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1466,
+     "paragraph": 41,
+     "evidence": "This was after all a civil war within Prussia"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1466,
+     "paragraph": 40,
+     "evidence": "a fight between the Poles to regain their ancient territory"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "paid most of the cost of",
+     "category": "participation",
+     "target": "Thirteen Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The burden of the war effort fell on the cities, mainly on Danzig"
+    },
+    {
+     "source": "Thirteen Years' War",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": 1454,
+     "end_year": 1466,
+     "paragraph": 41,
+     "evidence": "This was after all a civil war within Prussia"
+    },
+    {
+     "source": "Letter of secession",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 34,
+     "evidence": "The letter of secession took Erlichshausen by surprise"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 35,
+     "evidence": "Throughout the summer the rebels took most of Pomerelia"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Siege of Marienburg (1454)",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 36,
+     "evidence": "One was Marienburg, which they besieged from late March onwards"
+    },
+    {
+     "source": "Siege of Marienburg (1454)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Marienburg",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 36,
+     "evidence": "One was Marienburg, which they besieged from late March onwards"
+    },
+    {
+     "source": "Siege of Marienburg (1454)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 36,
+     "evidence": "One was Marienburg, which they besieged from late March onwards"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Konitz",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 39,
+     "evidence": "King Casimir escaped only by a whisker"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Konitz",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 39,
+     "evidence": "just 200 knights with their retinue made an unexpected sortie"
+    },
+    {
+     "source": "House of Plauen",
+     "predicate": "had a member who defended",
+     "category": "conflict",
+     "target": "Konitz",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 37,
+     "evidence": "The city was defended by another of the von Plauen family"
+    },
+    {
+     "source": "Battle of Konitz",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Konitz",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 37,
+     "evidence": "He took his troops to that strategically important city of Konitz"
+    },
+    {
+     "source": "Battle of Konitz",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Thirteen Years' War",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 41,
+     "evidence": "Konitz may have largely kicked the Poles out of the conflict, but it did not decide it"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "their new headquarters at Königsberg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "pawned or sold",
+     "category": "other",
+     "target": "Neumark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Assets outside Prussia like the Neumark were pawned or sold"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "pawned to mercenaries",
+     "category": "other",
+     "target": "Marienburg",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 44,
+     "evidence": "he gave one of the mercenary troops the great castle of Marienburg as collateral"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "paid for",
+     "category": "participation",
+     "target": "Sale of the Marienburg",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 44,
+     "evidence": "in exchange for the money Danzig gave him to buy the Marienburg"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "was the formal buyer in",
+     "category": "participation",
+     "target": "Sale of the Marienburg",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 44,
+     "evidence": "Formally the bid came from king Casimir"
+    },
+    {
+     "source": "Marienburg",
+     "predicate": "was sold in",
+     "category": "other",
+     "target": "Sale of the Marienburg",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 44,
+     "evidence": "they got the right to sell it to the highest bidder"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "granted wide freedoms to",
+     "category": "rule_and_office",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "the city was given a status not dissimilar to that of a free imperial city"
+    },
+    {
+     "source": "Casimir IV of Poland",
+     "predicate": "abolished",
+     "category": "rule_and_office",
+     "target": "Pfundzoll",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "the Pfundzoll was abolished, the king promised that all positions"
+    },
+    {
+     "source": "Prussian League",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Vistula River",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 44,
+     "evidence": "the league now controlled the whole of the Vistula river"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Ludwig von Erlichshausen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The mercenaries apprehended him upon receipt of the cash and the Poles imprisoned him at Konitz"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Konitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the Poles imprisoned him at Konitz"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Ermland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "his see was given to Aeneas Silvio Piccolomini"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "wanted to unite Poland and the order against",
+     "category": "alliance_and_politics",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "so that the Poles and the order could be directed against the Ottoman Turks"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "tried to bribe",
+     "category": "other",
+     "target": "Pope Pius II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "They tried to bribe him and were genuinely surprised when the Italian prelate refused"
+    },
+    {
+     "source": "Second Peace of Thorn",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "Thirteen Years' War",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "the negotiations lasted all the way until 1466"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "mediated",
+     "category": "alliance_and_politics",
+     "target": "Second Peace of Thorn",
+     "start_year": 1464,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "involved the pope and the Hanseatic League as mediators"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Second Peace of Thorn",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "Erlichshausen had to swear allegiance to the Polish crown"
+    },
+    {
+     "source": "Ludwig von Erlichshausen",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "Erlichshausen had to swear allegiance to the Polish crown"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ceded to Poland",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Pomerelia",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "They had to hand over not just Pomerelia but also western Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "gave up claims to",
+     "category": "alliance_and_politics",
+     "target": "Marienburg",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "including giving up claims to Marienburg, Elbing, Christburg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "gave up claims to",
+     "category": "alliance_and_politics",
+     "target": "Elbing",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "including giving up claims to Marienburg, Elbing, Christburg"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "gave up claims to",
+     "category": "alliance_and_politics",
+     "target": "Christburg",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 49,
+     "evidence": "including giving up claims to Marienburg, Elbing, Christburg"
+    },
+    {
+     "source": "Bishopric of Ermland",
+     "predicate": "became a vassal of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The bishop of Ermland became a Polish vassal"
+    },
+    {
+     "source": "Second Peace of Thorn",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Royal Prussia",
+     "start_year": 1466,
+     "end_year": 1466,
+     "paragraph": 50,
+     "evidence": "the old Prussian state was divided into the rich part, Royal Prussia"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was the main centre of",
+     "category": "place",
+     "target": "Royal Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Royal Prussia with its main centre in Danzig"
+    }
+   ]
+  }
+ ]
+}

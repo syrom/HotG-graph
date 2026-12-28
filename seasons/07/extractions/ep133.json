@@ -1,0 +1,885 @@
+{
+ "season": 7,
+ "season_title": "The Teutonic Knights (1190-1525)",
+ "episode": 133,
+ "title": "Episode 133 – The Order of the Order",
+ "url": "https://historyofthegermans.com/2024/01/133-2/",
+ "published": "2024-01-11",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order",
+      "brothers of the German House"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Religious order that ran Prussia like a modern bureaucracy and became a major commercial force.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1283,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "State of the order with German and Prussian villages, no local nobility and a large grain surplus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1283,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Old Prussians",
+     "aliases": [
+      "old Prussians",
+      "Prussians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Conquered people who lived under a harsher legal framework than the German settlers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1283,
+       "end_year": 1283
+      }
+     ]
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Part of the order's lands, separated from Prussia by Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Order",
+     "aliases": [
+      "Livonian Master"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Livonian branch of the order under its own master.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of trading cities in which the order was a de facto member.",
+     "dates": []
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who never went to Prussia and appointed a representative there.",
+     "dates": []
+    },
+    {
+     "name": "Hermann Balk",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "First Prussian master.",
+     "dates": []
+    },
+    {
+     "name": "Werner von Orselen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand master who was murdered by one of the brothers.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Werner von Orselen",
+     "aliases": [
+      "Grand Master Werner von Orselen was murdered"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the grand master by a brother, said to be the act of one disaffected individual.",
+     "dates": []
+    },
+    {
+     "name": "Acre",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the order was set up to run a hospital; fell in 1291.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Fall of Acre",
+     "aliases": [
+      "fall of Acre"
+     ],
+     "type": "EVENT",
+     "description": "Loss of the last crusader city, after which crusading in the Holy Land more or less stopped.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the order after the fall of Acre.",
+     "dates": []
+    },
+    {
+     "name": "Marburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where the election of the grand master often took place.",
+     "dates": []
+    },
+    {
+     "name": "Marienburg",
+     "aliases": [
+      "castle of Marienburg",
+      "Malbork"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the grand master and largest brick castle in the world, modern-day Malbork.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Elbing",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Prussian trading city with a hospital of the order, reached by the plague in 1349.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Port acquired by the order in a war, from which it exported grain after 1310.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Thorn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Prussian city on the land route from Silesia and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Braunsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Prussian city quickly refilled after the plague.",
+     "dates": []
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Starting point of the Prussian campaigns against Lithuania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1304,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "plague"
+     ],
+     "type": "EVENT",
+     "description": "Plague that reached Elbing in 1349 and devastated the trading cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War that spread misery in France while Prussia stayed at peace.",
+     "dates": []
+    },
+    {
+     "name": "Prussian Rhysen",
+     "aliases": [
+      "Rhysen",
+      "Rhyse",
+      "Prussian Rhyse"
+     ],
+     "type": "EVENT",
+     "description": "Rolling crusade against Lithuania held twice a year for noble guests from all over Europe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1304,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land attacked by the order that was never conquered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1283,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "People who unified against the order and were never conquered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1283,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Henry IV of England",
+     "aliases": [
+      "Henry Bolingbroke",
+      "king Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Gaunt and later king who spent 4,360 pounds on a journey to Prussia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "John of Gaunt",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "One of the richest men in England and father of Henry Bolingbroke.",
+     "dates": []
+    },
+    {
+     "name": "Henry Hotspur Percy",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "English nobleman who had travelled to Prussia before Henry Bolingbroke.",
+     "dates": []
+    },
+    {
+     "name": "Geoffrey Chaucer",
+     "aliases": [
+      "Chaucer"
+     ],
+     "type": "PERSON",
+     "description": "English poet whose knight had travelled to Prussia, Lithuania and Russia.",
+     "dates": []
+    },
+    {
+     "name": "Table of honour",
+     "aliases": [
+      "table of honour"
+     ],
+     "type": "ARTIFACT",
+     "description": "Table with 12 seats at which only the most valiant crusaders were allowed to sit.",
+     "dates": []
+    },
+    {
+     "name": "Peter of Duisburg",
+     "aliases": [
+      "Peter von Duisburg"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who described the start of the war against Lithuania in 1283.",
+     "dates": []
+    },
+    {
+     "name": "War against Lithuania",
+     "aliases": [
+      "began the war against that powerful and extremely stubborn and warlike people"
+     ],
+     "type": "EVENT",
+     "description": "Long war of the order against the Lithuanians that started in 1283.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1283,
+       "end_year": 1283
+      }
+     ]
+    },
+    {
+     "name": "Memel",
+     "aliases": [
+      "Klaipeda"
+     ],
+     "type": "LOCATION",
+     "description": "Border fortress of the order, modern-day Klaipeda.",
+     "dates": []
+    },
+    {
+     "name": "Neman River",
+     "aliases": [
+      "Neman river"
+     ],
+     "type": "LOCATION",
+     "description": "River along which the order kept its border fortresses.",
+     "dates": []
+    },
+    {
+     "name": "Ragnit",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Border fortress of the order on the Neman.",
+     "dates": []
+    },
+    {
+     "name": "The Wilderness",
+     "aliases": [
+      "Wilderness"
+     ],
+     "type": "LOCATION",
+     "description": "No man's land 30 to 50 km wide between Prussia and Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Gotland",
+     "aliases": [
+      "island of Gotland"
+     ],
+     "type": "LOCATION",
+     "description": "Island acquired by the Teutonic Order.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Prussia",
+     "start_year": 1283,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "When the embers of the last burned-down Prussian village had cooled off in 1283 a new society was emerging"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "was comprised of about 140,000 old Prussians, 100,000 Germans and 26,000 Poles"
+    },
+    {
+     "source": "Old Prussians",
+     "predicate": "owed services and crops to",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "They had to provide not rent but services and a percentage of their crop to the Knights"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "appointed as Prussian master",
+     "category": "rule_and_office",
+     "target": "Hermann Balk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he appointed Hermann Balk as his representative on the Baltic, making him the first Prussian Master"
+    },
+    {
+     "source": "Hermann Balk",
+     "predicate": "was the first master of",
+     "category": "rule_and_office",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he appointed Hermann Balk as his representative on the Baltic, making him the first Prussian Master"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "was a branch of",
+     "category": "membership",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "there was the need for a Livonian Master"
+    },
+    {
+     "source": "Livonian Order",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "since Livonia was separated from Prussia by Lithuania"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ran a hospital in",
+     "category": "other",
+     "target": "Acre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the Teutonic Order was initially set up to run a hospital in Acre"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ran a hospital in",
+     "category": "other",
+     "target": "Elbing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "one of which was in Elbing in Prussia"
+    },
+    {
+     "source": "Elbing",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "one of which was in Elbing in Prussia"
+    },
+    {
+     "source": "Fall of Acre",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Acre",
+     "start_year": 1291,
+     "end_year": 1291,
+     "paragraph": 33,
+     "evidence": "After the fall of Acre in 1291, crusading in the Holy Land more or less stopped"
+    },
+    {
+     "source": "Fall of Acre",
+     "predicate": "divided",
+     "category": "other",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "After the fall of Acre the order was divided on the question of whether to hold out in Venice"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "whether to hold out in Venice in the hope of another crusade into Palestine"
+    },
+    {
+     "source": "Werner von Orselen",
+     "predicate": "was grand master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "When the Grand Master Werner von Orselen was murdered"
+    },
+    {
+     "source": "Werner von Orselen",
+     "predicate": "was the victim of",
+     "category": "participation",
+     "target": "Murder of Werner von Orselen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Werner von Orselen, was even murdered by one of the brothers"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "elected grand masters in",
+     "category": "place",
+     "target": "Marburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the election that often took place in Marburg and after 1309 in Marienburg in Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "elected grand masters in",
+     "category": "place",
+     "target": "Marienburg",
+     "start_year": 1309,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the election that often took place in Marburg and after 1309 in Marienburg in Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "had its headquarters in",
+     "category": "place",
+     "target": "Marienburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the seat of the grand master of the Teutonic Knights"
+    },
+    {
+     "source": "Marienburg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "after 1309 in Marienburg in Prussia"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "devastated",
+     "category": "other",
+     "target": "Elbing",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 27,
+     "evidence": "it did reach Elbing in 1349 and devastated the trading cities"
+    },
+    {
+     "source": "Braunsberg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "quickly refilling the depopulated cities of Elbing, Thorn, Braunsberg or Danzig"
+    },
+    {
+     "source": "Thorn",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "through Silesia and Poland to Thorn in Prussia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "exported grain from",
+     "category": "other",
+     "target": "Elbing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "This grain was then exported from Elbing and after 1310 from Danzig"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "exported grain from",
+     "category": "other",
+     "target": "Gdansk",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "This grain was then exported from Elbing and after 1310 from Danzig"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "acquired",
+     "category": "conflict",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Danzig, which the order had acquired in a war"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was a de facto member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "a de facto member, if not by its own claim head, of the Hanseatic League"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "organised",
+     "category": "participation",
+     "target": "Prussian Rhysen",
+     "start_year": 1304,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "They organised something they called a Rhyse"
+    },
+    {
+     "source": "Prussian Rhysen",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Lithuania",
+     "start_year": 1304,
+     "end_year": 1404,
+     "paragraph": 51,
+     "evidence": "The Rhysen started in 1304 and lasted about 100 years"
+    },
+    {
+     "source": "Prussian Rhysen",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Lithuanians",
+     "start_year": 1304,
+     "end_year": 1404,
+     "paragraph": 52,
+     "evidence": "only 10 that involved an actual battle against the Lithuanians"
+    },
+    {
+     "source": "Prussian Rhysen",
+     "predicate": "started from",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the crusaders set off for Königsberg, the jumping-off point for the actual Rhyse"
+    },
+    {
+     "source": "Prussian Rhysen",
+     "predicate": "crossed",
+     "category": "place",
+     "target": "The Wilderness",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "a chunk must have been taken up just by cutting a way through the wilderness"
+    },
+    {
+     "source": "Prussian Rhysen",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "War against Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The purpose of the attacks on Lithuania was the same as in all the Northern Crusades"
+    },
+    {
+     "source": "Henry IV of England",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Prussian Rhysen",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 35,
+     "evidence": "When Henry Bolingbroke, future king Henry IV arrived in 1390"
+    },
+    {
+     "source": "Henry IV of England",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "John of Gaunt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Henry Bolingbroke, the son of John of Gaunt and one of the richest men in England"
+    },
+    {
+     "source": "Henry Hotspur Percy",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Prussian Rhysen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "his ally in the future civil war, Henry Hotspur Percy"
+    },
+    {
+     "source": "Henry Hotspur Percy",
+     "predicate": "was an ally of",
+     "category": "alliance_and_politics",
+     "target": "Henry IV of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "his ally in the future civil war, Henry Hotspur Percy"
+    },
+    {
+     "source": "Geoffrey Chaucer",
+     "predicate": "mentioned",
+     "category": "other",
+     "target": "Table of honour",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "That is what Chaucer’s knight refers to when he boasts that he had sat"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "set up",
+     "category": "creation",
+     "target": "Table of honour",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "The order set up a table of honour with 12 seats"
+    },
+    {
+     "source": "Table of honour",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Once the expedition returned to Königsberg, it was tea and medals"
+    },
+    {
+     "source": "Peter of Duisburg",
+     "predicate": "described",
+     "category": "other",
+     "target": "War against Lithuania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The chronicler Peter von Duisburg described it as follows"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "began",
+     "category": "conflict",
+     "target": "War against Lithuania",
+     "start_year": 1283,
+     "end_year": 1283,
+     "paragraph": 47,
+     "evidence": "the brothers of the German House began the war against that powerful and extremely stubborn and warlike people"
+    },
+    {
+     "source": "Lithuanians",
+     "predicate": "resisted",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the Lithuanians proved much harder to beat than the Prussians and Livonians"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "held a border fortress at",
+     "category": "place",
+     "target": "Memel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "a string of border fortresses that stretched from Memel, modern-day Klaipeda"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "held a border fortress at",
+     "category": "place",
+     "target": "Ragnit",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "modern-day Klaipeda, along the Neman river to Ragnit"
+    },
+    {
+     "source": "Ragnit",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Neman River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "modern-day Klaipeda, along the Neman river to Ragnit"
+    },
+    {
+     "source": "The Wilderness",
+     "predicate": "separated from Lithuania",
+     "category": "place",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "a 30 to 50km wide stretch of no man’s land"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "more than the Teutonic Order spent in that same period on acquiring the whole island of Gotland"
+    }
+   ]
+  }
+ ]
+}
