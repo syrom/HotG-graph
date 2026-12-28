@@ -1,0 +1,1799 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 118,
+ "title": "Episode 118 – Pirates",
+ "url": "https://historyofthegermans.com/2023/08/118-2/",
+ "published": "2023-08-31",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansa",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that described protection against pirates as one of its two main purposes in 1469.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Klaus Störtebecker",
+     "aliases": [
+      "Störtebecker"
+     ],
+     "type": "PERSON",
+     "description": "Legendary pirate said to have been beheaded in Hamburg in 1401, though he lived and robbed until 1413.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1413
+      }
+     ]
+    },
+    {
+     "name": "Victual Brothers",
+     "aliases": [
+      "Likedeeler",
+      "privateers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Privateers in the service of Mecklenburg who became pirates of the Baltic and the North Sea.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1389,
+       "end_year": 1470
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that fought the Victual Brothers and the Frisian chieftains and keeps the memory of Störtebecker.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Grasbrook",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island at the entrance of the medieval harbour of Hamburg and place of execution of pirates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1401,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Speicherstadt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Warehouse district of Hamburg where pirates' skulls were found in 1878.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1878,
+       "end_year": 1878
+      }
+     ]
+    },
+    {
+     "name": "Museum for the History of Hamburg",
+     "aliases": [
+      "Museum für Hamburgische Geschichte"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Museum that displays the skull said to be Störtebecker's.",
+     "dates": []
+    },
+    {
+     "name": "Störtebecker skull",
+     "aliases": [
+      "skulls"
+     ],
+     "type": "ARTIFACT",
+     "description": "Decapitated skull found in 1878 and quickly identified as that of Störtebecker.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1878,
+       "end_year": 1878
+      }
+     ]
+    },
+    {
+     "name": "Statue of Klaus Störtebecker",
+     "aliases": [
+      "statue of Klaus Störtebecker"
+     ],
+     "type": "ARTIFACT",
+     "description": "Statue erected by Hamburg on the site of the execution.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1982,
+       "end_year": 1982
+      }
+     ]
+    },
+    {
+     "name": "Simon von Utrecht",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Naval hero of Hamburg said to have captured Störtebecker, active against pirates into the 1430s.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1401,
+       "end_year": 1430
+      }
+     ]
+    },
+    {
+     "name": "Bunte Kuh",
+     "aliases": [
+      "Painted Cow"
+     ],
+     "type": "ARTIFACT",
+     "description": "Small, agile cog on which Simon von Utrecht is said to have caught Störtebecker.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1401,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Execution of Störtebecker",
+     "aliases": [
+      "beheaded on October 20, 1401"
+     ],
+     "type": "EVENT",
+     "description": "Beheading of Störtebecker and 72 companions, according to legend.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1401,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Valdemar IV of Denmark",
+     "aliases": [
+      "Waldemar Atterdag"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark whose crown passed to his grandson Olaf.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1375,
+       "end_year": 1375
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Denmark",
+     "aliases": [
+      "Margaret",
+      "Queen Margaret of Denmark"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who regained the Øresund castles and united Denmark, Norway and Sweden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1412
+      },
+      {
+       "kind": "death",
+       "start_year": 1412,
+       "end_year": 1412
+      }
+     ]
+    },
+    {
+     "name": "Olaf II of Denmark",
+     "aliases": [
+      "Olaf II",
+      "Olaf",
+      "little Olaf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Margaret, king of Denmark and, as Olaf IV, of Norway, who died without gaining power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1380
+      }
+     ]
+    },
+    {
+     "name": "Haakon VI of Norway",
+     "aliases": [
+      "king Haakon",
+      "Haakon"
+     ],
+     "type": "PERSON",
+     "description": "King of Norway, husband of Margaret and son of Magnus IV of Sweden.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1380,
+       "end_year": 1380
+      }
+     ]
+    },
+    {
+     "name": "Magnus IV of Sweden",
+     "aliases": [
+      "king Magnus IV of Sweden",
+      "Magnus"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden who lost his crown to Albrecht of Mecklenburg and was captured in 1365.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1363,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Bengt Algotsson",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Favourite of king Magnus of Sweden.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht II of Mecklenburg",
+     "aliases": [
+      "Albrecht of Mecklenburg",
+      "duke Albrecht of Mecklenburg",
+      "duke of Mecklenburg"
+     ],
+     "type": "PERSON",
+     "description": "Duke who opened his harbours to anyone willing to harm Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1363,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Mecklenburg",
+     "aliases": [
+      "Albrecht",
+      "Albrecht of Sweden",
+      "Albrecht, king of Sweden"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden captured in 1389 and freed in 1395.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1364,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Swedish succession war",
+     "aliases": [
+      "This war is raging for a cool 31 years"
+     ],
+     "type": "EVENT",
+     "description": "War for the Swedish crown between the Mecklenburgers and Magnus, Haakon and Margaret.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1364,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Peace of 1395",
+     "aliases": [
+      "agreed a peace treaty"
+     ],
+     "type": "EVENT",
+     "description": "Peace that ended the war for the Swedish crown and closed Rostock and Wismar to the privateers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1395,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom united with Norway in 1380 and with Sweden in the Kalmar Union.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1412
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom united with Denmark in 1380.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1380,
+       "end_year": 1380
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom contested between Albrecht of Mecklenburg and Margaret of Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1364,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Kalmar Union",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Union of the three Scandinavian kingdoms under one ruler, led by Margaret of Denmark.",
+     "dates": []
+    },
+    {
+     "name": "Eric of Pomerania",
+     "aliases": [
+      "Eric"
+     ],
+     "type": "PERSON",
+     "description": "Young cousin whom Margaret made heir and king of the three kingdoms.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1395,
+       "end_year": 1412
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy given to the counts of Holstein as a Danish fief in 1386.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "counts of Holstein",
+      "Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County united with Schleswig from 1386.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Øresund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sound whose castles Margaret took back in 1385.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Stockholm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swedish city with many German merchants, besieged from 1371 and supplied by Hanseatic ships.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1371,
+       "end_year": 1371
+      }
+     ]
+    },
+    {
+     "name": "Kalmar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swedish city with many German merchants that supported Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hanseatic city that became a headquarters of the privateers and fenced their goods.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1371,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hanseatic city that became a headquarters of the privateers and fenced their goods.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1371,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Mecklenburg",
+     "aliases": [
+      "Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose harbours were opened to the privateers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1389,
+       "end_year": 1395
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that led the fight against the privateers with Stralsund.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1470
+      }
+     ]
+    },
+    {
+     "name": "Stralsund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that led the fight against the privateers with Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1398
+      }
+     ]
+    },
+    {
+     "name": "Scania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose herring market was closed to cut off the pirates.",
+     "dates": []
+    },
+    {
+     "name": "Bornholm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Baltic island taken by the privateers in 1391.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1391,
+       "end_year": 1391
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Baltic island taken by the privateers in 1391 and by the Teutonic Knights in 1398.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1391,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Viborg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortress in Finland taken by the privateers.",
+     "dates": []
+    },
+    {
+     "name": "Turku",
+     "aliases": [
+      "Abo"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress in Finland taken by the privateers.",
+     "dates": []
+    },
+    {
+     "name": "Bergen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Norwegian city raided by the privateers in 1393.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1393,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Malmö",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City raided by the privateers in 1394.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1394,
+       "end_year": 1394
+      }
+     ]
+    },
+    {
+     "name": "Visby",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on Gotland, base of the privateers and then held by the Teutonic Knights, after which it decayed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1391,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "St. Mary's Church in Visby",
+     "aliases": [
+      "St. Mary"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the Gotlandfahrer, the only one in Visby still in use by the 16th century.",
+     "dates": []
+    },
+    {
+     "name": "Gotlandfahrer",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Association of German merchants whose church stood in Visby.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order that took Gotland in 1398 and held it for ten years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1398,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Jungingen",
+     "aliases": [
+      "Konrad of Jungingen"
+     ],
+     "type": "PERSON",
+     "description": "Grand Master who took Visby with 84 ships and 4,000 men.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1398,
+       "end_year": 1398
+      }
+     ]
+    },
+    {
+     "name": "East Frisia",
+     "aliases": [
+      "Ostfriesland"
+     ],
+     "type": "LOCATION",
+     "description": "Coastal land between Bremen and Groningen ruled by elected chieftains.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Frisian chieftains",
+     "aliases": [
+      "chieftains of Ostfriesland",
+      "Häuptling",
+      "Frisians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Leaders of free men who sheltered the last Victual Brothers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that defeated the Frisian chieftains together with Hamburg in 1400.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Paul Beneke",
+     "aliases": [
+      "Beneke"
+     ],
+     "type": "PERSON",
+     "description": "City councillor from Gdansk who captured a galley with Memling's Last Judgement in 1473.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Peter von Danzig",
+     "aliases": [
+      "Peter of Danzig"
+     ],
+     "type": "ARTIFACT",
+     "description": "Largest ship of the Hanseatic fleet, 51 metres long.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Hometown of Paul Beneke, where Memling's Last Judgement is kept.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "The Last Judgement",
+     "aliases": [
+      "The Last Judgement, an enormous triptych"
+     ],
+     "type": "ARTIFACT",
+     "description": "Triptych by Hans Memling seized at sea in 1473.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Hans Memling",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Flemish painter of The Last Judgement.",
+     "dates": []
+    },
+    {
+     "name": "Andrea Tani",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Medici agent in Bruges who commissioned The Last Judgement.",
+     "dates": []
+    },
+    {
+     "name": "Tommaso Portinari",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Manager of the Medici Bank branch in Bruges and owner of the captured galley.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Medici",
+     "aliases": [
+      "Medici Bank"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Banking house that demanded the return of the painting with the help of the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with a branch of the Medici Bank.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Marienkirche in Gdansk",
+     "aliases": [
+      "church of St. Mary in his hometown"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in which Beneke placed The Last Judgement.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk National Museum",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Museum in which The Last Judgement is shown today.",
+     "dates": []
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "king Edward IV of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England at war with the League in 1473.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Capture of the Medici galley",
+     "aliases": [
+      "capture the galley"
+     ],
+     "type": "EVENT",
+     "description": "Seizure of a galley under the flag of Burgundy by Paul Beneke off Zeeland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Günter Grass",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of The Tin Drum and winner of the Nobel Prize for literature in 1999.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1999,
+       "end_year": 1999
+      }
+     ]
+    },
+    {
+     "name": "The Tin Drum",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Novel by Günter Grass with a tale about the figurehead of the captured galley.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Störtebecker skull",
+     "predicate": "was found in",
+     "category": "place",
+     "target": "Grasbrook",
+     "start_year": 1878,
+     "end_year": 1878,
+     "paragraph": 1,
+     "evidence": "In the mud of the Grasbrook, an island at the entrance of the medieval harbour of Hamburg"
+    },
+    {
+     "source": "Störtebecker skull",
+     "predicate": "was attributed to",
+     "category": "other",
+     "target": "Klaus Störtebecker",
+     "start_year": 1878,
+     "end_year": 1878,
+     "paragraph": 1,
+     "evidence": "One of these skulls was quickly identified as that of Klaus Störtebecker"
+    },
+    {
+     "source": "Störtebecker skull",
+     "predicate": "was brought to",
+     "category": "place",
+     "target": "Museum for the History of Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "The skulls were brought to the Museum für Hamburgische Geschichte"
+    },
+    {
+     "source": "Museum for the History of Hamburg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Museum for the History of Hamburg"
+    },
+    {
+     "source": "Speicherstadt",
+     "predicate": "was built in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": 1878,
+     "end_year": 1878,
+     "paragraph": 1,
+     "evidence": "the magnificent city of warehouses in the harbour of Hamburg"
+    },
+    {
+     "source": "Grasbrook",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "an island at the entrance of the medieval harbour of Hamburg"
+    },
+    {
+     "source": "Simon von Utrecht",
+     "predicate": "was said to have captured",
+     "category": "conflict",
+     "target": "Klaus Störtebecker",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 3,
+     "evidence": "named after the man who captured Störtebecker on his agile small cog"
+    },
+    {
+     "source": "Simon von Utrecht",
+     "predicate": "sailed on",
+     "category": "other",
+     "target": "Bunte Kuh",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 3,
+     "evidence": "on his agile small cog, the Bunte Kuh, the Painted Cow"
+    },
+    {
+     "source": "Klaus Störtebecker",
+     "predicate": "was said to have died at",
+     "category": "conflict",
+     "target": "Execution of Störtebecker",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 4,
+     "evidence": "he and his 72 companions were beheaded on October 20, 1401"
+    },
+    {
+     "source": "Execution of Störtebecker",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Grasbrook",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 4,
+     "evidence": "Störtebecker was brought to the Grasbrook"
+    },
+    {
+     "source": "Klaus Störtebecker",
+     "predicate": "was said to have led",
+     "category": "rule_and_office",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Now he was allegedly the great leader of the Victual Brothers"
+    },
+    {
+     "source": "Statue of Klaus Störtebecker",
+     "predicate": "depicted",
+     "category": "other",
+     "target": "Klaus Störtebecker",
+     "start_year": 1982,
+     "end_year": 1982,
+     "paragraph": 27,
+     "evidence": "the statue of Klaus Störtebecker the city of Hamburg erected in 1982"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "erected",
+     "category": "creation",
+     "target": "Statue of Klaus Störtebecker",
+     "start_year": 1982,
+     "end_year": 1982,
+     "paragraph": 27,
+     "evidence": "the statue of Klaus Störtebecker the city of Hamburg erected in 1982"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the five-year-old son of Waldemar’s daughter Margaret"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Olaf II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Olaf II, the five-year-old son of Waldemar’s daughter Margaret"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "helped to the crown",
+     "category": "alliance_and_politics",
+     "target": "Olaf II of Denmark",
+     "start_year": 1375,
+     "end_year": 1375,
+     "paragraph": 29,
+     "evidence": "the Hanse helped to pass the crown of Denmark to his grandson, Olaf II"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "took back the castles on",
+     "category": "rule_and_office",
+     "target": "Øresund",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 31,
+     "evidence": "in 1385 took them back"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "granted as a fief",
+     "category": "alliance_and_politics",
+     "target": "Schleswig",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 31,
+     "evidence": "the counts of Holstein would hold the duchy as a fief from the Danish crown"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "held as a fief",
+     "category": "rule_and_office",
+     "target": "Schleswig",
+     "start_year": 1386,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the counts of Holstein would hold the duchy as a fief from the Danish crown"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Margaret’s husband, king Haakon had died in 1380"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Olaf II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "is also the father of little Olaf, soon king of Denmark"
+    },
+    {
+     "source": "Olaf II of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1375,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Being Olaf II of Denmark and Olaf IV of Norway sounds quite impressive"
+    },
+    {
+     "source": "Olaf II of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Norway",
+     "start_year": 1380,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Being Olaf II of Denmark and Olaf IV of Norway sounds quite impressive"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Olaf II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "His grandfather had been king Magnus IV of Sweden"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Haakon VI of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "now left to Magnus’s son Haakon"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "favoured",
+     "category": "alliance_and_politics",
+     "target": "Bengt Algotsson",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "excessive favouritism towards a young courtier, Bengt Algotsson"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Magnus IV of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht of Mecklenburg, the brother-in-law of Magnus"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht III of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "father of another Albrecht who had at least a little bit of Swedish blood"
+    },
+    {
+     "source": "Albrecht III of Mecklenburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Swedish succession war",
+     "start_year": 1364,
+     "end_year": 1389,
+     "paragraph": 35,
+     "evidence": "in 1364 and a civil war began between Albrecht and Magnus"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Swedish succession war",
+     "start_year": 1364,
+     "end_year": 1365,
+     "paragraph": 35,
+     "evidence": "in 1364 and a civil war began between Albrecht and Magnus"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Swedish succession war",
+     "start_year": 1365,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the conduct of the war is now left to Magnus’s son Haakon"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Swedish succession war",
+     "start_year": null,
+     "end_year": 1395,
+     "paragraph": 48,
+     "evidence": "the war between Margaret of Denmark and duke Albrecht of Mecklenburg entered its final phase"
+    },
+    {
+     "source": "Swedish succession war",
+     "predicate": "was fought over",
+     "category": "conflict",
+     "target": "Kingdom of Sweden",
+     "start_year": 1364,
+     "end_year": 1395,
+     "paragraph": 34,
+     "evidence": "This Albrecht it was concluded should be made king of Sweden"
+    },
+    {
+     "source": "Stockholm",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Albrecht III of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Stockholm and Kalmar with their large population of Hanseatic merchants, support Albrecht"
+    },
+    {
+     "source": "Kalmar",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Albrecht III of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Stockholm and Kalmar with their large population of Hanseatic merchants, support Albrecht"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "sent supplies to",
+     "category": "other",
+     "target": "Stockholm",
+     "start_year": 1371,
+     "end_year": 1371,
+     "paragraph": 38,
+     "evidence": "he turns to his Mecklenburg subjects including the cities of Rostock and Wismar"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "sent supplies to",
+     "category": "other",
+     "target": "Stockholm",
+     "start_year": 1371,
+     "end_year": 1371,
+     "paragraph": 38,
+     "evidence": "he turns to his Mecklenburg subjects including the cities of Rostock and Wismar"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "authorised",
+     "category": "alliance_and_politics",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The duke of Mecklenburg authorised the ship’s captains to seize enemy vessels"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he would open all the harbours in his duchy of Mecklenburg"
+    },
+    {
+     "source": "Albrecht III of Mecklenburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": 1364,
+     "end_year": 1395,
+     "paragraph": 55,
+     "evidence": "Albrecht, king of Sweden was released from captivity"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Albrecht III of Mecklenburg",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 48,
+     "evidence": "Albrecht of Sweden was captured, and his father grew desperate to get him back"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "harboured",
+     "category": "alliance_and_politics",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": 1395,
+     "paragraph": 49,
+     "evidence": "Rostock and Wismar became the headquarters of the piracy operation"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "harboured",
+     "category": "alliance_and_politics",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": 1395,
+     "paragraph": 49,
+     "evidence": "Rostock and Wismar became the headquarters of the piracy operation"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Bornholm",
+     "start_year": 1391,
+     "end_year": 1391,
+     "paragraph": 51,
+     "evidence": "In 1391 they took Bornholm and Gotland"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Gotland",
+     "start_year": 1391,
+     "end_year": 1391,
+     "paragraph": 51,
+     "evidence": "In 1391 they took Bornholm and Gotland"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Viborg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "then Viborg, Abo and some other fortresses in Finland"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Turku",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "then Viborg, Abo and some other fortresses in Finland"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Bergen",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 51,
+     "evidence": "They raided the city of Bergen in 1393 and Malmö in 1394"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Malmö",
+     "start_year": 1394,
+     "end_year": 1394,
+     "paragraph": 51,
+     "evidence": "They raided the city of Bergen in 1393 and Malmö in 1394"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "agreed with Margaret to close the herring market of",
+     "category": "alliance_and_politics",
+     "target": "Scania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "They agreed with Queen Margaret of Denmark to shut down the herring market in Scania"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "cooperated against the pirates with",
+     "category": "alliance_and_politics",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "They agreed with Queen Margaret of Denmark to shut down the herring market in Scania"
+    },
+    {
+     "source": "Peace of 1395",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Swedish succession war",
+     "start_year": 1395,
+     "end_year": 1395,
+     "paragraph": 55,
+     "evidence": "In 1395 the two sides agreed a peace treaty"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Kalmar Union",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "under the rule of one man in an agreement known as the Kalmar Union"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Margaret of Denmark took over Sweden"
+    },
+    {
+     "source": "Kalmar Union",
+     "predicate": "included",
+     "category": "membership",
+     "target": "Kingdom of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "brought the three Scandinavian kingdoms"
+    },
+    {
+     "source": "Kalmar Union",
+     "predicate": "included",
+     "category": "membership",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "brought the three Scandinavian kingdoms"
+    },
+    {
+     "source": "Kalmar Union",
+     "predicate": "included",
+     "category": "membership",
+     "target": "Kingdom of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "brought the three Scandinavian kingdoms"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "made her heir",
+     "category": "rule_and_office",
+     "target": "Eric of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Margaret therefore replaced him with a young cousin, Eric of Pomerania"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kalmar Union",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Margaret therefore replaced him with a young cousin, Eric of Pomerania"
+    },
+    {
+     "source": "Victual Brothers",
+     "predicate": "used as a base",
+     "category": "place",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": 1398,
+     "paragraph": 57,
+     "evidence": "They had acquired Gotland and with it the city of Visby"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "had taken the lead role in the military operations against the privateers"
+    },
+    {
+     "source": "Stralsund",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "had taken the lead role in the military operations against the privateers"
+    },
+    {
+     "source": "Konrad of Jungingen",
+     "predicate": "was Grand Master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 59,
+     "evidence": "In 1398 the Grand Master Konrad of Jungingen mustered 84 ships and 4000 men"
+    },
+    {
+     "source": "Konrad of Jungingen",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Visby",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 59,
+     "evidence": "He took the city with ease and held it for the following 10 years"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Visby",
+     "start_year": 1398,
+     "end_year": 1408,
+     "paragraph": 61,
+     "evidence": "When the Teutonic Knights left in 1408"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Victual Brothers",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 62,
+     "evidence": "Who else is gone from the Baltic were the privateers"
+    },
+    {
+     "source": "Visby",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "They had acquired Gotland and with it the city of Visby"
+    },
+    {
+     "source": "St. Mary's Church in Visby",
+     "predicate": "was the church of",
+     "category": "church",
+     "target": "Gotlandfahrer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "except for St. Mary, the church of the Gotlandfahrer"
+    },
+    {
+     "source": "St. Mary's Church in Visby",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "except for St. Mary, the church of the Gotlandfahrer"
+    },
+    {
+     "source": "Frisian chieftains",
+     "predicate": "sheltered",
+     "category": "alliance_and_politics",
+     "target": "Victual Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "These guys gave refuge to the remaining Victual Brothers"
+    },
+    {
+     "source": "Frisian chieftains",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "East Frisia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "They settled in East Frisia, the land roughly between Bremen and Groningen"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frisian chieftains",
+     "start_year": 1400,
+     "end_year": 1401,
+     "paragraph": 65,
+     "evidence": "In 1400 the cities of Hamburg and Bremen mustered a fleet and defeated the Frisian chieftains"
+    },
+    {
+     "source": "Bremen",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frisian chieftains",
+     "start_year": 1400,
+     "end_year": 1400,
+     "paragraph": 65,
+     "evidence": "In 1400 the cities of Hamburg and Bremen mustered a fleet and defeated the Frisian chieftains"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "commanded",
+     "category": "rule_and_office",
+     "target": "Peter von Danzig",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 67,
+     "evidence": "He commanded the largest ship in the Hanseatic fleet, the Peter of Danzig"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "was a city councillor of",
+     "category": "rule_and_office",
+     "target": "Gdansk",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 67,
+     "evidence": "Paul Beneke, a city councillor from Danzig sailed under a letter of marque"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Capture of the Medici galley",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 68,
+     "evidence": "Beneke and his men capture the galley"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "was at war with",
+     "category": "conflict",
+     "target": "Edward IV of England",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 67,
+     "evidence": "The Hanseatic League is at war with king Edward IV of England"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "owned the ship lost in",
+     "category": "conflict",
+     "target": "Capture of the Medici galley",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 68,
+     "evidence": "This galley was ostensibly owned by Tommaso Portinari"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "managed a branch of",
+     "category": "rule_and_office",
+     "target": "Medici",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 68,
+     "evidence": "the manager of the Medici Bank branch in Bruges"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "worked in",
+     "category": "place",
+     "target": "Bruges",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 68,
+     "evidence": "the manager of the Medici Bank branch in Bruges"
+    },
+    {
+     "source": "Hans Memling",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "The Last Judgement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "an enormous triptych by the Flemish painter Hans Memling"
+    },
+    {
+     "source": "Andrea Tani",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "The Last Judgement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "commissioned by another Medici agent in Bruges, Andrea Tani"
+    },
+    {
+     "source": "Andrea Tani",
+     "predicate": "was an agent of",
+     "category": "membership",
+     "target": "Medici",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "commissioned by another Medici agent in Bruges, Andrea Tani"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "The Last Judgement",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 68,
+     "evidence": "Beneke takes that painting and puts it into the church of St. Mary in his hometown"
+    },
+    {
+     "source": "The Last Judgement",
+     "predicate": "was placed in",
+     "category": "place",
+     "target": "Marienkirche in Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "puts it into the church of St. Mary in his hometown"
+    },
+    {
+     "source": "The Last Judgement",
+     "predicate": "was later shown in",
+     "category": "place",
+     "target": "Gdansk National Museum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "until it became the star exhibit in the Gdansk National Museum"
+    },
+    {
+     "source": "Marienkirche in Gdansk",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "puts it into the church of St. Mary in his hometown"
+    },
+    {
+     "source": "Medici",
+     "predicate": "demanded the return of",
+     "category": "conflict",
+     "target": "The Last Judgement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The Medici mobilised the pope to demand the return of the painting"
+    },
+    {
+     "source": "Günter Grass",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "The Tin Drum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "The Tin Drum, a book by Günter Grass and Breon Mitchell"
+    },
+    {
+     "source": "The Tin Drum",
+     "predicate": "told a tale about",
+     "category": "other",
+     "target": "Capture of the Medici galley",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Günter Grass makes up a grandiose tall tale about the figurehead of the galleon"
+    }
+   ]
+  }
+ ]
+}

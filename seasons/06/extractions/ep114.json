@@ -1,0 +1,1204 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 114,
+ "title": "Episode 114 – The London Steelyard",
+ "url": "https://historyofthegermans.com/2023/07/114-2/",
+ "published": "2023-07-30",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards",
+      "the League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Organisation without treaty, statutes, army or treasury, whose Kontors were its most visible part; the word Hanse first appears in charters of 1266 and 1282.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "London Steelyard",
+     "aliases": [
+      "Steelyard",
+      "Stahlhof",
+      "Stalhof",
+      "Stahlhof in London"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hanseatic Kontor in London that goes back to the guildhall of the Cologne merchants of 1176.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "London",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "English city where the Kontor stood on the Thames.",
+     "dates": []
+    },
+    {
+     "name": "Hans Holbein",
+     "aliases": [
+      "Holbein"
+     ],
+     "type": "PERSON",
+     "description": "Painter of portraits of Steelyard merchants between 1532 and 1536.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1532,
+       "end_year": 1536
+      }
+     ]
+    },
+    {
+     "name": "Portraits of Steelyard merchants",
+     "aliases": [
+      "portraits of merchants painted by Holbein"
+     ],
+     "type": "ARTIFACT",
+     "description": "Portraits by Holbein through which the Steelyard is mainly known.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1532,
+       "end_year": 1536
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Oldest, largest and richest member of the League, centre of the wine trade, free imperial city by 1475.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1176,
+       "end_year": 1475
+      }
+     ]
+    },
+    {
+     "name": "Bryggen",
+     "aliases": [
+      "Bergen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the four major Kontors.",
+     "dates": []
+    },
+    {
+     "name": "Kontor of Bruges",
+     "aliases": [
+      "Kontor of say Bruges"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the four major Kontors.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Yard",
+     "aliases": [
+      "Novgorod"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the four major Kontors.",
+     "dates": []
+    },
+    {
+     "name": "Henry II of England",
+     "aliases": [
+      "King Henry II of England",
+      "Henry II",
+      "king Henry II"
+     ],
+     "type": "PERSON",
+     "description": "English king who granted the merchants of Cologne protection and a guildhall in London in 1176.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Privilege of Henry II for Cologne",
+     "aliases": [
+      "I hereby allow the people of Cologne to sell their wine"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal charter of 1176 for the wine merchants of Cologne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Overlord with whom the citizens of Cologne were in almost perpetual conflict.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Worringen",
+     "aliases": [
+      "battle of Worringen"
+     ],
+     "type": "EVENT",
+     "description": "Battle in 1288 after which Cologne gained more freedoms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Hochstaden",
+     "aliases": [
+      "archbishop Konrad of Hochstaden"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who granted Cologne the right of the staple in 1259.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Staple right of Cologne",
+     "aliases": [
+      "right of the staple"
+     ],
+     "type": "ARTIFACT",
+     "description": "Right of 1259 that forced passing merchants to offer their goods for sale in Cologne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Shrine of the Three Kings",
+     "aliases": [
+      "reliquary of the Three Kings"
+     ],
+     "type": "ARTIFACT",
+     "description": "Great reliquary in Cologne that shows the quality of the local gold- and silversmiths.",
+     "dates": []
+    },
+    {
+     "name": "Alsace",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region that supplied most of the wine sold by the merchants of Cologne.",
+     "dates": []
+    },
+    {
+     "name": "Colmar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in Alsace whose region produced 100,000 hectolitres of wine in the 14th century.",
+     "dates": []
+    },
+    {
+     "name": "Neumagen wine ship",
+     "aliases": [
+      "ancient Roman funerary monument"
+     ],
+     "type": "ARTIFACT",
+     "description": "Roman monument of stone ships carrying wine barrels, discovered on the Moselle in 1878.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1878,
+       "end_year": 1878
+      }
+     ]
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Baltic city to which Cologne merchants shipped wine.",
+     "dates": []
+    },
+    {
+     "name": "Queen Victoria",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Queen whose visit to Hochheim in 1850 raised the prestige of German wine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1850,
+       "end_year": 1850
+      }
+     ]
+    },
+    {
+     "name": "Hochheim",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in Hesse that gave German wine its English name Hoch.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1850,
+       "end_year": 1850
+      }
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Henry II who freed the Cologne merchants from all dues in exchange for three crusading ships.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants took salt from the Bay of Bourgneuf and competed with the English.",
+     "dates": []
+    },
+    {
+     "name": "Bay of Bourgneuf",
+     "aliases": [
+      "Baie of Bourgneuf"
+     ],
+     "type": "LOCATION",
+     "description": "Source of salt on the French coast.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose merchants were squeezed out of Scania and Bergen by the Hansards and later struck back.",
+     "dates": []
+    },
+    {
+     "name": "King's Lynn",
+     "aliases": [
+      "King’s Lynn"
+     ],
+     "type": "LOCATION",
+     "description": "English port to which the Easterlings brought beeswax and furs.",
+     "dates": []
+    },
+    {
+     "name": "Boston",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "English port to which the Easterlings brought beeswax and furs.",
+     "dates": []
+    },
+    {
+     "name": "Yarmouth",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "English port to which the Easterlings brought beeswax and furs.",
+     "dates": []
+    },
+    {
+     "name": "Hull",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "English port to which the Easterlings brought beeswax and furs.",
+     "dates": []
+    },
+    {
+     "name": "Easterlings",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Merchants from the Baltic cities in England, more aggressive than the established men from Cologne.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants were allowed to form a trade association in England in 1266.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants were allowed to form a trade association in England after Hamburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Westphalia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose merchants mediated between the men from Cologne and the Easterlings.",
+     "dates": []
+    },
+    {
+     "name": "Union of the German merchants in London",
+     "aliases": [
+      "joint trading association"
+     ],
+     "type": "EVENT",
+     "description": "Agreement of 1282 in which the three groups of German merchants formed a joint Hanse in London.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "Bishopsgate",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortified gate of London that the Kontor had to maintain and man.",
+     "dates": []
+    },
+    {
+     "name": "Edward I of England",
+     "aliases": [
+      "Edward I"
+     ],
+     "type": "PERSON",
+     "description": "English king who issued the Carta Mercatoria in 1303.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1303,
+       "end_year": 1303
+      }
+     ]
+    },
+    {
+     "name": "Carta Mercatoria",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Charter of 1303 that gave all foreign merchants wide freedoms in exchange for higher duties on wool and leather.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1303,
+       "end_year": 1303
+      }
+     ]
+    },
+    {
+     "name": "Edward II of England",
+     "aliases": [
+      "Edward II"
+     ],
+     "type": "PERSON",
+     "description": "Softer successor of Edward I who had to recall the Carta Mercatoria.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "Edward III",
+      "King Edward III"
+     ],
+     "type": "PERSON",
+     "description": "English king who favoured the German merchants and borrowed heavily for the Hundred Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1344,
+       "end_year": 1345
+      },
+      {
+       "kind": "death",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War whose cost made Edward III borrow all across Europe.",
+     "dates": []
+    },
+    {
+     "name": "Bardi",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bank in Florence ruined by the default of Edward III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Peruzzi",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bank in Florence ruined by the default of Edward III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of the Bardi, Peruzzi and Medici banks.",
+     "dates": []
+    },
+    {
+     "name": "Medici",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Banking house that rose after the default of 1345 and came to rule Florence.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archbishop of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office that held the large crown of England as a pawn.",
+     "dates": []
+    },
+    {
+     "name": "Crown of England",
+     "aliases": [
+      "his large crown",
+      "crowns of England"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal crown pawned for 50,000 Ecu and redeemed by the Steelyard merchants in 1344.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1344,
+       "end_year": 1344
+      }
+     ]
+    },
+    {
+     "name": "Default of Edward III",
+     "aliases": [
+      "first international banking crisis"
+     ],
+     "type": "EVENT",
+     "description": "Failure of the English king to repay the Florentine banks in 1345.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1345,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County that bought English wool and exported cloth.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Empire in which Cologne was the largest settlement north of the Alps.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "London Steelyard",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "London",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "The Kontor in London goes back to the year 1176"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "There were in total four major Kontors, Novgorod, Bergen, Bruges and London"
+    },
+    {
+     "source": "Bryggen",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "There were in total four major Kontors, Novgorod, Bergen, Bruges and London"
+    },
+    {
+     "source": "Kontor of Bruges",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "There were in total four major Kontors, Novgorod, Bergen, Bruges and London"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "There were in total four major Kontors, Novgorod, Bergen, Bruges and London"
+    },
+    {
+     "source": "Hans Holbein",
+     "predicate": "painted",
+     "category": "creation",
+     "target": "Portraits of Steelyard merchants",
+     "start_year": 1532,
+     "end_year": 1536,
+     "paragraph": 1,
+     "evidence": "the portraits of merchants painted by Holbein between 1532 and 1536"
+    },
+    {
+     "source": "Portraits of Steelyard merchants",
+     "predicate": "depicted merchants of",
+     "category": "other",
+     "target": "London Steelyard",
+     "start_year": 1532,
+     "end_year": 1536,
+     "paragraph": 1,
+     "evidence": "If people know about the Steelyard, it is mainly through the portraits of merchants"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the oldest, largest and richest member of the Hanseatic League, the city of Cologne"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Privilege of Henry II for Cologne",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 8,
+     "evidence": "I hereby allow the people of Cologne to sell their wine on the same market"
+    },
+    {
+     "source": "Privilege of Henry II for Cologne",
+     "predicate": "protected the merchants of",
+     "category": "alliance_and_politics",
+     "target": "Cologne",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 10,
+     "evidence": "only to the people from Cologne and only for their import of wine"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "allowed",
+     "category": "creation",
+     "target": "London Steelyard",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 9,
+     "evidence": "he grants them the right to set up their Guildhall"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "had merchants who built",
+     "category": "creation",
+     "target": "London Steelyard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "The merchants of Cologne constructed their guildhall on the shores of the river Thames"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Its citizens lay in almost perpetual conflict with their overlord, the archbishop of Cologne"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "gained freedoms after",
+     "category": "other",
+     "target": "Battle of Worringen",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 11,
+     "evidence": "They would gain even more freedoms after the battle of Worringen in 1288"
+    },
+    {
+     "source": "Konrad of Hochstaden",
+     "predicate": "granted",
+     "category": "creation",
+     "target": "Staple right of Cologne",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 12,
+     "evidence": "In 1259 the archbishop Konrad of Hochstaden granted Cologne the right of the staple"
+    },
+    {
+     "source": "Konrad of Hochstaden",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 12,
+     "evidence": "In 1259 the archbishop Konrad of Hochstaden granted Cologne the right of the staple"
+    },
+    {
+     "source": "Staple right of Cologne",
+     "predicate": "benefited",
+     "category": "other",
+     "target": "Cologne",
+     "start_year": 1259,
+     "end_year": 1259,
+     "paragraph": 12,
+     "evidence": "any merchant who passed by the city was required to unload his goods"
+    },
+    {
+     "source": "Shrine of the Three Kings",
+     "predicate": "was kept in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The great reliquary of the Three Kings attests to the quality of the gold- and silversmiths"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "bought wine from",
+     "category": "other",
+     "target": "Alsace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The largest supply actually came in from Alsace"
+    },
+    {
+     "source": "Colmar",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Alsace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the region around Colmar produced as much as 100,000 hectolitres"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "shipped wine to",
+     "category": "other",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "shipped their wine all the way up the Baltic to Tallinn"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "exported wine to",
+     "category": "other",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the main export destinations, Flanders and England"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "exported wine to",
+     "category": "other",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the main export destinations, Flanders and England"
+    },
+    {
+     "source": "Queen Victoria",
+     "predicate": "visited",
+     "category": "other",
+     "target": "Hochheim",
+     "start_year": 1850,
+     "end_year": 1850,
+     "paragraph": 19,
+     "evidence": "when Queen Victoria visited the town of Hochheim in 1850"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Richard the Lionheart",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Henry II’s son, Richard the Lionheart"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "freed from taxes",
+     "category": "alliance_and_politics",
+     "target": "London Steelyard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Richard the Lionheart granted them relief from all taxes and dues"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "fetched salt from",
+     "category": "other",
+     "target": "Bay of Bourgneuf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "picked up the salt and got in on the herring trade"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "squeezed the traders out of Bergen of",
+     "category": "conflict",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the stockfish trade of Bergen, which had also been controlled by the English before 1284"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "brought goods to",
+     "category": "other",
+     "target": "King's Lynn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "to the English ports on the eastern shore, to King’s Lynn, Boston, Yarmouth and Hull"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "brought goods to",
+     "category": "other",
+     "target": "Boston",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "to the English ports on the eastern shore, to King’s Lynn, Boston, Yarmouth and Hull"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "brought goods to",
+     "category": "other",
+     "target": "Yarmouth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "to the English ports on the eastern shore, to King’s Lynn, Boston, Yarmouth and Hull"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "brought goods to",
+     "category": "other",
+     "target": "Hull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "to the English ports on the eastern shore, to King’s Lynn, Boston, Yarmouth and Hull"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "gained the right to form a merchant association in",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of England",
+     "start_year": 1266,
+     "end_year": 1266,
+     "paragraph": 25,
+     "evidence": "In 1266 the Hamburg and then the Lübeck merchants were granted the right"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "gained the right to form a merchant association in",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of England",
+     "start_year": 1266,
+     "end_year": 1266,
+     "paragraph": 25,
+     "evidence": "In 1266 the Hamburg and then the Lübeck merchants were granted the right"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "quarrelled with the merchants of",
+     "category": "conflict",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "in particular the old Cologne merchants and the Easterlings"
+    },
+    {
+     "source": "Westphalia",
+     "predicate": "had merchants who mediated",
+     "category": "participation",
+     "target": "Union of the German merchants in London",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 28,
+     "evidence": "through the mediation by the Westphalians"
+    },
+    {
+     "source": "Easterlings",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Union of the German merchants in London",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 28,
+     "evidence": "In 1282 the three groups agreed to form a joint trading association"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Union of the German merchants in London",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 28,
+     "evidence": "In 1282 the three groups agreed to form a joint trading association"
+    },
+    {
+     "source": "Union of the German merchants in London",
+     "predicate": "first used the name of",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 29,
+     "evidence": "It is in these charters from 1266 and 1282 that the term Hanse first appears"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "maintained",
+     "category": "other",
+     "target": "Bishopsgate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "the obligation to maintain and man the Bishopsgate"
+    },
+    {
+     "source": "Bishopsgate",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "London",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "one of the main fortified gates of the city"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Carta Mercatoria",
+     "start_year": 1303,
+     "end_year": 1303,
+     "paragraph": 33,
+     "evidence": "introducing the Carta Mercatoria that allowed all foreign merchants to freely settle"
+    },
+    {
+     "source": "Edward II of England",
+     "predicate": "recalled",
+     "category": "rule_and_office",
+     "target": "Carta Mercatoria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Edward II had to recall the Carta Mercatoria"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of England",
+     "start_year": 1303,
+     "end_year": 1303,
+     "paragraph": 33,
+     "evidence": "In 1303 another English king, Edward I"
+    },
+    {
+     "source": "Edward I of England",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Edward II of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "his much softer successor, Edward II"
+    },
+    {
+     "source": "Edward II of England",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Edward III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The next Edward, Edward III of Crécy and Poitiers fame"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "enjoyed the privileges of",
+     "category": "rule_and_office",
+     "target": "Carta Mercatoria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "they continued to enjoy the grand privileges of the Carta Mercatoria"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "favoured",
+     "category": "alliance_and_politics",
+     "target": "London Steelyard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "He kept granting them favours throughout his 50-year reign"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "fought",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Edward III’s Hundred Years’ War was an unimaginably expensive undertaking"
+    },
+    {
+     "source": "Bardi",
+     "predicate": "lent money to",
+     "category": "alliance_and_politics",
+     "target": "Edward III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "His biggest creditors were the Bardi and Peruzzi in Florence"
+    },
+    {
+     "source": "Peruzzi",
+     "predicate": "lent money to",
+     "category": "alliance_and_politics",
+     "target": "Edward III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "His biggest creditors were the Bardi and Peruzzi in Florence"
+    },
+    {
+     "source": "Bardi",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "His biggest creditors were the Bardi and Peruzzi in Florence"
+    },
+    {
+     "source": "Peruzzi",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "His biggest creditors were the Bardi and Peruzzi in Florence"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "pawned",
+     "category": "alliance_and_politics",
+     "target": "Crown of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Edward III had pawned his large crown to the archbishop of Trier"
+    },
+    {
+     "source": "Archbishopric of Trier",
+     "predicate": "held as a pawn",
+     "category": "alliance_and_politics",
+     "target": "Crown of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Edward III had pawned his large crown to the archbishop of Trier"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "redeemed",
+     "category": "alliance_and_politics",
+     "target": "Crown of England",
+     "start_year": 1344,
+     "end_year": 1344,
+     "paragraph": 37,
+     "evidence": "the Steelyard merchants stepped in and paid them off in 1344"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "caused",
+     "category": "other",
+     "target": "Default of Edward III",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 37,
+     "evidence": "in 1345 he defaulted on the huge loans from the Bardi and Peruzzi"
+    },
+    {
+     "source": "Default of Edward III",
+     "predicate": "hit",
+     "category": "other",
+     "target": "Bardi",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 37,
+     "evidence": "in 1345 he defaulted on the huge loans from the Bardi and Peruzzi"
+    },
+    {
+     "source": "Default of Edward III",
+     "predicate": "hit",
+     "category": "other",
+     "target": "Peruzzi",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 37,
+     "evidence": "in 1345 he defaulted on the huge loans from the Bardi and Peruzzi"
+    },
+    {
+     "source": "Default of Edward III",
+     "predicate": "allowed the rise of",
+     "category": "other",
+     "target": "Medici",
+     "start_year": 1345,
+     "end_year": 1345,
+     "paragraph": 37,
+     "evidence": "a crisis that allowed the Medici to rise from the second tier"
+    },
+    {
+     "source": "Medici",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the world’s largest banking house and rulers of Florence"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "supplied wool to",
+     "category": "other",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "England had been the main supplier of wool to Flanders"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was a free imperial city of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1475,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "by 1475 Cologne had become a free imperial city"
+    }
+   ]
+  }
+ ]
+}

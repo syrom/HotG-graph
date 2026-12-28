@@ -203,3 +203,12 @@ def test_reading_notes_become_records_and_wrong_quotes_are_reported():
     assert record["relations"][0]["paragraph"] == 1 and record["relations"][0]["evidence"] == "led the town’s army to Tabor"
     assert record["entities"][0]["aliases"] == ["Jan Test"]
     assert parse(good + " and won", doc, range(2))[1]
+
+
+def test_overlong_paragraph_is_split_at_sentence_ends():
+    from hotg_graph.corpus import split_long
+    text = "The king of Denmark lost the war. " * 100 + "Thanks to all on Patreon."
+    parts = split_long(text.strip())
+    assert " ".join(parts) == text.strip() and len(parts) > 3
+    assert all(p[-1] == "." for p in parts)
+    assert split_long("One short line. Another one.") == ["One short line. Another one."]

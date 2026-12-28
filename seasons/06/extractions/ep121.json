@@ -1,0 +1,1441 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 121,
+ "title": "Episode 121 – A Constitutional Crisis",
+ "url": "https://historyofthegermans.com/2023/09/121-2/",
+ "published": "2023-09-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "gemeine Kopman"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League whose coordination stalled for eight years during the crisis in Lübeck and which gave itself rules in 1418.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Constitutional crisis of Lübeck",
+     "aliases": [
+      "Constitutional Crisis"
+     ],
+     "type": "EVENT",
+     "description": "Struggle between the patrician Old Council and a New Council with artisans, which paralysed the League.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1405,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Leading Hanseatic city, ruled by a New Council after 1408, under the imperial ban until the patricians returned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1380,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Old Council of Lübeck",
+     "aliases": [
+      "Old Council",
+      "old patrician council",
+      "patrician council"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Patrician majority of the council that went into exile in 1408 and returned with 10 surviving members.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "New Council of Lübeck",
+     "aliases": [
+      "New Council"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Council with artisans, re-elected every two years, that failed for lack of money and royal support.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1408,
+       "end_year": 1408
+      },
+      {
+       "kind": "ended",
+       "start_year": 1416,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Committee of 60",
+     "aliases": [
+      "committee of 60"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Representatives of the boroughs of Lübeck who demanded elections to the council.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1405,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Holstentor",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "City gate of Lübeck built when the League was at its height.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk Town Hall",
+     "aliases": [
+      "town hall of Danzig"
+     ],
+     "type": "ARTIFACT",
+     "description": "Town hall built when the League was at its height.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Artushof and of an artisan uprising in 1416.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1416,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Jacob van Artevelde",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the Flemish cities against princely control.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1337,
+       "end_year": 1345
+      }
+     ]
+    },
+    {
+     "name": "Philip van Artevelde",
+     "aliases": [
+      "his son Philip"
+     ],
+     "type": "PERSON",
+     "description": "Son of Jacob, leader of the Flemish cities in 1381/82.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1381,
+       "end_year": 1382
+      }
+     ]
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Centre of peasant revolts and urban conflicts in the 14th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1280,
+       "end_year": 1382
+      }
+     ]
+    },
+    {
+     "name": "Jacquerie",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "French peasant uprising.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1358,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Étienne Marcel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Rich merchant in Paris who forced the Dauphin to sign the Great Ordinance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1357,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Great Ordinance of 1357",
+     "aliases": [
+      "Great Ordinance of 1357"
+     ],
+     "type": "ARTIFACT",
+     "description": "Document that could have become the Magna Carta of France.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1357,
+       "end_year": 1357
+      }
+     ]
+    },
+    {
+     "name": "Peasants' Revolt",
+     "aliases": [
+      "Peasants’ Revolt in England",
+      "English Peasants’ Revolt"
+     ],
+     "type": "EVENT",
+     "description": "English uprising with religious components.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1381,
+       "end_year": 1381
+      }
+     ]
+    },
+    {
+     "name": "Engelbrekt rebellion",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Swedish uprising that helped to keep the country a separate entity in the Kalmar Union.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1434,
+       "end_year": 1436
+      }
+     ]
+    },
+    {
+     "name": "Kalmar Union",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Union within which Sweden remained a separate entity.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1436
+      }
+     ]
+    },
+    {
+     "name": "Hussites",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bohemian movement that rose against its king in 1419 in the most successful revolt of the age.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Country of the Hussites.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Artushof",
+     "aliases": [
+      "Artushof in Danzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Exclusive merchant association in Gdansk.",
+     "dates": []
+    },
+    {
+     "name": "Great Guild of Tallinn",
+     "aliases": [
+      "Great Guild in Reval",
+      "Great Guild"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Exclusive merchant association in Tallinn.",
+     "dates": []
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Great Guild.",
+     "dates": []
+    },
+    {
+     "name": "Richerzeche",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Exclusive patrician association in Cologne whose power was broken in 1396.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Circle Society",
+     "aliases": [
+      "Circle society",
+      "circle society in Lübeck"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most exclusive patrician society of Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Koplude Kompanye",
+     "aliases": [
+      "company of merchants"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Club founded in Lübeck by newly rich men rejected by the Circle Society.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which artisans gained power in 1396.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Lyskirchen family",
+     "aliases": [
+      "Lyskirchen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cologne dynasty that kept its patrician rank for 500 years.",
+     "dates": []
+    },
+    {
+     "name": "Bernd Pal",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Merchant who did not reach the patrician rank of his forefathers.",
+     "dates": []
+    },
+    {
+     "name": "Hans Selhorst",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Merchant from Hamm who rose to the city council of Tallinn.",
+     "dates": []
+    },
+    {
+     "name": "Hamm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Westphalian town from which Hans Selhorst came.",
+     "dates": []
+    },
+    {
+     "name": "Hinrich Castrop",
+     "aliases": [
+      "Hinrich Castorp"
+     ],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck who came from Dortmund.",
+     "dates": []
+    },
+    {
+     "name": "Dortmund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hometown of Hinrich Castorp and scene of an artisan conflict in 1399.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1399,
+       "end_year": 1399
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose artisans won seats on the council in 1330 after 10 guild masters had been burned in 1301.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1301,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Artisan uprising in Magdeburg",
+     "aliases": [
+      "10 guild masters burned at the stake"
+     ],
+     "type": "EVENT",
+     "description": "Demand for representation that ended with the burning of 10 guild masters.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1301,
+       "end_year": 1301
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City at the crossing of two trade routes, excluded from the League from 1375 to 1380.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1293,
+       "end_year": 1380
+      }
+     ]
+    },
+    {
+     "name": "Uprising of Brunswick",
+     "aliases": [
+      "another uprising occurred in Brunswick"
+     ],
+     "type": "EVENT",
+     "description": "Tax revolt in which the crowd murdered eight councillors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1374,
+       "end_year": 1374
+      }
+     ]
+    },
+    {
+     "name": "Exclusion of Brunswick",
+     "aliases": [
+      "exclusion of Brunswick"
+     ],
+     "type": "EVENT",
+     "description": "Exclusion from the Hanseatic privileges that ended in a compromise.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1375,
+       "end_year": 1380
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke who built the palace of Dankwarderode in Brunswick.",
+     "dates": []
+    },
+    {
+     "name": "Dankwarderode",
+     "aliases": [
+      "great palace of Dankwarderode"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace of Henry the Lion in Brunswick.",
+     "dates": []
+    },
+    {
+     "name": "Via Regia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trade route from Magdeburg to Aachen that passed through Brunswick.",
+     "dates": []
+    },
+    {
+     "name": "Wrocław",
+     "aliases": [
+      "Breslau"
+     ],
+     "type": "LOCATION",
+     "description": "City with an artisan conflict in 1418.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Hinrik Paternostermacher",
+     "aliases": [
+      "Hinrich Paternostermacher"
+     ],
+     "type": "PERSON",
+     "description": "Merchant's son who plotted with the butchers against the council of Lübeck and was executed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1380,
+       "end_year": 1384
+      }
+     ]
+    },
+    {
+     "name": "Stecknitz Canal",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Canal between the Trave and the Elbe that linked the Baltic to the North Sea.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1403,
+       "end_year": 1403
+      }
+     ]
+    },
+    {
+     "name": "Trave River",
+     "aliases": [
+      "Trave"
+     ],
+     "type": "LOCATION",
+     "description": "River of Lübeck linked to the Elbe by the Stecknitz Canal.",
+     "dates": []
+    },
+    {
+     "name": "Elbe River",
+     "aliases": [
+      "Elbe"
+     ],
+     "type": "LOCATION",
+     "description": "River linked to the Trave by the Stecknitz Canal.",
+     "dates": []
+    },
+    {
+     "name": "Victual Brothers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Pirates whose defeat cost Lübeck much money.",
+     "dates": []
+    },
+    {
+     "name": "Rupert of the Palatinate",
+     "aliases": [
+      "King Ruprecht of the Palatinate",
+      "Ruprecht",
+      "king Ruprecht"
+     ],
+     "type": "PERSON",
+     "description": "King who recognised the New Council and then placed Lübeck under the imperial ban.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Imperial Court of Justice",
+     "aliases": [
+      "Reichshofgericht",
+      "Imperial Court"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Court that ruled for the Old Council.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that took over the Hanseatic correspondence and then formed its own committee of 60.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which the Old Council moved and which became the new secretariat.",
+     "dates": []
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that supported the New Council until patrician rule returned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that supported the New Council until patrician rule returned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Jordan Pleskow",
+     "aliases": [
+      "Pleskow"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Old Council and skilled diplomat who cut off the trade of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which Jordan Pleskow claimed the property of the exiles in 1411.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Kontor of Bruges",
+     "aliases": [
+      "Bruges Kontor"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor pressed to join the side of the Old Council.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Grand Master of the Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that placed an embargo on the trade of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "Sigismund",
+      "emperor Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King who demanded 24,000 guilders from the New Council and renewed the imperial ban.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Eric of Pomerania",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of Sweden, Denmark and Norway who seized ships and merchants from Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic Diet of 1418",
+     "aliases": [
+      "one of the largest Hanseatic diets ever"
+     ],
+     "type": "EVENT",
+     "description": "Diet that gave the League rules in 32 articles.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Tohopesaten",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Military alliances between groups of Hanseatic cities.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom shaken by the Peasants' Revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1381,
+       "end_year": 1381
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Holstentor",
+     "predicate": "was built in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "like the Holstentor in Lübeck, the town hall of Danzig"
+    },
+    {
+     "source": "Gdansk Town Hall",
+     "predicate": "was built in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "like the Holstentor in Lübeck, the town hall of Danzig"
+    },
+    {
+     "source": "Jacob van Artevelde",
+     "predicate": "led the cities of",
+     "category": "rule_and_office",
+     "target": "Flanders",
+     "start_year": 1337,
+     "end_year": 1345,
+     "paragraph": 10,
+     "evidence": "first under Jacob van Artevelde in 1337-1345"
+    },
+    {
+     "source": "Philip van Artevelde",
+     "predicate": "led the cities of",
+     "category": "rule_and_office",
+     "target": "Flanders",
+     "start_year": 1381,
+     "end_year": 1382,
+     "paragraph": 10,
+     "evidence": "then his son Philip in 1381/82"
+    },
+    {
+     "source": "Jacob van Artevelde",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip van Artevelde",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "then his son Philip in 1381/82"
+    },
+    {
+     "source": "Étienne Marcel",
+     "predicate": "used",
+     "category": "alliance_and_politics",
+     "target": "Jacquerie",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "used the Jacquerie to force the Dauphin to sign the Great Ordinance of 1357"
+    },
+    {
+     "source": "Étienne Marcel",
+     "predicate": "forced through",
+     "category": "creation",
+     "target": "Great Ordinance of 1357",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 11,
+     "evidence": "used the Jacquerie to force the Dauphin to sign the Great Ordinance of 1357"
+    },
+    {
+     "source": "Engelbrekt rebellion",
+     "predicate": "kept Sweden separate within",
+     "category": "conflict",
+     "target": "Kalmar Union",
+     "start_year": 1434,
+     "end_year": 1436,
+     "paragraph": 12,
+     "evidence": "maintaining the country as a separate entity within the Kalmar Union"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "rose up in",
+     "category": "conflict",
+     "target": "Bohemia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 13,
+     "evidence": "the Hussites in Bohemia, modern-day Czech Republic, who rose up against their king in 1419"
+    },
+    {
+     "source": "Artushof",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Artushof in Danzig, the Great Guild in Reval, the Richerzeche in Cologne"
+    },
+    {
+     "source": "Great Guild of Tallinn",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Artushof in Danzig, the Great Guild in Reval, the Richerzeche in Cologne"
+    },
+    {
+     "source": "Richerzeche",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Artushof in Danzig, the Great Guild in Reval, the Richerzeche in Cologne"
+    },
+    {
+     "source": "Circle Society",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Circle society in Lübeck"
+    },
+    {
+     "source": "Lyskirchen family",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Richerzeche",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "some dynasties like the Lyskirchen sticking it out for 500 years"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Hamm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Hans Selhorst on the other hand had come from Hamm in Westphalia"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Great Guild of Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "He rose to be member of the Great Guild and the city council"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "came from a councillor family of",
+     "category": "family",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Bernd Pal’s father sat on the city council in Lübeck as did his grandfather"
+    },
+    {
+     "source": "Hinrich Castrop",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the legendary Lübeck Bürgermeister was originally from Dortmund"
+    },
+    {
+     "source": "Hinrich Castrop",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Dortmund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the legendary Lübeck Bürgermeister was originally from Dortmund"
+    },
+    {
+     "source": "Koplude Kompanye",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Circle Society",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the rejected nouveaux riches set up their own club, the Koplude Kompanye"
+    },
+    {
+     "source": "Koplude Kompanye",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the rejected nouveaux riches set up their own club, the Koplude Kompanye"
+    },
+    {
+     "source": "Artisan uprising in Magdeburg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 1301,
+     "end_year": 1301,
+     "paragraph": 34,
+     "evidence": "In 1301 the artisans demand more representation in the city council"
+    },
+    {
+     "source": "Uprising of Brunswick",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": 1374,
+     "end_year": 1374,
+     "paragraph": 36,
+     "evidence": "In 1374 another uprising occurred in Brunswick"
+    },
+    {
+     "source": "Uprising of Brunswick",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Exclusion of Brunswick",
+     "start_year": 1374,
+     "end_year": 1375,
+     "paragraph": 36,
+     "evidence": "demanded that the Hanse excluded the city of Brunswick from the Hanse privileges"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Exclusion of Brunswick",
+     "start_year": 1375,
+     "end_year": 1380,
+     "paragraph": 37,
+     "evidence": "That exclusion lasted from 1375 to 1380"
+    },
+    {
+     "source": "Brunswick",
+     "predicate": "was the target of",
+     "category": "conflict",
+     "target": "Exclusion of Brunswick",
+     "start_year": 1375,
+     "end_year": 1380,
+     "paragraph": 37,
+     "evidence": "The city of Brunswick took a serious economic hit"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Dankwarderode",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Henry the Lion who had built his great palace of Dankwarderode here"
+    },
+    {
+     "source": "Dankwarderode",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Henry the Lion who had built his great palace of Dankwarderode here"
+    },
+    {
+     "source": "Via Regia",
+     "predicate": "passed through",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the Via Regia, an east-west connection from Magdeburg to Aachen"
+    },
+    {
+     "source": "Via Regia",
+     "predicate": "started in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the Via Regia, an east-west connection from Magdeburg to Aachen"
+    },
+    {
+     "source": "Hinrik Paternostermacher",
+     "predicate": "plotted against the council of",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": 1380,
+     "end_year": 1384,
+     "paragraph": 41,
+     "evidence": "Hinrik Paternostermacher conspired to topple the city council"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "executed",
+     "category": "conflict",
+     "target": "Hinrik Paternostermacher",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "including Hinrich Paternostermacher were executed"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Victual Brothers",
+     "start_year": 1403,
+     "end_year": 1403,
+     "paragraph": 42,
+     "evidence": "they were fighting the war against the piratical Victual Brothers"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Stecknitz Canal",
+     "start_year": 1403,
+     "end_year": 1403,
+     "paragraph": 42,
+     "evidence": "they were building the Stecknitz Canal that linked the Trave River to the Elbe"
+    },
+    {
+     "source": "Stecknitz Canal",
+     "predicate": "joined",
+     "category": "place",
+     "target": "Trave River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the Stecknitz Canal that linked the Trave River to the Elbe"
+    },
+    {
+     "source": "Stecknitz Canal",
+     "predicate": "joined",
+     "category": "place",
+     "target": "Elbe River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the Stecknitz Canal that linked the Trave River to the Elbe"
+    },
+    {
+     "source": "Committee of 60",
+     "predicate": "challenged the council in",
+     "category": "conflict",
+     "target": "Constitutional crisis of Lübeck",
+     "start_year": 1405,
+     "end_year": 1408,
+     "paragraph": 45,
+     "evidence": "a committee of 60 representatives of the different boroughs"
+    },
+    {
+     "source": "Constitutional crisis of Lübeck",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the conservative majority, 15 out of 23 left the council and the city"
+    },
+    {
+     "source": "New Council of Lübeck",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Old Council of Lübeck",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 47,
+     "evidence": "A new council was formed that allowed for a representation of artisans"
+    },
+    {
+     "source": "New Council of Lübeck",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": 1408,
+     "end_year": 1416,
+     "paragraph": 49,
+     "evidence": "a new more democratic council that controlled the city"
+    },
+    {
+     "source": "Rupert of the Palatinate",
+     "predicate": "recognised",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Ruprecht graciously grants the new council what it wants"
+    },
+    {
+     "source": "Old Council of Lübeck",
+     "predicate": "won its case before",
+     "category": "conflict",
+     "target": "Imperial Court of Justice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the old council then sues them in front of the Reichshofgericht and wins"
+    },
+    {
+     "source": "Imperial Court of Justice",
+     "predicate": "ruled against",
+     "category": "conflict",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "it demands the reestablishment of the old council"
+    },
+    {
+     "source": "Rupert of the Palatinate",
+     "predicate": "placed under the imperial ban",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "He places the whole city into the imperial ban"
+    },
+    {
+     "source": "Brunswick",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Some cities like Brunswick, Cologne, Dortmund had undergone a transformation"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Some cities like Brunswick, Cologne, Dortmund had undergone a transformation"
+    },
+    {
+     "source": "Dortmund",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Some cities like Brunswick, Cologne, Dortmund had undergone a transformation"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "They are now joined by Wismar and Rostock in their support of the New Council"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "They are now joined by Wismar and Rostock in their support of the New Council"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "expelled",
+     "category": "conflict",
+     "target": "Old Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "expelled Lübeck’s Old Council who were staying there at the time"
+    },
+    {
+     "source": "Old Council of Lübeck",
+     "predicate": "moved into exile in",
+     "category": "place",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The old council moved to Lüneburg"
+    },
+    {
+     "source": "Jordan Pleskow",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Old Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "The leader of the Old Council was Jordan Pleskow"
+    },
+    {
+     "source": "Jordan Pleskow",
+     "predicate": "claimed the property of the exiles in",
+     "category": "alliance_and_politics",
+     "target": "Bruges",
+     "start_year": 1411,
+     "end_year": 1411,
+     "paragraph": 57,
+     "evidence": "In 1411 he showed up in Bruges and demanded the return of the property"
+    },
+    {
+     "source": "Kontor of Bruges",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Old Council of Lübeck",
+     "start_year": 1411,
+     "end_year": 1411,
+     "paragraph": 57,
+     "evidence": "the lever that forced the Kontor to join the side of the Old Council"
+    },
+    {
+     "source": "Jordan Pleskow",
+     "predicate": "won the support of",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "convinced the Grand Master of the Teutonic Knights to place an embargo"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "placed an embargo on",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "to place an embargo on all Lübeck trade"
+    },
+    {
+     "source": "New Council of Lübeck",
+     "predicate": "offered money to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Sigismund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "They offered him 6,000 guilders if he was to lift the imperial ban"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "renewed the imperial ban on",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "revoked all imperial privileges for the city of Lübeck and reconfirmed the imperial ban"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "seized ships and merchants of",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "confiscate Lübeck ships and incarcerate Lübeck merchants"
+    },
+    {
+     "source": "Old Council of Lübeck",
+     "predicate": "regained power from",
+     "category": "rule_and_office",
+     "target": "New Council of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "They admitted the 10 surviving members of the Old Council back into the city"
+    },
+    {
+     "source": "Constitutional crisis of Lübeck",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Hanseatic Diet of 1418",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 64,
+     "evidence": "urged its members to rethink the association"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Hanseatic Diet of 1418",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 65,
+     "evidence": "They came together in one of the largest Hanseatic diets ever, in 1418"
+    },
+    {
+     "source": "Hanseatic Diet of 1418",
+     "predicate": "rejected the military plans of",
+     "category": "alliance_and_politics",
+     "target": "Lübeck",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 70,
+     "evidence": "That the Hanseatic diet rejected"
+    },
+    {
+     "source": "Tohopesaten",
+     "predicate": "were alliances within",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "cities came together in such alliances, called Tohopesaten"
+    },
+    {
+     "source": "Peasants' Revolt",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of England",
+     "start_year": 1381,
+     "end_year": 1381,
+     "paragraph": 11,
+     "evidence": "let’s not forget the Peasants’ Revolt in England in 1381"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "stayed out of the artisan conflict in",
+     "category": "conflict",
+     "target": "Wrocław",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 39,
+     "evidence": "the Hanse did not get involved in the following conflicts between artisans and patricians"
+    }
+   ]
+  }
+ ]
+}

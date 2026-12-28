@@ -1,0 +1,872 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 120,
+ "title": "Episode 120 – Money, Money, Money",
+ "url": "https://historyofthegermans.com/2023/09/120-2/",
+ "published": "2023-09-14",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Trading network that shared information, trust and the Middle Low German language and lent money without banks.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1472
+      }
+     ]
+    },
+    {
+     "name": "Middle Low German",
+     "aliases": [
+      "Low German"
+     ],
+     "type": "ARTIFACT",
+     "description": "Written and spoken language of the Hanseatic merchants, developed from Old Saxon and later replaced by High German.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1600
+      }
+     ]
+    },
+    {
+     "name": "Luther Bible",
+     "aliases": [
+      "Luther’s Bible"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bible translation that helped High German to replace Low German in the north.",
+     "dates": []
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Translator of the Bible used by the Protestant preachers.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose dialect and silver mark dominated the Hanseatic world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1449
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic Diet",
+     "aliases": [
+      "Hanseatic diets"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly that changed its records from Latin to Middle Low German in 1369 and banned credit eight times.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1447
+      }
+     ]
+    },
+    {
+     "name": "Ludovico Baglioni",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Florentine who co-founded the first bank of the Hanseatic world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Gerardo Bueri",
+     "aliases": [
+      "Bueri"
+     ],
+     "type": "PERSON",
+     "description": "Florentine associate of the Medici who co-founded the first bank of the Hanseatic world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      },
+      {
+       "kind": "death",
+       "start_year": 1449,
+       "end_year": 1449
+      }
+     ]
+    },
+    {
+     "name": "Baglioni-Bueri bank",
+     "aliases": [
+      "the bank"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First bank of the Hanseatic world, closed on the death of Bueri.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1410,
+       "end_year": 1410
+      },
+      {
+       "kind": "ended",
+       "start_year": 1449,
+       "end_year": 1449
+      }
+     ]
+    },
+    {
+     "name": "Medici",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Banking house whose associates tested the northern market.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City from which the first bankers of the Hanseatic world came.",
+     "dates": []
+    },
+    {
+     "name": "Godeman von Buren",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hamburg merchant who led a failed attempt at a bank.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1472,
+       "end_year": 1472
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose merchants tried to run a bank until 1472.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1472
+      }
+     ]
+    },
+    {
+     "name": "Bernd Pal",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Merchant in Tallinn whose trade is used to explain bills of exchange and bearer bonds.",
+     "dates": []
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which Bernd Pal stayed while his goods travelled.",
+     "dates": []
+    },
+    {
+     "name": "Hans Selhorst",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Merchant in Tallinn who borrowed from other merchants to buy a representative house.",
+     "dates": []
+    },
+    {
+     "name": "Great Guild of Tallinn",
+     "aliases": [
+      "Great Guild"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Guild of the leading merchants of Tallinn.",
+     "dates": []
+    },
+    {
+     "name": "Tommaso Portinari",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Main representative of the Medici Bank in Bruges.",
+     "dates": []
+    },
+    {
+     "name": "Paul Beneke",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Privateer who robbed Tommaso Portinari.",
+     "dates": []
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Financial centre of Northern Europe, thrown into crisis by the cash order of 1399.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1399,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Hildebrand Veckinghusen",
+     "aliases": [
+      "Veckinghusen"
+     ],
+     "type": "PERSON",
+     "description": "Ambitious merchant in Bruges who overreached himself and went to debtors' prison in 1422.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Veckinghusen archive",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Archive of 12 account books and 600 letters of a merchant family, part of the UN World Heritage.",
+     "dates": []
+    },
+    {
+     "name": "Kontor of Bruges",
+     "aliases": [
+      "Hanse Kontor in Bruges",
+      "Kontor in Bruges"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor that asked the diet to ban credit during the currency crisis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1401,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with which Veckinghusen traded.",
+     "dates": []
+    },
+    {
+     "name": "Stuart Jenks",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who explained the bans on borrowing in the 1980s.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1980,
+       "end_year": 1980
+      }
+     ]
+    },
+    {
+     "name": "Ban on credit in Flanders",
+     "aliases": [
+      "official ban on borrowing",
+      "bans on borrowing"
+     ],
+     "type": "EVENT",
+     "description": "Ban on the use of credit in Bruges, first issued in 1401 and repeated until 1447.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1401,
+       "end_year": 1447
+      }
+     ]
+    },
+    {
+     "name": "Philip the Bold",
+     "aliases": [
+      "duke of Burgundy"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy who demanded cash payment for all deals in Bruges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1399,
+       "end_year": 1401
+      }
+     ]
+    },
+    {
+     "name": "Cash order of 1399",
+     "aliases": [
+      "all transactions had to be made in cash"
+     ],
+     "type": "EVENT",
+     "description": "Order that all deals in Bruges be settled in coin, which led to a meltdown of the financial system.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1399,
+       "end_year": 1399
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy to which Bruges and Flanders belonged.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1399,
+       "end_year": 1399
+      }
+     ]
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County that was part of the duchy of Burgundy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1399,
+       "end_year": 1399
+      }
+     ]
+    },
+    {
+     "name": "Wendish Monetary Union",
+     "aliases": [
+      "Münzverein",
+      "Münzverein of the Wendish cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Currency club of the Wendish cities that set rules for the silver content of the mark.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Member of the currency club of the Wendish cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Member of the currency club of the Wendish cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Peace of Stralsund",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peace after which the Wendish cities formed their currency club.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck mark",
+     "aliases": [
+      "silver mark of Lübeck",
+      "mark of Lübeck"
+     ],
+     "type": "ARTIFACT",
+     "description": "Silver coin that served as the main reference currency of the Baltic.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom with a single stable currency, great rival of the League in the 15th century.",
+     "dates": []
+    },
+    {
+     "name": "Worshipful Company of Goldsmiths",
+     "aliases": [
+      "Goldsmiths’ Company"
+     ],
+     "type": "ORGANIZATION",
+     "description": "London guild that has taken part in the yearly check of English coins since the 12th century.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hanseatic League",
+     "predicate": "used",
+     "category": "other",
+     "target": "Middle Low German",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "all spoke the same language – Middle Low German"
+    },
+    {
+     "source": "Hanseatic Diet",
+     "predicate": "adopted for its records",
+     "category": "other",
+     "target": "Middle Low German",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 11,
+     "evidence": "the recesses of the Hanseatic diet changed from Latin to Middle Low German in 1369"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "shaped the leading dialect of",
+     "category": "other",
+     "target": "Middle Low German",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Lübeck, thanks to its role within the Hanse managed to dominate"
+    },
+    {
+     "source": "Luther Bible",
+     "predicate": "helped to displace",
+     "category": "other",
+     "target": "Middle Low German",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "replaced by High German spoken by the Protestant preachers who used Luther’s Bible"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "translated",
+     "category": "creation",
+     "target": "Luther Bible",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "the Protestant preachers who used Luther’s Bible"
+    },
+    {
+     "source": "Ludovico Baglioni",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Baglioni-Bueri bank",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 15,
+     "evidence": "two Florentines, Ludovico Baglioni and Gerardo Bueri founded one in 1410"
+    },
+    {
+     "source": "Gerardo Bueri",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Baglioni-Bueri bank",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 15,
+     "evidence": "two Florentines, Ludovico Baglioni and Gerardo Bueri founded one in 1410"
+    },
+    {
+     "source": "Ludovico Baglioni",
+     "predicate": "was an associate of",
+     "category": "membership",
+     "target": "Medici",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "They were associates of the Medici"
+    },
+    {
+     "source": "Gerardo Bueri",
+     "predicate": "was an associate of",
+     "category": "membership",
+     "target": "Medici",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "They were associates of the Medici"
+    },
+    {
+     "source": "Ludovico Baglioni",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "two Florentines, Ludovico Baglioni and Gerardo Bueri founded one in 1410"
+    },
+    {
+     "source": "Gerardo Bueri",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "two Florentines, Ludovico Baglioni and Gerardo Bueri founded one in 1410"
+    },
+    {
+     "source": "Baglioni-Bueri bank",
+     "predicate": "was the first bank of",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 15,
+     "evidence": "There weren’t even any banks in the Hanse before two Florentines"
+    },
+    {
+     "source": "Godeman von Buren",
+     "predicate": "led bankers from",
+     "category": "other",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": 1472,
+     "paragraph": 15,
+     "evidence": "a group of Hamburg merchants led by Godeman von Buren tried again"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "was a merchant in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Take our friend Bernd Pal, the merchant from Tallinn we met last week"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "was a merchant in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "our other Tallinn trader, the ambitious Hans Selhorst"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Great Guild of Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "his new status as a member of the Great Guild"
+    },
+    {
+     "source": "Tommaso Portinari",
+     "predicate": "represented",
+     "category": "rule_and_office",
+     "target": "Medici",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Tommaso Portinari, main representative of the Medici Bank in Bruges"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "robbed",
+     "category": "conflict",
+     "target": "Tommaso Portinari",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The victim of the privateer Paul Beneke was a banker, Tommaso Portinari"
+    },
+    {
+     "source": "Medici",
+     "predicate": "had a bank in",
+     "category": "place",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "main representative of the Medici Bank in Bruges"
+    },
+    {
+     "source": "Veckinghusen archive",
+     "predicate": "documented the career of",
+     "category": "other",
+     "target": "Hildebrand Veckinghusen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "They trace the career of Hildebrand Veckinghusen"
+    },
+    {
+     "source": "Hildebrand Veckinghusen",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Kontor of Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He had based himself in the Hanse Kontor in Bruges"
+    },
+    {
+     "source": "Hildebrand Veckinghusen",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Venice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "down into Southern Germany and even Venice"
+    },
+    {
+     "source": "Hanseatic Diet",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Ban on credit in Flanders",
+     "start_year": 1401,
+     "end_year": 1447,
+     "paragraph": 41,
+     "evidence": "there were explicit decisions by the Hanseatic Diet banning the use of credit"
+    },
+    {
+     "source": "Ban on credit in Flanders",
+     "predicate": "applied to",
+     "category": "rule_and_office",
+     "target": "Bruges",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 43,
+     "evidence": "The first official ban on borrowing was issued in 1401 and applied specifically to Bruges"
+    },
+    {
+     "source": "Kontor of Bruges",
+     "predicate": "asked for",
+     "category": "alliance_and_politics",
+     "target": "Ban on credit in Flanders",
+     "start_year": 1401,
+     "end_year": 1401,
+     "paragraph": 63,
+     "evidence": "asks for them to ban the use of credit in Flanders"
+    },
+    {
+     "source": "Stuart Jenks",
+     "predicate": "explained",
+     "category": "other",
+     "target": "Ban on credit in Flanders",
+     "start_year": 1980,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "until the 1980s when Stuart Jenks took a close look at the background"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The duke of Burgundy was Philip the Bold, a man much engaged in war"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "ordered",
+     "category": "rule_and_office",
+     "target": "Cash order of 1399",
+     "start_year": 1399,
+     "end_year": 1399,
+     "paragraph": 50,
+     "evidence": "He ordered that from now on all transactions had to be made in cash"
+    },
+    {
+     "source": "Cash order of 1399",
+     "predicate": "ruined trade in",
+     "category": "other",
+     "target": "Bruges",
+     "start_year": 1399,
+     "end_year": 1399,
+     "paragraph": 58,
+     "evidence": "the financial system in medieval Bruges went into meltdown"
+    },
+    {
+     "source": "Cash order of 1399",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Ban on credit in Flanders",
+     "start_year": 1399,
+     "end_year": 1401,
+     "paragraph": 59,
+     "evidence": "So, this is the background to the Hanse ban on borrowing"
+    },
+    {
+     "source": "Flanders",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bruges, like the rest of Flanders was part of the duchy of Burgundy"
+    },
+    {
+     "source": "Bruges",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Bruges, like the rest of Flanders was part of the duchy of Burgundy"
+    },
+    {
+     "source": "Wendish Monetary Union",
+     "predicate": "was formed after",
+     "category": "other",
+     "target": "Peace of Stralsund",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 71,
+     "evidence": "This was formed immediately after the Peace of Stralsund"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Wendish Monetary Union",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 71,
+     "evidence": "included Lübeck, Hamburg, Wismar and Lüneburg"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Wendish Monetary Union",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 71,
+     "evidence": "included Lübeck, Hamburg, Wismar and Lüneburg"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Wendish Monetary Union",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 71,
+     "evidence": "included Lübeck, Hamburg, Wismar and Lüneburg"
+    },
+    {
+     "source": "Lüneburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Wendish Monetary Union",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 71,
+     "evidence": "included Lübeck, Hamburg, Wismar and Lüneburg"
+    },
+    {
+     "source": "Wendish Monetary Union",
+     "predicate": "regulated",
+     "category": "rule_and_office",
+     "target": "Lübeck mark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "They committed to rules about the minimum silver content in the mark"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "minted",
+     "category": "creation",
+     "target": "Lübeck mark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The silver mark of Lübeck was a key reference currency"
+    },
+    {
+     "source": "Worshipful Company of Goldsmiths",
+     "predicate": "checked the coinage of",
+     "category": "rule_and_office",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "the Royal Mint and the Worshipful Company of Goldsmiths"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "England, the great rival of the League in the 15th century"
+    }
+   ]
+  }
+ ]
+}

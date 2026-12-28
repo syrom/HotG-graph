@@ -1,0 +1,849 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 119,
+ "title": "Episode 119 – What was the Hansa",
+ "url": "https://historyofthegermans.com/2023/09/119-2/",
+ "published": "2023-09-08",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansa",
+      "Hansa Teutonica",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Loose network of merchants and cities without capital, seal, membership list or founding treaty, whose nature historians still debate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "king Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "King of England who asked what the Hansa was.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Reply of the Hansa to Edward IV",
+     "aliases": [
+      "The answer he got"
+     ],
+     "type": "ARTIFACT",
+     "description": "Statement of 1469 that calls the Hansa a firm alliance of cities for successful trade and protection against pirates.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "London Steelyard",
+     "aliases": [
+      "Steelyard"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor whose representatives had to explain the Hansa to the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Kontor of Bruges",
+     "aliases": [
+      "Bruges"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor of the League in a leading trading centre.",
+     "dates": []
+    },
+    {
+     "name": "Bryggen",
+     "aliases": [
+      "Bergen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor of the League in Norway.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Yard",
+     "aliases": [
+      "Novgorod"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor of the League in Russia.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic Diet",
+     "aliases": [
+      "Hansetag",
+      "Hanseatic diets"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly attended by a few dozen cities at best, whose decisions were not binding.",
+     "dates": []
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venetians"
+     ],
+     "type": "LOCATION",
+     "description": "Maritime republic with a trading empire in the Mediterranean, contrasted with the Hansa.",
+     "dates": []
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoese"
+     ],
+     "type": "LOCATION",
+     "description": "Maritime republic with a trading empire in the Mediterranean and rival of Venice.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which the Medici moved from trade to princely rule.",
+     "dates": []
+    },
+    {
+     "name": "Medici",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Trading and banking family that came to rule Florence.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of the Circle and the Greverade bank, hometown of Bernd Pal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1437,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic archive of Lübeck",
+     "aliases": [
+      "Hanseatic archive"
+     ],
+     "type": "ARTIFACT",
+     "description": "Archive moved to East Germany and the Soviet Union and returned to Lübeck in the early 1990s.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1990,
+       "end_year": 1990
+      }
+     ]
+    },
+    {
+     "name": "Andrus Ansip",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Prime minister of Estonia who called the European Union a new Hansa.",
+     "dates": []
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Country whose entry into the European Union was celebrated as a new Hansa.",
+     "dates": []
+    },
+    {
+     "name": "European Union",
+     "aliases": [
+      "EU"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Union presented as a successor of the Hansa.",
+     "dates": []
+    },
+    {
+     "name": "Carsten Jahnke",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who described the Hansa as a network.",
+     "dates": []
+    },
+    {
+     "name": "Justyna Wubs-Mrozewicz",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian of the Hansa and co-editor of The Hanse in Medieval and Early Modern Europe.",
+     "dates": []
+    },
+    {
+     "name": "David Abulafia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian and author on whom the network theory in the episode relies.",
+     "dates": []
+    },
+    {
+     "name": "Bernd Pal",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mid-level merchant from Lübeck who worked in Tallinn and left 1,506 Lübeck mark.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1437,
+       "end_year": 1437
+      },
+      {
+       "kind": "death",
+       "start_year": 1503,
+       "end_year": 1503
+      }
+     ]
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "City in which Bernd Pal was apprenticed and spent most of his career.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1444,
+       "end_year": 1503
+      }
+     ]
+    },
+    {
+     "name": "Society of the Black Heads",
+     "aliases": [
+      "Black Heads",
+      "Schwarzenhäupter"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Association of unmarried merchants in Tallinn.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1460
+      }
+     ]
+    },
+    {
+     "name": "Great Guild of Tallinn",
+     "aliases": [
+      "Great Guild"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Guild of married, successful merchants to which Bernd Pal was never admitted.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Grote",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "City councillor of Lübeck represented by Bernd Pal in Tallinn.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1454,
+       "end_year": 1454
+      }
+     ]
+    },
+    {
+     "name": "Fraternity of St. Anthony",
+     "aliases": [
+      "fraternity of St. Anthony",
+      "confraternity of St. Anthony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchant fraternity in Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Fraternity of St. Lawrence",
+     "aliases": [
+      "Saint Laurent",
+      "St. Laurentius"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchant fraternity in Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Hinrich Greverade II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Head of a merchant family, partner of Bernd Pal and founder of one of the earliest banks of the Hanseatic world.",
+     "dates": []
+    },
+    {
+     "name": "Greverade family",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Large and successful clan of merchants in Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Bernd Pal spent a season.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1457,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "Narva",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Port on Bernd Pal's trade routes.",
+     "dates": []
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city in which Bernd Pal had partners.",
+     "dates": []
+    },
+    {
+     "name": "Artushof",
+     "aliases": [
+      "Artushof in Danzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Famous merchant association in Gdansk.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Artushof.",
+     "dates": []
+    },
+    {
+     "name": "Circle Society",
+     "aliases": [
+      "the Circle in Lübeck"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most exclusive merchant association in Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Hans Selhorst",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Merchant and city councillor of Tallinn who left 8,177 Lübeck mark.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City dependent on trade with England, to which a war with England could be fatal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1469,
+       "end_year": 1469
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City dependent on trade with England.",
+     "dates": []
+    },
+    {
+     "name": "Merchant Adventurers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English merchants whose presence in the Baltic divided the Hanseatic cities.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Edward IV of England",
+     "predicate": "questioned",
+     "category": "alliance_and_politics",
+     "target": "London Steelyard",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 2,
+     "evidence": "the question king Edward IV asked the representatives of the Steelyard in 1469"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "answered with",
+     "category": "creation",
+     "target": "Reply of the Hansa to Edward IV",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 3,
+     "evidence": "The answer he got was not very satisfactory"
+    },
+    {
+     "source": "Reply of the Hansa to Edward IV",
+     "predicate": "described",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": 1469,
+     "end_year": 1469,
+     "paragraph": 6,
+     "evidence": "a firm alliance of many cities, towns and communities"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "their Kontors, which were embedded into the trading centres of Bruges, London, Bergen and Novgorod"
+    },
+    {
+     "source": "Kontor of Bruges",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "their Kontors, which were embedded into the trading centres of Bruges, London, Bergen and Novgorod"
+    },
+    {
+     "source": "Bryggen",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "their Kontors, which were embedded into the trading centres of Bruges, London, Bergen and Novgorod"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "was a Kontor of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "their Kontors, which were embedded into the trading centres of Bruges, London, Bergen and Novgorod"
+    },
+    {
+     "source": "Hanseatic Diet",
+     "predicate": "was the assembly of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Even the Hanseatic diets were only attended by a few dozen cities at best"
+    },
+    {
+     "source": "Venice",
+     "predicate": "competed with",
+     "category": "conflict",
+     "target": "Genoa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The Venetians would attack a Genoese galley with the same fury as a Muslim one"
+    },
+    {
+     "source": "Medici",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "gradually transitioning to princely rulers, like the Medici in Florence"
+    },
+    {
+     "source": "Hanseatic archive of Lübeck",
+     "predicate": "was returned to",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1990,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "The archives returned to Lübeck in the early 1990s"
+    },
+    {
+     "source": "Andrus Ansip",
+     "predicate": "was prime minister of",
+     "category": "rule_and_office",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Andrus Ansip, prime minister of Estonia celebrated"
+    },
+    {
+     "source": "Andrus Ansip",
+     "predicate": "compared to the Hansa",
+     "category": "other",
+     "target": "European Union",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the EU is a new Hansa"
+    },
+    {
+     "source": "Carsten Jahnke",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "I rely here mainly on Carsten Jahnke, Justyna Wubs-Mrozewicz and David Abulafia"
+    },
+    {
+     "source": "Justyna Wubs-Mrozewicz",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "I rely here mainly on Carsten Jahnke, Justyna Wubs-Mrozewicz and David Abulafia"
+    },
+    {
+     "source": "David Abulafia",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "I rely here mainly on Carsten Jahnke, Justyna Wubs-Mrozewicz and David Abulafia"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "though he was originally from Lübeck"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "was apprenticed in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": 1444,
+     "end_year": 1444,
+     "paragraph": 43,
+     "evidence": "he moved to Tallinn to be apprenticed to a merchant in Tallinn"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "was admitted to",
+     "category": "membership",
+     "target": "Society of the Black Heads",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 44,
+     "evidence": "In 1454 he gets admitted to the society of the Black Heads"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "was treasurer of",
+     "category": "rule_and_office",
+     "target": "Society of the Black Heads",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "He is made treasurer of the society of Black Heads"
+    },
+    {
+     "source": "Society of the Black Heads",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "those who had been born and bred in Tallinn as well as foreign merchants"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "represented",
+     "category": "alliance_and_politics",
+     "target": "Thomas Grote",
+     "start_year": 1454,
+     "end_year": 1454,
+     "paragraph": 46,
+     "evidence": "He is appointed as the representative of Thomas Grote"
+    },
+    {
+     "source": "Thomas Grote",
+     "predicate": "was a city councillor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Thomas Grote, a member of the city council in Lübeck"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "spent a season in",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": 1457,
+     "end_year": 1457,
+     "paragraph": 47,
+     "evidence": "Three years later he goes to Novgorod for a season"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Fraternity of St. Anthony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he is admitted to the fraternity of St. Anthony and that of Saint Laurent"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Fraternity of St. Lawrence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he is admitted to the fraternity of St. Anthony and that of Saint Laurent"
+    },
+    {
+     "source": "Fraternity of St. Anthony",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Bernd Pal returns to Lübeck where he quickly gains a foothold"
+    },
+    {
+     "source": "Fraternity of St. Lawrence",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Bernd Pal returns to Lübeck where he quickly gains a foothold"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "was not admitted to",
+     "category": "membership",
+     "target": "Great Guild of Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Because he remained unmarried, he cannot be admitted to the Great Guild"
+    },
+    {
+     "source": "Great Guild of Tallinn",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "he cannot be admitted to the Great Guild, the natural progression for a successful merchant"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "ran a company with",
+     "category": "alliance_and_politics",
+     "target": "Hinrich Greverade II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Bernd Pal had a merchant company with Hinrich Greverade II"
+    },
+    {
+     "source": "Hinrich Greverade II",
+     "predicate": "was head of",
+     "category": "family",
+     "target": "Greverade family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Hinrich Greverade II the head of that family group"
+    },
+    {
+     "source": "Greverade family",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the Greverade family in Lübeck"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Narva",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "This company traded herring and silver between Lübeck, Tallinn and Narva"
+    },
+    {
+     "source": "Bernd Pal",
+     "predicate": "had associates in",
+     "category": "other",
+     "target": "Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "smaller numbers in Danzig, Stockholm, Novgorod, Bergen op Zoom and Antwerp"
+    },
+    {
+     "source": "Artushof",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the Artushof in Danzig and my personal favourite, the Circle in Lübeck"
+    },
+    {
+     "source": "Circle Society",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the Artushof in Danzig and my personal favourite, the Circle in Lübeck"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "was a city councillor of",
+     "category": "rule_and_office",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "Hans Selhorst who did make it all the way into the city council"
+    },
+    {
+     "source": "Hans Selhorst",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Great Guild of Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "became a major player in the Great Guild and all the other societies"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "ending with Cologne or Bremen leaving the League"
+    },
+    {
+     "source": "Bremen",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "ending with Cologne or Bremen leaving the League"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "the Merchant Adventurers breaking the rules of the game in the Baltic"
+    }
+   ]
+  }
+ ]
+}

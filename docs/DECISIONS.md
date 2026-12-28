@@ -21,7 +21,30 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 17. **No family tree for now.** The transcripts give too few family links, and the main dynasties are easy to look up elsewhere.
 18. **Season 9 was read by Perplexity Computer, not by the extraction model.** The model service completed one section of episode 164 and then refused further calls for lack of credit. Perplexity Computer read the other sections and wrote the notes in `seasons/09/notes/`. `model` and `section_models` in each extraction file name the source. The program checks every quote against the transcript.
 19. **Names in season 9 were merged by hand.** The program joins only identical names, and `overrides.json` holds the rest. Different wordings of one fact, often from different episodes, are joined with `same_relation`.
-20. **Clear slips in the podcast are corrected.** The quotes stay as spoken. See the list below.
+20. **Clear slips in the podcast are corrected.** The quotes stay as spoken. See the lists below.
+21. **Season 6 was made like season 9.** The model service again refused calls for lack of credit, so Perplexity Computer read all 19 episodes. Points 18 and 19 apply, with the notes in `seasons/06/notes/`.
+22. **Very long paragraphs are split.** Episode 113 has a paragraph of 3,343 words that also thanks supporters, so point 12 would have removed most of the episode. `corpus.py` cuts paragraphs over 500 words at sentence ends before it filters. Seasons 8 and 9 have no paragraph that long.
+
+## Judgements in season 6
+
+Conflicts and open points:
+
+| Subject | In the podcast | In the graph |
+|---|---|---|
+| Olaf yard in Novgorod | 111 corrects the origin of the name given in 109 | named after Olaf II of Norway |
+| Embargo against Norway | 1284 (113), 1285 (126) | 1284 to 1285 |
+| Crisis in Lübeck | 1405 to 1416 (121), 1406 to 1418 (122) | 1405 to 1418 |
+| Reply of the League to Edward IV | 1468 (109), 1469 (118, 119), once 1479 (118) | 1469 |
+| Luther at the Diet of Worms | 1522 (123), 1521 is correct | no year |
+| Sack of Antwerp | 1576, once 1574 (125) | 1576 |
+| Bernd Pal | born 1437, but "32" in 1477 (119) | born 1437 |
+| Albrecht II of Mecklenburg | still active in 1389 (118), historically died in 1379 | as in the podcast |
+| Klaus Störtebecker | beheaded in 1401 by legend, active until 1413 (118) | active 1400 to 1413, the execution marked as legend |
+| Barbarossa's charter for Hamburg, 1189 | a forgery | described as such |
+
+Assumed to be the same: "Eric Ploughpenny" (110) and Eric IV of Denmark (115), "Hans Benecke" (127) and Paul Beneke (118), Livonian Sword Brothers and Livonian Brothers of the Sword, "Council of the Realm" (124) and the Danish royal council, "St. Mary of the Germans" (109) and St. Mary's Church in Visby (118). "Hartwich" (110) and "Hartwig" (126) of Stade are one entry, because the podcast treats them as one man. Historically, two archbishops of that name are mixed.
+
+Some names and years are not in the transcripts and were supplied from general knowledge: Louis II of Flanders (117), Count's Feud (124), Buddenbrook House (124), Altarpiece of Kalanti (127), the start of the Danish-Hanseatic War in 1426 (the podcast gives its length and end), and descriptive names for other events. The Wendish Monetary Union is dated 1370, because it was formed "immediately after" the Peace of Stralsund. The coup in Bremen is dated 1366, because it followed the uprising of September 1365.
 
 ## Judgements in season 9
 
@@ -57,6 +80,16 @@ Some names are not in the transcripts and were supplied from general knowledge: 
 | Extracted years found literally in the episode | 573 of 608; the other 35 were worked out from the wording |
 
 An AI assistant labelled the test set, before seeing the model output for those sections, and read the 60 relations. Two sections are a small sample, and no historian has reviewed the results.
+
+## Quality checks for season 6
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| 60 random relations read against the transcripts | all supported, a few loosely worded |
+| Entities and relations missed | not measured, no test set |
+
+As for season 9, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
 
 ## Quality checks for season 9
 

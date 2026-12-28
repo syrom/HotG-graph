@@ -1,0 +1,1491 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 116,
+ "title": "Episode 116 – War with Denmark (Part 2)",
+ "url": "https://historyofthegermans.com/2023/08/116-2/",
+ "published": "2023-08-17",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansa",
+      "Hansards",
+      "the League",
+      "the league"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that became a serious European power through its victory over Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Valdemar IV of Denmark",
+     "aliases": [
+      "Waldemar Atterdag",
+      "Waldemar Dawn",
+      "King Waldemar",
+      "Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "King who rebuilt Denmark during a reign of 35 years, won the first war and fled before the second.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1340,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom rebuilt by Valdemar IV and defeated by the Hanseatic League in 1369.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1340,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City from which the fleet of 1362 sailed and in which the Hansetag of 1366 met.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the war of 1362 and at first hesitated over the blockade of 1367.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the war of 1362, nominally subject to the duke of Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the war of 1362, nominally subject to the duke of Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the war of 1362.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Stralsund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which the peace with Denmark was negotiated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Greifswald",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the war of 1362.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Anklam",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Pomeranian city that joined the war of 1362.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Demmin",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Pomeranian city that joined the war of 1362.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that had to be threatened with exclusion to respect the blockade of 1367.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Visby",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hanseatic city on Gotland that drove out the Danes in the winter of 1361/62.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1361,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Strategic island taken by Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Öland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island added to Danish rule by Valdemar IV.",
+     "dates": []
+    },
+    {
+     "name": "Øresund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sound whose tolls and castles were fought over by Denmark and the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Scania",
+     "aliases": [
+      "Skåne"
+     ],
+     "type": "LOCATION",
+     "description": "Region with the herring market, retaken by Valdemar IV, then conquered by Albrecht of Sweden and returned to Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "First Danish-Hanseatic War",
+     "aliases": [
+      "War with Denmark",
+      "1362 campaign",
+      "first war against Waldemar"
+     ],
+     "type": "EVENT",
+     "description": "Failed campaign of the Wendish and Pomeranian cities against Denmark.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Second Danish-Hanseatic War",
+     "aliases": [
+      "second naval campaign of the Hanseatic League"
+     ],
+     "type": "EVENT",
+     "description": "Successful campaign of the Cologne Confederation against Denmark.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1368,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Siege of Helsingborg",
+     "aliases": [
+      "siege of Helsingborg"
+     ],
+     "type": "EVENT",
+     "description": "Siege of 12 weeks that ended when Valdemar IV captured 12 Hanseatic ships.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Helsingborg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fortress on the eastern shore of the Øresund, site of the defeat of 1362.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Copenhagen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City taken and flattened by the Hanseatic fleet on 16 June 1368.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Malmö",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle on the Øresund handed to the League for 15 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Skanör-Falsterbo",
+     "aliases": [
+      "Skanör",
+      "Falsterbo"
+     ],
+     "type": "LOCATION",
+     "description": "Two castles and herring market handed to the League for 15 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Johann Wittenborg",
+     "aliases": [
+      "Wittenborg"
+     ],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck who led the fleet of 1362 at the age of 41 and was beheaded for the defeat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order that joined both alliances against Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Kampen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Dutch trading city on the IJssel that broke the blockade of 1362 and joined the alliance of 1367.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Bay of Bourgneuf",
+     "aliases": [
+      "Bourgneuf"
+     ],
+     "type": "LOCATION",
+     "description": "Source of the salt that Kampen brought to Scania.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "counts of Holstein",
+      "Holsteiners",
+      "Holsteins"
+     ],
+     "type": "LOCATION",
+     "description": "County whose rulers fought Valdemar IV and wanted land in Jutland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Jutland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Danish peninsula taken by the counts of Holstein and the Danish rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that left the Hanseatic fleet without support in 1362 and changed its king in 1364.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Magnus IV of Sweden",
+     "aliases": [
+      "king Magnus of Sweden",
+      "king Magnus",
+      "Magnus"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden who failed to send the promised army and was driven from the throne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Albrecht II of Mecklenburg",
+     "aliases": [
+      "duke Albrecht of Mecklenburg",
+      "Albrecht II",
+      "Duke of Mecklenburg"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Mecklenburg who put his son on the Swedish throne.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1329,
+       "end_year": null
+      },
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Mecklenburg",
+     "aliases": [
+      "Albrecht of Mecklenburg",
+      "King Albrecht of Sweden",
+      "Albrecht III"
+     ],
+     "type": "PERSON",
+     "description": "Son of duke Albrecht II who became king of Sweden in 1364 and conquered Scania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1364,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Euphemia of Sweden",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Swedish wife of duke Albrecht II of Mecklenburg.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Mecklenburg",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht II who married the elder daughter of Valdemar IV.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht IV of Mecklenburg",
+     "aliases": [
+      "Albrecht, this one taking the number IV"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of both Albrecht II of Mecklenburg and Valdemar IV.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Mecklenburg",
+     "aliases": [
+      "Mecklenburg",
+      "Mecklenburgers"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose dynasty threatened to dominate the Baltic after the defeat of Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1329,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Haakon VI of Norway",
+     "aliases": [
+      "Haakon VI",
+      "Haakon"
+     ],
+     "type": "PERSON",
+     "description": "King of Norway and only ally of Valdemar IV, his father-in-law.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that gave in to the Dutch cities almost at once.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Denmark",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Younger daughter of Valdemar IV and wife of Haakon VI of Norway.",
+     "dates": []
+    },
+    {
+     "name": "Hansetag of 1366",
+     "aliases": [
+      "full Hansetag in Lübeck"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that placed the Kontors under the control of the cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1366,
+       "end_year": 1366
+      }
+     ]
+    },
+    {
+     "name": "Hansetag of Cologne",
+     "aliases": [
+      "general Hansetag in Cologne",
+      "Tagfahrt"
+     ],
+     "type": "EVENT",
+     "description": "Assembly of 1367, the only one held in Cologne, at which the league of cities against Denmark was formed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that hosted a Hansetag only once, in 1367.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Cologne Confederation",
+     "aliases": [
+      "Confederation of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of cities formed in 1367 against Valdemar IV and prolonged until 1385.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1367,
+       "end_year": 1367
+      },
+      {
+       "kind": "ended",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Amsterdam",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City founded in 1300 or 1306, pilgrimage site of a holy host, which attended the Hansetag of Cologne.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1300,
+       "end_year": 1306
+      },
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Brun Warendorp",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck who led the Hanseatic fleet of 1368.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Hiddensee",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island off which the Hanseatic fleet gathered in April 1368.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1368,
+       "end_year": 1368
+      }
+     ]
+    },
+    {
+     "name": "Henning von Putbus",
+     "aliases": [
+      "Putbus"
+     ],
+     "type": "PERSON",
+     "description": "Lord of Rügen who led the Danish council and saved Denmark by dividing its enemies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Rügen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Baltic island ruled by Henning von Putbus.",
+     "dates": []
+    },
+    {
+     "name": "Danish royal council",
+     "aliases": [
+      "Danish council"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Council that sued for peace in 1369 in the absence of the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1369,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Peace of Stralsund",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peace that gave the League free trade in Denmark, four castles on the Øresund and a say in the election of the Danish king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Gerhard III of Holstein-Rendsburg",
+     "aliases": [
+      "Count Gerhard of Holstein",
+      "mighty count Gerhard"
+     ],
+     "type": "PERSON",
+     "description": "Count against whom the League supported Valdemar in 1340.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1340,
+       "end_year": 1340
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Waldemar’s objective throughout his 35-year reign was to rebuild the kingdom of Denmark"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "He had taken over the strategic island of Gotland and had captured the Hanseatic city of Visby"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "He had taken over the strategic island of Gotland and had captured the Hanseatic city"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "expanded Danish rule to",
+     "category": "rule_and_office",
+     "target": "Öland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "He had expanded Danish rule into Öland and Gotland"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Lüneburg",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Stralsund",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Greifswald",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Anklam",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Demmin",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 16,
+     "evidence": "Lübeck, Hamburg, Rostock, Wismar, Lüneburg, Stralsund, Greifswald as well as Anklam and Demmin"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "joined the alliance in",
+     "category": "alliance_and_politics",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 17,
+     "evidence": "Even the Grand Master of the Teutonic Knights signed up to the alliance"
+    },
+    {
+     "source": "Kampen",
+     "predicate": "broke the blockade in",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 20,
+     "evidence": "saw no reason to toe the line laid down by Lübeck"
+    },
+    {
+     "source": "Kampen",
+     "predicate": "brought salt from",
+     "category": "other",
+     "target": "Bay of Bourgneuf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Kampen traders kept bringing the salt of Bourgneuf to Skåne"
+    },
+    {
+     "source": "Kampen",
+     "predicate": "brought salt to",
+     "category": "other",
+     "target": "Scania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Kampen traders kept bringing the salt of Bourgneuf to Skåne"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "promised an attack on",
+     "category": "conflict",
+     "target": "Jutland",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 21,
+     "evidence": "Only the count of Holstein still promised to attack Jutland"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "led the fleet in",
+     "category": "participation",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 22,
+     "evidence": "The expedition is led by a merchant, the Bürgermeister of Lübeck, Johann Wittenborg"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 22,
+     "evidence": "the Bürgermeister of Lübeck, Johann Wittenborg"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": null,
+     "end_year": 1364,
+     "paragraph": 39,
+     "evidence": "he finds that king Magnus of Sweden too had softened in his determination"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "broke his promise of support to",
+     "category": "alliance_and_politics",
+     "target": "Johann Wittenborg",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 40,
+     "evidence": "the Swedes did not show, leaving Johann Wittenborg carrying the can"
+    },
+    {
+     "source": "Visby",
+     "predicate": "drove out the occupiers from",
+     "category": "conflict",
+     "target": "Kingdom of Denmark",
+     "start_year": 1361,
+     "end_year": 1362,
+     "paragraph": 39,
+     "evidence": "Visby had thrown out the Danes in the winter of 1361/62"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "commanded",
+     "category": "participation",
+     "target": "Siege of Helsingborg",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 41,
+     "evidence": "commenced a traditional siege of Helsingborg"
+    },
+    {
+     "source": "Siege of Helsingborg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Helsingborg",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 41,
+     "evidence": "commenced a traditional siege of Helsingborg"
+    },
+    {
+     "source": "Siege of Helsingborg",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 42,
+     "evidence": "That put an inglorious end to this first military expedition of the Hanseatic League"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "captured Hanseatic ships at",
+     "category": "conflict",
+     "target": "Siege of Helsingborg",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 41,
+     "evidence": "captured 12 of the precious vessels laden with supplies and weapons"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "signed an armistice with",
+     "category": "alliance_and_politics",
+     "target": "Valdemar IV of Denmark",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 42,
+     "evidence": "Johann Wittenborg signed an onerous armistice with Waldemar"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "beheaded",
+     "category": "conflict",
+     "target": "Johann Wittenborg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "He was beheaded “pour encourager les autres”"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Hansetag of 1366",
+     "start_year": 1366,
+     "end_year": 1366,
+     "paragraph": 46,
+     "evidence": "In 1366 the cities got together in another assembly, a full Hansetag in Lübeck"
+    },
+    {
+     "source": "Hansetag of 1366",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1366,
+     "end_year": 1366,
+     "paragraph": 46,
+     "evidence": "a full Hansetag in Lübeck and fundamentally reorganised the Kontors"
+    },
+    {
+     "source": "Albrecht III of Mecklenburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": 1364,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "in 1364 he had managed to put his son, Albrecht III on the throne of Sweden"
+    },
+    {
+     "source": "Albrecht III of Mecklenburg",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Magnus IV of Sweden",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 52,
+     "evidence": "Albrecht of Mecklenburg had replaced the unreliable Magnus on the throne of Sweden"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Hansetag of Cologne",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 55,
+     "evidence": "In 1367 the representatives of the Hanseatic cities gathered for a general Hansetag in Cologne"
+    },
+    {
+     "source": "Hansetag of Cologne",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 55,
+     "evidence": "The first and only time a Hansetag took place in Cologne"
+    },
+    {
+     "source": "Kampen",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Hansetag of Cologne",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 57,
+     "evidence": "The Dutch cities, including Kampen that spearheaded the smuggling of contraband"
+    },
+    {
+     "source": "Amsterdam",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Hansetag of Cologne",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 57,
+     "evidence": "undying bread was none other than the city of Amsterdam"
+    },
+    {
+     "source": "Hansetag of Cologne",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Cologne Confederation",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 61,
+     "evidence": "What they ended up with now would become known as the Cologne Confederation"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "threatened with exclusion",
+     "category": "conflict",
+     "target": "Bremen",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 59,
+     "evidence": "The negotiators had to resort to the threat of Verhansung"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "threatened with exclusion",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 59,
+     "evidence": "The negotiators had to resort to the threat of Verhansung"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "joined the alliance of",
+     "category": "alliance_and_politics",
+     "target": "Cologne Confederation",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 65,
+     "evidence": "The Teutonic Knights signed up as well"
+    },
+    {
+     "source": "Cologne Confederation",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Second Danish-Hanseatic War",
+     "start_year": 1368,
+     "end_year": 1370,
+     "paragraph": 101,
+     "evidence": "The Confederation of Cologne had forged them together into an entity"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Valdemar IV of Denmark",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 66,
+     "evidence": "that sided with Waldemar was Haakon VI, king of Norway and son-in-law of Waldemar"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Haakon VI, king of Norway and son-in-law of Waldemar"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Haakon had married Margaret, Waldemar’s younger daughter"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Haakon had married Margaret, Waldemar’s younger daughter"
+    },
+    {
+     "source": "Henry of Mecklenburg",
+     "predicate": "married a daughter of",
+     "category": "family",
+     "target": "Valdemar IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "The elder one was married to Henry of Mecklenburg"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Jutland",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 70,
+     "evidence": "The counts of Holstein and the Danish insurrectionists took Jutland"
+    },
+    {
+     "source": "Albrecht III of Mecklenburg",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Scania",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 70,
+     "evidence": "King Albrecht of Sweden reconquered Skåne"
+    },
+    {
+     "source": "Brun Warendorp",
+     "predicate": "led the fleet in",
+     "category": "participation",
+     "target": "Second Danish-Hanseatic War",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 71,
+     "evidence": "The Hanseatic fleet, led by Lübeck’s new Bürgermeister, Brun Warendorp"
+    },
+    {
+     "source": "Brun Warendorp",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 71,
+     "evidence": "led by Lübeck’s new Bürgermeister, Brun Warendorp"
+    },
+    {
+     "source": "Brun Warendorp",
+     "predicate": "gathered the fleet at",
+     "category": "place",
+     "target": "Hiddensee",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 71,
+     "evidence": "at the Gellen off the island of Hiddensee"
+    },
+    {
+     "source": "Brun Warendorp",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Copenhagen",
+     "start_year": 1368,
+     "end_year": 1368,
+     "paragraph": 71,
+     "evidence": "The city fell on June 16th"
+    },
+    {
+     "source": "Henning von Putbus",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Danish royal council",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 73,
+     "evidence": "a delegation of the Danish royal council led by Henning von Putbus"
+    },
+    {
+     "source": "Henning von Putbus",
+     "predicate": "was lord of",
+     "category": "rule_and_office",
+     "target": "Rügen",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 73,
+     "evidence": "Henning von Putbus, the lord of the island of Rügen"
+    },
+    {
+     "source": "Henning von Putbus",
+     "predicate": "negotiated",
+     "category": "participation",
+     "target": "Peace of Stralsund",
+     "start_year": 1369,
+     "end_year": 1370,
+     "paragraph": 96,
+     "evidence": "Putbus arrived with 25 of Denmark’s most important nobles in Stralsund"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of Stralsund",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 101,
+     "evidence": "the Mecklenburger had to accept the Peace of Stralsund shows how much the power of the Hanse"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "was negotiated in",
+     "category": "place",
+     "target": "Stralsund",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 96,
+     "evidence": "in Stralsund to sit down for final negotiations"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Second Danish-Hanseatic War",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 73,
+     "evidence": "came to Stralsund to sue for peace"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "gave the League the castle of",
+     "category": "rule_and_office",
+     "target": "Helsingborg",
+     "start_year": 1370,
+     "end_year": 1385,
+     "paragraph": 92,
+     "evidence": "Helsingborg, Malmö, Skanör and Falsterbo for a period of 15 years"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "gave the League the castle of",
+     "category": "rule_and_office",
+     "target": "Malmö",
+     "start_year": 1370,
+     "end_year": 1385,
+     "paragraph": 92,
+     "evidence": "Helsingborg, Malmö, Skanör and Falsterbo for a period of 15 years"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "gave the League the castles of",
+     "category": "rule_and_office",
+     "target": "Skanör-Falsterbo",
+     "start_year": 1370,
+     "end_year": 1385,
+     "paragraph": 92,
+     "evidence": "Helsingborg, Malmö, Skanör and Falsterbo for a period of 15 years"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "granted the League a share of the tolls in",
+     "category": "rule_and_office",
+     "target": "Øresund",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 92,
+     "evidence": "to keep 2/3rd of the toll on all shipping going through the Øresund"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "returned to Denmark",
+     "category": "rule_and_office",
+     "target": "Scania",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 93,
+     "evidence": "Even Skåne, at this point occupied by Albrecht of Mecklenburg"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "supported Valdemar IV against",
+     "category": "alliance_and_politics",
+     "target": "Gerhard III of Holstein-Rendsburg",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 81,
+     "evidence": "in 1340 the Hanse supported Waldemar against the mighty Count Gerhard of Holstein"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Mecklenburg",
+     "start_year": 1329,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "Albrecht II had been duke of Mecklenburg since 1329"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was overlord of",
+     "category": "rule_and_office",
+     "target": "Rostock",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "made him the theoretical overlord of Rostock and Wismar"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was overlord of",
+     "category": "rule_and_office",
+     "target": "Wismar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "made him the theoretical overlord of Rostock and Wismar"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Euphemia of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "He had married Euphemia of Sweden"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht III of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "he had managed to put his son, Albrecht III on the throne of Sweden"
+    },
+    {
+     "source": "Albrecht II of Mecklenburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "Albrecht II then married another one of his sons, Henry"
+    },
+    {
+     "source": "Henry of Mecklenburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht IV of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "they had a son, confusingly also called Albrecht, this one taking the number IV"
+    }
+   ]
+  }
+ ]
+}
