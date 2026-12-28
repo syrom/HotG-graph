@@ -1,0 +1,1336 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 237,
+ "title": "Episode 237 - From the Treaty of Madrid to the Sack of Rome (1527)",
+ "url": "https://historyofthegermans.com/2026/05/sacco/",
+ "published": "2026-05-14",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "Charles V",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Victor of Pavia who failed to bring in the harvest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1535
+      }
+     ]
+    },
+    {
+     "name": "Francis I of France",
+     "aliases": [
+      "François I",
+      "François"
+     ],
+     "type": "PERSON",
+     "description": "Captive king who broke his oath.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Battle of Pavia",
+     "aliases": [
+      "battle of Pavia"
+     ],
+     "type": "EVENT",
+     "description": "Worst French defeat since Agincourt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Charles de Lannoy",
+     "aliases": [
+      "Charles de Lannoy",
+      "Lannoy"
+     ],
+     "type": "PERSON",
+     "description": "Victorious general and jailor of François.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Henry VIII of England",
+     "aliases": [
+      "Henry VIII",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Ally who joined the League of Cognac in the end.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Louise of Savoy",
+     "aliases": [
+      "Louise of Savoy",
+      "Louise"
+     ],
+     "type": "PERSON",
+     "description": "Mother of François and regent of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Geoffrey Parker",
+     "aliases": [
+      "Geoffrey Parker"
+     ],
+     "type": "PERSON",
+     "description": "Biographer of Charles V.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "duchy of Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Land that Charles demanded and never received.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Eleanor of Austria",
+     "aliases": [
+      "Eleanor"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Charles, married to François.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Madrid",
+     "aliases": [
+      "Madrid"
+     ],
+     "type": "LOCATION",
+     "description": "City where François was held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Madrid",
+     "aliases": [
+      "Treaty of Madrid"
+     ],
+     "type": "ARTIFACT",
+     "description": "Agreement that François never kept.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Francis III of Brittany, Dauphin",
+     "aliases": [
+      "his two sons, François and Henry"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of François, held as a hostage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Henry II of France",
+     "aliases": [
+      "Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Son of François, held as a hostage, later king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom with a strong sense of cohesion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "War of the League of Cognac",
+     "aliases": [
+      "War of the League of Cognac"
+     ],
+     "type": "EVENT",
+     "description": "Peak of atrocities in the Italian Wars.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1526,
+       "end_year": 1530
+      }
+     ]
+    },
+    {
+     "name": "League of Cognac",
+     "aliases": [
+      "League of Cognac"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance of France and the Italian states against Charles.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "Member of the alliance against Charles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1530
+      }
+     ]
+    },
+    {
+     "name": "Francesco II Sforza",
+     "aliases": [
+      "Francesco Sforza"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Milan who turned against Charles.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1535,
+       "end_year": 1535
+      },
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy turned into a poorhouse.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1535
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement VII",
+     "aliases": [
+      "Clement VII",
+      "Clement"
+     ],
+     "type": "PERSON",
+     "description": "Medici pope who fled to the Castel Sant'Angelo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Medici family",
+     "aliases": [
+      "Medici"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family thrown out of Florence once more.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Republic of Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "type": "LOCATION",
+     "description": "City that became a republic again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Thomas Wolsey",
+     "aliases": [
+      "Cardinal Wolsey"
+     ],
+     "type": "PERSON",
+     "description": "Adviser who feared the power of the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Mary I of England",
+     "aliases": [
+      "Henry’s daughter Mary"
+     ],
+     "type": "PERSON",
+     "description": "Princess whose engagement was cancelled.",
+     "dates": []
+    },
+    {
+     "name": "Italian Wars",
+     "aliases": [
+      "Italian Wars"
+     ],
+     "type": "EVENT",
+     "description": "Conflict of more than sixty years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1494,
+       "end_year": 1559
+      }
+     ]
+    },
+    {
+     "name": "The Italian Wars 1494–1559",
+     "aliases": [
+      "The Italian Wars 1494–1559"
+     ],
+     "type": "ARTIFACT",
+     "description": "Book on the wars.",
+     "dates": []
+    },
+    {
+     "name": "Michael Mallett",
+     "aliases": [
+      "Michael Mallett"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the Italian Wars.",
+     "dates": []
+    },
+    {
+     "name": "Christine Shaw",
+     "aliases": [
+      "Christine Shaw"
+     ],
+     "type": "PERSON",
+     "description": "Historian of the Italian Wars.",
+     "dates": []
+    },
+    {
+     "name": "Spanish Tercios",
+     "aliases": [
+      "Tercios"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Professional soldiers of the Spanish crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Landsknechte",
+     "aliases": [
+      "Landsknechte"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unpaid troops who sacked Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ferdinand I",
+     "aliases": [
+      "Ferdinand"
+     ],
+     "type": "PERSON",
+     "description": "Brother who sent an army to Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Georg von Frundsberg",
+     "aliases": [
+      "Georg von Frundsberg",
+      "Frundsberg"
+     ],
+     "type": "PERSON",
+     "description": "Commander who suffered a stroke before his men.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1528,
+       "end_year": 1528
+      },
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Charles of Bourbon",
+     "aliases": [
+      "Charles of Bourbon",
+      "Bourbon"
+     ],
+     "type": "PERSON",
+     "description": "Commander killed at the walls of the Vatican.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1527,
+       "end_year": 1527
+      },
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Sack of Rome (1527)",
+     "aliases": [
+      "Sack of Rome",
+      "Sacco di Roma"
+     ],
+     "type": "EVENT",
+     "description": "Plunder that lasted more than a year.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1527,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City that lost thousands of people.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Benvenuto Cellini",
+     "aliases": [
+      "Benvenuto Cellini",
+      "Cellini"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor who claimed to have killed Bourbon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Philibert of Orange",
+     "aliases": [
+      "prince of Orange"
+     ],
+     "type": "PERSON",
+     "description": "Second-in-command, defender of Naples.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1503,
+       "end_year": 1503
+      },
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Francesco Guicciardini",
+     "aliases": [
+      "Francesco Guicciardini"
+     ],
+     "type": "PERSON",
+     "description": "Historian who described the sack.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castel Sant’Angelo"
+     ],
+     "type": "ARTIFACT",
+     "description": "Refuge of the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Villa Farnesina",
+     "aliases": [
+      "Villa Farnesina"
+     ],
+     "type": "ARTIFACT",
+     "description": "Villa with graffiti of the Landsknechte.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1528,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Raphael",
+     "aliases": [
+      "Raphael"
+     ],
+     "type": "PERSON",
+     "description": "Painter of the frescoes in the Farnesina.",
+     "dates": []
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "Papal States"
+     ],
+     "type": "LOCATION",
+     "description": "Lands that fell back to local strongmen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Andrea Doria",
+     "aliases": [
+      "Andrea Doria",
+      "Doria"
+     ],
+     "type": "PERSON",
+     "description": "Genoese admiral who changed sides.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoa"
+     ],
+     "type": "LOCATION",
+     "description": "Free republic on the side of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Odet de Lautrec",
+     "aliases": [
+      "general Lautrec"
+     ],
+     "type": "PERSON",
+     "description": "French general who died before Naples.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1528,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Siege of Naples (1528)",
+     "aliases": [
+      "French troops now encircled the city"
+     ],
+     "type": "EVENT",
+     "description": "Siege that ended with a French surrender.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1528,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "kingdom of Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom claimed by France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Peace of Cambrai",
+     "aliases": [
+      "The two ladies agreed"
+     ],
+     "type": "ARTIFACT",
+     "description": "Peace made by Louise of Savoy and Margaret of Austria.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1529,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "Margaret of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Aunt of Charles, who made the peace.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1529,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Battle of Mohács",
+     "aliases": [
+      "destroyed the Hungarian army at Mohács"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Hungary by the Ottomans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Sultan Suleiman I",
+     "aliases": [
+      "Suleiman the Magnificent"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who came up the Balkans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    },
+    {
+     "name": "Louis II of Hungary",
+     "aliases": [
+      "king Louis II",
+      "Louis"
+     ],
+     "type": "PERSON",
+     "description": "King killed at Mohács.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1526,
+       "end_year": 1526
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles de Lannoy",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 10,
+     "evidence": "a letter from Charles de Lannoy, the victorious general"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 8,
+     "evidence": "the king of France had become his prisoner"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "held captive",
+     "category": "conflict",
+     "target": "Francis I of France",
+     "start_year": 1525,
+     "end_year": 1526,
+     "paragraph": 12,
+     "evidence": "With the French king under his control"
+    },
+    {
+     "source": "Louise of Savoy",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 18,
+     "evidence": "the mother of François I and regent of France"
+    },
+    {
+     "source": "Louise of Savoy",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Francis I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the mother of François I and regent of France"
+    },
+    {
+     "source": "Geoffrey Parker",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Charles V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Geoffrey Parker attributes this harsh response to Charles’ rudeness"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "claimed",
+     "category": "conflict",
+     "target": "Duchy of Burgundy",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 15,
+     "evidence": "specifically the duchy of Burgundy and the cities of Picardie"
+    },
+    {
+     "source": "Charles de Lannoy",
+     "predicate": "took to Madrid",
+     "category": "conflict",
+     "target": "Francis I of France",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 22,
+     "evidence": "conveyed François to Madrid, against his explicit orders"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "was held captive in",
+     "category": "conflict",
+     "target": "Madrid",
+     "start_year": 1525,
+     "end_year": 1526,
+     "paragraph": 22,
+     "evidence": "conveyed François to Madrid, against his explicit orders"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Madrid",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 27,
+     "evidence": "Charles and François swore on the Treaty of Madrid"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "agreed",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Madrid",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 27,
+     "evidence": "Charles and François swore on the Treaty of Madrid"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "broke",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Madrid",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 28,
+     "evidence": "he had no intention of adhering to any of the provisions"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Francis III of Brittany, Dauphin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "he handed over his two sons, François and Henry"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry II of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "François tried again and so did his son Henry II"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "held captive",
+     "category": "conflict",
+     "target": "Henry II of France",
+     "start_year": 1526,
+     "end_year": 1529,
+     "paragraph": 27,
+     "evidence": "he handed over his two sons, François and Henry"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "held captive",
+     "category": "conflict",
+     "target": "Francis III of Brittany, Dauphin",
+     "start_year": 1526,
+     "end_year": 1529,
+     "paragraph": 27,
+     "evidence": "he handed over his two sons, François and Henry"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "League of Cognac",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 33,
+     "evidence": "he instead joined the league of the Italian states"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "League of Cognac",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 31,
+     "evidence": "Venice and the Papacy had already been in an alliance against Charles"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "League of Cognac",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 31,
+     "evidence": "Venice and the Papacy had already been in an alliance against Charles"
+    },
+    {
+     "source": "Francesco II Sforza",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "League of Cognac",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 31,
+     "evidence": "A surprise participant was Francesco Sforza, the duke of Milan"
+    },
+    {
+     "source": "Henry VIII of England",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "League of Cognac",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Henry VIII had now joined the League of Cognac"
+    },
+    {
+     "source": "League of Cognac",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "War of the League of Cognac",
+     "start_year": 1526,
+     "end_year": 1530,
+     "paragraph": 40,
+     "evidence": "The League of Cognac had begun operations in 1526"
+    },
+    {
+     "source": "War of the League of Cognac",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Italian Wars",
+     "start_year": 1526,
+     "end_year": 1530,
+     "paragraph": 35,
+     "evidence": "the peak of atrocities in this sixty-plus-year conflict"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "cancelled the engagement with",
+     "category": "family",
+     "target": "Mary I of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Charles cancelled the planned marriage to Henry’s daughter Mary"
+    },
+    {
+     "source": "Michael Mallett",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "The Italian Wars 1494–1559",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "“The Italian Wars 1494–1559” by Michael Mallett and Christine Shaw"
+    },
+    {
+     "source": "Christine Shaw",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "The Italian Wars 1494–1559",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "“The Italian Wars 1494–1559” by Michael Mallett and Christine Shaw"
+    },
+    {
+     "source": "Francesco II Sforza",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "A surprise participant was Francesco Sforza, the duke of Milan"
+    },
+    {
+     "source": "Emperor Ferdinand I",
+     "predicate": "sent",
+     "category": "conflict",
+     "target": "Landsknechte",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 40,
+     "evidence": "sent an army of Landsknechte, once again under Georg von Frundsberg"
+    },
+    {
+     "source": "Georg von Frundsberg",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Landsknechte",
+     "start_year": 1526,
+     "end_year": 1527,
+     "paragraph": 40,
+     "evidence": "sent an army of Landsknechte, once again under Georg von Frundsberg"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "quarrelled with",
+     "category": "conflict",
+     "target": "Pope Clement VII",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 43,
+     "evidence": "the defection of pope Clement VII had enraged the emperor most"
+    },
+    {
+     "source": "Landsknechte",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Sack of Rome (1527)",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 45,
+     "evidence": "They arrived before the gates of Rome on May 6, 1527"
+    },
+    {
+     "source": "Spanish Tercios",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Sack of Rome (1527)",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 41,
+     "evidence": "The Spanish Tercios and the Landsknechte who had fought at Pavia"
+    },
+    {
+     "source": "Sack of Rome (1527)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 46,
+     "evidence": "did we take the city of Rome by storm"
+    },
+    {
+     "source": "Charles of Bourbon",
+     "predicate": "died in",
+     "category": "conflict",
+     "target": "Sack of Rome (1527)",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 46,
+     "evidence": "was killed during the first attack on the walls of the Vatican"
+    },
+    {
+     "source": "Benvenuto Cellini",
+     "predicate": "claimed to have killed",
+     "category": "conflict",
+     "target": "Charles of Bourbon",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 46,
+     "evidence": "claimed to have killed the duke"
+    },
+    {
+     "source": "Philibert of Orange",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Sack of Rome (1527)",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 46,
+     "evidence": "injured the second-in-command, the prince of Orange"
+    },
+    {
+     "source": "Francesco Guicciardini",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Sack of Rome (1527)",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 47,
+     "evidence": "Francesco Guicciardini, the historian who had been in Rome at the time"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Castel Sant'Angelo",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 51,
+     "evidence": "Pope Clement VII had fled to the Castel Sant’Angelo"
+    },
+    {
+     "source": "Raphael",
+     "predicate": "painted frescoes in",
+     "category": "creation",
+     "target": "Villa Farnesina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the Villa Farnesina in Trastevere to see the Raphael frescoes"
+    },
+    {
+     "source": "Sack of Rome (1527)",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "War of the League of Cognac",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 39,
+     "evidence": "which culminated in the Sack of Rome of 1527"
+    },
+    {
+     "source": "Republic of Florence",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Medici family",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 54,
+     "evidence": "Florence once more threw out his family and became a republic"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "Medici family",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the Medici pope Clement VII"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mohács",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 52,
+     "evidence": "destroyed the Hungarian army at Mohács and killed king Louis II"
+    },
+    {
+     "source": "Louis II of Hungary",
+     "predicate": "died in",
+     "category": "conflict",
+     "target": "Battle of Mohács",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 52,
+     "evidence": "destroyed the Hungarian army at Mohács and killed king Louis II"
+    },
+    {
+     "source": "Andrea Doria",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Genoa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Doria had taken Genoa, which cut the imperial forces"
+    },
+    {
+     "source": "Odet de Lautrec",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Siege of Naples (1528)",
+     "start_year": 1528,
+     "end_year": 1528,
+     "paragraph": 58,
+     "evidence": "he helped ferry French troops under general Lautrec"
+    },
+    {
+     "source": "Philibert of Orange",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "Siege of Naples (1528)",
+     "start_year": 1528,
+     "end_year": 1528,
+     "paragraph": 58,
+     "evidence": "left in the hands of the 25-year-old prince of Orange"
+    },
+    {
+     "source": "Andrea Doria",
+     "predicate": "changed sides to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Charles V",
+     "start_year": 1528,
+     "end_year": 1528,
+     "paragraph": 60,
+     "evidence": "convinced the admiral to join the imperial side"
+    },
+    {
+     "source": "Louise of Savoy",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Peace of Cambrai",
+     "start_year": 1529,
+     "end_year": 1529,
+     "paragraph": 61,
+     "evidence": "It came down to the two most formidable ladies of the period"
+    },
+    {
+     "source": "Margaret of Austria",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Peace of Cambrai",
+     "start_year": 1529,
+     "end_year": 1529,
+     "paragraph": 61,
+     "evidence": "It came down to the two most formidable ladies of the period"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "gave up",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Naples",
+     "start_year": 1529,
+     "end_year": 1529,
+     "paragraph": 61,
+     "evidence": "François would give up his claims on Milan and Naples"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "gave up",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Burgundy",
+     "start_year": 1529,
+     "end_year": 1529,
+     "paragraph": 61,
+     "evidence": "Charles renounced his claims on the duchy of Burgundy"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eleanor of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "All that was sealed by François’ marriage to Charles’ sister Eleanor"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": 1535,
+     "end_year": 1535,
+     "paragraph": 62,
+     "evidence": "Francesco Sforza died and Charles became duke of Milan"
+    }
+   ]
+  }
+ ]
+}

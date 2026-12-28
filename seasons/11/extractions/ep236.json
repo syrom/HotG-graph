@@ -1,0 +1,1318 @@
+{
+ "season": 11,
+ "season_title": "The Fall and Rise of the House of Habsburg",
+ "episode": 236,
+ "title": "Episode 236 - Emperor Charles V (1520-1555) - The Battle of Pavia",
+ "url": "https://historyofthegermans.com/2026/05/pavia/",
+ "published": "2026-05-07",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "Charles V",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Emperor with most titles and a disjointed empire.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1500,
+       "end_year": 1500
+      },
+      {
+       "kind": "activity",
+       "start_year": 1518,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Henry VIII of England",
+     "aliases": [
+      "Henry VIII",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King who dreamt of a second Agincourt.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1491,
+       "end_year": 1491
+      },
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Francis I of France",
+     "aliases": [
+      "François I",
+      "François"
+     ],
+     "type": "PERSON",
+     "description": "King of France, captured at Pavia.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1494,
+       "end_year": 1494
+      },
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Sultan Suleiman I",
+     "aliases": [
+      "Suleiman the Magnificent",
+      "Suleiman"
+     ],
+     "type": "PERSON",
+     "description": "Most powerful of the four monarchs.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1494,
+       "end_year": 1494
+      },
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottoman Empire",
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Largest, richest and most tightly controlled empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "House of Tudor",
+     "aliases": [
+      "Tudors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that emerged from the Wars of the Roses.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Wolsey",
+     "aliases": [
+      "Cardinal Wolsey",
+      "Wolsey"
+     ],
+     "type": "PERSON",
+     "description": "Lord Chancellor who preferred diplomacy.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1515,
+       "end_year": 1515
+      },
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Antoine Duprat",
+     "aliases": [
+      "Antoine Duprat",
+      "Duprat"
+     ],
+     "type": "PERSON",
+     "description": "Tutor and chancellor of François I.",
+     "dates": []
+    },
+    {
+     "name": "Mercurino Gattinara",
+     "aliases": [
+      "Mercurino Arborio, the marchese of Gattinara",
+      "Gattinara"
+     ],
+     "type": "PERSON",
+     "description": "Adviser who argued for war to win reputation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1518,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Ibrahim Pasha",
+     "aliases": [
+      "Ibrahim Pasha",
+      "Ibrahim"
+     ],
+     "type": "PERSON",
+     "description": "Grand vizier and closest friend of Suleiman.",
+     "dates": []
+    },
+    {
+     "name": "Pope Adrian VI",
+     "aliases": [
+      "Adrian of Utrecht"
+     ],
+     "type": "PERSON",
+     "description": "Old tutor of Charles and pope.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "William of Croy, lord of Chièvres",
+     "aliases": [
+      "William of Chièvres",
+      "lord of Chièvres",
+      "Chièvres"
+     ],
+     "type": "PERSON",
+     "description": "Councillor who died during the Diet of Worms.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Austria",
+     "aliases": [
+      "Margaret of Austria",
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Aunt of Charles, who urged restraint.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Treaty of London",
+     "aliases": [
+      "Treaty of London"
+     ],
+     "type": "ARTIFACT",
+     "description": "Pact of 20 powers for eternal peace.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1518,
+       "end_year": 1518
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo X",
+     "aliases": [
+      "Leo X"
+     ],
+     "type": "PERSON",
+     "description": "Pope who swapped sides very often.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1518,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Gustav Vasa",
+     "aliases": [
+      "Gustav Vasa"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Kalmar Union",
+     "aliases": [
+      "Kalmar Union"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Union that ended in 1523.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1523,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Robert de la Marck",
+     "aliases": [
+      "Robert de la Marck"
+     ],
+     "type": "PERSON",
+     "description": "Count paid by François to attack the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Navarre",
+     "aliases": [
+      "Navarre"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that attacked the Spanish side.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Diet of Worms (1521)",
+     "aliases": [
+      "Diet of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Diet with the famous words of Luther.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Monk about to blow up the Catholic religion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Siege of Belgrade (1521)",
+     "aliases": [
+      "they opted for Belgrade"
+     ],
+     "type": "EVENT",
+     "description": "Fall of the bulwark after three weeks.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Siege of Belgrade",
+     "aliases": [
+      "This valiant siege"
+     ],
+     "type": "EVENT",
+     "description": "Last great victory over the Ottomans, in 1456.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1456,
+       "end_year": 1456
+      }
+     ]
+    },
+    {
+     "name": "Belgrade",
+     "aliases": [
+      "Belgrade"
+     ],
+     "type": "LOCATION",
+     "description": "Great bulwark against the Ottomans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1456,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "John Hunyadi",
+     "aliases": [
+      "János Hunyadi"
+     ],
+     "type": "PERSON",
+     "description": "Defender of Belgrade in 1456.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1456,
+       "end_year": 1456
+      }
+     ]
+    },
+    {
+     "name": "Sultan Mehmed II",
+     "aliases": [
+      "Mehmed the Conqueror"
+     ],
+     "type": "PERSON",
+     "description": "Sultan pushed back in 1456.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1456,
+       "end_year": 1456
+      }
+     ]
+    },
+    {
+     "name": "Knights Hospitaller",
+     "aliases": [
+      "Knights Hospitaller"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order attacked in Rhodes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Prospero Colonna",
+     "aliases": [
+      "Prospero Colonna"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the imperial forces.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Battle of Bicocca",
+     "aliases": [
+      "a rerun of Marignano"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Swiss mercenaries near Milan.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Swiss mercenaries",
+     "aliases": [
+      "Swiss mercenaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Troops in the service of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Landsknechte",
+     "aliases": [
+      "Landsknechte"
+     ],
+     "type": "ORGANIZATION",
+     "description": "German troops of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan",
+      "duchy of Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Key territory for a connected empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Francesco II Sforza",
+     "aliases": [
+      "the last of the Sforzas, Francesco",
+      "Francesco"
+     ],
+     "type": "PERSON",
+     "description": "Puppet duke of Milan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoa"
+     ],
+     "type": "LOCATION",
+     "description": "City that submitted to the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1522,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Charles of Bourbon",
+     "aliases": [
+      "Charles of Bourbon",
+      "Charles de Bourbon",
+      "Bourbon"
+     ],
+     "type": "PERSON",
+     "description": "Prince of the blood who went over to the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1515,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Suzanne de Bourbon",
+     "aliases": [
+      "Suzanne de Bourbon",
+      "Suzanne"
+     ],
+     "type": "PERSON",
+     "description": "Rich heiress whose lands the crown claimed.",
+     "dates": []
+    },
+    {
+     "name": "Louise of Savoy",
+     "aliases": [
+      "his mother"
+     ],
+     "type": "PERSON",
+     "description": "Mother of François, who saw a legal loophole.",
+     "dates": []
+    },
+    {
+     "name": "Great Enterprise",
+     "aliases": [
+      "the Great Enterprise"
+     ],
+     "type": "EVENT",
+     "description": "Plan for a simultaneous invasion of France.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1521,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Mary I of England",
+     "aliases": [
+      "Henry VIII’s daughter Mary"
+     ],
+     "type": "PERSON",
+     "description": "Princess promised to Charles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Siege of Marseille",
+     "aliases": [
+      "besieged Marseille"
+     ],
+     "type": "EVENT",
+     "description": "Failed campaign in Provence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1524,
+       "end_year": 1524
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement VII",
+     "aliases": [
+      "Clement VII"
+     ],
+     "type": "PERSON",
+     "description": "Medici pope who changed over to François.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1523,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Battle of Pavia",
+     "aliases": [
+      "Battle of Pavia"
+     ],
+     "type": "EVENT",
+     "description": "Victory that shifted the balance of power.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "Compact city with solid walls.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1524,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Georg von Frundsberg",
+     "aliases": [
+      "Georg von Frundsberg",
+      "Frundsberg"
+     ],
+     "type": "PERSON",
+     "description": "Leader of 15,000 Landsknechte.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ferdinand I",
+     "aliases": [
+      "Charles’ brother Ferdinand"
+     ],
+     "type": "PERSON",
+     "description": "Brother who recruited the relief force.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Charles de Lannoy",
+     "aliases": [
+      "Charles de Lannoy"
+     ],
+     "type": "PERSON",
+     "description": "Commander at Pavia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Giovanni delle Bande Nere",
+     "aliases": [
+      "Giovanni de Medici"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Bande Nere, seriously injured.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Hernán Cortés",
+     "aliases": [
+      "Hernán Cortés"
+     ],
+     "type": "PERSON",
+     "description": "Conqueror of the Aztec Empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1519,
+       "end_year": 1519
+      }
+     ]
+    },
+    {
+     "name": "Aztec Empire",
+     "aliases": [
+      "Aztec Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire whose loot paid for the troops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1519,
+       "end_year": 1519
+      }
+     ]
+    },
+    {
+     "name": "Francisco Pizarro",
+     "aliases": [
+      "Pizarro"
+     ],
+     "type": "PERSON",
+     "description": "Conqueror of the Inca Empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1533,
+       "end_year": 1533
+      }
+     ]
+    },
+    {
+     "name": "Potosí",
+     "aliases": [
+      "Potosí"
+     ],
+     "type": "LOCATION",
+     "description": "Silver mountain.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1545,
+       "end_year": 1545
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VIII of England",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Tudor",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "His family, the Tudors, had emerged as kings"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 29,
+     "evidence": "Suleiman the Magnificent was the most powerful by a country mile"
+    },
+    {
+     "source": "Thomas Wolsey",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Henry VIII of England",
+     "start_year": 1515,
+     "end_year": 1515,
+     "paragraph": 19,
+     "evidence": "rose to Lord Chancellor in 1515"
+    },
+    {
+     "source": "Antoine Duprat",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Francis I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "François I made him chancellor"
+    },
+    {
+     "source": "Antoine Duprat",
+     "predicate": "was tutor of",
+     "category": "rule_and_office",
+     "target": "Francis I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Antoine Duprat had been the young king’s tutor"
+    },
+    {
+     "source": "Mercurino Gattinara",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Emperor Charles V",
+     "start_year": 1518,
+     "end_year": 1518,
+     "paragraph": 21,
+     "evidence": "in 1518 became grand chancellor of Burgundy for Charles V"
+    },
+    {
+     "source": "Mercurino Gattinara",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Margaret of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "in the Burgundian Netherlands under Margaret of Austria"
+    },
+    {
+     "source": "Ibrahim Pasha",
+     "predicate": "was grand vizier of",
+     "category": "rule_and_office",
+     "target": "Sultan Suleiman I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Suleiman the Magnificent’s grand vizier, Ibrahim Pasha"
+    },
+    {
+     "source": "Pope Adrian VI",
+     "predicate": "was adviser to",
+     "category": "rule_and_office",
+     "target": "Emperor Charles V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "on his old preceptors, Adrian of Utrecht and William of Chièvres"
+    },
+    {
+     "source": "William of Croy, lord of Chièvres",
+     "predicate": "was adviser to",
+     "category": "rule_and_office",
+     "target": "Emperor Charles V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "on his old preceptors, Adrian of Utrecht and William of Chièvres"
+    },
+    {
+     "source": "Thomas Wolsey",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Treaty of London",
+     "start_year": 1518,
+     "end_year": 1518,
+     "paragraph": 39,
+     "evidence": "That is what Cardinal Wolsey tried to push for in 1518"
+    },
+    {
+     "source": "Pope Leo X",
+     "predicate": "blessed",
+     "category": "church",
+     "target": "Treaty of London",
+     "start_year": 1518,
+     "end_year": 1518,
+     "paragraph": 39,
+     "evidence": "when Pope Leo X blessed it from Rome"
+    },
+    {
+     "source": "Gustav Vasa",
+     "predicate": "ended",
+     "category": "rule_and_office",
+     "target": "Kalmar Union",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 43,
+     "evidence": "the election of Gustav Vasa as king of Sweden"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "paid money to",
+     "category": "alliance_and_politics",
+     "target": "Robert de la Marck",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 46,
+     "evidence": "François granted the count Robert de la Marck a generous subsidy"
+    },
+    {
+     "source": "Robert de la Marck",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Charles V",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 46,
+     "evidence": "he attacked only the emperor"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Navarre",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 46,
+     "evidence": "François also supported his vassal, the king of Navarre"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Pope Leo X",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 47,
+     "evidence": "concluded a secret treaty with pope Leo X"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Diet of Worms (1521)",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 48,
+     "evidence": "he was at the Diet of Worms"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "spoke at",
+     "category": "participation",
+     "target": "Diet of Worms (1521)",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 48,
+     "evidence": "where Luther said his famous"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Belgrade (1521)",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 51,
+     "evidence": "Three weeks was as long as the defenders could hold out"
+    },
+    {
+     "source": "Siege of Belgrade (1521)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Belgrade",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 49,
+     "evidence": "In the end, they opted for Belgrade"
+    },
+    {
+     "source": "John Hunyadi",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Belgrade",
+     "start_year": 1456,
+     "end_year": 1456,
+     "paragraph": 50,
+     "evidence": "János Hunyadi had pushed back Mehmed the Conqueror in 1456"
+    },
+    {
+     "source": "Sultan Mehmed II",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Belgrade",
+     "start_year": 1456,
+     "end_year": 1456,
+     "paragraph": 50,
+     "evidence": "János Hunyadi had pushed back Mehmed the Conqueror in 1456"
+    },
+    {
+     "source": "Sultan Suleiman I",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Knights Hospitaller",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 54,
+     "evidence": "Suleiman stopped here and turned on the Knights Hospitaller in Rhodes"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Pope Leo X",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 61,
+     "evidence": "to sign an official treaty with Charles to attack Milan"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Henry VIII of England",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 63,
+     "evidence": "had a pact to go after France in the new year"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Mary I of England",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 63,
+     "evidence": "Charles offered to marry Henry VIII’s daughter Mary"
+    },
+    {
+     "source": "Henry VIII of England",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Mary I of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Charles offered to marry Henry VIII’s daughter Mary"
+    },
+    {
+     "source": "Prospero Colonna",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Bicocca",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 65,
+     "evidence": "German mercenaries under the command of Prospero Colonna"
+    },
+    {
+     "source": "Swiss mercenaries",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Bicocca",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 65,
+     "evidence": "The Swiss were once again defeated by the superior firepower"
+    },
+    {
+     "source": "Landsknechte",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Battle of Bicocca",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 65,
+     "evidence": "co-ordination of the Landsknechte and Spaniards"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "appointed",
+     "category": "rule_and_office",
+     "target": "Francesco II Sforza",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 66,
+     "evidence": "Charles V installed the last of the Sforzas, Francesco"
+    },
+    {
+     "source": "Francesco II Sforza",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 66,
+     "evidence": "Charles V installed the last of the Sforzas, Francesco"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "gained",
+     "category": "conflict",
+     "target": "Genoa",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 66,
+     "evidence": "When Genoa submitted to imperial forces shortly afterwards"
+    },
+    {
+     "source": "Charles of Bourbon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Suzanne de Bourbon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Suzanne de Bourbon married Charles de Bourbon"
+    },
+    {
+     "source": "Louise of Savoy",
+     "predicate": "claimed the inheritance of",
+     "category": "conflict",
+     "target": "Suzanne de Bourbon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "allowed the crown to seize most of Suzanne’s inheritance"
+    },
+    {
+     "source": "Charles of Bourbon",
+     "predicate": "joined",
+     "category": "conflict",
+     "target": "Great Enterprise",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 76,
+     "evidence": "supported by internal uprisings, was to propel Henry VIII"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "joined",
+     "category": "conflict",
+     "target": "Great Enterprise",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 76,
+     "evidence": "embark on what they called the Great Enterprise"
+    },
+    {
+     "source": "Henry VIII of England",
+     "predicate": "joined",
+     "category": "conflict",
+     "target": "Great Enterprise",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 76,
+     "evidence": "embark on what they called the Great Enterprise"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "ordered the arrest of",
+     "category": "conflict",
+     "target": "Charles of Bourbon",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 77,
+     "evidence": "François ordered the arrest of Charles of Bourbon"
+    },
+    {
+     "source": "Charles of Bourbon",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Siege of Marseille",
+     "start_year": 1524,
+     "end_year": 1524,
+     "paragraph": 81,
+     "evidence": "He took Aix and besieged Marseille"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Adrian VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Adrian of Utrecht had just died – was a Medici, Clement VII"
+    },
+    {
+     "source": "Pope Clement VII",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Francis I of France",
+     "start_year": 1524,
+     "end_year": 1524,
+     "paragraph": 83,
+     "evidence": "also swapped over to François"
+    },
+    {
+     "source": "Francis I of France",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 92,
+     "evidence": "recognised the king of France, unhorsed and stripped of his armour"
+    },
+    {
+     "source": "Battle of Pavia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 88,
+     "evidence": "the situation inside the city of Pavia was dire"
+    },
+    {
+     "source": "Georg von Frundsberg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 88,
+     "evidence": "Charles de Lannoy, Charles of Bourbon, Georg von Frundsberg"
+    },
+    {
+     "source": "Charles de Lannoy",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 88,
+     "evidence": "Charles de Lannoy, Charles of Bourbon, Georg von Frundsberg"
+    },
+    {
+     "source": "Charles of Bourbon",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pavia",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 88,
+     "evidence": "Charles de Lannoy, Charles of Bourbon, Georg von Frundsberg"
+    },
+    {
+     "source": "Georg von Frundsberg",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Landsknechte",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 84,
+     "evidence": "a relief force of 15,000 Landsknechte under Georg von Frundsberg"
+    },
+    {
+     "source": "Emperor Ferdinand I",
+     "predicate": "recruited",
+     "category": "conflict",
+     "target": "Landsknechte",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 84,
+     "evidence": "It was Charles’ brother Ferdinand, who had recruited these"
+    },
+    {
+     "source": "Giovanni delle Bande Nere",
+     "predicate": "fought for",
+     "category": "conflict",
+     "target": "Francis I of France",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 87,
+     "evidence": "the legendary Bande Nere of Giovanni de Medici had to retire"
+    },
+    {
+     "source": "Hernán Cortés",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Aztec Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 85,
+     "evidence": "Hernán Cortés had conquered the Aztec Empire"
+    }
+   ]
+  }
+ ]
+}

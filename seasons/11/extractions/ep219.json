@@ -531,12 +531,27 @@
      ]
     },
     {
-     "name": "Rijm and Onrede",
+     "name": "Rijm",
      "aliases": [
       "Rijm"
      ],
      "type": "PERSON",
      "description": "Radical leader in Ghent, beheaded with Onrede.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Onrede",
+     "aliases": [
+      "Onrede"
+     ],
+     "type": "PERSON",
+     "description": "Radical leader in Ghent, beheaded with Rijm.",
      "dates": [
       {
        "kind": "death",
@@ -1028,7 +1043,17 @@
      "evidence": "led by a sock maker, Jan van Coppenhole"
     },
     {
-     "source": "Rijm and Onrede",
+     "source": "Rijm",
+     "predicate": "led the radicals of",
+     "category": "alliance_and_politics",
+     "target": "Ghent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "two other men, called Rijm and Onrede"
+    },
+    {
+     "source": "Onrede",
      "predicate": "led the radicals of",
      "category": "alliance_and_politics",
      "target": "Ghent",
