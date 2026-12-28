@@ -36,6 +36,63 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 30. **Season 2 was made like seasons 3, 4, 5, 6, 7, 9, 10 and 11.** Perplexity Computer read all 21 episodes. The model service was not tried again. Points 18 to 20 apply, with the notes in `seasons/02/notes/`.
 31. **The legend of the overview image moves to the first free corner.** In season 2 it covered an entry in the upper left. The other seasons keep it where it was.
 
+32. **Season 1 was made like seasons 2, 3, 4, 5, 6, 7, 9, 10 and 11.** Perplexity Computer read all 20 episodes. The model service was not tried again. Points 18 to 20 apply, with the notes in `seasons/01/notes/`.
+
+## Judgements in season 1
+
+The pages lie in three folders of the website: episodes 1 to 3 in `2021/05`, 4 and 5 in `2023/10`, 6 to 20 in `2026/01`. The last folder also holds episodes of other seasons. Only episodes 1 to 20 were read. The supporter filter removed one paragraph of episode 18, which only thanks supporters.
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 2 | coronation of Henry the Fowler in 918 | 919 |
+| 3, 4 | "Hugh Capet" in 939 and 940 | Hugh the Great |
+| 6 | battle of Birten in 938 | 939 |
+| 7, 16 | "Mariucca" | Marozia |
+| 7 | William of Mainz as uncle of Otto II | half-brother |
+| 9 | "Bernward of Halberstadt" | Bernhard |
+| 9 | Hermann Billung received in Magdeburg in 971 | 972 |
+| 9 | Regensburg burned in 955 | 954, as in 5 |
+| 9 | Henry of Carinthia died fighting for Otto II | Henry of Augsburg, as corrected by the podcast in 10 |
+| 10 | Brun died in 962 | 965 |
+| 10 | Pandulf Ironhead died in 781 | 981 |
+| 10 | "Christopheros Skleros" | Constantinos, as in 8 |
+| 12 | Boniface VII killed Benedict VII | John XIV, as in 11 |
+| 13 | the antipope Philagathos as "John XVII" | John XVI, as corrected by the podcast in 14 |
+| 14 | "count Lommo" | Otto of Lomello |
+| 15 | Liudolf's rebellion in 955 | 953 to 954 |
+| 15 | "Ezzelinos" | House of Ezzonen |
+| 17, 18 | "Bernward of Saxony" | Bernhard I |
+| 17 | St. Afra in Regensburg (paragraph 53) | Augsburg, as in paragraph 21 |
+| 19 | "Bernward" and "Bernard" of Saxony, rebellion of 1021 | Bernhard II |
+| 19 | "Adalbero of Utrecht", "Meinward" | Adelbold, Meinwerk |
+| 19 | uprising against Otto the Great in 955 | 953 to 954 |
+
+Not recorded, because it cannot be right as told: Richeza as wife of Boleslav the Brave (19; she married his son Mieszko II), the year 1047 for the canonization of Adelheid by Urban II (12), who became pope in 1088, the life dates 937 to 1037 for Boleslav III of Bohemia (18), and the nameless antipope of 996 (13; withdrawn in 14).
+
+Conflicts and open points:
+
+- Bohemia was lost under Otto I in 936 to 937 (2) or in 938 (4). The Bohemian war is shown as 938 to 950.
+- Adelheid was imprisoned in 950 (4) or 951 (5). Her birth is calculated as 931 from her age.
+- Theophanu was 12 in 972 (8), but 40 when she died in 991 (12). The graph has 960.
+- Brun was 5 when his father died (2). This is doubtful, and no birth year was noted.
+- Hugh Capet died in 995 as told (12). It is usually dated 996.
+- An abbess Mathilda pleads for Henry II in 1002 (17). Matilda of Quedlinburg had died in 999, so it was probably her successor Adelheid. The graph follows the podcast.
+- Odo is called the first abbot of Cluny (16), which was Berno. He is recorded as abbot.
+- The siege of Trier lasted 9 years or 7 (19). The graph has 1008 to 1015. Adalbero is said to have died in 1015, but no death year was noted.
+- The synod of 1014 is said to have created the schism of East and West (18). The relation only says that Henry held the synod.
+- The bishopric of Merseburg was founded in 968 and again in 1004. The graph has 968 as founding year.
+- The accounts of 939 differ between Widukind and Liutprand (3). The graph follows the podcast's own solution.
+- "House of God" is a plan of Henry II, not a thing or a place. It is listed as an event, because no other type fits.
+- Relations of later ages to the Ottonians, such as those of the Nazis to Henry the Fowler, carry the later years.
+- Accusations and legends are worded as such.
+
+Some names and years are not in the transcripts and were supplied from general knowledge:
+
+- Names: Radim Gaudentius, Pietro II Orseolo, William I of Aquitaine, Siegfried of Augsburg, Werner of Strasbourg, Henry V of Bavaria, Irmgard of Hammerstein, and descriptive names for events, such as the Sybel-Ficker controversy.
+- Years: Lothringian campaigns 923 to 925, Henry as duke of Bavaria 948, Liudolf's Italian campaign and death 956 to 957, conversion of Denmark up to 969, Archbishopric of Magdeburg and embassy of Liutprand 968, murder of Nikephoros Phokas 969, Willigis as archbishop 975, birth of Stephen of Hungary 975, Boleslav the Brave as duke 992, removal of Gunzelin and change from John XVIII to Sergius IV 1009, second foundation of Merseburg 1004, start of the siege of Trier 1008, Peace of Bautzen 1018, siege of Hammerstein Castle 1020.
+
 ## Judgements in season 2
 
 11 of the 21 episode pages still have addresses from 2021, the others were uploaded again in January 2026 in the same folder as episodes from other seasons. The website's season 2 category holds exactly episodes 22 to 42, and only those were read. The title is the website's own. The page of episode 25 is titled only "Speyer". Episode 41 calls itself "The Duke's Rebuke" when spoken.
@@ -522,6 +579,20 @@ As for the other seasons read this way, this is Perplexity Computer checking its
 | Entries and relations linked twice in opposite directions, and names listed twice | reviewed, about 12 pairs joined in the notes |
 | Years of all relations compared with the dates of the people and events they link | reviewed, 4 entries set to "no year", 2 given a corrected span |
 | Entries without a link | none left; 24 passing mentions were left out |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 1
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| Episodes covered | 1 to 20 only, 20 of 20 |
+| 60 random relations read against the transcripts | all supported |
+| Entries and relations listed twice | reviewed; 3 pairs of names and 34 relations with several wordings joined in `overrides.json`, 6 relations turned round in the notes |
+| Years of all relations compared with the dates of the people and events they link | reviewed, 2 entries given a corrected span |
+| Entries without a link | none |
 | Entities and relations missed | not measured, no test set |
 
 As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.

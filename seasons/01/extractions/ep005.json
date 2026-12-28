@@ -1,0 +1,1924 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 5,
+ "title": "Episode 5 - The Father, the Son and the Uncle",
+ "url": "https://historyofthegermans.com/2023/10/ep005-the-father-the-son-and-the-uncle/",
+ "published": "2023-10-23",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto",
+      "Otto I"
+     ],
+     "type": "PERSON",
+     "description": "King who won Italy and a wife, and nearly lost his kingdom to his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Adelheid",
+      "Queen Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Widowed queen of Italy who escaped from prison and married Otto.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 931,
+       "end_year": 931
+      },
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Berengar II of Italy",
+     "aliases": [
+      "Berengar of Ivrea",
+      "Berengar"
+     ],
+     "type": "PERSON",
+     "description": "King of Italy who had to submit to Otto as a vassal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Bavaria",
+     "aliases": [
+      "Duke Henry of Bavaria",
+      "Henry of Bavaria",
+      "brother Henry",
+      "uncle duke Henry",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Otto who drove a wedge between the king and his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind of Corvey",
+      "Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the siege of Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Aquileia",
+     "aliases": [
+      "Aquileia"
+     ],
+     "type": "LOCATION",
+     "description": "Town and march that went to Henry of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Liudolf of Swabia",
+     "aliases": [
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son and heir of Otto who rebelled against his uncle's influence.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 930,
+       "end_year": 930
+      },
+      {
+       "kind": "activity",
+       "start_year": 946,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Eadgyth of England",
+     "aliases": [
+      "Eadgyth",
+      "Edith"
+     ],
+     "type": "PERSON",
+     "description": "Anglo-Saxon princess and first wife of Otto who shared in the rule for ten years.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 910,
+       "end_year": 910
+      },
+      {
+       "kind": "death",
+       "start_year": 946,
+       "end_year": 946
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Ringelheim",
+     "aliases": [
+      "Mathilda of Ringelheim"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Otto, reconciled with him through Eadgyth.",
+     "dates": []
+    },
+    {
+     "name": "Ida of Swabia",
+     "aliases": [
+      "Ida"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the duke of Swabia and wife of Liudolf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 949,
+       "end_year": 949
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Liudolf and then given back to the old ducal family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 949,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry that joined the rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Italian expedition of Liudolf",
+     "aliases": [
+      "Liudolf’s invasion"
+     ],
+     "type": "EVENT",
+     "description": "Failed rush over the Alps sabotaged by Duke Henry.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 950,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Magdeburg",
+     "aliases": [
+      "Adalbert of Magdeburg"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who blamed Henry's envy.",
+     "dates": []
+    },
+    {
+     "name": "First Italian campaign of Otto I",
+     "aliases": [
+      "Otto took a massive army down to Italy",
+      "Italian campaign"
+     ],
+     "type": "EVENT",
+     "description": "Smooth campaign that made Otto king of the Lombards.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Italy",
+     "aliases": [
+      "Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom won by Otto and then given to Berengar as a fief.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Model who had made himself king of the Lombards.",
+     "dates": []
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Iron Crown of Lombardy",
+     "aliases": [
+      "Iron Crown of the Lombards"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crown of the kings of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Conrad the Red",
+     "aliases": [
+      "Konrad the Red",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lothringia, humiliated over his peace with Berengar, who joined the rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Ivrea",
+     "aliases": [
+      "Ivrea"
+     ],
+     "type": "LOCATION",
+     "description": "Place of Berengar's fortified castles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Lake Garda",
+     "aliases": [
+      "Lake Garda",
+      "Rocca di Garda",
+      "Garda"
+     ],
+     "type": "LOCATION",
+     "description": "Lake with the stronghold where Adelheid was held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Canossa Castle",
+     "aliases": [
+      "castle of Canossa"
+     ],
+     "type": "LOCATION",
+     "description": "Castle to which Adelheid escaped.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Reggio",
+     "aliases": [
+      "bishop of Reggio"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See that held Canossa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Marriage of Otto I and Adelheid",
+     "aliases": [
+      "sumptuous nuptials with his new wife"
+     ],
+     "type": "EVENT",
+     "description": "Wedding that gave Otto a claim to Italy and worried Liudolf.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Friedrich of Mainz",
+     "aliases": [
+      "Friedrich of Mainz",
+      "Friedrich",
+      "Archbishop Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop and arch-conspirator, stripped of the post of archchancellor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 954
+      },
+      {
+       "kind": "death",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Saalfeld",
+     "aliases": [
+      "Saalfeld"
+     ],
+     "type": "LOCATION",
+     "description": "Place of Liudolf's threatening feast.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 951
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken from Conrad and given to Brun, who split it.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "City where Berengar was left waiting for three days.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Gilbert of Lothringia",
+     "aliases": [
+      "scheming duke Gilbert"
+     ],
+     "type": "PERSON",
+     "description": "Predecessor of Conrad the Red in Lothringia.",
+     "dates": []
+    },
+    {
+     "name": "Synod of Augsburg (952)",
+     "aliases": [
+      "great synod of German and Italian bishops"
+     ],
+     "type": "EVENT",
+     "description": "Assembly where Berengar became Otto's vassal.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 952,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "March of Verona",
+     "aliases": [
+      "marches of Verona"
+     ],
+     "type": "LOCATION",
+     "description": "March taken from Berengar for Henry of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 952
+      }
+     ]
+    },
+    {
+     "name": "Liudolf's rebellion",
+     "aliases": [
+      "the rebellion"
+     ],
+     "type": "EVENT",
+     "description": "Rising of Liudolf and Conrad the Red, directed mainly against Henry.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Palace where the conspirators wanted to capture Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City that was the base of the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Agreement of Mainz",
+     "aliases": [
+      "agreement of Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Agreement forced on Otto, which he declared void at Cologne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Fritzlar",
+     "aliases": [
+      "Fritzlar"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly that punished the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Fritzlar (953)",
+     "aliases": [
+      "an assembly in Fritzlar"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which Conrad lost Lothringia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Breisach",
+     "aliases": [
+      "Breisach"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress to which Archbishop Friedrich withdrew.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Siege of Mainz (953)",
+     "aliases": [
+      "siege of Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Two bloody months without success for Otto.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Count Arnulf",
+     "aliases": [
+      "count Arnulf",
+      "duke Arnulf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Duke Arnulf of Bavaria, administrator who opened Bavaria to the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Arnulf of Bavaria",
+     "aliases": [
+      "the last Arnulf, duke of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Former duke of Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Bavaria, besieged twice and burned by Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "First siege of Regensburg",
+     "aliases": [
+      "attempted to lay siege to Regensburg"
+     ],
+     "type": "EVENT",
+     "description": "Siege given up after three months.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Second siege of Regensburg",
+     "aliases": [
+      "Another city, another siege"
+     ],
+     "type": "EVENT",
+     "description": "Siege with famine that broke the rebellion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Saxon commander who officially became duke.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy put under Hermann Billung.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "Brun"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Otto, archbishop of Cologne and duke of Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "Archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See given to Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 953
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders with whom Liudolf made an agreement.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungarian invasion of 954",
+     "aliases": [
+      "The Hungarian invasion"
+     ],
+     "type": "EVENT",
+     "description": "Raid that turned opinion against Liudolf.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Illertissen",
+     "aliases": [
+      "Illertissen"
+     ],
+     "type": "LOCATION",
+     "description": "Place where a battle was avoided.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Chur",
+     "aliases": [
+      "bishops of Chur"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose bishop negotiated a truce.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Augsburg",
+     "aliases": [
+      "Chur and Augsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose bishop negotiated a truce.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "Henry “the Quarrelsome”"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry of Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Upper Lothringia",
+     "aliases": [
+      "Upper and Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern part of the divided duchy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Lower Lothringia",
+     "aliases": [
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Northern part of the divided duchy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Burkhard III of Swabia",
+     "aliases": [
+      "Burkhard III"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia after Liudolf, uncle of Queen Adelheid.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Salzburg",
+     "aliases": [
+      "archbishop of Salzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose archbishop was blinded by Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "William of Mainz",
+     "aliases": [
+      "his illegitimate son William"
+     ],
+     "type": "PERSON",
+     "description": "Illegitimate son of Otto, archbishop of Mainz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "Archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Largest archbishopric in the country.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 951,
+       "end_year": 954
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Empress Adelheid",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 20,
+     "evidence": "She was incarcerated from April 20th 951 to August 20th"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was held prisoner at",
+     "category": "place",
+     "target": "Lake Garda",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 20,
+     "evidence": "digging a tunnel out of the stronghold on top of Lake Garda"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": 950,
+     "end_year": 951,
+     "paragraph": 4,
+     "evidence": "Berengar of Ivrea had meanwhile crowned himself king of Italy"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "may have captured",
+     "category": "conflict",
+     "target": "Aquileia",
+     "start_year": 950,
+     "end_year": 950,
+     "paragraph": 6,
+     "evidence": "managed to take the town and fortress of Aquileia"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eadgyth of England",
+     "start_year": 930,
+     "end_year": 946,
+     "paragraph": 8,
+     "evidence": "Eadgyth, the Anglo-Saxon princess he had married in 930"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Liudolf of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the only son from Otto’s marriage with Eadgyth"
+    },
+    {
+     "source": "Eadgyth of England",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Liudolf of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the only son from Otto’s marriage with Eadgyth"
+    },
+    {
+     "source": "Eadgyth of England",
+     "predicate": "reconciled with Otto",
+     "category": "alliance_and_politics",
+     "target": "Matilda of Ringelheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "She is explicitly credited with the reconciliation between Otto and his mother"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Eadgyth of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Widukind’s statement that she “ shared in the rule of the kingdom for 10 years"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "named as successor",
+     "category": "rule_and_office",
+     "target": "Liudolf of Swabia",
+     "start_year": 946,
+     "end_year": 946,
+     "paragraph": 9,
+     "evidence": "Liudolf was named his successor and might even have been formally elected king"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Ida of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Otto arranged for Liudolf to marry Ida, the daughter of the duke of Swabia"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 949,
+     "end_year": 954,
+     "paragraph": 9,
+     "evidence": "which in 949 led to Liudolf becoming duke of Swabia"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Ida of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Adelheid was a close relative of his wife Ida"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Italian expedition of Liudolf",
+     "start_year": 950,
+     "end_year": 951,
+     "paragraph": 10,
+     "evidence": "down he came over the Alpine passes with a smallish army"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "sabotaged",
+     "category": "conflict",
+     "target": "Italian expedition of Liudolf",
+     "start_year": 950,
+     "end_year": 951,
+     "paragraph": 13,
+     "evidence": "Henry’s envoys raced across the Brenner to sabotage his nephew’s project"
+    },
+    {
+     "source": "Adalbert of Magdeburg",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Italian expedition of Liudolf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "This is what Adalbert of Magdeburg said happened"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Liudolf of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "his uncle duke Henry, envious of all his offices and successes"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "First Italian campaign of Otto I",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 18,
+     "evidence": "in the spring of 951 Otto took a massive army down to Italy"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "First Italian campaign of Otto I",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 18,
+     "evidence": "he took not only Henry of Bavaria, Konrad the Red and two archbishops"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "First Italian campaign of Otto I",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 18,
+     "evidence": "he took not only Henry of Bavaria, Konrad the Red and two archbishops"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "First Italian campaign of Otto I",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 18,
+     "evidence": "but also poor Liudolf along for the journey"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Ivrea",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 19,
+     "evidence": "ran as fast as he could to his fortified castles in Ivrea"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was crowned with",
+     "category": "rule_and_office",
+     "target": "Iron Crown of Lombardy",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 19,
+     "evidence": "put the Iron Crown of the Lombards on his head"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "became king in",
+     "category": "place",
+     "target": "Pavia",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 19,
+     "evidence": "Otto rode down to the capital of Italy in Pavia, sat himself on the royal throne"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 19,
+     "evidence": "put the Iron Crown of the Lombards on his head"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "had made himself king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "he invaded Italy and made himself king of the Lombards"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "escaped to",
+     "category": "place",
+     "target": "Canossa Castle",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 20,
+     "evidence": "was next seen in the fateful castle of Canossa"
+    },
+    {
+     "source": "Bishopric of Reggio",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Canossa Castle",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 20,
+     "evidence": "then one of the strongholds of the bishop of Reggio"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "married in",
+     "category": "participation",
+     "target": "Marriage of Otto I and Adelheid",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 23,
+     "evidence": "his father celebrated sumptuous nuptials with his new wife"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "married in",
+     "category": "participation",
+     "target": "Marriage of Otto I and Adelheid",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 21,
+     "evidence": "Adelheid accepted Otto’s advances"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Adelheid",
+     "start_year": 951,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "his father celebrated sumptuous nuptials with his new wife and had her crowned queen of Italy"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "made an ally of",
+     "category": "alliance_and_politics",
+     "target": "Empress Adelheid",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 21,
+     "evidence": "used the time alone with her to make her into a close friend and ally"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "celebrated a feast at",
+     "category": "place",
+     "target": "Saalfeld",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 23,
+     "evidence": "Liudolf celebrated a great feast of his own in Saalfeld"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "conspired with",
+     "category": "alliance_and_politics",
+     "target": "Liudolf of Swabia",
+     "start_year": 951,
+     "end_year": 951,
+     "paragraph": 23,
+     "evidence": "with our old friend the arch-conspirator Friedrich of Mainz"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": null,
+     "end_year": 953,
+     "paragraph": 26,
+     "evidence": "Otto had made him duke of Lothringia after the death of his predecessor"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "succeeded as duke",
+     "category": "rule_and_office",
+     "target": "Gilbert of Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "after the death of his predecessor, the scheming duke Gilbert"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "was son-in-law of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "one of his closest allies, his son-in-law Konrad the Red"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Berengar II of Italy",
+     "start_year": 951,
+     "end_year": 952,
+     "paragraph": 28,
+     "evidence": "he believed he had come to an acceptable agreement"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "was kept waiting in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 28,
+     "evidence": "He left Berengar waiting for 3 days before he allowed him an audience"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "snubbed",
+     "category": "conflict",
+     "target": "Conrad the Red",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 28,
+     "evidence": "That was a major snub not just to Berengar but also to Otto’s old ally, Konrad the Red"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "became vassal of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "Berengar and his son had to submit themselves to Otto as his vassals"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "submitted at",
+     "category": "participation",
+     "target": "Synod of Augsburg (952)",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "There Otto signed the final agreement with Berengar"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Synod of Augsburg (952)",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "There Otto signed the final agreement with Berengar"
+    },
+    {
+     "source": "Synod of Augsburg (952)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "joined the court in Augsburg for a great synod of German and Italian bishops"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "March of Verona",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "he had to cede the marches of Verona and Aquileia to duke Henry of Bavaria"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Aquileia",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 31,
+     "evidence": "he had to cede the marches of Verona and Aquileia to duke Henry of Bavaria"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "insulted in open court",
+     "category": "conflict",
+     "target": "Liudolf of Swabia",
+     "start_year": 952,
+     "end_year": 952,
+     "paragraph": 29,
+     "evidence": "Henry responded by insulting Liudolf in open court"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Liudolf's rebellion",
+     "start_year": 953,
+     "end_year": 954,
+     "paragraph": 33,
+     "evidence": "Liudolf and Konrad had enough. They gathered a group of young nobles"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Liudolf's rebellion",
+     "start_year": 953,
+     "end_year": 954,
+     "paragraph": 30,
+     "evidence": "Konrad left the court and joined Liudolf’s camp"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "was involved in",
+     "category": "participation",
+     "target": "Liudolf's rebellion",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 35,
+     "evidence": "who was involved in this conspiracy as well"
+    },
+    {
+     "source": "Count Arnulf",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Liudolf's rebellion",
+     "start_year": 953,
+     "end_year": 954,
+     "paragraph": 46,
+     "evidence": "including a count Arnulf who was the son of the last Arnulf"
+    },
+    {
+     "source": "Liudolf's rebellion",
+     "predicate": "was directed mainly against",
+     "category": "conflict",
+     "target": "Henry I of Bavaria",
+     "start_year": 953,
+     "end_year": 954,
+     "paragraph": 34,
+     "evidence": "directed mainly against the behaviour of Henry, not against Otto"
+    },
+    {
+     "source": "Liudolf's rebellion",
+     "predicate": "aimed to capture the king at",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 33,
+     "evidence": "made plans to capture Otto when he got to his palace at Ingelheim"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Mainz",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 35,
+     "evidence": "fled behind the walls of the nearby city of Mainz"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": 954,
+     "paragraph": 35,
+     "evidence": "Mainz was ruled by, guess who, yes, Friedrich, Archbishop of Mainz"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "signed and later revoked",
+     "category": "alliance_and_politics",
+     "target": "Agreement of Mainz",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 37,
+     "evidence": "immediately declared the agreement null and void"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Agreement of Mainz",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 36,
+     "evidence": "Otto signed an agreement with Liudolf and Konrad"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Agreement of Mainz",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 36,
+     "evidence": "Otto signed an agreement with Liudolf and Konrad"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Assembly of Fritzlar (953)",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 37,
+     "evidence": "he called all the nobles of the realm to an assembly in Fritzlar"
+    },
+    {
+     "source": "Assembly of Fritzlar (953)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Fritzlar",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 37,
+     "evidence": "he called all the nobles of the realm to an assembly in Fritzlar"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "was punished at",
+     "category": "participation",
+     "target": "Assembly of Fritzlar (953)",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 37,
+     "evidence": "Friedrich was stripped of his role as archchancellor of the kingdom"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "lost his duchy at",
+     "category": "participation",
+     "target": "Assembly of Fritzlar (953)",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 38,
+     "evidence": "Otto removed the duchy of Lothringia from Konrad the Red"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "Breisach",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 37,
+     "evidence": "Friedrich ran off to the near-impregnable fortress in Breisach"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Mainz (953)",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 40,
+     "evidence": "The siege of Mainz did not go well for Otto"
+    },
+    {
+     "source": "Siege of Mainz (953)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 39,
+     "evidence": "travelled down to Mainz, where Liudolf and Konrad had set up their base of operations"
+    },
+    {
+     "source": "Siege of Mainz (953)",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Liudolf's rebellion",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 41,
+     "evidence": "After 2 months of fruitless warfare Otto had to start negotiations again"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Siege of Mainz (953)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Widukind describes it as worse than a civil war, or any other calamity"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Count Arnulf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "a count Arnulf who was the son of the last Arnulf, duke of Bavaria"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Regensburg",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 46,
+     "evidence": "marched on Regensburg, the capital of Bavaria where they got hold of Henry’s war chest"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "sent an army to support",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 47,
+     "evidence": "Hermann Billung sent a relief army from Saxony to support Otto"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "failed in",
+     "category": "participation",
+     "target": "First siege of Regensburg",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 48,
+     "evidence": "attempted to lay siege to Regensburg but had to give in after 3 months"
+    },
+    {
+     "source": "First siege of Regensburg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 48,
+     "evidence": "attempted to lay siege to Regensburg but had to give in after 3 months"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 953,
+     "end_year": 953,
+     "paragraph": 48,
+     "evidence": "installation of his little brother Brun, first as Archbishop of Cologne"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 953,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "first as Archbishop of Cologne and then as duke of Lothringia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the installation of his little brother Brun"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Hungarian invasion of 954",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 49,
+     "evidence": "The Hungarian invasion gave the son the opportunity to out-mistake his dad"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "made an agreement with",
+     "category": "alliance_and_politics",
+     "target": "Hungarians",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 49,
+     "evidence": "Liudolf entered into an agreement with the Hungarians against the king"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "pursued",
+     "category": "conflict",
+     "target": "Hungarians",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 50,
+     "evidence": "Otto turned his troops against the Hungarians and pursued them"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "faced the rebels at",
+     "category": "conflict",
+     "target": "Illertissen",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 51,
+     "evidence": "At Illertissen, both armies faced each other"
+    },
+    {
+     "source": "Bishopric of Chur",
+     "predicate": "negotiated a truce at",
+     "category": "alliance_and_politics",
+     "target": "Illertissen",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 51,
+     "evidence": "a battle was avoided as the bishops of Chur and Augsburg negotiated a truce"
+    },
+    {
+     "source": "Bishopric of Augsburg",
+     "predicate": "negotiated a truce at",
+     "category": "alliance_and_politics",
+     "target": "Illertissen",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 51,
+     "evidence": "a battle was avoided as the bishops of Chur and Augsburg negotiated a truce"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "submitted to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 52,
+     "evidence": "Konrad the Red bent the knee and was received back into the king’s favour"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second siege of Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 53,
+     "evidence": "This time Otto and Henry were more successful"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second siege of Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 53,
+     "evidence": "Henry was put in charge of cleaning up"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was besieged in",
+     "category": "participation",
+     "target": "Second siege of Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 53,
+     "evidence": "Famine broke out in Regensburg and Liudolf had to agree"
+    },
+    {
+     "source": "Second siege of Regensburg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 53,
+     "evidence": "Regensburg was the biggest and richest city in the East Francian kingdom"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was forgiven by",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 54,
+     "evidence": "There he prostrated himself and asked for forgiveness, which was granted"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "burned down",
+     "category": "conflict",
+     "target": "Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 55,
+     "evidence": "Henry entered his own capital of Regensburg and burned it to the ground"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "that was the name given to his son"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Upper Lothringia",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 57,
+     "evidence": "Brun split the duchy into two, Upper and Lower Lothringia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Lower Lothringia",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 57,
+     "evidence": "Brun split the duchy into two, Upper and Lower Lothringia"
+    },
+    {
+     "source": "Burkhard III of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 58,
+     "evidence": "handed back to Burkhard III a scion of the old ducal family"
+    },
+    {
+     "source": "Burkhard III of Swabia",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "a scion of the old ducal family and uncle of Queen Adelheid"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 58,
+     "evidence": "Hermann Billung was put into a position officially as duke"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "regained",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 58,
+     "evidence": "Henry regained control of Bavaria despite strong resistance"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "had the archbishop blinded of",
+     "category": "conflict",
+     "target": "Archbishopric of Salzburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 58,
+     "evidence": "Henry beat them all in battle and had the archbishop blinded"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "allowing Otto to put his illegitimate son William in charge"
+    },
+    {
+     "source": "William of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 954,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "put his illegitimate son William in charge of the largest archbishopric in the country"
+    }
+   ]
+  }
+ ]
+}

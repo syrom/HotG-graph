@@ -2,10 +2,11 @@
 
 A browsable knowledge graph of the [History of the Germans](https://historyofthegermans.com) podcast by Dirk Hoffmann-Becking. It turns episode transcripts into people, organizations, places, events and artifacts, and the relations between them. Every relation carries a short quote from the episode it came from.
 
-Each season is its own graph, because each covers a fairly closed period or subject. Ten seasons are done:
+Each season is its own graph, because each covers a fairly closed period or subject. Eleven seasons are done:
 
 | Season | Episodes | Entities | Relations |
 |---|---|---|---|
+| 1, "The Ottonian Emperors (919-1024 AD)" | 1 to 20 | 677 | 1,545 |
 | 2, "The Salians and the Investiture Controversy (1024-1125)" | 22 to 42 | 803 | 1,639 |
 | 3, "Frederick Barbarossa and the Early Hohenstaufen (1125-1194)" | 43 to 67 | 943 | 2,018 |
 | 4, "Friedrich II and the Late Hohenstaufen (1190-1258)" | 70 to 93 | 924 | 1,887 |
@@ -17,11 +18,11 @@ Each season is its own graph, because each covers a fairly closed period or subj
 | 10, "The Holy Roman Empire in the 15th Century" | 185 to 202 | 824 | 1,442 |
 | 11, "The Fall and Rise of the House of Habsburg" | 203 to 237 | 908 | 1,703 |
 
-Season 8 was extracted by a model, seasons 2, 3, 4, 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
+Season 8 was extracted by a model, seasons 1, 2, 3, 4, 5, 6, 7, 9, 10 and 11 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
 
 ## Results
 
-| File in `seasons/02/` to `seasons/11/` | Content |
+| File in `seasons/01/` to `seasons/11/` | Content |
 |---|---|
 | `hotg-season-NN.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
 | `hotg-season-NN.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
@@ -49,7 +50,7 @@ Then check the merged names in the folder's `registry.json`, put corrections in 
 
 ### Without model access
 
-Seasons 2, 3, 4, 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
+Seasons 1, 2, 3, 4, 5, 6, 7, 9, 10 and 11 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
 
 ```bash
 python -m hotg_graph.pipeline --season 9 --only corpus
@@ -104,13 +105,22 @@ The steps follow the [Claude Cookbook knowledge graph guide](https://github.com/
 | evaluate | `evaluate.py` | Compares sections with `gold.json` | no |
 | export | `export.py` | Writes the JSON, the PNG and the viewer | no |
 
-Model calls need `ANTHROPIC_API_KEY`. Seasons 2 to 11 can be rebuilt without it, because their extracted data is stored here:
+Model calls need `ANTHROPIC_API_KEY`. Seasons 1 to 11 can be rebuilt without it, because their extracted data is stored here:
 
 ```bash
 python -m hotg_graph.pipeline --season 8 --no-profile
 ```
 
 ## Known limits
+
+### Season 1
+
+- Perplexity Computer read the transcripts and merged the names. There is no test set, so the number of missing relations is unknown. Season 8's scores do not apply.
+- No historian has reviewed it.
+- 71 entries have no year. 14 people have both birth and death years, some of them calculated from ages in the podcast.
+- Five small groups have no link to the rest: the Vikings with England and Normandy, Denmark with its kings, the Medieval Warm Period with Northern Europe, Emperor Christopher Lekapenos with Bulgaria, and the Teutones with Gaius Marius. All other entries form one connected graph.
+- Episode 20 is about how later ages saw the Ottonians. Its historians, politicians and states of the 19th and 20th centuries are part of the graph, so the timeline runs to 1990.
+- Clear slips in the podcast were corrected, and several uncertain points were kept. [docs/DECISIONS.md](docs/DECISIONS.md) lists them.
 
 ### Season 2
 
