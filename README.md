@@ -2,18 +2,19 @@
 
 A browsable knowledge graph of the [History of the Germans](https://historyofthegermans.com) podcast by Dirk Hoffmann-Becking. It turns episode transcripts into people, organizations, places, events and artifacts, and the relations between them. Every relation carries a short quote from the episode it came from.
 
-Each season is its own graph, because each covers a fairly closed period or subject. Two seasons are done:
+Each season is its own graph, because each covers a fairly closed period or subject. Three seasons are done:
 
 | Season | Episodes | Entities | Relations |
 |---|---|---|---|
+| 6, "The Hanseatic League (1143-1669)" | 109 to 127 | 637 | 1,301 |
 | 8, "From the Interregnum to the Golden Bull (1250-1356)" | 138 to 163 | 960 | 2,125 |
 | 9, "The Council of Constance and the Hussite Revolt (1356-1437)" | 164 to 184 | 859 | 1,613 |
 
-The two were extracted in different ways, so their counts are not directly comparable. See [Known limits](#known-limits).
+Season 8 was extracted by a model, seasons 6 and 9 were read by Perplexity Computer, so the counts are not directly comparable. See [Known limits](#known-limits).
 
 ## Results
 
-| File in `seasons/08/` and `seasons/09/` | Content |
+| File in `seasons/06/`, `seasons/08/` and `seasons/09/` | Content |
 |---|---|
 | `hotg-season-NN.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
 | `hotg-season-NN.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
@@ -41,7 +42,7 @@ Then check the merged names in the folder's `registry.json`, put corrections in 
 
 ### Without model access
 
-Season 9 was built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
+Seasons 6 and 9 were built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
 
 ```bash
 python -m hotg_graph.pipeline --season 9 --only corpus
@@ -96,13 +97,21 @@ The steps follow the [Claude Cookbook knowledge graph guide](https://github.com/
 | evaluate | `evaluate.py` | Compares sections with `gold.json` | no |
 | export | `export.py` | Writes the JSON, the PNG and the viewer | no |
 
-Model calls need `ANTHROPIC_API_KEY`. Seasons 8 and 9 can be rebuilt without it, because their extracted data is stored here:
+Model calls need `ANTHROPIC_API_KEY`. Seasons 6, 8 and 9 can be rebuilt without it, because their extracted data is stored here:
 
 ```bash
 python -m hotg_graph.pipeline --season 8 --no-profile
 ```
 
 ## Known limits
+
+### Season 6
+
+- Perplexity Computer read the transcripts and merged the names. There is no test set, so the number of missing relations is unknown. Season 8's scores do not apply.
+- No historian has reviewed it.
+- 232 entries have no year. Only 4 people have both birth and death years.
+- 4 entries have no relation.
+- The podcast is unsure or contradicts itself on some points. [docs/DECISIONS.md](docs/DECISIONS.md) lists them.
 
 ### Season 8
 
