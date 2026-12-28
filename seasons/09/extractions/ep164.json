@@ -1,0 +1,4228 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 164,
+ "title": "Episode 164 – Council of Constance and Hussite Revolt (1378-1437)",
+ "url": "https://historyofthegermans.com/2024/10/season_9_opener/",
+ "published": "2024-10-03",
+ "model": "claude-sonnet-5-5, perplexity-computer-reading",
+ "section_models": [
+  "claude-sonnet-5-5",
+  "perplexity-computer-reading",
+  "perplexity-computer-reading",
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Professor at the University of Wittenberg who published the 95 theses in 1517 and declared himself a Hussite in 1519.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1517,
+       "end_year": 1517
+      },
+      {
+       "kind": "activity",
+       "start_year": 1519,
+       "end_year": 1519
+      }
+     ]
+    },
+    {
+     "name": "95 Theses",
+     "aliases": [
+      "95 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses published by Martin Luther on 31 October 1517 that unleashed the Reformation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1517,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "University of Wittenberg",
+     "aliases": [
+      "Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Smallish university where Luther was a professor.",
+     "dates": []
+    },
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolt"
+     ],
+     "type": "EVENT",
+     "description": "Religious uprising in Bohemia that began in 1415 and is seen as a dress rehearsal for the Reformation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Hus"
+     ],
+     "type": "PERSON",
+     "description": "Reformer convicted and burned at the stake at the Council of Constance.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Council that resolved the Great Western Schism and convicted Jan Hus.",
+     "dates": []
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "great western schism"
+     ],
+     "type": "EVENT",
+     "description": "Split in the western church resolved at the Council of Constance.",
+     "dates": []
+    },
+    {
+     "name": "Jan Zizka",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hussite leader known for military innovations.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl/Charles/Karel IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor, king of the Romans, Italy and Burgundy, who died on 29 November 1378 and issued the Golden Bull.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Law associated with Karl IV, seen as an end point of key medieval trends.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "plague",
+      "great Plague of 1348 to 1352"
+     ],
+     "type": "EVENT",
+     "description": "Plague that killed roughly a third of Europe's population and recurred every 10 to 15 years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1348,
+       "end_year": 1352
+      }
+     ]
+    },
+    {
+     "name": "Grote Mandrenke",
+     "aliases": [
+      "the great drowning of men"
+     ],
+     "type": "EVENT",
+     "description": "1362 flood that killed 25,000, sank Rungholt and created a shallow sea on the Dutch coast.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Rungholt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in Frisia sunk by the Grote Mandrenke.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle where English longbowmen defeated French nobility.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Poitiers",
+     "aliases": [
+      "Poitiers"
+     ],
+     "type": "EVENT",
+     "description": "Battle where English longbowmen defeated French nobility.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Agincourt",
+     "aliases": [
+      "Agincourt"
+     ],
+     "type": "EVENT",
+     "description": "Battle that again reminded the French nobility of the power of longbowmen.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Morgarten",
+     "aliases": [
+      "Morgarten"
+     ],
+     "type": "EVENT",
+     "description": "Battle showing infantry with halberds could damage armoured riders.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf",
+     "aliases": [
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle showing infantry could damage armoured riders.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ war"
+     ],
+     "type": "EVENT",
+     "description": "Conflict that saw the rise of mercenary companies.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose rulers were often tangential in the late 14th and early 15th century.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Martin Luther",
+     "predicate": "published",
+     "category": "creation",
+     "target": "95 Theses",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 1,
+     "evidence": "On 31st of October 1517 a hitherto unknown professor at the smallish university of Wittenberg published 95 theses."
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "was professor at",
+     "category": "membership",
+     "target": "University of Wittenberg",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 1,
+     "evidence": "a hitherto unknown professor at the smallish university of Wittenberg published 95 theses"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "declared himself a follower of",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": 1519,
+     "end_year": 1519,
+     "paragraph": 5,
+     "evidence": "Luther himself declared in 1519 “Ich bin ein Hussit” I am a Hussite."
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "resolved",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the great western schism with its resolution at the Council of Constance"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "convicted",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "where amongst other things Jan Hus was convicted and burned at the stake"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "died in",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 13,
+     "evidence": "the day the emperor, king of the Romans, king of Italy and king of Burgundy, Karl/Charles/Karel IV breathed his last."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Karl IV and his Golden Bull were in many aspects the end point"
+    },
+    {
+     "source": "Grote Mandrenke",
+     "predicate": "destroyed",
+     "category": "place",
+     "target": "Rungholt",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 17,
+     "evidence": "sank the town of Rungholt in Frisia"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "12th-century emperor whose main advisers were Otto von Wittelsbach and Rainald von Dassel.",
+     "dates": []
+    },
+    {
+     "name": "Otto von Wittelsbach",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke and one of Frederick Barbarossa's main advisers in the 12th century.",
+     "dates": []
+    },
+    {
+     "name": "Rainald von Dassel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Archbishop of Cologne and one of Frederick Barbarossa's main advisers.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Rainald von Dassel.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose chancery was staffed with lawyers and who relied on Nürnberg bankers for cash.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of bankers and merchants, where the Saiger process for separating copper and silver was developed.",
+     "dates": []
+    },
+    {
+     "name": "Saiger process",
+     "aliases": [
+      "“Saiger” process"
+     ],
+     "type": "ARTIFACT",
+     "description": "Secret 14th-century process, developed by a Nürnberg merchant, to separate silver from copper.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "League that gained a near monopoly on the East-West trade from Novgorod and Bergen to Bruges and London.",
+     "dates": []
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Eastern end of the Hanseatic trade.",
+     "dates": []
+    },
+    {
+     "name": "Bergen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Northern end of the Hanseatic trade.",
+     "dates": []
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western end of the Hanseatic trade.",
+     "dates": []
+    },
+    {
+     "name": "London",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western end of the Hanseatic trade.",
+     "dates": []
+    },
+    {
+     "name": "Goslar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of silver mines opened in the 10th century.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that chased off its bishop and became a free city.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that chased off its bishop and became a free city.",
+     "dates": []
+    },
+    {
+     "name": "Mainz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that chased off its bishop and became a free city.",
+     "dates": []
+    },
+    {
+     "name": "Strasburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that chased off its bishop and became a free city.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose council forged a charter declaring it a free and imperial city.",
+     "dates": []
+    },
+    {
+     "name": "Forged charter of Hamburg",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Charter forged by the council of Hamburg to declare it a free and imperial city.",
+     "dates": []
+    },
+    {
+     "name": "Ottonian dynasty",
+     "aliases": [
+      "Ottonians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the great medieval dynasties that had expired by 1268.",
+     "dates": []
+    },
+    {
+     "name": "Salian dynasty",
+     "aliases": [
+      "Salians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the great medieval dynasties that had expired by 1268.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that ended with Konradin; it had expired by 1268.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last Hohenstaufen emperor, who died excommunicated in 1250.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Son of Frederick II, never crowned King of the Romans, who died defending Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Konradin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last of the Hohenstaufen, executed in Naples aged 17.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Anjou",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Papal champion who took the crown of Sicily from the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "kingdom of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Hohenstaufen kingdom taken by Charles of Anjou.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution in a centuries-long conflict with the emperors over leadership of Christianity.",
+     "dates": []
+    },
+    {
+     "name": "Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Konradin was executed.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso X of Castile",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Foreigner elected king of the Romans at the same time as Richard of Cornwall, without much authority.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Foreigner elected king of the Romans at the same time as Alfonso X, without much authority.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "prince electors",
+      "Prince electors",
+      "the electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Group of princes electing the king of the Romans, still somewhat fluid in 1273.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf of Habsburg",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Count from the Aargau elected king in 1273, who recovered royal lands and took Austria from Ottokar II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Election of Rudolf of Habsburg (1273)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Rudolf of Habsburg as king by the prince electors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Aargau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Home region of Rudolf of Habsburg in modern-day Switzerland.",
+     "dates": []
+    },
+    {
+     "name": "Peter Wilson",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who estimated that two thirds of former imperial resources were recovered by Rudolf.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II",
+      "Ottokar",
+      "king Ottokar",
+      "“Golden King”"
+     ],
+     "type": "PERSON",
+     "description": "Richest imperial prince, king of Bohemia, who lost the Austrian duchies to Rudolf and died in battle against him.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of the large silver mines that financed Ottokar II.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "kingdom of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of the Premyslids, later offered by its nobles to John of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy acquired by Ottokar II and then taken over by the Habsburgs as the centre of their power.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory acquired by Ottokar II of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory acquired by Ottokar II; later received by the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "house of Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty centred on Austria with holdings in South-west Germany, Alsace and Switzerland.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Minor count elected king after Rudolf, deposed by the electors and killed by Albrecht von Habsburg.",
+     "dates": []
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory that Adolf von Nassau tried and failed to acquire.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht von Habsburg",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Son of Rudolf who defeated and killed king Adolf and was murdered by his nephew.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslids"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of king Ottokar of Bohemia, which died out.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Albrecht I",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Murder of king Albrecht by his nephew while he prepared another invasion of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry of Luxemburg",
+      "Henry VII",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Minor count raised at the French court, elected king and crowned emperor in Rome, who died in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Imperial coronation of Henry VII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation in Rome, the first of an emperor there for almost a century.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of imperial coronations.",
+     "dates": []
+    },
+    {
+     "name": "Italian campaign of Henry VII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Expedition of Henry VII to Italy, a failure apart from the coronation.",
+     "dates": []
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Country whose domestic conflicts dragged in Henry VII and his predecessors.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Brescia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Siege before the walls of Brescia in which Henry VII's army perished.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City before whose walls Henry VII's army perished.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Brabant",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Wife of Henry VII, who died of disease during the Italian campaign.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "house of Luxemburg",
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty holding Bohemia and the county of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian nobles",
+     "aliases": [
+      "Bohemian nobles"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nobles who kept the right to choose their ruler and offered the crown to John of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John of Luxemburg",
+      "Blind King of Bohemia",
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry VII, chosen king of Bohemia by its nobles and later famous for his deeds at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy",
+     "aliases": [
+      "battle of Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle where the blind John of Bohemia won the respect of the Black Prince.",
+     "dates": []
+    },
+    {
+     "name": "Edward, the Black Prince",
+     "aliases": [
+      "Edward, the Black Prince of Wales"
+     ],
+     "type": "PERSON",
+     "description": "Prince of Wales who respected John of Bohemia's deeds at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig of Wittelsbach",
+      "Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Upper Bavaria elected king in a double election, victor at Mühldorf in 1322, who reigned for 30 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria elected king at the same time as Ludwig and beaten at Mühldorf.",
+     "dates": []
+    },
+    {
+     "name": "Double election of Ludwig IV and Frederick of Habsburg",
+     "aliases": [
+      "simultaneous election of a king of the Romans"
+     ],
+     "type": "EVENT",
+     "description": "Simultaneous election of two kings of the Romans after the death of Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf",
+     "aliases": [
+      "battle of Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle of 1322 in which Ludwig emerged victorious over Frederick of Habsburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the dukes of Bavaria and Counts Palatine on the Rhine.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "County Palatine of the Rhine",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory of the Counts Palatine on the Rhine, held by the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County held by the Luxemburgs.",
+     "dates": []
+    },
+    {
+     "name": "Alsace",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region with Habsburg holdings.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Fief received by the Wittelsbachs under Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "Holland and Hennegau",
+     "aliases": [
+      "Holland Hennegau"
+     ],
+     "type": "LOCATION",
+     "description": "Fiefs received by the Wittelsbachs under Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory received by the Luxemburgs under Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "county of Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "County controlling transalpine routes, contested by three dynasties and finally handed to the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Brenner Pass",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Important transalpine route controlled by the county of Tyrol.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [
+      "Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Tyrol who threw out Johann Heinrich of Luxemburg and married a son of Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich of Luxemburg",
+     "aliases": [
+      "Johann Heinrich"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Luxemburg and first husband of Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Elder",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Ludwig the Bavarian who married Margarete Maultasch without her being divorced.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Otto von Wittelsbach",
+     "predicate": "was a main adviser of",
+     "category": "rule_and_office",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Frederick Barbarossa’s main advisers had been the duke Otto von Wittelsbach and Rainald von Dassel"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "was a main adviser of",
+     "category": "rule_and_office",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Frederick Barbarossa’s main advisers had been the duke Otto von Wittelsbach and Rainald von Dassel"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Rainald von Dassel, the archbishop of Cologne"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "borrowed from bankers in",
+     "category": "alliance_and_politics",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "He listened more to the advice of his Nürnberg bankers who could provide him cash"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "near monopoly on the East-West trade all the way from Novgorod and Bergen to Bruges and London"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Bergen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "near monopoly on the East-West trade all the way from Novgorod and Bergen to Bruges and London"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "near monopoly on the East-West trade all the way from Novgorod and Bergen to Bruges and London"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "London",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "near monopoly on the East-West trade all the way from Novgorod and Bergen to Bruges and London"
+    },
+    {
+     "source": "Saiger process",
+     "predicate": "was developed by a merchant in",
+     "category": "creation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "The secret “Saiger” process developed by a Nürnberg merchant enabled them to separate the two metals"
+    },
+    {
+     "source": "Forged charter of Hamburg",
+     "predicate": "was forged by the council of",
+     "category": "creation",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Hamburg where the council simply forged a charter that had declared them a free and imperial city"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "fought for leadership of Christianity with",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "A centuries long conflict with the papacy over leadership of Christianity"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "His son, Konrad was never crowned King of the Romans"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "The last of these emperors, Frederick II had died in 1250"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was the last member of",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "The last of the dynasty, Konradin, died aged just 17"
+    },
+    {
+     "source": "Konrad IV",
+     "predicate": "died defending",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "perished in the attempt to defend his kingdom of Sicily against Charles of Anjou"
+    },
+    {
+     "source": "Konrad IV",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Charles of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "perished in the attempt to defend his kingdom of Sicily against Charles of Anjou"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "was champion of",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "against Charles of Anjou, the papal champion"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "failed to oust",
+     "category": "conflict",
+     "target": "Charles of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "having failed to oust the usurper of the Sicilian crown"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "was executed in",
+     "category": "place",
+     "target": "Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "died aged just 17 on the executioners block in Naples"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "was elected king at the same time as",
+     "category": "rule_and_office",
+     "target": "Richard of Cornwall",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Alfonso X of Castile and Richard of Cornwall were simultaneously elected as kings of the Romans"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "elected as king",
+     "category": "rule_and_office",
+     "target": "Rudolf I von Habsburg",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 32,
+     "evidence": "In 1273 the prince electors, at that point a still somewhat fluid group, elected Rudolf of Habsburg"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Rudolf of Habsburg (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 32,
+     "evidence": "In 1273 the prince electors, at that point a still somewhat fluid group, elected Rudolf of Habsburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Rudolf of Habsburg (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 32,
+     "evidence": "In 1273 the prince electors, at that point a still somewhat fluid group, elected Rudolf of Habsburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was a count from",
+     "category": "place",
+     "target": "Aargau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "a count from the Aargau in modern-day Switzerland"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "took over lands of",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "He had profited enormously from the collapse of Hohenstaufen power"
+    },
+    {
+     "source": "Peter Wilson",
+     "predicate": "estimated the resources recovered by",
+     "category": "other",
+     "target": "Rudolf I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Peter Wilson estimated that roughly 2/3 of the former imperial resources were recovered"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the richest and most powerful of the imperial princes, king Ottokar II of Bohemia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "drew wealth from silver mines in",
+     "category": "other",
+     "target": "Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Relying on the large silver mines in Kutna Hora, Ottokar II had expanded his realm"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "expanded his realm by acquiring Austria, Styria, Carinthia and what is now Frioul and Slovenia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "expanded his realm by acquiring Austria, Styria, Carinthia and what is now Frioul and Slovenia"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "expanded his realm by acquiring Austria, Styria, Carinthia and what is now Frioul and Slovenia"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "In a subsequent battle Rudolf defeated Ottokar II who died in the field"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "The Habsburgs took over Austria which over time became the centre of their power"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "chose as king",
+     "category": "rule_and_office",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Instead they chose another little count, Adolf von Nassau"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "tried to acquire",
+     "category": "conflict",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "this time going after the Landgraviate of Thuringia"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "he irritated the Prince electors who deposed him and called back Albrecht von Habsburg"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "called back",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "he irritated the Prince electors who deposed him and called back Albrecht von Habsburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Albrecht von Habsburg, the son of Rudolf they had previously rejected"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "defeated and killed",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Albrecht defeated and killed Adolf and took control of the empire"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Premyslid dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "king Ottokar’s family, the Premyslids had died out"
+    },
+    {
+     "source": "Premyslid dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the kingdom of Bohemia where king Ottokar’s family, the Premyslids had died out"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "prepared to invade",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "just when Albrecht was preparing for another invasion of Bohemia he was murdered by his nephew"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was the victim of",
+     "category": "participation",
+     "target": "Murder of Albrecht I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "just when Albrecht was preparing for another invasion of Bohemia he was murdered by his nephew"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "chose as king",
+     "category": "rule_and_office",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Their successor was another “little count” in inverted commas, Henry of Luxemburg"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Henry VII therefore set off for Italy, the first emperor to be crowned in Rome for almost a century"
+    },
+    {
+     "source": "Imperial coronation of Henry VII",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the first emperor to be crowned in Rome for almost a century"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Italian campaign of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "apart from the coronation, his stay in Italy was a terrible failure"
+    },
+    {
+     "source": "Italian campaign of Henry VII",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "apart from the coronation, his stay in Italy was a terrible failure"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "lost his army at",
+     "category": "participation",
+     "target": "Siege of Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "His army perished before the walls of Brescia"
+    },
+    {
+     "source": "Siege of Brescia",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "His army perished before the walls of Brescia"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "his beloved wife succumbed to disease, and so did he a year later"
+    },
+    {
+     "source": "Margaret of Brabant",
+     "predicate": "died during",
+     "category": "participation",
+     "target": "Italian campaign of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "his beloved wife succumbed to disease, and so did he a year later"
+    },
+    {
+     "source": "Bohemian nobles",
+     "predicate": "offered the crown to",
+     "category": "rule_and_office",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Bohemian nobles who retained the right to choose their ruler offered the crown to John"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "offered the crown to John, the son of Henry VII"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "became king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he was persuaded to let the Bohemians take his son home as their new king"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "it was the most valuable of them all, the kingdom of Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Crecy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "whose pointless chivalric deeds at the battle of Crecy gained him the respect of Edward"
+    },
+    {
+     "source": "Edward, the Black Prince",
+     "predicate": "respected",
+     "category": "other",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "gained him the respect of Edward, the Black Prince of Wales"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Double election of Ludwig IV and Frederick of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "another simultaneous election of a king of the Romans, Ludwig of Wittelsbach, duke of Upper Bavaria and Frederick of Habsburg"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Double election of Ludwig IV and Frederick of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "another simultaneous election of a king of the Romans, Ludwig of Wittelsbach, duke of Upper Bavaria and Frederick of Habsburg"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Frederick of Habsburg, duke of Austria"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Mühldorf",
+     "start_year": 1322,
+     "end_year": 1322,
+     "paragraph": 42,
+     "evidence": "In 1322 Ludwig did emerge victorious at the battle of Mühldorf"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": 1322,
+     "end_year": 1322,
+     "paragraph": 42,
+     "evidence": "In 1322 Ludwig did emerge victorious at the battle of Mühldorf"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "held lands in",
+     "category": "rule_and_office",
+     "target": "Alsace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "centred round Austria and their holdings in South-west Germany, Alsace and Switzerland"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "held as counts",
+     "category": "rule_and_office",
+     "target": "County of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Luxemburgs as kings of Bohemia and counts of Luxemburg"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled as dukes",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Wittelsbachs as dukes of Bavaria and Counts Palatine on the Rhine"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "County Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Wittelsbachs as dukes of Bavaria and Counts Palatine on the Rhine"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The Habsburgs received Carinthia, the Wittelsbachs Brandenburg and Holland Hennegau and the Luxemburgs Silesia"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The Habsburgs received Carinthia, the Wittelsbachs Brandenburg and Holland Hennegau and the Luxemburgs Silesia"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Holland and Hennegau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The Habsburgs received Carinthia, the Wittelsbachs Brandenburg and Holland Hennegau and the Luxemburgs Silesia"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Silesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "The Habsburgs received Carinthia, the Wittelsbachs Brandenburg and Holland Hennegau and the Luxemburgs Silesia"
+    },
+    {
+     "source": "County of Tyrol",
+     "predicate": "controlled",
+     "category": "place",
+     "target": "Brenner Pass",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the county of Tyrol which controlled the important transalpine routes, including the Brenner Pass"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "gaining the hand of the heiress of these lands, Margarete Maultasch for his son Johann Heinrich"
+    },
+    {
+     "source": "Johann Heinrich of Luxemburg",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "gaining the hand of the heiress of these lands, Margarete Maultasch for his son Johann Heinrich"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "threw out",
+     "category": "conflict",
+     "target": "Johann Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Margarete threw the Luxemburger out and married the son of Ludwig the Bavarian"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "married",
+     "category": "family",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Margarete threw the Luxemburger out and married the son of Ludwig the Bavarian"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Margarete threw the Luxemburger out and married the son of Ludwig the Bavarian"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was heiress of",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "gaining the hand of the heiress of these lands, Margarete Maultasch"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "handed the county to",
+     "category": "rule_and_office",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "after the Margarete’s only child had died, she handed the county to the Habsburgs"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "after the Margarete’s only child had died, she handed the county to the Habsburgs"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Emperor excommunicated after clashing with Pope John XXII, crowned in Rome by the people and senate.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburg party"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose party raised Karl IV to king of the Romans in 1347.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "Karll IV",
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Bohemia, elected king in 1347, who reigned for 30 years, issued the Golden Bull and died in 1378.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1347,
+       "end_year": 1378
+      },
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "the blind king of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Blind king of Bohemia and father of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Election of Karl IV",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Elevation of Karl IV to king of the Romans by the Luxemburg party.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty opposing Karl IV until its champions died.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Constitutional document of Karl IV on the election of the king by seven electors, silent on any role of the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince Electors",
+      "seven electors",
+      "the electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seven princes who elect the king of the Romans by majority and gained king-like status in their own lands.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder is one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder is one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder is one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose ruler is an elector, and the main power base of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Sachsen-Wittenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy whose ruler is one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "County Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Territory whose ruler is one of the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg",
+      "margraviate of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate founded by Saxon nobles, whose ruler is an elector, recently acquired by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King elected in 1273, since when the group of electors was more or less set.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Election of Rudolf of Habsburg (1273)",
+     "aliases": [
+      "the election of Rudolf of Habsburg in 1273"
+     ],
+     "type": "EVENT",
+     "description": "Election since which the group of electors was more or less set.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who clashed with Ludwig the Bavarian over the right of approbation.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution that claimed the right to approve the election of an emperor.",
+     "dates": []
+    },
+    {
+     "name": "Imperial coronation of Ludwig IV",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation of Ludwig the Bavarian in Rome by the people and senate instead of the pope.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Ludwig the Bavarian was crowned by the people and senate.",
+     "dates": []
+    },
+    {
+     "name": "Kurverein zu Rhens",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Meeting at which the electors asserted their right to elect the emperor without papal interference.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Lechfeld (955)",
+     "aliases": [
+      "the battle on the Lechfeld in 955"
+     ],
+     "type": "EVENT",
+     "description": "Battle after which the empire faced no external threat for almost 300 years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm that was free of external threats in the 13th and 14th century despite its weak central power.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that nibbled away at French-speaking imperial territories in the 14th century.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom at war with France, whose king was the largest vassal of the French crown.",
+     "dates": []
+    },
+    {
+     "name": "Reconquista",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Spain's long war, named as a contrast to the peace on the empire's borders.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland",
+      "kingdom of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that broke up into dozens of duchies and was reunited in the 14th century.",
+     "dates": []
+    },
+    {
+     "name": "Boleslaw III the Wrymouth",
+     "aliases": [
+      "king Boleslaw III, the Wrymouth"
+     ],
+     "type": "PERSON",
+     "description": "Polish king whose descendants ruled the many small Polish duchies.",
+     "dates": []
+    },
+    {
+     "name": "Mongols",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Conquerors who wiped out the powers east of Poland and made one brief effort to move west.",
+     "dates": []
+    },
+    {
+     "name": "Wends",
+     "aliases": [
+      "Slavic Wends"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people between the Elbe and the Polish border whose lands were taken by Saxon nobles.",
+     "dates": []
+    },
+    {
+     "name": "Elbe",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River marking the western border of the Wendish lands.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Mecklenburg",
+     "aliases": [
+      "Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of a Slavic dynasty coopted into the empire.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of a Slavic dynasty coopted into the empire.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order called in by a Polish duke against the pagan Pruzzi, which set up its own state in Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Pruzzi",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Pagan people fought by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land where the Teutonic Knights established their state.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that revived under Louis the Great and was sought for a son of Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County on whose rulers the Scandinavians were often dependent.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "League of trading cities with which the Scandinavian kingdoms had to deal.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "100 Years’ war"
+     ],
+     "type": "EVENT",
+     "description": "War between England and France that left France few resources for expansion to the east.",
+     "dates": []
+    },
+    {
+     "name": "Wladyslaw I the Elbow-high",
+     "aliases": [
+      "Wladyslaw the elbow-High"
+     ],
+     "type": "PERSON",
+     "description": "King who helped to unite the Piast duchies back into the kingdom of Poland.",
+     "dates": []
+    },
+    {
+     "name": "Casimir III the Great",
+     "aliases": [
+      "Kasimir the Great"
+     ],
+     "type": "PERSON",
+     "description": "King under whom the Piast duchies were united and Poland took a more aggressive stance.",
+     "dates": []
+    },
+    {
+     "name": "Piast dynasty",
+     "aliases": [
+      "Piast"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Polish dynasty whose duchies were united back into a kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Louis I the Great of Hungary",
+     "aliases": [
+      "Louis the great of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King who led a renaissance of Hungarian power and played a key role in imperial politics.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Cambrai",
+     "aliases": [
+      "Cambrai"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French-speaking imperial bishopric encroached on by the French monarchy.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Toul",
+     "aliases": [
+      "Toul"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French-speaking imperial bishopric encroached on by the French monarchy.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Verdun",
+     "aliases": [
+      "Verdun"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French-speaking imperial bishopric encroached on by the French monarchy.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Metz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "French-speaking imperial bishopric encroached on by the French monarchy.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Liege",
+     "aliases": [
+      "Liege"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French-speaking imperial bishopric encroached on by the French monarchy.",
+     "dates": []
+    },
+    {
+     "name": "Provence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial territory ruled by a cadet branch of the French royal family and seemingly left to France by Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Burgundy",
+     "aliases": [
+      "Arelat",
+      "former kingdom of Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom within the empire that included Provence, the Rhone valley and Piedmont.",
+     "dates": []
+    },
+    {
+     "name": "Franche-Comté",
+     "aliases": [
+      "Franche-Comte"
+     ],
+     "type": "LOCATION",
+     "description": "Home region of Barbarossa's wife, gradually transferred to France in the 14th century.",
+     "dates": []
+    },
+    {
+     "name": "Beatrice of Burgundy",
+     "aliases": [
+      "Beatrice"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Frederick Barbarossa, from the Franche-Comté.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor married to Beatrice from the Franche-Comté.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor under whom French encroachment became an important topic.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy",
+     "aliases": [
+      "Crecy"
+     ],
+     "type": "EVENT",
+     "description": "French defeat used by Karl IV to reassert imperial authority.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Poitiers",
+     "aliases": [
+      "Poitiers"
+     ],
+     "type": "EVENT",
+     "description": "French defeat used by Karl IV to reassert imperial authority.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Diet of Metz (1356)",
+     "aliases": [
+      "massive diet in Metz in 1356"
+     ],
+     "type": "EVENT",
+     "description": "Diet held by Karl IV at which the Golden Bull was finally proclaimed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Metz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl IV held the diet of 1356.",
+     "dates": []
+    },
+    {
+     "name": "Treaty of Bretigny",
+     "aliases": [
+      "treaty of Bretigny"
+     ],
+     "type": "EVENT",
+     "description": "Treaty that ceded French territories to the English.",
+     "dates": []
+    },
+    {
+     "name": "Charles V of France",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of France who negotiated with Karl IV over the former kingdom of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV's journey to France",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Journey in the last year of Karl IV's life to find a compromise with Charles V of France.",
+     "dates": []
+    },
+    {
+     "name": "Rhone valley",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region over which Karl IV seems to have given de facto control to France.",
+     "dates": []
+    },
+    {
+     "name": "Piedmont",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region included in the former kingdom of Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Karl IV whose succession in Hungary was part of the deal with France.",
+     "dates": []
+    },
+    {
+     "name": "Moravia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Satellite of Bohemia supporting imperial power under Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Satellite of Bohemia supporting imperial power under Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King who borrowed 1.1 million gold florins to fight France.",
+     "dates": []
+    },
+    {
+     "name": "Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "General peace planned by Karl IV, a permanent ban on private violence with law courts.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "House of Luxemburg",
+     "predicate": "raised to king",
+     "category": "rule_and_office",
+     "target": "Karl IV",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 46,
+     "evidence": "The Luxemburg party elevated Karl, the son of the blind king of Bohemia to king of the Romans"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The Luxemburg party elevated Karl, the son of the blind king of Bohemia to king of the Romans"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the son of the blind king of Bohemia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Karl IV",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 46,
+     "evidence": "The Luxemburg party elevated Karl, the son of the blind king of Bohemia to king of the Romans"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "overcame the opposition of",
+     "category": "conflict",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "both Ludwig the Bavarian and the next champion of the Wittelsbach cause died"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "issued the most significant constitutional document in the 14th century empire, the Golden Bull"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "confirmed the election rights of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "It set out that the king of the Romans was elected by a majority of the seven electors"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "these being the archbishops of Mainz, Cologne and Trier"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "these being the archbishops of Mainz, Cologne and Trier"
+    },
+    {
+     "source": "Archbishopric of Trier",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "these being the archbishops of Mainz, Cologne and Trier"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "had a vote among",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the king of Bohemia, the duke of Sachsen-Wittenberg, the Count Palatinate on the Rhine and margrave of Brandenburg"
+    },
+    {
+     "source": "Duchy of Sachsen-Wittenberg",
+     "predicate": "had a vote among",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the king of Bohemia, the duke of Sachsen-Wittenberg, the Count Palatinate on the Rhine and margrave of Brandenburg"
+    },
+    {
+     "source": "County Palatine of the Rhine",
+     "predicate": "had a vote among",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the king of Bohemia, the duke of Sachsen-Wittenberg, the Count Palatinate on the Rhine and margrave of Brandenburg"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "had a vote among",
+     "category": "membership",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the king of Bohemia, the duke of Sachsen-Wittenberg, the Count Palatinate on the Rhine and margrave of Brandenburg"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Rudolf of Habsburg (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 49,
+     "evidence": "since the election of Rudolf of Habsburg in 1273"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "denied a role in elections to",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "it asserts that the pope has no role in the choice of the future emperor"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "clashed over approbation with",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Pope John XXII and Ludwig the Bavarian had clashed over exactly this question, the approbation"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "This conflict resulted in the excommunication of Ludwig, his family and in the end the entire empire"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Ludwig IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "He even got crowned in Rome, not by the pope or a cardinal"
+    },
+    {
+     "source": "Imperial coronation of Ludwig IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "He even got crowned in Rome, not by the pope or a cardinal"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "asserted their election right at",
+     "category": "participation",
+     "target": "Kurverein zu Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "At the Kurverein zu Rhens the electors asserted their right to elect the future emperor"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "did not recognise",
+     "category": "church",
+     "target": "Kurverein zu Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "This statement was obviously not recognised by the papacy"
+    },
+    {
+     "source": "Battle of Lechfeld (955)",
+     "predicate": "ended external threats to",
+     "category": "conflict",
+     "target": "Holy Roman Empire",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 54,
+     "evidence": "ever since the battle on the Lechfeld in 955, there had not been any external threat to the empire’s borders"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "fought wars with",
+     "category": "conflict",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "If you look at France and its constant wars with England"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Poland’s conflict with the Lithuanians and the Teutonic Knights"
+    },
+    {
+     "source": "Boleslaw III the Wrymouth",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "dozens and dozens of smallish duchies ruled by descendants of king Boleslaw III, the Wrymouth"
+    },
+    {
+     "source": "Mongols",
+     "predicate": "wiped out the powers east of",
+     "category": "conflict",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "The powers to the east of Poland had been wiped out by the Mongols"
+    },
+    {
+     "source": "Wends",
+     "predicate": "lived east of",
+     "category": "place",
+     "target": "Elbe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "the Slavic Wends between the Elbe and the Polish border was taken over by Saxon nobles"
+    },
+    {
+     "source": "Duchy of Mecklenburg",
+     "predicate": "was coopted into",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Some of the Slavic elite like the dukes of Mecklenburg and Pomerania were coopted into the empire"
+    },
+    {
+     "source": "Duchy of Pomerania",
+     "predicate": "was coopted into",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Some of the Slavic elite like the dukes of Mecklenburg and Pomerania were coopted into the empire"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Pruzzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "The Teutonic Knights were called in by a Polish duke to deal with the pagan Pruzzi"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "established their state in",
+     "category": "rule_and_office",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "established the order’s state in Prussia"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Bohemia was part of the empire"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "fought",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Their two 100 years wars with their largest vassal, the king of England left little resources"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "fought",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Their two 100 years wars with their largest vassal, the king of England left little resources"
+    },
+    {
+     "source": "Wladyslaw I the Elbow-high",
+     "predicate": "reunited",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Under Wladyslaw the elbow-High and Kasimir the Great the Piast duchies united back into a kingdom"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "reunited",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Under Wladyslaw the elbow-High and Kasimir the Great the Piast duchies united back into a kingdom"
+    },
+    {
+     "source": "Piast dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the Piast duchies united back into a kingdom"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "took an aggressive stance against",
+     "category": "conflict",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "took an ever more aggressive stance against the Teutonic Knights and the encroaching Margraves of Brandenburg"
+    },
+    {
+     "source": "Louis I the Great of Hungary",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "king Louis the great of Hungary led a renaissance of Hungarian power"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "encroached on",
+     "category": "conflict",
+     "target": "Bishopric of Cambrai",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "nibbling away at the French-speaking imperial bishoprics of Cambrai, Toul, Verdun, Metz and Liege"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "encroached on",
+     "category": "conflict",
+     "target": "Bishopric of Toul",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "nibbling away at the French-speaking imperial bishoprics of Cambrai, Toul, Verdun, Metz and Liege"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "encroached on",
+     "category": "conflict",
+     "target": "Bishopric of Verdun",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "nibbling away at the French-speaking imperial bishoprics of Cambrai, Toul, Verdun, Metz and Liege"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "encroached on",
+     "category": "conflict",
+     "target": "Bishopric of Metz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "nibbling away at the French-speaking imperial bishoprics of Cambrai, Toul, Verdun, Metz and Liege"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "encroached on",
+     "category": "conflict",
+     "target": "Bishopric of Liege",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "nibbling away at the French-speaking imperial bishoprics of Cambrai, Toul, Verdun, Metz and Liege"
+    },
+    {
+     "source": "Provence",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Kingdom of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Provence, still part of the kingdom of the Arelat and hence imperial territory"
+    },
+    {
+     "source": "Beatrice of Burgundy",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Franche-Comté",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "The Franche-Comte, once home to Barbarossa’s wife Beatrice"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Beatrice of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "The Franche-Comte, once home to Barbarossa’s wife Beatrice"
+    },
+    {
+     "source": "Franche-Comté",
+     "predicate": "was gradually transferred to",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "was gradually transferred to France in the 14th century"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "in particular under the Luxemburg emperors Henry VII and Karl IV who hailed from the area"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "in particular under the Luxemburg emperors Henry VII and Karl IV who hailed from the area"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Crecy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the weakness of the French monarch after their defeat at the battles of Crecy and Poitiers"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "was defeated at",
+     "category": "participation",
+     "target": "Battle of Poitiers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the weakness of the French monarch after their defeat at the battles of Crecy and Poitiers"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Imperial Diet of Metz (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 61,
+     "evidence": "reassert imperial authority by holding a massive diet in Metz in 1356"
+    },
+    {
+     "source": "Imperial Diet of Metz (1356)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Metz",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 61,
+     "evidence": "reassert imperial authority by holding a massive diet in Metz in 1356"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "was proclaimed at",
+     "category": "participation",
+     "target": "Imperial Diet of Metz (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 61,
+     "evidence": "a massive diet in Metz in 1356 where the Golden Bull was finally proclaimed"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "ceded territories to England in",
+     "category": "participation",
+     "target": "Treaty of Bretigny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the territories ceded to the English in the treaty of Bretigny"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "gained territories in",
+     "category": "participation",
+     "target": "Treaty of Bretigny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the territories ceded to the English in the treaty of Bretigny"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Karl IV's journey to France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "In the last year of his life emperor Karl IV travelled to France"
+    },
+    {
+     "source": "Karl IV's journey to France",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "In the last year of his life emperor Karl IV travelled to France"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Charles V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "travelled to France to find a compromise with Charles V of France over the former kingdom of Burgundy"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "seems to have ceded control of the Rhone valley and Provence to",
+     "category": "alliance_and_politics",
+     "target": "Charles V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "it seems as if Karl IV handed over de facto control of Provence and the Rhone valley"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "sought the succession of his son in",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "to the French crown in exchange for his son’s succession in Hungary"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "to the French crown in exchange for his son’s succession in Hungary"
+    },
+    {
+     "source": "Rhone valley",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Kingdom of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the former kingdom of Burgundy which included Provence, the Rhone valley and Piedmont"
+    },
+    {
+     "source": "Piedmont",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Kingdom of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the former kingdom of Burgundy which included Provence, the Rhone valley and Piedmont"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "based his power on",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "under Karl IV, imperial power relies on Bohemia with its satellites, Silesia and Moravia"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Silesia and Moravia and the recently acquired margraviate of Brandenburg"
+    },
+    {
+     "source": "Silesia",
+     "predicate": "was a satellite of",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Bohemia with its satellites, Silesia and Moravia"
+    },
+    {
+     "source": "Moravia",
+     "predicate": "was a satellite of",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Bohemia with its satellites, Silesia and Moravia"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "borrowed 1.1 million gold florins to fight in",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "king Edward III of England had borrowed 1.1 million gold Florin to fight the 100 Years’ war"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "planned",
+     "category": "creation",
+     "target": "Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "restrictions on tolls and a general peace, a Landfrieden"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law from which rules on mints, tolls and peace were dropped, leaving a ban on city leagues.",
+     "dates": []
+    },
+    {
+     "name": "Swabian League of Cities",
+     "aliases": [
+      "Swabian league"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of mostly imperial cities led by Ulm that refused allegiance to Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Ulm",
+     "aliases": [
+      "city of Ulm"
+     ],
+     "type": "LOCATION",
+     "description": "City that led the Swabian league and withstood the imperial army.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus",
+      "king Wenceslaus IV"
+     ],
+     "type": "PERSON",
+     "description": "Son and successor of Karl IV, to whom the Swabian cities refused allegiance.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who fought and compromised with the Swabian league and reconciled the empire with the Holy See.",
+     "dates": []
+    },
+    {
+     "name": "War between Karl IV and the Swabian cities",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "War over the Swabian cities' refusal of allegiance, in which the imperial army failed to take Ulm.",
+     "dates": []
+    },
+    {
+     "name": "Ulmer Münster",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Parish church of Ulm, planned with the tallest church tower in the world and completed in the 19th century.",
+     "dates": []
+    },
+    {
+     "name": "Swiss Confederacy",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Unusual league of imperial cities and forest cantons for mutual support against the house of Habsburg.",
+     "dates": []
+    },
+    {
+     "name": "Zurich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial city that joined the forest cantons.",
+     "dates": []
+    },
+    {
+     "name": "Bern",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial city that joined the forest cantons.",
+     "dates": []
+    },
+    {
+     "name": "Lucerne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that joined the forest cantons.",
+     "dates": []
+    },
+    {
+     "name": "Uri",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Forest canton in the league against the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Schwyz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Forest canton in the league against the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Nidwalden",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Forest canton in the league against the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "house of Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Overlords of the Swiss forest cantons, not very oppressive.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy",
+      "Holy See"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Head of the church, which lost control of the reform agenda in the 14th century.",
+     "dates": []
+    },
+    {
+     "name": "Cluniacs",
+     "aliases": [
+      "Cluniac abbots"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Reform movement of the 11th century co-opted by the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "St. Peter Damian"
+     ],
+     "type": "PERSON",
+     "description": "Preacher of church reform in the 11th century.",
+     "dates": []
+    },
+    {
+     "name": "Anselm of Canterbury",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Preacher of church reform in the 11th century.",
+     "dates": []
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Preacher of church reform in the 12th century.",
+     "dates": []
+    },
+    {
+     "name": "Francis of Assisi",
+     "aliases": [
+      "St. Francis"
+     ],
+     "type": "PERSON",
+     "description": "Preacher of church reform in the 13th century.",
+     "dates": []
+    },
+    {
+     "name": "Cistercians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Reform movement co-opted by the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Franciscans",
+     "aliases": [
+      "Franciscan order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order co-opted by the papacy and later pressed by John XXII to give up its vow of poverty.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Residence of the popes under the eye of the French monarch until 1377.",
+     "dates": []
+    },
+    {
+     "name": "Templar order",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order raided with papal sanction at the bidding of the French monarch.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "pope John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Pope and lawyer who opposed Franciscan poverty and excommunicated Ludwig IV.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig IV",
+      "Ludwig",
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who, excommunicated, built a coalition of Franciscan dissenters and the imperial church.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory XI",
+     "aliases": [
+      "pope Gregory XI"
+     ],
+     "type": "PERSON",
+     "description": "Pope who returned from Avignon to Rome in 1377 and died there months later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Return of the papacy to Rome",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Return of Pope Gregory XI from Avignon to Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which Gregory XI returned in 1377 and where a mob pressed for a Roman pope.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body that elected Urban VI, declared his election invalid and then chose Clement VII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban VI",
+     "aliases": [
+      "Urban VI"
+     ],
+     "type": "PERSON",
+     "description": "Pope elected in Rome under pressure from a mob, recognised by the emperor and the king of England.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VII (Avignon)",
+     "aliases": [
+      "Clement VII"
+     ],
+     "type": "PERSON",
+     "description": "Rival pope elected by the cardinals in Avignon, relying mainly on French support.",
+     "dates": []
+    },
+    {
+     "name": "Papal election of Urban VI",
+     "aliases": [
+      "the election of Urban VI"
+     ],
+     "type": "EVENT",
+     "description": "Disputed election in Rome while a mob threatened the cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Split of the church between the two popes Urban VI and Clement VII.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom that supported Clement VII and whose monarch watched over the Avignon popes.",
+     "dates": []
+    },
+    {
+     "name": "Dante Alighieri",
+     "aliases": [
+      "Dante"
+     ],
+     "type": "PERSON",
+     "description": "Intellectual who developed new ideas on how the church should be organised.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who developed new ideas on how the church should be organised.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [
+      "Marsilius"
+     ],
+     "type": "PERSON",
+     "description": "Radical political thinker and author of the Defensor Pacis.",
+     "dates": []
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who developed new ideas on how the church should be organised.",
+     "dates": []
+    },
+    {
+     "name": "Defensor Pacis",
+     "aliases": [
+      "Defender of the Peace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Work by Marsilius of Padua deriving laws from the acclamation of the people and denying the pope temporal power.",
+     "dates": []
+    },
+    {
+     "name": "John Wycliffe",
+     "aliases": [
+      "John Wycliff"
+     ],
+     "type": "PERSON",
+     "description": "Thinker who developed the ideas of Marsilius and others further.",
+     "dates": []
+    },
+    {
+     "name": "Prague University",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1348.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1348.",
+     "dates": []
+    },
+    {
+     "name": "University of Krakow",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1364.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1364,
+       "end_year": 1364
+      }
+     ]
+    },
+    {
+     "name": "Krakow",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1364.",
+     "dates": []
+    },
+    {
+     "name": "University of Vienna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1365.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1365.",
+     "dates": []
+    },
+    {
+     "name": "University of Pecs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in Hungary in 1367.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom where the university of Pecs opened.",
+     "dates": []
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1386.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1386.",
+     "dates": []
+    },
+    {
+     "name": "University of Leipzig",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1409.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1409.",
+     "dates": []
+    },
+    {
+     "name": "University of Rostock",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University opened in 1419.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose university opened in 1419.",
+     "dates": []
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Rival of Otto IV in the civil war that weakened imperial power.",
+     "dates": []
+    },
+    {
+     "name": "Otto IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Rival of Philip of Swabia in the civil war that weakened imperial power.",
+     "dates": []
+    },
+    {
+     "name": "Civil war between Philip of Swabia and Otto IV",
+     "aliases": [
+      "civil war between Philip of Swabia and Otto IV"
+     ],
+     "type": "EVENT",
+     "description": "War that brought a free-for-all for the imperial princes.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who in his early years had to accept the gains of the princes.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Swabian League of Cities",
+     "predicate": "defied",
+     "category": "conflict",
+     "target": "Golden Bull of 1356",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "the cities defied the Golden Bull"
+    },
+    {
+     "source": "Ulm",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Swabian League of Cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "formed a league led by the city of Ulm"
+    },
+    {
+     "source": "Swabian League of Cities",
+     "predicate": "refused allegiance to",
+     "category": "conflict",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "They refused to swear allegiance to Karl’s son Wenceslaus which resulted in a war"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "They refused to swear allegiance to Karl’s son Wenceslaus which resulted in a war"
+    },
+    {
+     "source": "Swabian League of Cities",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War between Karl IV and the Swabian cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "They refused to swear allegiance to Karl’s son Wenceslaus which resulted in a war"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War between Karl IV and the Swabian cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "the emperor had to reach for a compromise that sanctioned the Swabian league"
+    },
+    {
+     "source": "War between Karl IV and the Swabian cities",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Ulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "The imperial army failed to scale the walls of Ulm"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "reached a compromise with",
+     "category": "alliance_and_politics",
+     "target": "Swabian League of Cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "the emperor had to reach for a compromise that sanctioned the Swabian league"
+    },
+    {
+     "source": "Ulmer Münster",
+     "predicate": "was built in",
+     "category": "place",
+     "target": "Ulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "they gave their parish church, the Ulmer Münster, the tallest church tower in the world"
+    },
+    {
+     "source": "Zurich",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Bern",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Lucerne",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Uri",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Schwyz",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Nidwalden",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Swiss Confederacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The imperial cities of Zurich, Bern and Lucerne joined the forest cantons of Uri, Schwyz and Nidwalden"
+    },
+    {
+     "source": "Swiss Confederacy",
+     "predicate": "was formed against",
+     "category": "conflict",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "mutual support against their not really very oppressive overlords, the house of Habsburg"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "co-opted",
+     "category": "church",
+     "target": "Cluniacs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "co-opting the movements into their system, be it as Cluniacs, Cistercians or Franciscans"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "co-opted",
+     "category": "church",
+     "target": "Cistercians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "co-opting the movements into their system, be it as Cluniacs, Cistercians or Franciscans"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "co-opted",
+     "category": "church",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "co-opting the movements into their system, be it as Cluniacs, Cistercians or Franciscans"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "had moved to",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "They had moved to Avignon where they spent their days under the watchful eye of the French monarch"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "did the bidding of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "under the watchful eye of the French monarch and doing their bidding"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "sanctioned a raid on",
+     "category": "conflict",
+     "target": "Templar order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "even when it was to sanction a raid on the Templar order"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "pressured to give up the vow of poverty",
+     "category": "church",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "he pressured the Franciscan order to give up its vow of poverty"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "When pope John XXII excommunicated the elected king of the Romans, Ludwig IV, the move backfired badly"
+    },
+    {
+     "source": "Franciscans",
+     "predicate": "joined the coalition of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "Ludwig marshalled a coalition between the Franciscan dissenters and the imperial church against the pope"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "replaced as king",
+     "category": "rule_and_office",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "Even when the papal candidate Karl IV replaced Ludwig"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "reconciled the empire with",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "Karl IV did formally reconcile the empire with the Holy See and the interdict was lifted"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Return of the papacy to Rome",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 78,
+     "evidence": "In 1377 pope Gregory XI returned to Rome from Avignon"
+    },
+    {
+     "source": "Return of the papacy to Rome",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 78,
+     "evidence": "In 1377 pope Gregory XI returned to Rome from Avignon"
+    },
+    {
+     "source": "Return of the papacy to Rome",
+     "predicate": "started from",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 78,
+     "evidence": "In 1377 pope Gregory XI returned to Rome from Avignon"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "But there he died just months later"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "The cardinals elected a new pope, Urban VI"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was elected at",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "The cardinals elected a new pope, Urban VI"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "The cardinals elected a new pope, Urban VI"
+    },
+    {
+     "source": "Papal election of Urban VI",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "the Roman mob that had gathered outside, threatening to kill everyone inside unless they chose a Roman pope"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "declared invalid",
+     "category": "church",
+     "target": "Papal election of Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "the cardinals declared the election of Urban VI invalid and elected a new one, Clement VII"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "the cardinals declared the election of Urban VI invalid and elected a new one, Clement VII"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "We now have two popes"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "We now have two popes"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "Urban VI was recognised by several powers, including the emperor and the king of England"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "whilst Clement VII relied mainly on French support"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Defensor Pacis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "In his Defensor Pacis, the Defender of the Peace he declared"
+    },
+    {
+     "source": "Defensor Pacis",
+     "predicate": "denied temporal power to",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "The pope on the other hand has no power in the temporal world"
+    },
+    {
+     "source": "John Wycliffe",
+     "predicate": "developed further the ideas of",
+     "category": "creation",
+     "target": "Marsilius of Padua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 81,
+     "evidence": "Other thinkers, namely John Wycliff who we have not yet talked about, developed these ideas further"
+    },
+    {
+     "source": "Prague University",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 82,
+     "evidence": "Prague University opened in 1348, Krakow in 1364, Vienna in 1365, Pecs in Hungary in 1367"
+    },
+    {
+     "source": "University of Krakow",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Krakow",
+     "start_year": 1364,
+     "end_year": 1364,
+     "paragraph": 82,
+     "evidence": "Prague University opened in 1348, Krakow in 1364, Vienna in 1365, Pecs in Hungary in 1367"
+    },
+    {
+     "source": "University of Vienna",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": 1365,
+     "end_year": 1365,
+     "paragraph": 82,
+     "evidence": "Prague University opened in 1348, Krakow in 1364, Vienna in 1365, Pecs in Hungary in 1367"
+    },
+    {
+     "source": "University of Pecs",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Kingdom of Hungary",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 82,
+     "evidence": "Prague University opened in 1348, Krakow in 1364, Vienna in 1365, Pecs in Hungary in 1367"
+    },
+    {
+     "source": "University of Heidelberg",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 82,
+     "evidence": "Heidelberg in 1386, Leipzig 1409 and Rostock in 1419"
+    },
+    {
+     "source": "University of Leipzig",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Leipzig",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 82,
+     "evidence": "Heidelberg in 1386, Leipzig 1409 and Rostock in 1419"
+    },
+    {
+     "source": "University of Rostock",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Rostock",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 82,
+     "evidence": "Heidelberg in 1386, Leipzig 1409 and Rostock in 1419"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 86,
+     "evidence": "Karl IV’s successor, king Wenceslaus IV who inherited what looked like a stable and well sorted reign"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war between Philip of Swabia and Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "the civil war between Philip of Swabia and Otto IV"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war between Philip of Swabia and Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "the civil war between Philip of Swabia and Otto IV"
+    }
+   ]
+  }
+ ]
+}
