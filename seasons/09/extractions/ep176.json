@@ -1,0 +1,1432 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 176,
+ "title": "Episode 176 - A Great Idiot of History?",
+ "url": "https://historyofthegermans.com/2025/01/176-2/",
+ "published": "2025-01-09",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "First Defenestration of Prague",
+     "aliases": [
+      "first defenestration of Prague"
+     ],
+     "type": "EVENT",
+     "description": "Killing of 13 royal councillors at the New Town Hall in 1419.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Second Defenestration of Prague",
+     "aliases": [
+      "second one in 1618"
+     ],
+     "type": "EVENT",
+     "description": "More famous and less deadly defenestration.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1618,
+       "end_year": 1618
+      }
+     ]
+    },
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolt",
+      "Hussite war"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that turned into a civil war on 25 October 1419.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and of Hungary who refused the terms of the moderate Hussites.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus IV",
+      "King Wenceslaus",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia who died of a stroke a month after the defenestration.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Laurence of Brezova",
+     "aliases": [
+      "Lawrence of Brezova",
+      "Lawrence of Březová"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the Hussite revolt.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "emperor Karl IV",
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Father of Wenceslaus who paid 500,000 mark for his son's election and began the New Town.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "kingdom of Bohemia",
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose king ruled with the consent of the barons.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "city of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "City fought over in the autumn of 1419.",
+     "dates": []
+    },
+    {
+     "name": "New Town of Prague",
+     "aliases": [
+      "new Town of Prague",
+      "New Town"
+     ],
+     "type": "LOCATION",
+     "description": "Quarter held by the radicals.",
+     "dates": []
+    },
+    {
+     "name": "Old Town of Prague",
+     "aliases": [
+      "Old Town"
+     ],
+     "type": "LOCATION",
+     "description": "Richest quarter, caught between both sides.",
+     "dates": []
+    },
+    {
+     "name": "Lesser Town of Prague",
+     "aliases": [
+      "Lesser Town",
+      "Lesser City of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Quarter below the castle, fought over on 4 and 5 November 1419.",
+     "dates": []
+    },
+    {
+     "name": "Hradčany",
+     "aliases": [
+      "Royal castle",
+      "Royal Castle",
+      "Hradčany"
+     ],
+     "type": "LOCATION",
+     "description": "Royal castle of Prague held by the royalists.",
+     "dates": []
+    },
+    {
+     "name": "Vyšehrad",
+     "aliases": [
+      "Vyšehrad",
+      "Vysherad"
+     ],
+     "type": "LOCATION",
+     "description": "Castle on the right bank, captured by the radicals on 25 October 1419.",
+     "dates": []
+    },
+    {
+     "name": "Charles Bridge",
+     "aliases": [
+      "Charles Bridge"
+     ],
+     "type": "LOCATION",
+     "description": "Bridge linking the Lesser Town and the Old Town.",
+     "dates": []
+    },
+    {
+     "name": "Monastery of Aula Regia",
+     "aliases": [
+      "monastery of Aula Regia"
+     ],
+     "type": "LOCATION",
+     "description": "Burial place of Wenceslaus IV.",
+     "dates": []
+    },
+    {
+     "name": "Carthusian monastery of Prague",
+     "aliases": [
+      "Carthusian monastery"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery looted and burned after the king's death.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [
+      "barons",
+      "Hussite Barons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nobles who could depose and choose kings.",
+     "dates": []
+    },
+    {
+     "name": "Prague University",
+     "aliases": [
+      "university masters"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University whose masters belonged to the moderates.",
+     "dates": []
+    },
+    {
+     "name": "Moderate Hussites",
+     "aliases": [
+      "moderate Hussites",
+      "Hussite moderates"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Barons, patricians and masters who offered the crown for recognition of key demands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Taborites",
+     "aliases": [
+      "Taborites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Radical rural Hussites named after the hill they gathered on.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Hussites",
+     "aliases": [
+      "Hussites",
+      "Hussite movement"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Reform movement in Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Mount Tabor",
+     "aliases": [
+      "Mount Tabor"
+     ],
+     "type": "LOCATION",
+     "description": "Gathering place that gave the Taborites their name.",
+     "dates": []
+    },
+    {
+     "name": "Hussite demands of 1419",
+     "aliases": [
+      "list of demands"
+     ],
+     "type": "ARTIFACT",
+     "description": "Four points: free preaching, both forms of communion, no church property, no trials outside Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Gathering at the Crosses",
+     "aliases": [
+      "a place called the Crosses"
+     ],
+     "type": "EVENT",
+     "description": "Meeting of rural Hussites on 28 September 1419, followed by a march to Prague.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Sophia of Bavaria",
+     "aliases": [
+      "Queen Sophia",
+      "queen Sophia",
+      "Sophia"
+     ],
+     "type": "PERSON",
+     "description": "Widow of Wenceslaus, regent for Sigismund and head of the royalist party.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Royalist party in Bohemia",
+     "aliases": [
+      "royalist party",
+      "royalists"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance of the queen, the Catholic barons and for a time the moderate Hussites.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "kingdom of Hungary",
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom under pressure from the Ottomans and Venice.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "The Ottomans",
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that resumed its expansion in the Balkans.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Ankara",
+     "aliases": [
+      "battle of Ankara"
+     ],
+     "type": "EVENT",
+     "description": "Catastrophic Ottoman defeat.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1402,
+       "end_year": 1402
+      }
+     ]
+    },
+    {
+     "name": "Mehmed I",
+     "aliases": [
+      "Mehmed I"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who consolidated the divided empire.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1413,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Murad II",
+     "aliases": [
+      "Murad II"
+     ],
+     "type": "PERSON",
+     "description": "Sultan who resumed the expansion.",
+     "dates": []
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantine empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire reduced to little more than Constantinople.",
+     "dates": []
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Republic that expanded in Dalmatia and northern Italy and decided to have Sigismund killed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Venetian plot to assassinate Sigismund",
+     "aliases": [
+      "have Sigismund assassinated"
+     ],
+     "type": "EVENT",
+     "description": "Formal decision of the Great Council, which failed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Jan Želivský",
+     "aliases": [
+      "Jan Želivský"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the New Town radicals.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Capture of Vyšehrad",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Start of the civil war on 25 October 1419.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lesser Town",
+     "aliases": [
+      "battle over the Lesser City of Prague"
+     ],
+     "type": "EVENT",
+     "description": "Street fighting on 4 and 5 November 1419, won by the radicals.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Nikolas of Hus",
+     "aliases": [
+      "Nikolas of Hus"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the militiamen who crossed the Charles Bridge.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Baron Rosenberg",
+     "aliases": [
+      "Baron Rosenberg"
+     ],
+     "type": "PERSON",
+     "description": "Largest landowner in Bohemia and ally of the queen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Truce of November 1419",
+     "aliases": [
+      "truce with the royalists"
+     ],
+     "type": "EVENT",
+     "description": "Agreement between Prague's magistrates and the royalists, meant to last until April 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Diet of Brno",
+     "aliases": [
+      "diet of the Bohemian crown in Brno"
+     ],
+     "type": "EVENT",
+     "description": "Assembly in December 1419 where Sigismund demanded submission.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Brno",
+     "aliases": [
+      "Brno"
+     ],
+     "type": "LOCATION",
+     "description": "Moravian city of the diet.",
+     "dates": []
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Jan Hus"
+     ],
+     "type": "PERSON",
+     "description": "Martyr of the movement, whose death many blamed on Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I of Hohenzollern",
+     "aliases": [
+      "Friedrich von Hohenzollern"
+     ],
+     "type": "PERSON",
+     "description": "Prince who received Brandenburg from Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraviate of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Land Sigismund granted to the Hohenzollern.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Family land Sigismund lost to his niece over a loan.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council that raised Sigismund's prestige.",
+     "dates": []
+    },
+    {
+     "name": "Howard Kaminsky",
+     "aliases": [
+      "Howard Kaminsky"
+     ],
+     "type": "PERSON",
+     "description": "American scholar of the Hussite period.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [
+      "Kutna Hora"
+     ],
+     "type": "LOCATION",
+     "description": "Silver mining town with largely German-speaking miners.",
+     "dates": []
+    },
+    {
+     "name": "Massacres of Kutna Hora",
+     "aliases": [
+      "massacres at Kutna Hora"
+     ],
+     "type": "EVENT",
+     "description": "Killing of a reported 1,600 Hussites thrown into mine shafts.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet of Breslau",
+     "aliases": [
+      "imperial diet in Breslau"
+     ],
+     "type": "EVENT",
+     "description": "Assembly of January 1420 that planned a crusade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Breslau",
+     "aliases": [
+      "Breslau",
+      "Wroclaw"
+     ],
+     "type": "LOCATION",
+     "description": "City in Silesia.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order in conflict with Poland.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "kingdom of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom in conflict with the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Pope Martin V",
+     "aliases": [
+      "pope Martin V",
+      "pope Marti V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who let Sigismund turn the crusade against the Hussites.",
+     "dates": []
+    },
+    {
+     "name": "First Crusade against the Hussites",
+     "aliases": [
+      "crusade against the Hussite heresy"
+     ],
+     "type": "EVENT",
+     "description": "Crusade first planned against the Ottomans and redirected to Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "First Defenestration of Prague",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "New Town of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 6,
+     "evidence": "had gathered outside the Town Hall of Prague’s New Town"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "killed 13 councillors in",
+     "category": "participation",
+     "target": "First Defenestration of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 6,
+     "evidence": "In the end 13 royal councillors lay dead on the pavement"
+    },
+    {
+     "source": "First Defenestration of Prague",
+     "predicate": "was the starting signal of",
+     "category": "conflict",
+     "target": "Hussite Revolt",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 6,
+     "evidence": "The Hussite revolt had its own storm of the Bastille"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "chronicled",
+     "category": "creation",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Our chronicler Lawrence of Brezova reports"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "decided to eradicate",
+     "category": "conflict",
+     "target": "Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 7,
+     "evidence": "decided to eradicate all Wycliffites and Hussites, especially their priests"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "was buried at",
+     "category": "place",
+     "target": "Monastery of Aula Regia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 8,
+     "evidence": "to the monastery of Aula Regia where he was finally put to rest"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "had been king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "a man who had once been king of the Romans, king of Bohemia"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "had been duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "king of Bohemia, duke of Luxemburg and Margrave of Brandenburg"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "had been margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "king of Bohemia, duke of Luxemburg and Margrave of Brandenburg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "His father, the great emperor Karl IV was lucky"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "New Town of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the New Town, the massive extension emperor Karl IV began"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Carthusian monastery of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 9,
+     "evidence": "By the evening the crowd looted the Carthusian monastery"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was heir of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 13,
+     "evidence": "Wenceslaus’ heir was none other than Sigismund"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was held responsible for the burning of",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the man many of the Hussites held responsible for the burning of Jan Hus"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "could depose the king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "The barons were able to and had in the past deposed kings"
+    },
+    {
+     "source": "Moderate Hussites",
+     "predicate": "drew up",
+     "category": "creation",
+     "target": "Hussite demands of 1419",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 16,
+     "evidence": "They put together a list of demands that if granted would allow them to recognise Sigismund"
+    },
+    {
+     "source": "Hussite demands of 1419",
+     "predicate": "were addressed to",
+     "category": "alliance_and_politics",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 16,
+     "evidence": "would allow them to recognise Sigismund as their overlord"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "belonged in part to",
+     "category": "membership",
+     "target": "Moderate Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 11,
+     "evidence": "the more moderate Hussites, the barons, patricians and university doctors"
+    },
+    {
+     "source": "Prague University",
+     "predicate": "supported",
+     "category": "membership",
+     "target": "Moderate Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 16,
+     "evidence": "the Hussite Barons and the university masters opened up negotiations with the royal party"
+    },
+    {
+     "source": "Moderate Hussites",
+     "predicate": "were a wing of",
+     "category": "membership",
+     "target": "Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 12,
+     "evidence": "not what the moderate Hussites had been aiming for"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "were a wing of",
+     "category": "membership",
+     "target": "Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 19,
+     "evidence": "the rural activists who we will call the Taborites"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "took their name from",
+     "category": "place",
+     "target": "Mount Tabor",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 19,
+     "evidence": "after the name they gave the hill they had gathered on"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Gathering at the Crosses",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 19,
+     "evidence": "there was a large gathering of the rural Hussites in a place called the Crosses"
+    },
+    {
+     "source": "Gathering at the Crosses",
+     "predicate": "led to a march on",
+     "category": "participation",
+     "target": "Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 19,
+     "evidence": "they decided to march on Prague"
+    },
+    {
+     "source": "Moderate Hussites",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "Royalist party in Bohemia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 20,
+     "evidence": "They joined the beleaguered royalist party up in the Royal Castle"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Royalist party in Bohemia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 21,
+     "evidence": "This newly formed royalist party made up of Wenceslaus’ widow Sophia"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "was widow of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 21,
+     "evidence": "This newly formed royalist party made up of Wenceslaus’ widow Sophia"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "was regent for",
+     "category": "rule_and_office",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 26,
+     "evidence": "Queen Sophia who is now Sigismund’s regent"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "was defeated at",
+     "category": "conflict",
+     "target": "Battle of Ankara",
+     "start_year": 1402,
+     "end_year": 1402,
+     "paragraph": 23,
+     "evidence": "had recovered from the catastrophic defeat at the battle of Ankara in 1402"
+    },
+    {
+     "source": "Mehmed I",
+     "predicate": "was sultan of",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": 1413,
+     "end_year": 1421,
+     "paragraph": 23,
+     "evidence": "Sultans Mehmed I (1413 to 1421) and Murad II consolidated the divided empire"
+    },
+    {
+     "source": "Murad II",
+     "predicate": "was sultan of",
+     "category": "rule_and_office",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Sultans Mehmed I (1413 to 1421) and Murad II consolidated the divided empire"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Hungary was now Europe’s forward defence against the Turks"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "in a fragile state, under pressure from both Venice and the Ottomans"
+    },
+    {
+     "source": "Republic of Venice",
+     "predicate": "decided on",
+     "category": "participation",
+     "target": "Venetian plot to assassinate Sigismund",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 24,
+     "evidence": "In 1418 the Great Council had passed a formal decision to have Sigismund assassinated"
+    },
+    {
+     "source": "Venetian plot to assassinate Sigismund",
+     "predicate": "targeted",
+     "category": "conflict",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 24,
+     "evidence": "In 1418 the Great Council had passed a formal decision to have Sigismund assassinated"
+    },
+    {
+     "source": "Jan Želivský",
+     "predicate": "led the radicals of",
+     "category": "rule_and_office",
+     "target": "New Town of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 27,
+     "evidence": "the leader of the New Town radicals called on the Taborites"
+    },
+    {
+     "source": "Jan Želivský",
+     "predicate": "called for help from",
+     "category": "alliance_and_politics",
+     "target": "Taborites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 27,
+     "evidence": "called on the Taborites in the provinces to come to Prague and defend their religion"
+    },
+    {
+     "source": "Capture of Vyšehrad",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Hussite Revolt",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 28,
+     "evidence": "The civil war began on October 25th 1419"
+    },
+    {
+     "source": "Capture of Vyšehrad",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 28,
+     "evidence": "with the radicals capturing Vyšehrad castle"
+    },
+    {
+     "source": "Royalist party in Bohemia",
+     "predicate": "held",
+     "category": "conflict",
+     "target": "Hradčany",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 30,
+     "evidence": "the Royal castle and the lesser town were held by the royalists"
+    },
+    {
+     "source": "Hradčany",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "The left bank is dominated by the Royal castle"
+    },
+    {
+     "source": "Lesser Town of Prague",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Below the castle is the so-called Lesser Town"
+    },
+    {
+     "source": "Charles Bridge",
+     "predicate": "connected with the Old Town",
+     "category": "place",
+     "target": "Lesser Town of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "The Lesser Town is connected to the Old Town on the right bank"
+    },
+    {
+     "source": "Vyšehrad",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "also on the right bank is Vyšehrad castle, the original residence of the Bohemian kings"
+    },
+    {
+     "source": "Nikolas of Hus",
+     "predicate": "led the attack in",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 32,
+     "evidence": "Led by Nikolas of Hus militiamen from the New Town"
+    },
+    {
+     "source": "Battle of the Lesser Town",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lesser Town of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 32,
+     "evidence": "crossed the Charles Bridge under canon fire and broke into the Lesser Town"
+    },
+    {
+     "source": "Royalist party in Bohemia",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 32,
+     "evidence": "the royalists rushed back up the hill into the safety of the Royal castle"
+    },
+    {
+     "source": "Battle of the Lesser Town",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Hussite Revolt",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 32,
+     "evidence": "On November 4th , 1419, the war got under way properly"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "fled after",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 34,
+     "evidence": "queen Sophia and her ally and largest landowner in Bohemia, the Baron Rosenberg, fled"
+    },
+    {
+     "source": "Baron Rosenberg",
+     "predicate": "was an ally of",
+     "category": "alliance_and_politics",
+     "target": "Sophia of Bavaria",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 34,
+     "evidence": "queen Sophia and her ally and largest landowner in Bohemia, the Baron Rosenberg, fled"
+    },
+    {
+     "source": "Royalist party in Bohemia",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Truce of November 1419",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 43,
+     "evidence": "the magistrates of Prague signed a truce with the royalists in the castle"
+    },
+    {
+     "source": "Truce of November 1419",
+     "predicate": "returned to the royalists",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 43,
+     "evidence": "also got the Vyšehrad back"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Diet of Brno",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 44,
+     "evidence": "At the end of December Sigismund called for a diet of the Bohemian crown in Brno"
+    },
+    {
+     "source": "Diet of Brno",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Brno",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 44,
+     "evidence": "a diet of the Bohemian crown in Brno in Moravia"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Brno",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 44,
+     "evidence": "All the barons, Catholics and Hussites, the magistrates of Prague and the major cities"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "rejected the terms of",
+     "category": "conflict",
+     "target": "Moderate Hussites",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 58,
+     "evidence": "Once their deal was rejected by Sigismund"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "He was also king of Hungary and king of the Romans"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "granted Brandenburg to",
+     "category": "alliance_and_politics",
+     "target": "Frederick I of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "He had granted his margraviate of Brandenburg to Friedrich von Hohenzollern"
+    },
+    {
+     "source": "Frederick I of Hohenzollern",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "He had granted his margraviate of Brandenburg to Friedrich von Hohenzollern"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "lost to his niece",
+     "category": "rule_and_office",
+     "target": "Duchy of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "He had lost the ancient family lands in Luxemburg to his niece"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "gained prestige from",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "had been an amazing platform to establish himself as the first lord in all of Christendom"
+    },
+    {
+     "source": "Howard Kaminsky",
+     "predicate": "researched",
+     "category": "creation",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The most eminent American scholar of the period, Howard Kaminsky"
+    },
+    {
+     "source": "Massacres of Kutna Hora",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kutna Hora",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 65,
+     "evidence": "after the date the chronicler gives for the massacres at Kutna Hora"
+    },
+    {
+     "source": "Massacres of Kutna Hora",
+     "predicate": "were directed against",
+     "category": "conflict",
+     "target": "Hussites",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 62,
+     "evidence": "a total of 1,600 Hussites were killed in that way"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "reported on",
+     "category": "creation",
+     "target": "Massacres of Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "The chronicler Lawrence of Březová reports"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "ordered the persecution of",
+     "category": "conflict",
+     "target": "Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 65,
+     "evidence": "they should by any means possible arrest, persecute and to the extent possible wipe out"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Imperial Diet of Breslau",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 66,
+     "evidence": "Sigismund had called an imperial diet in Breslau"
+    },
+    {
+     "source": "Imperial Diet of Breslau",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Breslau",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 66,
+     "evidence": "Sigismund had called an imperial diet in Breslau, Wroclaw in Silesia for early January"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "were in conflict with",
+     "category": "conflict",
+     "target": "Kingdom of Poland",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 66,
+     "evidence": "the conflict between the Teutonic Knights and the kingdom of Poland"
+    },
+    {
+     "source": "Imperial Diet of Breslau",
+     "predicate": "discussed",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 66,
+     "evidence": "the first was the resolution of the conflict between the Teutonic Knights"
+    },
+    {
+     "source": "Pope Martin V",
+     "predicate": "authorised",
+     "category": "church",
+     "target": "First Crusade against the Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 68,
+     "evidence": "give him a sort of carte blanche to repurpose it as a crusade"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "prepared",
+     "category": "conflict",
+     "target": "First Crusade against the Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 68,
+     "evidence": "convinced pope Marti V to give him a sort of carte blanche"
+    },
+    {
+     "source": "First Crusade against the Hussites",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 69,
+     "evidence": "The crusade was first to go to Bohemia"
+    }
+   ]
+  }
+ ]
+}

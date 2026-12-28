@@ -1,0 +1,1580 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 177,
+ "title": "Episode 177 – The Day after the End of Days",
+ "url": "https://historyofthegermans.com/2025/01/zizka/",
+ "published": "2025-01-16",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Jan Zizka",
+     "aliases": [
+      "Jan Žižka",
+      "Jan Zizka",
+      "Zizka",
+      "Žižka"
+     ],
+     "type": "PERSON",
+     "description": "One-eyed petty nobleman, highwayman, mercenary and courtier who became the greatest Hussite commander.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1360,
+       "end_year": 1363
+      },
+      {
+       "kind": "activity",
+       "start_year": 1378,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Peter Chelcicky",
+     "aliases": [
+      "Peter Chelcicky"
+     ],
+     "type": "PERSON",
+     "description": "Hussite writer who criticised the violence of the radicals.",
+     "dates": []
+    },
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolt",
+      "Hussite Revolt"
+     ],
+     "type": "EVENT",
+     "description": "Revolution in Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Hussites",
+     "aliases": [
+      "Hussites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian reform movement that split into factions after the truce of 1419.",
+     "dates": []
+    },
+    {
+     "name": "Radical Hussites",
+     "aliases": [
+      "radical Hussites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Wing of the Hussites that opposed the truce and awaited the End of Days.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Taborites",
+     "aliases": [
+      "Taborites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Radical Hussites named after the new city of Tabor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Predicted End of Days",
+     "aliases": [
+      "End of Days"
+     ],
+     "type": "EVENT",
+     "description": "Second coming of Christ, foretold by Taborite priests for 14 February 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Pilsen",
+     "aliases": [
+      "Pilsen",
+      "city of the sun"
+     ],
+     "type": "LOCATION",
+     "description": "First of the five cities of refuge, turned into a fortress and besieged.",
+     "dates": []
+    },
+    {
+     "name": "Five cities of refuge",
+     "aliases": [
+      "five cities of refuge",
+      "five cities"
+     ],
+     "type": "LOCATION",
+     "description": "Pilsen, Zatec, Louny, Klatovy and Slany, where the faithful were to be spared.",
+     "dates": []
+    },
+    {
+     "name": "Zatec",
+     "aliases": [
+      "Zatec"
+     ],
+     "type": "LOCATION",
+     "description": "One of the five cities of refuge.",
+     "dates": []
+    },
+    {
+     "name": "Louny",
+     "aliases": [
+      "Louny"
+     ],
+     "type": "LOCATION",
+     "description": "One of the five cities of refuge.",
+     "dates": []
+    },
+    {
+     "name": "Klatovy",
+     "aliases": [
+      "Klatovy"
+     ],
+     "type": "LOCATION",
+     "description": "One of the five cities of refuge.",
+     "dates": []
+    },
+    {
+     "name": "Slany",
+     "aliases": [
+      "Slany"
+     ],
+     "type": "LOCATION",
+     "description": "One of the five cities of refuge.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "emperor Sigismund",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King who had Prague's fortifications dismantled and prepared a crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "city of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Capital whose magistrates made a truce with the royalists.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [
+      "Kutna Hora"
+     ],
+     "type": "LOCATION",
+     "description": "Mining town and centre of the repression of the Hussites.",
+     "dates": []
+    },
+    {
+     "name": "Massacres of Kutna Hora",
+     "aliases": [
+      "massacres at Kutna Hora"
+     ],
+     "type": "EVENT",
+     "description": "Killing of Hussites thrown into mine shafts.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet of Breslau",
+     "aliases": [
+      "imperial diet"
+     ],
+     "type": "EVENT",
+     "description": "Diet at which electors and princes signed up for the crusade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Breslau",
+     "aliases": [
+      "Breslau"
+     ],
+     "type": "LOCATION",
+     "description": "City of the diet.",
+     "dates": []
+    },
+    {
+     "name": "First Crusade against the Hussites",
+     "aliases": [
+      "crusade against the Hussites"
+     ],
+     "type": "EVENT",
+     "description": "Crusade first meant to defend Hungary against the Ottomans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who joined the crusade.",
+     "dates": []
+    },
+    {
+     "name": "Pope Martin V",
+     "aliases": [
+      "pope Martin V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who allowed the crusade to be diverted.",
+     "dates": []
+    },
+    {
+     "name": "Truce of November 1419",
+     "aliases": [
+      "truce between the city of Prague and the Royal Castle"
+     ],
+     "type": "EVENT",
+     "description": "Agreement that returned the Vyšehrad to the royalists.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lesser Town",
+     "aliases": [
+      "battle of the Lesser Town of Prague"
+     ],
+     "type": "EVENT",
+     "description": "Hussite victory of November 1419.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Laurence of Brezova",
+     "aliases": [
+      "Lawrence of Brezova"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the revolt.",
+     "dates": []
+    },
+    {
+     "name": "Joachim of Fiore",
+     "aliases": [
+      "Joachim of Fiore"
+     ],
+     "type": "PERSON",
+     "description": "Author of predictions of the end of the world.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor called on by the predictions of Joachim to go to Jerusalem.",
+     "dates": []
+    },
+    {
+     "name": "Petr Čornej",
+     "aliases": [
+      "professor Petr Čornej"
+     ],
+     "type": "PERSON",
+     "description": "Historian who published a major work on Zizka.",
+     "dates": []
+    },
+    {
+     "name": "Trocnov",
+     "aliases": [
+      "Trocnov"
+     ],
+     "type": "LOCATION",
+     "description": "Likely birthplace of Zizka near Budvar.",
+     "dates": []
+    },
+    {
+     "name": "Budvar",
+     "aliases": [
+      "Budvar"
+     ],
+     "type": "LOCATION",
+     "description": "Town in southern Bohemia harassed by the highwaymen.",
+     "dates": []
+    },
+    {
+     "name": "Catherine, daughter of Zizka",
+     "aliases": [
+      "Catherine"
+     ],
+     "type": "PERSON",
+     "description": "Only surviving child of Jan Zizka.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich von Rosenberg",
+     "aliases": [
+      "Heinrich von Rosenberg"
+     ],
+     "type": "PERSON",
+     "description": "All-powerful lord of southern Bohemia and first master of Zizka.",
+     "dates": []
+    },
+    {
+     "name": "House of Rosenberg",
+     "aliases": [
+      "Rosenbergs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Noble family whose lands were raided by Zizka's gang.",
+     "dates": []
+    },
+    {
+     "name": "Matthew the Leader",
+     "aliases": [
+      "Matthew the Leader"
+     ],
+     "type": "PERSON",
+     "description": "Head of a gang of highwaymen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1404,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Gang of Matthew the Leader",
+     "aliases": [
+      "gang of Highwaymen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Highwaymen active between Bohemia, Moravia and Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1404,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus IV",
+      "King Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King who pardoned Zizka in 1409 and took him into his household.",
+     "dates": []
+    },
+    {
+     "name": "Royal pardon of Jan Zizka",
+     "aliases": [
+      "royal pardon"
+     ],
+     "type": "ARTIFACT",
+     "description": "Letter of 27 July 1409 forgiving Zizka his offences.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "John the Fearless",
+     "aliases": [
+      "John the Fearless"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy who exchanged messages with Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Jehan Susque de Behaigne",
+     "aliases": [
+      "Jehan Susque de Behaigne"
+     ],
+     "type": "PERSON",
+     "description": "Go-between in the Burgundian records who may have been Jan Zizka.",
+     "dates": []
+    },
+    {
+     "name": "Jogaila",
+     "aliases": [
+      "Jogaila"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland and Lithuania for whom Zizka fought in 1410.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order fought by Zizka as a mercenary.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Tannenberg",
+     "aliases": [
+      "battle of Tannenberg/Grunwald"
+     ],
+     "type": "EVENT",
+     "description": "Battle of 1410 in which Zizka may have fought.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Defence of Rheden Castle",
+     "aliases": [
+      "defence of the castle of Rheden/Radzyn"
+     ],
+     "type": "EVENT",
+     "description": "Part of the campaign against the Teutonic Knights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Sophia of Bavaria",
+     "aliases": [
+      "queen Sophia"
+     ],
+     "type": "PERSON",
+     "description": "Queen said to have been accompanied by Zizka to the sermons of Hus.",
+     "dates": []
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Jan Hus"
+     ],
+     "type": "PERSON",
+     "description": "Preacher at the Bethlehem Chapel.",
+     "dates": []
+    },
+    {
+     "name": "Bethlehem Chapel",
+     "aliases": [
+      "Bethlehem chapel"
+     ],
+     "type": "LOCATION",
+     "description": "Chapel where Hus preached.",
+     "dates": []
+    },
+    {
+     "name": "First Defenestration of Prague",
+     "aliases": [
+      "first Defenestration of Prague"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the councillors on 30 July 1419.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Capture of Vyšehrad",
+     "aliases": [
+      "attack on Vysherad castle"
+     ],
+     "type": "EVENT",
+     "description": "Attack led by Zizka that began the revolution.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Vyšehrad",
+     "aliases": [
+      "Vysherad"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of strategic importance in Prague.",
+     "dates": []
+    },
+    {
+     "name": "New Town of Prague",
+     "aliases": [
+      "New Town"
+     ],
+     "type": "LOCATION",
+     "description": "Quarter whose forces Zizka led.",
+     "dates": []
+    },
+    {
+     "name": "Nikolas of Hus",
+     "aliases": [
+      "Nicolaus of Hus"
+     ],
+     "type": "PERSON",
+     "description": "Overall commander in the battle for the Lesser Town.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Wenceslas Koranda",
+     "aliases": [
+      "Wenceslas Koranda",
+      "Wenceslaus Koranda",
+      "Koranda"
+     ],
+     "type": "PERSON",
+     "description": "Radical preacher who led the Hussites in Pilsen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Nicholas of Jemniste",
+     "aliases": [
+      "Nicholas of Jemniste",
+      "Jemniste"
+     ],
+     "type": "PERSON",
+     "description": "Master of Kutna Hora called \"the fierce\", leader of the atrocities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Letter of Prague to Venice",
+     "aliases": [
+      "letter written by the magistrates of Prague"
+     ],
+     "type": "ARTIFACT",
+     "description": "Letter of July 1420 on the atrocities at Kutna Hora.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Republic of Venice",
+     "aliases": [
+      "city of Venice"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Recipient of the letter from Prague.",
+     "dates": []
+    },
+    {
+     "name": "Prague University",
+     "aliases": [
+      "masters of the university in Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Masters who allowed the laity to defend the faith by force.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Nekmer",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Skirmish of December 1419 in which Zizka first used a circle of wagons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Nekmer",
+     "aliases": [
+      "Nekmer"
+     ],
+     "type": "LOCATION",
+     "description": "Small royalist fort near Pilsen.",
+     "dates": []
+    },
+    {
+     "name": "Wagenburg",
+     "aliases": [
+      "Wagenburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Defensive circle of wagons with guns in the middle.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Siege of Pilsen",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Royalist siege that ended with an honourable surrender in March 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus of Duba",
+     "aliases": [
+      "Wenceslaus of Duba",
+      "Duba"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the royalist army who had stood by Hus at Constance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Battle of Sudomer",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Attack by 2,000 royalists on Zizka's group between fishponds in March 1420; the podcast does not name the place.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Royalist party in Bohemia",
+     "aliases": [
+      "royalists",
+      "Royalists"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Catholic side in the civil war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Tabor",
+     "aliases": [
+      "Mt. Tabor",
+      "Mount Tabor",
+      "Hradiste"
+     ],
+     "type": "LOCATION",
+     "description": "New city built by the radical Hussites on the site of Hradiste.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Peter Chelcicky",
+     "predicate": "criticised",
+     "category": "creation",
+     "target": "Radical Hussites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Peter Chelcicky whose words you just heard reported how the radical Hussites had called the End of Days"
+    },
+    {
+     "source": "Radical Hussites",
+     "predicate": "predicted",
+     "category": "church",
+     "target": "Predicted End of Days",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 3,
+     "evidence": "the radical Hussites had called the End of Days for February 14th"
+    },
+    {
+     "source": "Radical Hussites",
+     "predicate": "were a wing of",
+     "category": "membership",
+     "target": "Hussites",
+     "start_year": 1419,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "The Radicals were opposed to the truce and the movement splintered into factions"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 6,
+     "evidence": "Though they had won the battle of the Lesser Town of Prague"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "gave orders to the magistrates of",
+     "category": "rule_and_office",
+     "target": "Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 6,
+     "evidence": "Sigismund had ordered the magistrates of Prague to lift the siege of the Royal Castle"
+    },
+    {
+     "source": "Kutna Hora",
+     "predicate": "was a centre of the persecution of",
+     "category": "conflict",
+     "target": "Hussites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "The mining town of Kutna Hora became a centre of the repression of the Hussites"
+    },
+    {
+     "source": "Imperial Diet of Breslau",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Breslau",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 7,
+     "evidence": "went on to Breslau for an imperial diet"
+    },
+    {
+     "source": "Imperial Diet of Breslau",
+     "predicate": "decided on",
+     "category": "conflict",
+     "target": "First Crusade against the Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 7,
+     "evidence": "At that diet the Electors and princes signed up for a crusade against the Hussites"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "signed up for",
+     "category": "conflict",
+     "target": "First Crusade against the Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 7,
+     "evidence": "At that diet the Electors and princes signed up for a crusade against the Hussites"
+    },
+    {
+     "source": "Pope Martin V",
+     "predicate": "allowed the diversion of",
+     "category": "church",
+     "target": "First Crusade against the Hussites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 7,
+     "evidence": "pope Martin V had allowed for it to be diverted to eradicate the heretics"
+    },
+    {
+     "source": "Radical Hussites",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Truce of November 1419",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 9,
+     "evidence": "The Radicals were opposed to the truce"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "preached about",
+     "category": "church",
+     "target": "Predicted End of Days",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "some Taborite priests were preaching to the people Christ’s Second Coming"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "reported on",
+     "category": "creation",
+     "target": "Predicted End of Days",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Lawrence of Brezova reports they did next"
+    },
+    {
+     "source": "Pilsen",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "Pilsen, which they called the city of the sun, Zatec, Louny, Klatovy and Slany"
+    },
+    {
+     "source": "Zatec",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "Pilsen, which they called the city of the sun, Zatec, Louny, Klatovy and Slany"
+    },
+    {
+     "source": "Louny",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "Pilsen, which they called the city of the sun, Zatec, Louny, Klatovy and Slany"
+    },
+    {
+     "source": "Klatovy",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "Pilsen, which they called the city of the sun, Zatec, Louny, Klatovy and Slany"
+    },
+    {
+     "source": "Slany",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 19,
+     "evidence": "Pilsen, which they called the city of the sun, Zatec, Louny, Klatovy and Slany"
+    },
+    {
+     "source": "Radical Hussites",
+     "predicate": "sought refuge in",
+     "category": "place",
+     "target": "Five cities of refuge",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 23,
+     "evidence": "to seek safety in one of these five cities"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "called by prophecy on",
+     "category": "church",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the predictions of Joachim of Fiore that called upon Frederick Barbarossa to go to Jerusalem"
+    },
+    {
+     "source": "Petr Čornej",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Jan Zizka",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "a major works has been published by professor Petr Čornej"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "was most likely born in",
+     "category": "place",
+     "target": "Trocnov",
+     "start_year": 1360,
+     "end_year": 1363,
+     "paragraph": 28,
+     "evidence": "was born between 1360-1363 most likely in Trocnov"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Catherine, daughter of Zizka",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "leaving him with only one surviving child, his daughter Catherine"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "served",
+     "category": "membership",
+     "target": "Heinrich von Rosenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Jan Žižka initially served Heinrich von Rosenberg"
+    },
+    {
+     "source": "Heinrich von Rosenberg",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Rosenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the lands of his former master, the Rosenbergs"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "robbed",
+     "category": "conflict",
+     "target": "House of Rosenberg",
+     "start_year": 1404,
+     "end_year": 1409,
+     "paragraph": 30,
+     "evidence": "he took a load of herrings from the Rosenbergs, killing one of the lord’s men"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Gang of Matthew the Leader",
+     "start_year": 1404,
+     "end_year": 1409,
+     "paragraph": 30,
+     "evidence": "joined a gang of Highwaymen under a certain “Matthew the Leader”"
+    },
+    {
+     "source": "Matthew the Leader",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Gang of Matthew the Leader",
+     "start_year": 1404,
+     "end_year": 1409,
+     "paragraph": 30,
+     "evidence": "joined a gang of Highwaymen under a certain “Matthew the Leader”"
+    },
+    {
+     "source": "Gang of Matthew the Leader",
+     "predicate": "harassed",
+     "category": "conflict",
+     "target": "Budvar",
+     "start_year": 1404,
+     "end_year": 1409,
+     "paragraph": 30,
+     "evidence": "the lands of his former master, the Rosenbergs and the citizens of Budvar"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "granted",
+     "category": "rule_and_office",
+     "target": "Royal pardon of Jan Zizka",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 32,
+     "evidence": "Wenceslaus IV wrote to all concerned on July 27,1409"
+    },
+    {
+     "source": "Royal pardon of Jan Zizka",
+     "predicate": "was granted to",
+     "category": "rule_and_office",
+     "target": "Jan Zizka",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 32,
+     "evidence": "he has accepted Jan the said Žižka, his beloved faithful, on his mercy"
+    },
+    {
+     "source": "Jehan Susque de Behaigne",
+     "predicate": "may have been identical with",
+     "category": "other",
+     "target": "Jan Zizka",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "a certain Jehan Susque de Behaigne which sound like Jan Zizka from Bohemia"
+    },
+    {
+     "source": "Jehan Susque de Behaigne",
+     "predicate": "carried messages for",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "acted as a go-between for King Wenceslaus and duke John the Fearless"
+    },
+    {
+     "source": "Jehan Susque de Behaigne",
+     "predicate": "carried messages for",
+     "category": "alliance_and_politics",
+     "target": "John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "acted as a go-between for King Wenceslaus and duke John the Fearless"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "fought as a mercenary for",
+     "category": "membership",
+     "target": "Jogaila",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 33,
+     "evidence": "fighting as a mercenary for Jogaila of Poland and Lithuania"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 33,
+     "evidence": "in the war against the Teutonic Knights"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "may have fought in",
+     "category": "participation",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 33,
+     "evidence": "He may or may not have participated in the battle of Tannenberg/Grunwald"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Defence of Rheden Castle",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 33,
+     "evidence": "he was definitely involved in the campaign and the defence of the castle of Rheden/Radzyn"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "was palace gatekeeper of",
+     "category": "membership",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": 1411,
+     "end_year": 1419,
+     "paragraph": 34,
+     "evidence": "joined the household of King Wenceslaus as a “palace gatekeeper”"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "is said to have accompanied to sermons",
+     "category": "alliance_and_politics",
+     "target": "Sophia of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "There is a story that Zizka regularly accompanied queen Sophia"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "heard the sermons of",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "when she attended Jan Hus’ Sermons at the Bethlehem chapel"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "preached at",
+     "category": "church",
+     "target": "Bethlehem Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "when she attended Jan Hus’ Sermons at the Bethlehem chapel"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "First Defenestration of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 36,
+     "evidence": "outrageously slaughtered by the common people and Jan Zizka, courtier of the Czech king"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "reported on",
+     "category": "creation",
+     "target": "First Defenestration of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Our chronicler Lawrence of Brezova tells us"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Capture of Vyšehrad",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 40,
+     "evidence": "led the attack on Vysherad castle that kicked off the actual revolution"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "was captain of the forces of",
+     "category": "rule_and_office",
+     "target": "New Town of Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 40,
+     "evidence": "as captain of the forces of the New Town"
+    },
+    {
+     "source": "Capture of Vyšehrad",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 40,
+     "evidence": "led the attack on Vysherad castle that kicked off the actual revolution"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 41,
+     "evidence": "During the battle for the Lesser Town some chroniclers ascribe Zizka a major role"
+    },
+    {
+     "source": "Nikolas of Hus",
+     "predicate": "commanded the Hussites in",
+     "category": "participation",
+     "target": "Battle of the Lesser Town",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 41,
+     "evidence": "alongside the overall commander Nicolaus of Hus"
+    },
+    {
+     "source": "Truce of November 1419",
+     "predicate": "returned to the royalists",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 42,
+     "evidence": "the decision to return the Vysherad to the Royalists"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "left after the truce",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 42,
+     "evidence": "like so many other disaffected radical Hussites, he left the city"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "went to",
+     "category": "place",
+     "target": "Pilsen",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 43,
+     "evidence": "He went to Pilsen, the city of the sun where he arrived in the middle of November"
+    },
+    {
+     "source": "Wenceslas Koranda",
+     "predicate": "invited to Pilsen",
+     "category": "alliance_and_politics",
+     "target": "Jan Zizka",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 44,
+     "evidence": "He had been invited to Pilsen by Wenceslas Koranda"
+    },
+    {
+     "source": "Wenceslas Koranda",
+     "predicate": "predicted",
+     "category": "church",
+     "target": "Predicted End of Days",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 44,
+     "evidence": "had predicted the second coming of Christ for mid-February 1420"
+    },
+    {
+     "source": "Wenceslas Koranda",
+     "predicate": "led the Hussites in",
+     "category": "rule_and_office",
+     "target": "Pilsen",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 46,
+     "evidence": "That gave Wenceslaus Koranda the room to imprint more and more of his ideas"
+    },
+    {
+     "source": "Wenceslas Koranda",
+     "predicate": "was a leader of",
+     "category": "rule_and_office",
+     "target": "Radical Hussites",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 44,
+     "evidence": "one of the leaders of the more extreme branch of the Hussites"
+    },
+    {
+     "source": "Nicholas of Jemniste",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Massacres of Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The leader of the atrocities was a certain Nicholas of Jemniste"
+    },
+    {
+     "source": "Nicholas of Jemniste",
+     "predicate": "had warned",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "had warned Jan Hus against going to Constance"
+    },
+    {
+     "source": "Massacres of Kutna Hora",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "news of the massacres at Kutna Hora spread"
+    },
+    {
+     "source": "Letter of Prague to Venice",
+     "predicate": "described",
+     "category": "creation",
+     "target": "Massacres of Kutna Hora",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 47,
+     "evidence": "highlights both the incredible cruelty and the involvement of the largely German population"
+    },
+    {
+     "source": "Letter of Prague to Venice",
+     "predicate": "was sent to",
+     "category": "alliance_and_politics",
+     "target": "Republic of Venice",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 47,
+     "evidence": "A letter written by the magistrates of Prague to the city of Venice in July 1420"
+    },
+    {
+     "source": "Prague University",
+     "predicate": "permitted armed defence to",
+     "category": "church",
+     "target": "Radical Hussites",
+     "start_year": 1419,
+     "end_year": 1420,
+     "paragraph": 49,
+     "evidence": "it was appropriate for the laity to use violence in defence of their faith"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Wenceslas Koranda",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the moment when Koronda and Zizka began to fall out"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Nekmer",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 51,
+     "evidence": "Sometime in December Zizka had made a sortie to take a small royalist fort"
+    },
+    {
+     "source": "Battle of Nekmer",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Nekmer",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 51,
+     "evidence": "to take a small royalist fort at Nekmer, a few miles from the city"
+    },
+    {
+     "source": "Royalist party in Bohemia",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Nekmer",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 54,
+     "evidence": "The royalists fled the field of battle and a new form of warfare was born"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "invented",
+     "category": "creation",
+     "target": "Wagenburg",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 53,
+     "evidence": "He ordered the wagons to form a circle on top of a hill"
+    },
+    {
+     "source": "Wagenburg",
+     "predicate": "was first used in",
+     "category": "participation",
+     "target": "Battle of Nekmer",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 52,
+     "evidence": "this was the moment when he first deployed the technique"
+    },
+    {
+     "source": "Siege of Pilsen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pilsen",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 55,
+     "evidence": "a much, much larger royalist army that now invested the city of Pilsen"
+    },
+    {
+     "source": "Wenceslaus of Duba",
+     "predicate": "commanded the royalists in",
+     "category": "participation",
+     "target": "Siege of Pilsen",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 57,
+     "evidence": "The commander of the royalist army was Wenceslaus of Duba"
+    },
+    {
+     "source": "Wenceslaus of Duba",
+     "predicate": "accompanied to Constance",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "who had accompanied Jan Hus to Constance and had stood by his side"
+    },
+    {
+     "source": "Wenceslaus of Duba",
+     "predicate": "offered an honourable surrender to",
+     "category": "alliance_and_politics",
+     "target": "Jan Zizka",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 57,
+     "evidence": "He offered Zizka and his fellow commanders an honourable surrender"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "defended Pilsen in",
+     "category": "participation",
+     "target": "Siege of Pilsen",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 50,
+     "evidence": "Zizka as captain of the city was in charge of defence"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Sudomer",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 58,
+     "evidence": "had again defeated a much superior and much better equipped force"
+    },
+    {
+     "source": "Nicholas of Jemniste",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Sudomer",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 58,
+     "evidence": "another was Nicholas of Jemniste, the cruel master of Kutna Hora"
+    },
+    {
+     "source": "Royalist party in Bohemia",
+     "predicate": "was defeated in",
+     "category": "conflict",
+     "target": "Battle of Sudomer",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 58,
+     "evidence": "they realised that this was not going to work out and retreated"
+    },
+    {
+     "source": "Wagenburg",
+     "predicate": "was used in",
+     "category": "participation",
+     "target": "Battle of Sudomer",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 58,
+     "evidence": "the knights dismounted and fought their way hand to hand towards the Wagenburg"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "led his group to",
+     "category": "place",
+     "target": "Tabor",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 59,
+     "evidence": "they reached their destination, a place that was once called Hradiste"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Tabor",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 59,
+     "evidence": "their religious brethren were building a whole new city, a city they called Mt. Tabor"
+    }
+   ]
+  }
+ ]
+}
