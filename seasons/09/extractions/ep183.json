@@ -1,0 +1,1184 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 183,
+ "title": "Episode 183 – The Aftermath of a Revolution",
+ "url": "https://historyofthegermans.com/2025/02/183/",
+ "published": "2025-02-28",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolution",
+      "Hussite Wars",
+      "Hussite revolt",
+      "Hussite wars"
+     ],
+     "type": "EVENT",
+     "description": "War with a toll of 100,000 to 200,000 lives, about 10 per cent of the population of Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "kingdom of Bohemia",
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that lost trade, silver income and royal power through the wars.",
+     "dates": []
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Jan Hus"
+     ],
+     "type": "PERSON",
+     "description": "Reformer venerated as a saint by the Utraquist church.",
+     "dates": []
+    },
+    {
+     "name": "Laurence of Brezova",
+     "aliases": [
+      "Laurence of Brezova"
+     ],
+     "type": "PERSON",
+     "description": "Eyewitness and chronicler hostile to the Germans.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Lipany",
+     "aliases": [
+      "battle of Lipany"
+     ],
+     "type": "EVENT",
+     "description": "Battle that broke the power of the radical sects.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1434,
+       "end_year": 1434
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia accepted by all in 1437 after far-reaching concessions.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1437,
+       "end_year": 1437
+      },
+      {
+       "kind": "death",
+       "start_year": 1437,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [
+      "Kutna Hora"
+     ],
+     "type": "LOCATION",
+     "description": "Silver mining town whose engineers left in 1422.",
+     "dates": []
+    },
+    {
+     "name": "Joachimstal",
+     "aliases": [
+      "Joachimstal"
+     ],
+     "type": "LOCATION",
+     "description": "Silver mine opened in 1512 that gave its name to the Thaler.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1512,
+       "end_year": 1512
+      }
+     ]
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Charles IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who promoted trade, pilgrimage and the university in Prague.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "City that separated silver from copper ore and received the imperial regalia.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "City cut off from international trade after 1419.",
+     "dates": []
+    },
+    {
+     "name": "Trade embargo on Bohemia",
+     "aliases": [
+      "trade embargo on all of Bohemia"
+     ],
+     "type": "EVENT",
+     "description": "Embargo of the church and the empire, lifted in 1437.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1437,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Objects of veneration moved to Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Crown of St. Wenceslaus",
+     "aliases": [
+      "crown of St. Wenceslaus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bohemian crown shown once a year in procession.",
+     "dates": []
+    },
+    {
+     "name": "Prague University",
+     "aliases": [
+      "University"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that became a shadow of its former self.",
+     "dates": []
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that took over the leading role of Prague.",
+     "dates": []
+    },
+    {
+     "name": "University of Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that took over the leading role of Prague.",
+     "dates": []
+    },
+    {
+     "name": "Decree of Kutná Hora",
+     "aliases": [
+      "expulsion of the German nations in 1409"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal decree after which the German masters left Prague university.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Matthias Corvinus",
+     "aliases": [
+      "Matthias Corvinus"
+     ],
+     "type": "PERSON",
+     "description": "King who created a famous library in Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [
+      "barons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Clear winners of the revolution, who took most of the church land and controlled the diet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1437,
+       "end_year": 1618
+      }
+     ]
+    },
+    {
+     "name": "Bohemian diet",
+     "aliases": [
+      "Bohemian diet",
+      "Land Diet"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly that chose the king and ran the kingdom from 1437 to 1458.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1437,
+       "end_year": 1458
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law that confirmed the elective nature of the Bohemian kingdom.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "blind king John"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Sigismund who gained the crown by election.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht V of Austria",
+     "aliases": [
+      "Albrecht of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Heir of Sigismund who died after two years on the throne.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1437,
+       "end_year": 1439
+      },
+      {
+       "kind": "death",
+       "start_year": 1439,
+       "end_year": 1439
+      }
+     ]
+    },
+    {
+     "name": "Ladislaus the Posthumous",
+     "aliases": [
+      "a son who was born posthumously"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht who never really controlled Bohemia; the podcast does not give his name.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1457,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "George of Podiebrad",
+     "aliases": [
+      "George of Podiebrad",
+      "Georg of Podiebrad"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian baron elected king in 1458, who besieged Tabor in 1452.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1458,
+       "end_year": null
+      },
+      {
+       "kind": "activity",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Tabor",
+     "aliases": [
+      "Tabor"
+     ],
+     "type": "LOCATION",
+     "description": "City turned into a royal city in 1452.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Tabor",
+     "aliases": [
+      "was besieged by king Georg of Podiebrad"
+     ],
+     "type": "EVENT",
+     "description": "Defeat that ended the independence of the Taborites.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Taborites",
+     "aliases": [
+      "Taborites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Radical church with its own bishop until 1452.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1452,
+       "end_year": 1452
+      }
+     ]
+    },
+    {
+     "name": "Second Defenestration of Prague",
+     "aliases": [
+      "second Prague defenestration"
+     ],
+     "type": "EVENT",
+     "description": "Event that triggered the Thirty Years' War.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1618,
+       "end_year": 1618
+      }
+     ]
+    },
+    {
+     "name": "Thirty Years' War",
+     "aliases": [
+      "Thirty Years war"
+     ],
+     "type": "EVENT",
+     "description": "War even more devastating than the Hussite Wars.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1618,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg monarchs",
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that tried to impose control on the Bohemians.",
+     "dates": []
+    },
+    {
+     "name": "Utraquist church",
+     "aliases": [
+      "Hussite Utraquist church",
+      "Utraquist church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Moderate Hussite church that hardly differed from the Catholic Church around 1500.",
+     "dates": []
+    },
+    {
+     "name": "Compacts of Basel",
+     "aliases": [
+      "compacts of Basel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Agreement that allowed Catholic priests and monks to return.",
+     "dates": []
+    },
+    {
+     "name": "Unity of the Brethren",
+     "aliases": [
+      "Unity of the Brethren",
+      "Unity of Brethren"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pacifist church close to the ideas of Hus, later known as the Moravians.",
+     "dates": []
+    },
+    {
+     "name": "Peter Chelcicky",
+     "aliases": [
+      "Petr Chelčický",
+      "Peter Chelčický"
+     ],
+     "type": "PERSON",
+     "description": "Founding thinker of the Unity of the Brethren who rejected all violence.",
+     "dates": []
+    },
+    {
+     "name": "Battle of White Mountain",
+     "aliases": [
+      "battle of White Mountain"
+     ],
+     "type": "EVENT",
+     "description": "Battle after which all non-Catholic beliefs were persecuted.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1620,
+       "end_year": 1620
+      }
+     ]
+    },
+    {
+     "name": "Nikolaus Ludwig von Zinzendorf",
+     "aliases": [
+      "Nikolaus Ludwig von Zinzendorf"
+     ],
+     "type": "PERSON",
+     "description": "Owner of Berthelsdorf who gave land to the Brethren.",
+     "dates": []
+    },
+    {
+     "name": "Herrnhut",
+     "aliases": [
+      "Herrnhut"
+     ],
+     "type": "LOCATION",
+     "description": "Village founded by the Brethren on the estate of Zinzendorf.",
+     "dates": []
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Martin Luther",
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who read De ecclesia in 1519 and declared Hus innocent in 1522.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1519,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "Reformation",
+     "aliases": [
+      "Reformation"
+     ],
+     "type": "EVENT",
+     "description": "Movement with many parallels to the Hussites.",
+     "dates": []
+    },
+    {
+     "name": "95 Theses",
+     "aliases": [
+      "95 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses written by Luther before he knew the writings of Hus well.",
+     "dates": []
+    },
+    {
+     "name": "Johann von Eck",
+     "aliases": [
+      "Johann von Eck"
+     ],
+     "type": "PERSON",
+     "description": "Opponent who pointed out to Luther how close he was to Hus.",
+     "dates": []
+    },
+    {
+     "name": "De ecclesia",
+     "aliases": [
+      "de Ecclesia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Main work of Jan Hus.",
+     "dates": []
+    },
+    {
+     "name": "Hieronymus of Prague",
+     "aliases": [
+      "Jerome of Prague"
+     ],
+     "type": "PERSON",
+     "description": "Reformer declared innocent by Luther in 1522.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who was outside the church for most of his reign.",
+     "dates": []
+    },
+    {
+     "name": "Declaration of Rhense",
+     "aliases": [
+      "Kurverein zu Rhense"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rejection of papal influence on the empire.",
+     "dates": []
+    },
+    {
+     "name": "Ulrich of Rosenberg",
+     "aliases": [
+      "Ulrich von Rosenberg"
+     ],
+     "type": "PERSON",
+     "description": "Czech Catholic baron.",
+     "dates": []
+    },
+    {
+     "name": "Prokop the Bald",
+     "aliases": [
+      "Prokop the Shaven"
+     ],
+     "type": "PERSON",
+     "description": "Military leader of the Taborites who came from the German minority.",
+     "dates": []
+    },
+    {
+     "name": "Bethlehem Chapel",
+     "aliases": [
+      "Bethlehem Chapel"
+     ],
+     "type": "LOCATION",
+     "description": "Chapel where sermons were also held in German.",
+     "dates": []
+    },
+    {
+     "name": "Jan Zizka",
+     "aliases": [
+      "Zizka",
+      "Jan Zizka"
+     ],
+     "type": "PERSON",
+     "description": "General whose military reforms influenced the Swiss and the Landsknechte.",
+     "dates": []
+    },
+    {
+     "name": "Swiss mercenaries",
+     "aliases": [
+      "Swiss mercenaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Soldiers who took on Zizka's military doctrine.",
+     "dates": []
+    },
+    {
+     "name": "Landsknechte",
+     "aliases": [
+      "Landsknechte"
+     ],
+     "type": "ORGANIZATION",
+     "description": "German mercenaries who took over the Swiss version of Zizka's ideas.",
+     "dates": []
+    },
+    {
+     "name": "Maximilian I",
+     "aliases": [
+      "Maximilian"
+     ],
+     "type": "PERSON",
+     "description": "Ruler whose military reforms created the Landsknechte.",
+     "dates": []
+    },
+    {
+     "name": "Wagenburg",
+     "aliases": [
+      "Wagenburgs"
+     ],
+     "type": "ARTIFACT",
+     "description": "Wagon fort replaced by pike and shot squares.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hussite Revolt",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1419,
+     "end_year": 1437,
+     "paragraph": 7,
+     "evidence": "the central academic estimate for the death toll of the Hussite Wars is around 100-200,000"
+    },
+    {
+     "source": "Battle of Lipany",
+     "predicate": "ended the military phase of",
+     "category": "conflict",
+     "target": "Hussite Revolt",
+     "start_year": 1434,
+     "end_year": 1434,
+     "paragraph": 4,
+     "evidence": "1434 the battle of Lipany that broke the power of the radical sects"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "chronicled",
+     "category": "creation",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "As Laurence of Brezova, an eyewitness to these events, said"
+    },
+    {
+     "source": "Hussite Revolt",
+     "predicate": "crippled the silver mining of",
+     "category": "conflict",
+     "target": "Kutna Hora",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 11,
+     "evidence": "left Kutna Hora in 1422 and the Czechs struggled to bring the production back"
+    },
+    {
+     "source": "Joachimstal",
+     "predicate": "was a silver mine in",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1512,
+     "end_year": 1512,
+     "paragraph": 11,
+     "evidence": "The other great mine in Joachimstal, the one which gave its name to the Thaler"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "tried to route European trade through",
+     "category": "rule_and_office",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Emperor Charles IV had tried to establish a new major trade route"
+    },
+    {
+     "source": "Trade embargo on Bohemia",
+     "predicate": "was imposed on",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 15,
+     "evidence": "the Catholic church and the empire had issued a trade embargo on all of Bohemia"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were transferred to",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The imperial regalia had transferred to Nürnberg"
+    },
+    {
+     "source": "Crown of St. Wenceslaus",
+     "predicate": "was displayed yearly in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "were displayed once a year in a grand procession"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "the last great gift Charles IV had granted Prague had been the University"
+    },
+    {
+     "source": "Decree of Kutná Hora",
+     "predicate": "weakened",
+     "category": "conflict",
+     "target": "Prague University",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 19,
+     "evidence": "But the expulsion of the German nations in 1409"
+    },
+    {
+     "source": "University of Heidelberg",
+     "predicate": "took over the leading role of",
+     "category": "other",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "had initially gone to Heidelberg and Leipzig"
+    },
+    {
+     "source": "University of Leipzig",
+     "predicate": "took over the leading role of",
+     "category": "other",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "had initially gone to Heidelberg and Leipzig"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "seized the church lands of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "they seized the vast majority of the former church lands"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "dominated",
+     "category": "rule_and_office",
+     "target": "Bohemian diet",
+     "start_year": 1437,
+     "end_year": 1458,
+     "paragraph": 30,
+     "evidence": "the Bohemian diet where the barons outnumbered the gentry and the cities"
+    },
+    {
+     "source": "Bohemian diet",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1437,
+     "end_year": 1458,
+     "paragraph": 30,
+     "evidence": "the running of the kingdom was in the hands of the Bohemian diet"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "confirmed the right of election of",
+     "category": "rule_and_office",
+     "target": "Bohemian diet",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 28,
+     "evidence": "Sigismund had to confirm the right of the Land Diet to choose the monarch"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "made concessions to",
+     "category": "alliance_and_politics",
+     "target": "Bohemian barons",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 29,
+     "evidence": "He had to accept the transfer of royal cities and castles to the barons"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "had to confirm it in his Golden Bull"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Sigismund’s grandfather, the blind king John gained the crown"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was elected king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Sigismund’s grandfather, the blind king John gained the crown"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 4,
+     "evidence": "the ascent of Sigismund to the throne of Bohemia as the universally accepted ruler"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1437,
+     "end_year": 1437,
+     "paragraph": 28,
+     "evidence": "Sigismund’s heir, Albrecht of Austria died after just 2 years on the throne in 1439"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1437,
+     "end_year": 1439,
+     "paragraph": 28,
+     "evidence": "Albrecht of Austria died after just 2 years on the throne in 1439"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ladislaus the Posthumous",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "leaving behind a son who was born posthumously"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "George of Podiebrad",
+     "start_year": 1458,
+     "end_year": 1458,
+     "paragraph": 28,
+     "evidence": "which turned out to be one of their own, George of Podiebrad"
+    },
+    {
+     "source": "George of Podiebrad",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1458,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Georg of Podiebrad’s election as king in 1458"
+    },
+    {
+     "source": "George of Podiebrad",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Tabor",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 36,
+     "evidence": "was besieged by king Georg of Podiebrad, defeated and turned into a royal city"
+    },
+    {
+     "source": "Siege of Tabor",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Tabor",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 36,
+     "evidence": "that lasted only until 1452 when Tabor got caught between the political powers"
+    },
+    {
+     "source": "Siege of Tabor",
+     "predicate": "ended the independence of",
+     "category": "conflict",
+     "target": "Taborites",
+     "start_year": 1452,
+     "end_year": 1452,
+     "paragraph": 36,
+     "evidence": "They had their own bishop and their own liturgy. But that lasted only until 1452"
+    },
+    {
+     "source": "Second Defenestration of Prague",
+     "predicate": "triggered",
+     "category": "conflict",
+     "target": "Thirty Years' War",
+     "start_year": 1618,
+     "end_year": 1618,
+     "paragraph": 33,
+     "evidence": "the second Prague defenestration, which triggered the Thirty Years war"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "provoked by its rule",
+     "category": "conflict",
+     "target": "Second Defenestration of Prague",
+     "start_year": 1618,
+     "end_year": 1618,
+     "paragraph": 33,
+     "evidence": "When the Habsburg monarchs tried to impose not just religious but also political control"
+    },
+    {
+     "source": "Utraquist church",
+     "predicate": "venerated as a saint",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the veneration of Jan Hus as a saint"
+    },
+    {
+     "source": "Compacts of Basel",
+     "predicate": "allowed the return of Catholic priests to",
+     "category": "church",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "as part of the compacts of Basel catholic priests and monks were allowed to return"
+    },
+    {
+     "source": "Peter Chelcicky",
+     "predicate": "was the founding thinker of",
+     "category": "creation",
+     "target": "Unity of the Brethren",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Their founding thinker was Peter Chelčický"
+    },
+    {
+     "source": "Unity of the Brethren",
+     "predicate": "followed the ideas of",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The Brethren were a lot closer to the original ideas of Jan Hus"
+    },
+    {
+     "source": "Battle of White Mountain",
+     "predicate": "led to the persecution of",
+     "category": "conflict",
+     "target": "Unity of the Brethren",
+     "start_year": 1620,
+     "end_year": 1620,
+     "paragraph": 38,
+     "evidence": "any non-catholic beliefs were persecuted so that the brethren were forced underground"
+    },
+    {
+     "source": "Nikolaus Ludwig von Zinzendorf",
+     "predicate": "gave land to",
+     "category": "alliance_and_politics",
+     "target": "Unity of the Brethren",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "welcomed them and gave them land where they established a new village"
+    },
+    {
+     "source": "Unity of the Brethren",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Herrnhut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "they established a new village they called Herrnhut"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "95 Theses",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "had at best only a sketchy understanding of the Hussite revolt when he drafted his 95 theses"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "was a leader of",
+     "category": "participation",
+     "target": "Reformation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "down to Luther, Calvin or Zwingli reading the books of Hus"
+    },
+    {
+     "source": "Johann von Eck",
+     "predicate": "was an opponent of",
+     "category": "conflict",
+     "target": "Martin Luther",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "when his opponent, Johann von Eck pointed out to him how close his ideas were"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "read",
+     "category": "creation",
+     "target": "De ecclesia",
+     "start_year": 1519,
+     "end_year": 1519,
+     "paragraph": 44,
+     "evidence": "He first read Hus’ main works, de Ecclesia in 1519"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "De ecclesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "He first read Hus’ main works, de Ecclesia in 1519"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "declared innocent",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 44,
+     "evidence": "it took him until 1522 before he publicly stated that Jan Hus and Jerome of Prague"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "declared innocent",
+     "category": "church",
+     "target": "Hieronymus of Prague",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 44,
+     "evidence": "it took him until 1522 before he publicly stated that Jan Hus and Jerome of Prague"
+    },
+    {
+     "source": "Hussite Revolt",
+     "predicate": "may have indirectly influenced",
+     "category": "other",
+     "target": "Reformation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "it may well have had an indirect influence"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "gathered the electors for",
+     "category": "creation",
+     "target": "Declaration of Rhense",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "gathered the Kurverein zu Rhense that rejected papal influence on the empire"
+    },
+    {
+     "source": "Prokop the Bald",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Taborites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Prokop the Shaven, the military leader of the Taborites for 10 years"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "influenced the military doctrine of",
+     "category": "creation",
+     "target": "Swiss mercenaries",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the first to take on Zizka’s military doctrine of discipline"
+    },
+    {
+     "source": "Swiss mercenaries",
+     "predicate": "influenced",
+     "category": "creation",
+     "target": "Landsknechte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Their version of Zizka’s ideas was then absorbed by the Landsknechte"
+    },
+    {
+     "source": "Maximilian I",
+     "predicate": "reformed",
+     "category": "creation",
+     "target": "Landsknechte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "absorbed by the Landsknechte in Maximilian’s military reforms"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Wagenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "They replaced the Wagenburgs with pike and shot squares"
+    },
+    {
+     "source": "Ulrich of Rosenberg",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Cities like Pilsen and barons like Ulrich von Rosenberg were catholic and undeniably Czech"
+    }
+   ]
+  }
+ ]
+}
