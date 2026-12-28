@@ -1,0 +1,1688 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 41,
+ "title": "Episode 41 – The Concordat of Worms",
+ "url": "https://historyofthegermans.com/2021/12/thedukesrebuke/",
+ "published": "2021-12-05",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Emperor Henry V",
+      "Henry V",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who lost the north of Germany and the trust of the princes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Pope Paschal II",
+     "aliases": [
+      "Pope Paschalis II",
+      "pope Paschalis II",
+      "Paschalis II",
+      "Paschalis"
+     ],
+     "type": "PERSON",
+     "description": "Pope driven out of Rome by its families.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1118
+      },
+      {
+       "kind": "death",
+       "start_year": 1118,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "great Countess Matilda of Tuscany",
+      "Matilda of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Countess whose inheritance drew the emperor to Italy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1115,
+       "end_year": 1115
+      },
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Paschal's plan of 1111",
+     "aliases": [
+      "infamous deal in February 1111"
+     ],
+     "type": "EVENT",
+     "description": "Deal that the bishops saw as betrayal.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "The Imperial Church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church that no longer saw itself as an instrument of the crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Mainz",
+     "aliases": [
+      "Adalbert their archbishop",
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Chancellor made archbishop, then the emperor's prisoner and enemy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City that forced the release of its archbishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "Heartland of the Salians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Trifels Castle",
+     "aliases": [
+      "castle of Trifels",
+      "the Trifels"
+     ],
+     "type": "LOCATION",
+     "description": "Castle in the Palatinate that became an imperial fortress.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Regalia later kept at Trifels.",
+     "dates": []
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "King Richard Lionheart"
+     ],
+     "type": "PERSON",
+     "description": "Later prisoner at Trifels.",
+     "dates": []
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unfree knights on whom the emperor relied.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg",
+      "Duke Lothar of Supplinburg",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony who beat the emperor and ran the north.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Duke of Saxony",
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy lost to the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Siegfried, Count Palatine of the Rhine",
+     "aliases": [
+      "also been the Count Palatine"
+     ],
+     "type": "PERSON",
+     "description": "Rebel who lost title and lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Godfrey of Calw",
+     "aliases": [
+      "Count Palatine Gottfried",
+      "one of his closest followers"
+     ],
+     "type": "PERSON",
+     "description": "New count palatine and governor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1113,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Wedding of Henry V and Matilda",
+     "aliases": [
+      "formally marries Matilda of England"
+     ],
+     "type": "EVENT",
+     "description": "Splendid occasion at which Lothar submitted.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1114,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "Empress Matilda",
+     "aliases": [
+      "Matilda of England",
+      "Empress Matilda",
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Young bride whose coronation in Rome was not valid.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Frederick I, Archbishop of Cologne",
+     "aliases": [
+      "Cologne where the archbishop"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who began the rebellion with his city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Powerful city that rejected imperial rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Siege of Cologne (1114)",
+     "aliases": [
+      "attempt to besiege and subdue Cologne"
+     ],
+     "type": "EVENT",
+     "description": "Failed siege.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1114,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "City with silver mines occupied by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Battle of Welfesholz",
+     "aliases": [
+      "Welfenholz"
+     ],
+     "type": "EVENT",
+     "description": "Defeat that ended imperial power in northern Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Hoyer of Mansfeld",
+     "aliases": [
+      "Count Hoyer von Mansfeld",
+      "Hoyer von Mansfeld"
+     ],
+     "type": "PERSON",
+     "description": "Imperial general killed in the attack.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "the Saxons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Victors of the battle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Westphalia",
+     "aliases": [
+      "Westphalia"
+     ],
+     "type": "LOCATION",
+     "description": "Region occupied by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Harz",
+     "aliases": [
+      "Harz Mountains"
+     ],
+     "type": "LOCATION",
+     "description": "Mountains with the silver mines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Cologne (1115)",
+     "aliases": [
+      "assembly in Cologne 1115"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that endorsed the excommunication.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "the Staufer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Southern family that stayed loyal and built its private power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "the Welfs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Southern family that stayed loyal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "the Zähringer"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Southern family that stayed loyal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Matildine lands",
+     "aliases": [
+      "Matilda’s assets"
+     ],
+     "type": "LOCATION",
+     "description": "Inheritance taken by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1115,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome",
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City ruled by families in fortified ruins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "House of Crescentii",
+     "aliases": [
+      "Crescenti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old aristocracy that had lost its power.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Tusculum",
+     "aliases": [
+      "Tuscolani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old aristocracy that had lost its power.",
+     "dates": []
+    },
+    {
+     "name": "Pierleoni",
+     "aliases": [
+      "Pierleoni"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Merchants and financiers in the Theatre of Marcellus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1116,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Frangipani",
+     "aliases": [
+      "Frangipani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family in the Colosseum that rioted against the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1116,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Corsi family",
+     "aliases": [
+      "Corsi family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family on the Capitoline Hill.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Colosseum",
+     "aliases": [
+      "Colosseum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ancient monument turned into a fortress.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Theatre of Marcellus",
+     "aliases": [
+      "Theatre of Marcellus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ancient monument turned into a fortress.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Capitol",
+     "aliases": [
+      "Capitoline Hill"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the Corsi.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castello Sant’Angelo"
+     ],
+     "type": "ARTIFACT",
+     "description": "Former mausoleum of Hadrian.",
+     "dates": []
+    },
+    {
+     "name": "Coronation in Rome (1117)",
+     "aliases": [
+      "coronation in Rome in 1117"
+     ],
+     "type": "EVENT",
+     "description": "Festive coronation without a pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Antipope Gregory VIII",
+     "aliases": [
+      "Maurice of Braga",
+      "Gregory VIII",
+      "Gregory the not really VIII"
+     ],
+     "type": "PERSON",
+     "description": "Bishop made pope by the emperor and left to his fate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1121
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1118,
+       "end_year": 1121
+      }
+     ]
+    },
+    {
+     "name": "Pope Gelasius II",
+     "aliases": [
+      "Pope Gelasius II",
+      "pope Gelasius II",
+      "Gelasius II",
+      "Gelasius"
+     ],
+     "type": "PERSON",
+     "description": "Pope who fled from the emperor and then banned him.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1118,
+       "end_year": 1119
+      },
+      {
+       "kind": "death",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Gaeta",
+     "aliases": [
+      "Gaeta"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1118,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Schism of 1118",
+     "aliases": [
+      "pointless creation of a schism"
+     ],
+     "type": "EVENT",
+     "description": "Schism that the podcast cannot explain.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1118,
+       "end_year": 1121
+      }
+     ]
+    },
+    {
+     "name": "Würzburg",
+     "aliases": [
+      "Würzburg"
+     ],
+     "type": "LOCATION",
+     "description": "City of a planned assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1118,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Father whose fate was a warning.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Trebur (1076)",
+     "aliases": [
+      "assembly at Tribur"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which Henry IV had been threatened.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Humiliation at Canossa",
+     "aliases": [
+      "kneeling in the snow outside the castle of Canossa"
+     ],
+     "type": "EVENT",
+     "description": "Penance of Henry IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "Duke Frederick of Hohenstaufen",
+      "Frederick von Hohenstaufen",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Governor who always pulled a castle on the tail of his horse.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1116,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Earlier powerful duke of Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Freising",
+     "aliases": [
+      "Otto von Freising"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the rise of the Staufer.",
+     "dates": []
+    },
+    {
+     "name": "War of Henry V and Lothar",
+     "aliases": [
+      "war between Henry and Lothar"
+     ],
+     "type": "EVENT",
+     "description": "War along the Rhine and Main that exhausted both sides.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1115,
+       "end_year": 1121
+      }
+     ]
+    },
+    {
+     "name": "Pope Calixtus II",
+     "aliases": [
+      "Pope Calixtus",
+      "Calixtus II",
+      "Calixtus"
+     ],
+     "type": "PERSON",
+     "description": "Burgundian pope willing to negotiate.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1119,
+       "end_year": 1124
+      },
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Council of Reims (1119)",
+     "aliases": [
+      "council at Reims"
+     ],
+     "type": "EVENT",
+     "description": "Council to which the German bishops were invited.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Reims",
+     "aliases": [
+      "Reims"
+     ],
+     "type": "LOCATION",
+     "description": "City near the border of the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Negotiations of Mouzon",
+     "aliases": [
+      "no rescuing the negotiations"
+     ],
+     "type": "EVENT",
+     "description": "Talks that broke down over a formulation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Mouzon",
+     "aliases": [
+      "Mouzon"
+     ],
+     "type": "LOCATION",
+     "description": "Border town of the planned meeting.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1119,
+       "end_year": 1119
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Final agreement, not worth 50 years of war.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1122,
+       "end_year": 1122
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "named as heir",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 3,
+     "evidence": "Henry V had secured the unimaginably rich inheritance of the great Countess Matilda of Tuscany"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "served as chancellor of",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 10,
+     "evidence": "the person of Adalbert, chancellor of Henry V"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "negotiated",
+     "category": "participation",
+     "target": "Paschal's plan of 1111",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 10,
+     "evidence": "one of the handful of people involved in the initial negotiations with Pope Paschalis II"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "made archbishop",
+     "category": "church",
+     "target": "Adalbert of Mainz",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 10,
+     "evidence": "Adalbert was made archbishop of Mainz that same year"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1111,
+     "end_year": 1115,
+     "paragraph": 10,
+     "evidence": "Adalbert was made archbishop of Mainz that same year"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Adalbert of Mainz",
+     "start_year": 1112,
+     "end_year": 1115,
+     "paragraph": 12,
+     "evidence": "Henry V had the archbishop arrested in 1112"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Trifels Castle",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 13,
+     "evidence": "Henry took the Trifels and turned it into an imperial fortress"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "interceded for",
+     "category": "alliance_and_politics",
+     "target": "Adalbert of Mainz",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 12,
+     "evidence": "Pope Paschalis II intervened on behalf of his former adversary"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were later kept in",
+     "category": "place",
+     "target": "Trifels Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the place where the imperial regalia would be held for safekeeping"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "was later imprisoned in",
+     "category": "place",
+     "target": "Trifels Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "it was also where King Richard Lionheart will be imprisoned"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "relied on",
+     "category": "rule_and_office",
+     "target": "Ministeriales",
+     "start_year": 1111,
+     "end_year": 1115,
+     "paragraph": 14,
+     "evidence": "For that he relied on his ministeriales"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1112,
+     "end_year": 1119,
+     "paragraph": 15,
+     "evidence": "Henry V deposed the Duke of Saxony, who was, you may remember a certain Lothar"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "deposed for a time",
+     "category": "rule_and_office",
+     "target": "Emperor Lothar III",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 15,
+     "evidence": "Henry V deposed the Duke of Saxony, who was, you may remember a certain Lothar"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "deposed",
+     "category": "rule_and_office",
+     "target": "Siegfried, Count Palatine of the Rhine",
+     "start_year": 1113,
+     "end_year": 1113,
+     "paragraph": 15,
+     "evidence": "Henry V removed the title and lands and granted them"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "made count palatine",
+     "category": "rule_and_office",
+     "target": "Godfrey of Calw",
+     "start_year": 1113,
+     "end_year": 1113,
+     "paragraph": 15,
+     "evidence": "granted them to one of his closest followers"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was bridegroom at",
+     "category": "participation",
+     "target": "Wedding of Henry V and Matilda",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 16,
+     "evidence": "Henry V formally marries Matilda of England, now 11 years old"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was bride at",
+     "category": "participation",
+     "target": "Wedding of Henry V and Matilda",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 16,
+     "evidence": "Henry V formally marries Matilda of England, now 11 years old"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Matilda",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 16,
+     "evidence": "Henry V formally marries Matilda of England, now 11 years old"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "submitted at",
+     "category": "participation",
+     "target": "Wedding of Henry V and Matilda",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 16,
+     "evidence": "Lothar of Supplinburg submits and is received back into the imperial grace"
+    },
+    {
+     "source": "Wedding of Henry V and Matilda",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 16,
+     "evidence": "he calls a royal assembly in Mainz"
+    },
+    {
+     "source": "Frederick I, Archbishop of Cologne",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Henry V",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 18,
+     "evidence": "The rebellion starts in Cologne where the archbishop"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Henry V",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 18,
+     "evidence": "The rebellion starts in Cologne where the archbishop"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Cologne (1114)",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 18,
+     "evidence": "When Henry V’s attempt to besiege and subdue Cologne fails"
+    },
+    {
+     "source": "Siege of Cologne (1114)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 18,
+     "evidence": "When Henry V’s attempt to besiege and subdue Cologne fails"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 22,
+     "evidence": "in a place called Welfenholz the armies of Lothar of Supplinburg"
+    },
+    {
+     "source": "Hoyer of Mansfeld",
+     "predicate": "commanded and died in",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 23,
+     "evidence": "the imperial general was felled by a Saxon nobleman"
+    },
+    {
+     "source": "Hoyer of Mansfeld",
+     "predicate": "was general of",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 22,
+     "evidence": "the imperial army under Henry’s general, Count Hoyer von Mansfeld"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 23,
+     "evidence": "the imperial army lost cohesion and the Saxons prevailed"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 23,
+     "evidence": "the imperial army lost cohesion and the Saxons prevailed"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Goslar",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 24,
+     "evidence": "including the silver mines in Goslar as well as Westphalia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Westphalia",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 24,
+     "evidence": "including the silver mines in Goslar as well as Westphalia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Harz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 24,
+     "evidence": "occupying the Harz Mountains including the silver mines"
+    },
+    {
+     "source": "Mainz",
+     "predicate": "forced the release of",
+     "category": "alliance_and_politics",
+     "target": "Adalbert of Mainz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 24,
+     "evidence": "The citizens of Mainz even force him to release Adalbert"
+    },
+    {
+     "source": "Adalbert of Mainz",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Lothar III",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 24,
+     "evidence": "who immediately joins Lothar’s army"
+    },
+    {
+     "source": "Assembly of Cologne (1115)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 25,
+     "evidence": "The rebels hold an assembly in Cologne 1115"
+    },
+    {
+     "source": "House of Hohenstaufen",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1115,
+     "end_year": 1118,
+     "paragraph": 26,
+     "evidence": "the Staufer, the Welfs and the Zähringer who remained loyal"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1115,
+     "end_year": 1118,
+     "paragraph": 26,
+     "evidence": "the Staufer, the Welfs and the Zähringer who remained loyal"
+    },
+    {
+     "source": "House of Zähringen",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1115,
+     "end_year": 1118,
+     "paragraph": 26,
+     "evidence": "the Staufer, the Welfs and the Zähringer who remained loyal"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "took possession of",
+     "category": "rule_and_office",
+     "target": "Matildine lands",
+     "start_year": 1116,
+     "end_year": 1117,
+     "paragraph": 29,
+     "evidence": "he could take possession of most of Matilda’s assets"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "left behind",
+     "category": "rule_and_office",
+     "target": "Matildine lands",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 28,
+     "evidence": "Henry V sees this inheritance as crucial"
+    },
+    {
+     "source": "Frangipani",
+     "predicate": "turned into a fortress",
+     "category": "rule_and_office",
+     "target": "Colosseum",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 30,
+     "evidence": "They converted the Colosseum into their private fortress"
+    },
+    {
+     "source": "Pierleoni",
+     "predicate": "turned into a fortress",
+     "category": "rule_and_office",
+     "target": "Theatre of Marcellus",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 30,
+     "evidence": "the former Roman Theatre of Marcellus, that they had converted into their fortress"
+    },
+    {
+     "source": "Corsi family",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Capitol",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 31,
+     "evidence": "The Capitoline Hill was the seat of the Corsi family"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pierleoni",
+     "start_year": 1116,
+     "end_year": 1116,
+     "paragraph": 32,
+     "evidence": "Paschalis II had supported a Pierleoni to become city prefect"
+    },
+    {
+     "source": "Frangipani",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Pope Paschal II",
+     "start_year": 1116,
+     "end_year": 1116,
+     "paragraph": 32,
+     "evidence": "That annoyed the Frangipani who started rioting"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "celebrated",
+     "category": "participation",
+     "target": "Coronation in Rome (1117)",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 33,
+     "evidence": "since he was there why not celebrate a coronation"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation in Rome (1117)",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 35,
+     "evidence": "could be convinced to put a crown on the head of the wife of the emperor"
+    },
+    {
+     "source": "Antipope Gregory VIII",
+     "predicate": "crowned the couple at",
+     "category": "participation",
+     "target": "Coronation in Rome (1117)",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 35,
+     "evidence": "Maurice of Braga could be convinced to put a crown on the head"
+    },
+    {
+     "source": "Coronation in Rome (1117)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 35,
+     "evidence": "The coronation in Rome in 1117 was probably a bit of both"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Antipope Gregory VIII",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 36,
+     "evidence": "Paschalis II to excommunicate the hapless bishop Maurice of Braga"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 38,
+     "evidence": "The cardinals elected Paschalis’s chancellor as pope Gelasius II"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "served as chancellor of",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": null,
+     "end_year": 1118,
+     "paragraph": 38,
+     "evidence": "The cardinals elected Paschalis’s chancellor as pope Gelasius II"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Gaeta",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 38,
+     "evidence": "Gelasius disappeared down south to Gaeta"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Antipope Gregory VIII",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 39,
+     "evidence": "He made his pet bishop, Maurice of Braga pope"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "created",
+     "category": "participation",
+     "target": "Schism of 1118",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 39,
+     "evidence": "Why Henry decided to create a schism"
+    },
+    {
+     "source": "Antipope Gregory VIII",
+     "predicate": "was a claimant in",
+     "category": "participation",
+     "target": "Schism of 1118",
+     "start_year": 1118,
+     "end_year": 1121,
+     "paragraph": 39,
+     "evidence": "He made his pet bishop, Maurice of Braga pope"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "had captured and shamed",
+     "category": "conflict",
+     "target": "Antipope Gregory VIII",
+     "start_year": 1121,
+     "end_year": 1121,
+     "paragraph": 39,
+     "evidence": "to be captured by the true pope 4 years later"
+    },
+    {
+     "source": "Pope Gelasius II",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Emperor Henry V",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 40,
+     "evidence": "finally came off the fence and publicly excommunicated Henry V"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "governed Germany for",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1116,
+     "end_year": 1118,
+     "paragraph": 41,
+     "evidence": "his governors, Duke Frederick of Hohenstaufen and the Count Palatine Gottfried"
+    },
+    {
+     "source": "Godfrey of Calw",
+     "predicate": "governed Germany for",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1116,
+     "end_year": 1118,
+     "paragraph": 41,
+     "evidence": "his governors, Duke Frederick of Hohenstaufen and the Count Palatine Gottfried"
+    },
+    {
+     "source": "Otto of Freising",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the time when the Staufer began building their private power base"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Frederick did indeed defend the position of his imperial overlord"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of Henry V and Lothar",
+     "start_year": 1115,
+     "end_year": 1121,
+     "paragraph": 43,
+     "evidence": "By 1119 the war between Henry and Lothar had been going on for 4 years"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of Henry V and Lothar",
+     "start_year": 1115,
+     "end_year": 1121,
+     "paragraph": 43,
+     "evidence": "By 1119 the war between Henry and Lothar had been going on for 4 years"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Gelasius II",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 44,
+     "evidence": "His successor was Calixtus II, a Burgundian lord"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Emperor Henry V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "a Burgundian lord and distantly related to the emperor"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Council of Reims (1119)",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 44,
+     "evidence": "invited the German bishops to a council at Reims"
+    },
+    {
+     "source": "Council of Reims (1119)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Reims",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 44,
+     "evidence": "invited the German bishops to a council at Reims"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Negotiations of Mouzon",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 46,
+     "evidence": "prepared to meet the emperor in person at the border town of Mouzon"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Negotiations of Mouzon",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 48,
+     "evidence": "there was no rescuing the negotiations"
+    },
+    {
+     "source": "Negotiations of Mouzon",
+     "predicate": "were held near",
+     "category": "place",
+     "target": "Mouzon",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 46,
+     "evidence": "prepared to meet the emperor in person at the border town of Mouzon"
+    },
+    {
+     "source": "Pope Calixtus II",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Emperor Henry V",
+     "start_year": 1119,
+     "end_year": 1119,
+     "paragraph": 49,
+     "evidence": "followed by a full excommunication and a reiteration of the total ban on investiture"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was invited to defend himself in",
+     "category": "conflict",
+     "target": "Würzburg",
+     "start_year": 1118,
+     "end_year": 1118,
+     "paragraph": 40,
+     "evidence": "where the emperor was invited to defend his track record"
+    }
+   ]
+  }
+ ]
+}

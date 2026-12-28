@@ -1,0 +1,1760 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 39,
+ "title": "Episode 39 – The Final Betrayal",
+ "url": "https://historyofthegermans.com/2021/11/endofhenryiv/",
+ "published": "2021-11-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "old emperor Henry",
+      "Emperor Henry IV",
+      "emperor Henry IV",
+      "Henry IV",
+      "The elder Henry",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Emperor deposed by his youngest son, who died still trying to come back.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1090,
+       "end_year": 1106
+      },
+      {
+       "kind": "death",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "young King Henry V",
+      "young king Henry V",
+      "young Henry V",
+      "crown prince King Henry V",
+      "King Henry V",
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Son who swore never to act against his father, then locked him up.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1098,
+       "end_year": 1111
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1105,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Favourite residence of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Ruthard of Mainz",
+     "aliases": [
+      "Archbishop Ruothgar of Mainz",
+      "archbishop Ruothard of Mainz",
+      "archbishop of Mainz, Ruothard",
+      "archbishop of Mainz",
+      "Ruothard"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop accused of enriching himself with the property of the murdered Jews.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1096,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Jewish community of Mainz",
+     "aliases": [
+      "Jewish community"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community left to its fate in 1096 and allowed to return to its faith.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1096,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Pope Paschal II",
+     "aliases": [
+      "Pope, Paschalis II",
+      "pope Paschalis II",
+      "Paschalis II",
+      "Paschalis"
+     ],
+     "type": "PERSON",
+     "description": "Pope who banned the emperor again and released his son from the oath.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1100,
+       "end_year": 1111
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1099,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Antipope Clement III",
+     "aliases": [
+      "antipope Clement III",
+      "Pope Clement III",
+      "anti-pope Clement III",
+      "Clement III"
+     ],
+     "type": "PERSON",
+     "description": "Pope of the emperor whose death removed an obstacle.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1100,
+       "end_year": 1100
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "City of the fatal assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1103,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "Ministeriales",
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unfree knights who killed a count.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Welf IV of Bavaria",
+     "aliases": [
+      "Welf IV"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose duchy became hereditary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Berthold II of Zähringen",
+     "aliases": [
+      "Berthold von Zähringen",
+      "Berthold"
+     ],
+     "type": "PERSON",
+     "description": "Lord who kept a ducal title without Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy made hereditary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy divided in two or three parts.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Zurich",
+     "aliases": [
+      "Zurich"
+     ],
+     "type": "LOCATION",
+     "description": "Rich crown land given to the Zähringer.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Zähringen",
+     "aliases": [
+      "Zähringer Duchy"
+     ],
+     "type": "LOCATION",
+     "description": "Southern part of old Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1098,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf",
+      "Welfs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family with possessions around Ravensburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Ravensburg",
+     "aliases": [
+      "Ravensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the Welf lands in Swabia.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I of Swabia",
+     "aliases": [
+      "Frederick of Hohenstaufen",
+      "Frederick von Hohenstaufen"
+     ],
+     "type": "PERSON",
+     "description": "Only secular prince who was always loyal.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1105
+      },
+      {
+       "kind": "death",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who ruled as first among equals.",
+     "dates": []
+    },
+    {
+     "name": "Imperial privilege for the Jews",
+     "aliases": [
+      "protector of the Jews in the empire in 1090"
+     ],
+     "type": "ARTIFACT",
+     "description": "Protection that counted for nothing in 1096.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1090,
+       "end_year": 1090
+      }
+     ]
+    },
+    {
+     "name": "Rhineland massacres of 1096",
+     "aliases": [
+      "crusaders massacred Jewish communities",
+      "horrific atrocities"
+     ],
+     "type": "EVENT",
+     "description": "Massacres investigated by the emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1096,
+       "end_year": 1096
+      }
+     ]
+    },
+    {
+     "name": "Emicho of Leiningen",
+     "aliases": [
+      "Emich of Leiningen"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the murderers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1096,
+       "end_year": 1096
+      }
+     ]
+    },
+    {
+     "name": "Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Hiding place of the archbishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1098,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Gebhard of Constance",
+     "aliases": [
+      "bishop Gebhard of Constance",
+      "bishop of Constance, Gebhard"
+     ],
+     "type": "PERSON",
+     "description": "Papal legate and leader of the Gregorian party.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Conrad, son of Henry IV",
+     "aliases": [
+      "His eldest son, Konrad",
+      "young Konrad",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Son dropped by everyone and deposed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1097,
+       "end_year": 1101
+      },
+      {
+       "kind": "death",
+       "start_year": 1101,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Pope Urban II",
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who had promised Konrad the world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Countess who had promised Konrad the world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1095
+      }
+     ]
+    },
+    {
+     "name": "Maximilla of Sicily",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Rich bride of Konrad.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "Roger I of Sicily",
+     "aliases": [
+      "king Roger of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "Father of the bride.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1095,
+       "end_year": 1095
+      }
+     ]
+    },
+    {
+     "name": "Royal assembly of 1098",
+     "aliases": [
+      "formally deposed. That happened"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that replaced Konrad with Henry V.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1098,
+       "end_year": 1098
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Henry V as king",
+     "aliases": [
+      "crowned King Henry V in Aachen"
+     ],
+     "type": "EVENT",
+     "description": "Coronation tied to an oath to the father.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1099,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1099,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Imperial Peace of 1103",
+     "aliases": [
+      "royal assembly in 1103",
+      "royal assembly of 1103"
+     ],
+     "type": "EVENT",
+     "description": "Four-year peace that also protected merchants, women and Jews.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1103,
+       "end_year": 1103
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mixed monarchy whose foundations were perhaps laid in 1103.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1103,
+       "end_year": 1103
+      }
+     ]
+    },
+    {
+     "name": "Fall of Jerusalem (1099)",
+     "aliases": [
+      "fall of Jerusalem in 1099"
+     ],
+     "type": "EVENT",
+     "description": "Victory that decided the conflict for the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1099,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Dictatus Papae",
+     "aliases": [
+      "Dictatus Papae"
+     ],
+     "type": "ARTIFACT",
+     "description": "Demands of the papacy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "investiture conflict",
+      "Investiture Conflict"
+     ],
+     "type": "EVENT",
+     "description": "Conflict that only now is really about investiture.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor under whom ring and staff were given directly.",
+     "dates": []
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "imperial church system"
+     ],
+     "type": "ORGANIZATION",
+     "description": "System in which bishops were also feudal lords.",
+     "dates": []
+    },
+    {
+     "name": "Excommunication of Henry IV (1102)",
+     "aliases": [
+      "solemnly repeats Henry IV’s excommunication"
+     ],
+     "type": "EVENT",
+     "description": "Ban repeated at a council in Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1102,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of the council.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1100,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "cathedral in Speyer",
+      "his magnificent cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Extraordinary building completed under Henry IV and his resting place.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Worms Cathedral",
+     "aliases": [
+      "churches of Worms"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church given donations.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Hugh of Cluny",
+     "aliases": [
+      "abbot Hugh of Cluny"
+     ],
+     "type": "PERSON",
+     "description": "Godfather to whom the emperor wrote of penance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Regensburg (1103-1104)",
+     "aliases": [
+      "assembly in Regensburg"
+     ],
+     "type": "EVENT",
+     "description": "Festivities that ended in murder.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1103,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Sieghard of Burghausen",
+     "aliases": [
+      "Count Sieghard of Burghausen",
+      "Count Sieghard",
+      "count Sieghard",
+      "Sieghard"
+     ],
+     "type": "PERSON",
+     "description": "Rich Bavarian noble killed by a mob.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Murder of Sieghard of Burghausen",
+     "aliases": [
+      "Count Sieghard was murdered"
+     ],
+     "type": "EVENT",
+     "description": "Killing after a siege of six hours that set off a rebellion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Region that rebelled again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Fritzlar",
+     "aliases": [
+      "Fritzlar"
+     ],
+     "type": "LOCATION",
+     "description": "Camp from which the son fled.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Henry V",
+     "aliases": [
+      "joined the camp of his son"
+     ],
+     "type": "EVENT",
+     "description": "Rising of the son against the father.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1104,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "15-year-old Frederick II of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Young duke in the hands of Henry V.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City loyal to the old emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Speyer",
+     "aliases": [
+      "Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "City that fell in October 1105.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Koblenz",
+     "aliases": [
+      "Koblenz"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the meeting of father and son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Böckelheim Castle",
+     "aliases": [
+      "castle of Böckelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Prison of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "imperial Pfalz of Ingelheim",
+      "Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Palace where the emperor abdicated.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Abdication of Henry IV",
+     "aliases": [
+      "prescribed abdication"
+     ],
+     "type": "EVENT",
+     "description": "Forced abdication before the legate and the son's supporters.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Humiliation at Canossa",
+     "aliases": [
+      "rerun of Canossa"
+     ],
+     "type": "EVENT",
+     "description": "Earlier penance that the emperor tried to repeat.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Henry V in Mainz",
+     "aliases": [
+      "crowned in the cathedral of Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Second coronation with the surrendered regalia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "regalia he had forced his father to surrender"
+     ],
+     "type": "ARTIFACT",
+     "description": "Regalia handed over under pressure.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Mainz Cathedral",
+     "aliases": [
+      "cathedral of Mainz"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Liège",
+     "aliases": [
+      "Liège"
+     ],
+     "type": "LOCATION",
+     "description": "City where the emperor died, revered almost as a saint.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Liège Cathedral",
+     "aliases": [
+      "cathedral of Liège"
+     ],
+     "type": "ARTIFACT",
+     "description": "First burial place.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Burial of Henry IV in Speyer",
+     "aliases": [
+      "He was finally buried"
+     ],
+     "type": "EVENT",
+     "description": "Burial after five years outside the cathedral.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1099,
+       "end_year": 1099
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1097,
+     "end_year": 1105,
+     "paragraph": 2,
+     "evidence": "settled into his new favourite residence in Mainz"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Welf IV of Bavaria",
+     "start_year": 1097,
+     "end_year": 1097,
+     "paragraph": 8,
+     "evidence": "thanks to the reconciliation with his Southern German enemies"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Berthold II of Zähringen",
+     "start_year": 1097,
+     "end_year": 1098,
+     "paragraph": 8,
+     "evidence": "thanks to the reconciliation with his Southern German enemies"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "received back",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1097,
+     "end_year": 1097,
+     "paragraph": 8,
+     "evidence": "He had to reinstate Welf IV as duke of Bavaria"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "gave crown land to",
+     "category": "rule_and_office",
+     "target": "Berthold II of Zähringen",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 9,
+     "evidence": "He also received the royal demesne around Zurich"
+    },
+    {
+     "source": "Berthold II of Zähringen",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Zurich",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 9,
+     "evidence": "He also received the royal demesne around Zurich"
+    },
+    {
+     "source": "Berthold II of Zähringen",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Zähringen",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 10,
+     "evidence": "ducal Swabia ruled by Frederick of Hohenstaufen and the Zähringer Duchy in the south"
+    },
+    {
+     "source": "Duchy of Zähringen",
+     "predicate": "was split from",
+     "category": "place",
+     "target": "Duchy of Swabia",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 10,
+     "evidence": "Swabia was divided into the ducal Swabia ruled by Frederick"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1098,
+     "end_year": 1105,
+     "paragraph": 10,
+     "evidence": "Swabia was divided into the ducal Swabia ruled by Frederick"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "had lands around",
+     "category": "rule_and_office",
+     "target": "Ravensburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the possessions of the Welfs in the eastern part of the duchy around Ravensburg"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1097,
+     "end_year": 1105,
+     "paragraph": 12,
+     "evidence": "only Frederick von Hohenstaufen had been unwaveringly loyal"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Imperial privilege for the Jews",
+     "start_year": 1090,
+     "end_year": 1090,
+     "paragraph": 14,
+     "evidence": "had declared himself the protector of the Jews in the empire in 1090"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "had investigated",
+     "category": "participation",
+     "target": "Rhineland massacres of 1096",
+     "start_year": 1097,
+     "end_year": 1098,
+     "paragraph": 15,
+     "evidence": "Henry IV initiated an investigation into these horrific atrocities"
+    },
+    {
+     "source": "Antipope Clement III",
+     "predicate": "declared forced baptisms void for",
+     "category": "church",
+     "target": "Jewish community of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "declaring their baptisms uncanonical"
+    },
+    {
+     "source": "Ruthard of Mainz",
+     "predicate": "abandoned to the attackers",
+     "category": "conflict",
+     "target": "Jewish community of Mainz",
+     "start_year": 1096,
+     "end_year": 1096,
+     "paragraph": 17,
+     "evidence": "the archbishop and his knights fled by the back door"
+    },
+    {
+     "source": "Emicho of Leiningen",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Jewish community of Mainz",
+     "start_year": 1096,
+     "end_year": 1096,
+     "paragraph": 17,
+     "evidence": "when the troops of Emich of Leiningen came knocking"
+    },
+    {
+     "source": "Ruthard of Mainz",
+     "predicate": "was accused of robbery by",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 16,
+     "evidence": "a significant chunk of the assets had gone directly to this great prelate"
+    },
+    {
+     "source": "Ruthard of Mainz",
+     "predicate": "hid in",
+     "category": "place",
+     "target": "Thuringia",
+     "start_year": 1098,
+     "end_year": 1105,
+     "paragraph": 19,
+     "evidence": "hid in Thuringia for the next 7 ½ years"
+    },
+    {
+     "source": "Gebhard of Constance",
+     "predicate": "served as legate of",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": 1099,
+     "end_year": 1105,
+     "paragraph": 21,
+     "evidence": "he remained the legate of the Gregorian pope in Germany"
+    },
+    {
+     "source": "Conrad, son of Henry IV",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "His eldest son, Konrad was still alive"
+    },
+    {
+     "source": "Conrad, son of Henry IV",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Maximilla of Sicily",
+     "start_year": 1095,
+     "end_year": 1101,
+     "paragraph": 23,
+     "evidence": "He was even given a rich bride, the daughter of king Roger of Sicily"
+    },
+    {
+     "source": "Roger I of Sicily",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Maximilla of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He was even given a rich bride, the daughter of king Roger of Sicily"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "made promises to",
+     "category": "alliance_and_politics",
+     "target": "Conrad, son of Henry IV",
+     "start_year": 1095,
+     "end_year": 1095,
+     "paragraph": 23,
+     "evidence": "Pope Urban II and Matilda had promised him the world"
+    },
+    {
+     "source": "Conrad, son of Henry IV",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Royal assembly of 1098",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 24,
+     "evidence": "which meant he had to be formally deposed"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Royal assembly of 1098",
+     "start_year": 1098,
+     "end_year": 1098,
+     "paragraph": 25,
+     "evidence": "Henry IV pushed through the election of his second son, also Henry"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Henry IV pushed through the election of his second son, also Henry"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Conrad, son of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Henry IV pushed through the election of his second son, also Henry"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Henry V as king",
+     "start_year": 1099,
+     "end_year": 1099,
+     "paragraph": 25,
+     "evidence": "He was crowned King Henry V in Aachen in January 1099"
+    },
+    {
+     "source": "Coronation of Henry V as king",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1099,
+     "end_year": 1099,
+     "paragraph": 25,
+     "evidence": "He was crowned King Henry V in Aachen in January 1099"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Imperial Peace of 1103",
+     "start_year": 1103,
+     "end_year": 1103,
+     "paragraph": 27,
+     "evidence": "Henry IV declared a comprehensive peace to last for four years"
+    },
+    {
+     "source": "Imperial Peace of 1103",
+     "predicate": "laid the foundation of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": 1103,
+     "end_year": 1103,
+     "paragraph": 29,
+     "evidence": "maybe the Holy Roman Empire starts here, at the royal assembly of 1103"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "sought peace with",
+     "category": "alliance_and_politics",
+     "target": "Pope Paschal II",
+     "start_year": 1100,
+     "end_year": 1103,
+     "paragraph": 32,
+     "evidence": "he made regular attempts to agree with Paschalis II"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Urban II",
+     "start_year": 1099,
+     "end_year": 1099,
+     "paragraph": 3,
+     "evidence": "the new Pope, Paschalis II was not playing ball"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "invested the bishops of the",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the king would invest his bishops directly with both the ring and the staff"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "pronounced",
+     "category": "participation",
+     "target": "Excommunication of Henry IV (1102)",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 40,
+     "evidence": "In 1102 he solemnly repeats Henry IV’s excommunication at a council in Rome"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was banned in",
+     "category": "participation",
+     "target": "Excommunication of Henry IV (1102)",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 40,
+     "evidence": "In 1102 he solemnly repeats Henry IV’s excommunication at a council in Rome"
+    },
+    {
+     "source": "Excommunication of Henry IV (1102)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 40,
+     "evidence": "In 1102 he solemnly repeats Henry IV’s excommunication at a council in Rome"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made donations to",
+     "category": "church",
+     "target": "Speyer Cathedral",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 41,
+     "evidence": "another string of donations to the churches of Worms and Speyer"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made donations to",
+     "category": "church",
+     "target": "Worms Cathedral",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 41,
+     "evidence": "another string of donations to the churches of Worms and Speyer"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "completed",
+     "category": "creation",
+     "target": "Speyer Cathedral",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 41,
+     "evidence": "The cathedral in Speyer is by now reaching its completion"
+    },
+    {
+     "source": "Hugh of Cluny",
+     "predicate": "was godfather of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he even writes to his godfather, abbot Hugh of Cluny"
+    },
+    {
+     "source": "Assembly of Regensburg (1103-1104)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 1103,
+     "end_year": 1104,
+     "paragraph": 44,
+     "evidence": "an assembly in Regensburg, capital of the duchy of Bavaria"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Assembly of Regensburg (1103-1104)",
+     "start_year": 1103,
+     "end_year": 1104,
+     "paragraph": 44,
+     "evidence": "joined the emperor and his son for great festivities"
+    },
+    {
+     "source": "Sieghard of Burghausen",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Assembly of Regensburg (1103-1104)",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 44,
+     "evidence": "Count Sieghard of Burghausen, a rich noble from Southern Bavaria showed up"
+    },
+    {
+     "source": "Sieghard of Burghausen",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Sieghard of Burghausen",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 45,
+     "evidence": "Count Sieghard was murdered in his lodgings in Regensburg"
+    },
+    {
+     "source": "Ministeriales",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Murder of Sieghard of Burghausen",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 45,
+     "evidence": "murdered in his lodgings in Regensburg by a mob of ministeriales"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was blamed for",
+     "category": "conflict",
+     "target": "Murder of Sieghard of Burghausen",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 47,
+     "evidence": "Public opinion blamed Henry IV for this murder"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "tried to calm the attackers in",
+     "category": "participation",
+     "target": "Murder of Sieghard of Burghausen",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 46,
+     "evidence": "even the entreaties of the crown prince King Henry V could not calm them down"
+    },
+    {
+     "source": "Murder of Sieghard of Burghausen",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Rebellion of Henry V",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 49,
+     "evidence": "He runs for Bavaria where he finds support amongst the relatives"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Henry V",
+     "start_year": 1104,
+     "end_year": 1106,
+     "paragraph": 49,
+     "evidence": "leaves the imperial camp. He runs for Bavaria"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1104,
+     "end_year": 1106,
+     "paragraph": 49,
+     "evidence": "sworn to obey him in all his commands, leaves the imperial camp"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "fled from",
+     "category": "place",
+     "target": "Fritzlar",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 49,
+     "evidence": "Henry IV musters an army at Fritzlar in December 1104"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "released from his oath",
+     "category": "church",
+     "target": "Emperor Henry V",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 52,
+     "evidence": "What is an oath to an excommunicate – just hollow words"
+    },
+    {
+     "source": "Ruthard of Mainz",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 53,
+     "evidence": "Archbishop Ruothgar of Mainz is another obvious supporter"
+    },
+    {
+     "source": "Gebhard of Constance",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 53,
+     "evidence": "the nominal leader of the Gregorian party in Germany, bishop Gebhard of Constance"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Frederick I of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "the son of Henry IV’s great ally Frederick of Hohenstaufen"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "took into his power",
+     "category": "alliance_and_politics",
+     "target": "Frederick II of Swabia",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 54,
+     "evidence": "One great coup was to get hold of the 15-year-old Frederick II"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "caught up with his father near",
+     "category": "place",
+     "target": "Koblenz",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 56,
+     "evidence": "His son caught up with him near Koblenz"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 62,
+     "evidence": "On the fourth day Henry IV was imprisoned in the castle of Böckelheim"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Böckelheim Castle",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 62,
+     "evidence": "On the fourth day Henry IV was imprisoned in the castle of Böckelheim"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "abdicated in",
+     "category": "participation",
+     "target": "Abdication of Henry IV",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 64,
+     "evidence": "even performed the prescribed abdication"
+    },
+    {
+     "source": "Abdication of Henry IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 63,
+     "evidence": "to come before an assembly in the imperial Pfalz of Ingelheim"
+    },
+    {
+     "source": "Ruthard of Mainz",
+     "predicate": "crowned the king at",
+     "category": "participation",
+     "target": "Coronation of Henry V in Mainz",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 65,
+     "evidence": "by that self-same archbishop Ruothard of Mainz"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Henry V in Mainz",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 65,
+     "evidence": "his son Henry V was crowned in the cathedral of Mainz"
+    },
+    {
+     "source": "Coronation of Henry V in Mainz",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz Cathedral",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 65,
+     "evidence": "his son Henry V was crowned in the cathedral of Mainz"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were used at",
+     "category": "participation",
+     "target": "Coronation of Henry V in Mainz",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 65,
+     "evidence": "with the regalia he had forced his father to surrender"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 67,
+     "evidence": "the citizens urged him to resume his role as emperor"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Liège",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 68,
+     "evidence": "He died after nine days in Liège"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was first buried in",
+     "category": "place",
+     "target": "Liège Cathedral",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 70,
+     "evidence": "He was initially buried in the cathedral of Liège"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 71,
+     "evidence": "He was finally buried in the magnificent cathedral he had built in the year 1111"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "held a eulogy at",
+     "category": "participation",
+     "target": "Burial of Henry IV in Speyer",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 71,
+     "evidence": "His son held a eulogy of his great and beloved father"
+    },
+    {
+     "source": "Burial of Henry IV in Speyer",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 71,
+     "evidence": "He was finally buried in the magnificent cathedral he had built in the year 1111"
+    },
+    {
+     "source": "Fall of Jerusalem (1099)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": 1099,
+     "end_year": 1099,
+     "paragraph": 30,
+     "evidence": "the fall of Jerusalem in 1099"
+    }
+   ]
+  }
+ ]
+}

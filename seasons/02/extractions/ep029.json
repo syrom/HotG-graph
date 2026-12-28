@@ -1,0 +1,2602 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 29,
+ "title": "Episode 29 – The Medieval Empire at its Zenith",
+ "url": "https://historyofthegermans.com/2021/08/episode-29-is-live/",
+ "published": "2021-08-26",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Emperor at the height of his power in 1046 and against whom the realm murmured in 1056.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1017,
+       "end_year": 1017
+      },
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      },
+      {
+       "kind": "activity",
+       "start_year": 1036,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Hermann of Reichenau",
+     "aliases": [
+      "Hermann of Reichenau"
+     ],
+     "type": "PERSON",
+     "description": "Most reliable chronicler, who reports the murmuring against the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that chafed under a southern overlord.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard II of Meissen",
+     "aliases": [
+      "Margrave Ekkehard of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Wealthy margrave who left all his possessions to Henry III.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Hildesheim",
+     "aliases": [
+      "bishops of Hildesheim, Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See supported by the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "bishops of Hildesheim, Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See supported by the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "Hamburg-Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See most favoured by the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Saxon defeat at the Havel",
+     "aliases": [
+      "major Saxon army was defeated near the mouth of the Havel River"
+     ],
+     "type": "EVENT",
+     "description": "Defeat by the Slavs that was blamed on the absent emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Havel",
+     "aliases": [
+      "Havel River"
+     ],
+     "type": "LOCATION",
+     "description": "River of the defeat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Battle of Menfő",
+     "aliases": [
+      "battle of Ménfő"
+     ],
+     "type": "EVENT",
+     "description": "Victory that put King Peter back on the throne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1044,
+       "end_year": 1044
+      }
+     ]
+    },
+    {
+     "name": "Peter Orseolo",
+     "aliases": [
+      "king Peter Orseolo",
+      "king Peter",
+      "King Peter",
+      "Peter"
+     ],
+     "type": "PERSON",
+     "description": "Improbable king of Hungary who was blinded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1044,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Otto Orseolo",
+     "aliases": [
+      "doge of Venice"
+     ],
+     "type": "PERSON",
+     "description": "Father of King Peter.",
+     "dates": []
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that threw off imperial rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1044,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Andrew I of Hungary",
+     "aliases": [
+      "King Andreas of Hungary",
+      "king Andreas",
+      "King Andreas",
+      "Andreas"
+     ],
+     "type": "PERSON",
+     "description": "New king who offered submission again and again and held out in war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Vazul",
+     "aliases": [
+      "Vazul"
+     ],
+     "type": "PERSON",
+     "description": "Father of Andrew, brutally executed.",
+     "dates": []
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "Saint Stephen"
+     ],
+     "type": "PERSON",
+     "description": "King who had Vazul executed.",
+     "dates": []
+    },
+    {
+     "name": "Pagan uprising in Hungary",
+     "aliases": [
+      "pagan uprising"
+     ],
+     "type": "EVENT",
+     "description": "Rising that left Andrew in need of calm frontiers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Hungarian wars of Henry III (1050-1053)",
+     "aliases": [
+      "Henry attacked Hungary every year"
+     ],
+     "type": "EVENT",
+     "description": "Yearly campaigns without success.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1050,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Great Hungarian Plain",
+     "aliases": [
+      "Great Hungarian Plain"
+     ],
+     "type": "LOCATION",
+     "description": "Plain into which the imperial troops were lured.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Bratislava",
+     "aliases": [
+      "castle of Pressburg/Bratislava"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress that held out against the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "pope Leo IX",
+      "Pope Leo IX",
+      "Leo IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope who spoke for Andrew, excommunicated the rebels and was disappointed by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Casimir I of Poland",
+     "aliases": [
+      "Polish duke Casimir"
+     ],
+     "type": "PERSON",
+     "description": "Duke who thought of refusing tribute.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Spytihněv II of Bohemia",
+     "aliases": [
+      "new duke of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Duke who joined with Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Yaroslav the Wise",
+     "aliases": [
+      "Jaroslav, Grand Prince of Kiev",
+      "Jaroslav"
+     ],
+     "type": "PERSON",
+     "description": "Grand prince who built a network of allies around Henry III through his daughters.",
+     "dates": []
+    },
+    {
+     "name": "Harald Hardrada",
+     "aliases": [
+      "king of Norway"
+     ],
+     "type": "PERSON",
+     "description": "Son-in-law of Yaroslav.",
+     "dates": []
+    },
+    {
+     "name": "Henry I of France",
+     "aliases": [
+      "king of France",
+      "King of France"
+     ],
+     "type": "PERSON",
+     "description": "Son-in-law of Yaroslav, said to have supported Dietrich of Holland.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey the Bearded",
+     "aliases": [
+      "Godfrey the Bearded",
+      "Godfrey"
+     ],
+     "type": "PERSON",
+     "description": "Rebel duke who lost Lothringia and gained Tuscany by marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Upper Lothringia",
+     "aliases": [
+      "Upper Lothringia",
+      "upper Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken from Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1050
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia",
+      "Lorraine"
+     ],
+     "type": "LOCATION",
+     "description": "Land in open revolt whose ducal power was broken.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Peace proclamation of Henry III in Rome",
+     "aliases": [
+      "another one of his peace proclamations"
+     ],
+     "type": "EVENT",
+     "description": "Act of mercy from which Godfrey was excluded.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Dietrich IV of Holland",
+     "aliases": [
+      "Dietrich, count of Holland",
+      "Dietrich of Holland",
+      "Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Count who fought the bishop of Utrecht and was killed in a trap.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1049,
+       "end_year": 1049
+      },
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Utrecht",
+     "aliases": [
+      "bishop of Utrecht",
+      "bishops of Utrecht"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose bishop fought the count of Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Liège",
+     "aliases": [
+      "bishop of Liège"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See on the emperor's side in Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Metz",
+     "aliases": [
+      "Metz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See on the emperor's side.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Second rebellion of Godfrey the Bearded",
+     "aliases": [
+      "open revolt"
+     ],
+     "type": "EVENT",
+     "description": "Revolt of Godfrey, Holland, Flanders and Hainault.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1047,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Baldwin V of Flanders",
+     "aliases": [
+      "Baldwin, the count of Flanders",
+      "Baldwin of Flanders",
+      "count of Flanders",
+      "Baldwin"
+     ],
+     "type": "PERSON",
+     "description": "Cunning count who gained Hainault by marriage and held out against the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Hermann of Hainault",
+     "aliases": [
+      "Hermann, count of Hainault"
+     ],
+     "type": "PERSON",
+     "description": "Count in the revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Nijmegen Palace",
+     "aliases": [
+      "imperial Pfalz in Nijmegen"
+     ],
+     "type": "ARTIFACT",
+     "description": "Carolingian residence devastated by the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1036,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Empress who died in Nijmegen.",
+     "dates": []
+    },
+    {
+     "name": "Verdun",
+     "aliases": [
+      "city of Verdun"
+     ],
+     "type": "LOCATION",
+     "description": "City burned to the ground by Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Upper Lothringia",
+     "aliases": [
+      "Adalbert of Longwy",
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Little known count made duke and killed in an ambush.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "Gerard of Upper Lothringia",
+     "aliases": [
+      "Gerard of Chatenois",
+      "count of Chatenois"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Adalbert, whose family ruled Lorraine until the 18th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1048,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that later descended from Gerard in the male line.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Francis I",
+     "aliases": [
+      "Francis I"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lorraine who married Maria Theresa.",
+     "dates": []
+    },
+    {
+     "name": "Maria Theresa",
+     "aliases": [
+      "Maria Theresa"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Francis I.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City of Godfrey's surrender and of the coronation of Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "County of Hainault",
+     "aliases": [
+      "county of Hainault",
+      "Hennegau",
+      "Hainault"
+     ],
+     "type": "LOCATION",
+     "description": "County gained by Flanders through marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Baldwin VI of Flanders",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Baldwin who married the heiress of Hainault.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1051,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Flemish war of 1053-1054",
+     "aliases": [
+      "So war returns"
+     ],
+     "type": "EVENT",
+     "description": "War against Flanders without a result.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Pope Stephen IX",
+     "aliases": [
+      "Godfrey’s brother, Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Godfrey and chancellor of Leo IX.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Beatrice of Tuscany",
+     "aliases": [
+      "dowager countess Beatrix",
+      "Beatrix"
+     ],
+     "type": "PERSON",
+     "description": "Wealthy niece of Conrad II, widow of Boniface and wife of Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Boniface of Canossa",
+     "aliases": [
+      "count Boniface of Canossa and Tuscany",
+      "Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Most powerful secular lord in northern Italy, killed on a hunt.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1052,
+       "end_year": 1052
+      },
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1052
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Empress Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Empress who gave Mantua to Boniface's family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 960,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Mantua",
+     "aliases": [
+      "Mantua"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Canossa family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 960,
+       "end_year": 1052
+      }
+     ]
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave Tuscany to Boniface.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1027
+      }
+     ]
+    },
+    {
+     "name": "March of Tuscany",
+     "aliases": [
+      "county of Tuscany"
+     ],
+     "type": "LOCATION",
+     "description": "Land given to Boniface.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Odo II of Blois",
+     "aliases": [
+      "Odo of Blois"
+     ],
+     "type": "PERSON",
+     "description": "Enemy fought by Boniface.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "type": "LOCATION",
+     "description": "City where Henry and Boniface met.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Benedict IX",
+     "aliases": [
+      "ex-pope Boniface IX"
+     ],
+     "type": "PERSON",
+     "description": "Former pope who tried to return to Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Henry I, Count Palatine of Lothringia",
+     "aliases": [
+      "lined up a Count Palatine as his successor"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine seen as a possible successor in 1045.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1045,
+       "end_year": 1045
+      }
+     ]
+    },
+    {
+     "name": "Battle of Civitate",
+     "aliases": [
+      "battle of Civitate"
+     ],
+     "type": "EVENT",
+     "description": "Norman victory over the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "the Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Possible allies of Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Second Italian expedition of Henry III",
+     "aliases": [
+      "Henry came down to Rome for a second time"
+     ],
+     "type": "EVENT",
+     "description": "Journey on which Beatrice and Matilda were arrested.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Matilda of Tuscany",
+      "her daughter Matilda",
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Boniface, heiress to a great lordship and brought to Germany as a prisoner.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Frederick of Canossa",
+     "aliases": [
+      "Frederick, the heir to the lands of Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Heir who died under mysterious circumstances.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Egon Boshof",
+     "aliases": [
+      "Egon Boshof"
+     ],
+     "type": "PERSON",
+     "description": "Historian who explains why the duchies were given away.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "duchy of Franconia",
+      "Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Only duchy ever dissolved.",
+     "dates": []
+    },
+    {
+     "name": "Conrad I of Bavaria",
+     "aliases": [
+      "Konrad of Bavaria",
+      "Konrad, member of the powerful Ezzonian family",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Ezzonian duke of Bavaria deposed by the emperor, who fled to Hungary.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1055,
+       "end_year": 1055
+      },
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "House of Ezzonen",
+     "aliases": [
+      "Ezzonian family",
+      "The Ezzonians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rhenish family that traced its line to Otto the Great.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of the Ezzonians.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Main battlefield of the Hungarian war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Gebhard III of Regensburg",
+     "aliases": [
+      "Gebhard, bishop of Regensburg",
+      "Gebhard of Regensburg",
+      "Gebhard"
+     ],
+     "type": "PERSON",
+     "description": "Bishop with a hard line on Hungary who then joined the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1052,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Conrad of Bavaria",
+     "aliases": [
+      "full-on revolt by the duke"
+     ],
+     "type": "EVENT",
+     "description": "Plot of southern magnates to murder the emperor that ended with the death of its leaders.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "young Henry IV",
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Long-desired heir, elected on condition that he be a just king.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1050,
+       "end_year": 1050
+      },
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Conrad, son of Henry III",
+     "aliases": [
+      "Henry’s little brother"
+     ],
+     "type": "PERSON",
+     "description": "Younger brother of Henry IV, for a time duke of Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Agnes of Poitou",
+     "aliases": [
+      "Agnes of Poitou"
+     ],
+     "type": "PERSON",
+     "description": "Empress and duchess of Bavaria whose marriage was held to be uncanonical.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1043,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Welf III of Carinthia",
+     "aliases": [
+      "duke Welf of Carinthia",
+      "Welf of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Duke who joined the plot and died in 1055.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Southern duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1055,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Philip II of France",
+     "aliases": [
+      "Philippe Auguste"
+     ],
+     "type": "PERSON",
+     "description": "King who built up the crown lands of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1200,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Cambrai",
+     "aliases": [
+      "bishop of Cambrai"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Loyal see forced to accept John of Arras.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "John of Arras",
+     "aliases": [
+      "John of Arras",
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Raider made count of Cambrai to win his support.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Wazo of Liège",
+     "aliases": [
+      "bishop Wazo of Liège",
+      "Wazo of Liège",
+      "Wazo"
+     ],
+     "type": "PERSON",
+     "description": "Loyal bishop who questioned the emperor's power over the church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "Synod of Reims",
+     "aliases": [
+      "Synod in Reims"
+     ],
+     "type": "EVENT",
+     "description": "Synod that repeated the ban on military service for clergy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1049,
+       "end_year": 1049
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Sutri"
+     ],
+     "type": "EVENT",
+     "description": "Council at which three popes were deposed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Halinard of Lyon",
+     "aliases": [
+      "abbot Halinard",
+      "Halinard"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Lyon who refused the oath of fealty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Gorze Abbey",
+     "aliases": [
+      "monastery of Gorze"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Reform monastery whose abbot criticised the court.",
+     "dates": []
+    },
+    {
+     "name": "Bodfeld",
+     "aliases": [
+      "Bodfeld"
+     ],
+     "type": "LOCATION",
+     "description": "Palace in the Harz where the emperor died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Gunhilda of Denmark",
+     "aliases": [
+      "Gunhild"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Henry III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1036,
+       "end_year": 1036
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Birthplace of Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": 1050
+      }
+     ]
+    },
+    {
+     "name": "Hermann II of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who crowned Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Royal election of Henry IV at Trebur",
+     "aliases": [
+      "elected in Tribur"
+     ],
+     "type": "EVENT",
+     "description": "Election with the condition of a just king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Henry IV",
+     "aliases": [
+      "anointed and crowned by the archbishop of Cologne"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Aachen of a four-year-old.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hermann of Reichenau",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Emperor Henry III",
+     "start_year": 1052,
+     "end_year": 1056,
+     "paragraph": 47,
+     "evidence": "Towards the end of his reign Hermann of Reichenau, our most reliable chronicler writes"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "expanded the crown lands in",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Henry’s policy of expanding the crown domain into Saxony"
+    },
+    {
+     "source": "Ekkehard II of Meissen",
+     "predicate": "left his possessions to",
+     "category": "rule_and_office",
+     "target": "Emperor Henry III",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 5,
+     "evidence": "When he bestowed all his possessions to Henry III"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "most of all Hamburg-Bremen irritated the dukes of Saxony"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Bishopric of Hildesheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his support to the bishops of Hildesheim, Halberstadt"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his support to the bishops of Hildesheim, Halberstadt"
+    },
+    {
+     "source": "Saxon defeat at the Havel",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Havel",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 6,
+     "evidence": "In 1056 a major Saxon army was defeated near the mouth of the Havel River"
+    },
+    {
+     "source": "Saxon defeat at the Havel",
+     "predicate": "weakened",
+     "category": "conflict",
+     "target": "Duchy of Saxony",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 6,
+     "evidence": "In 1056 a major Saxon army was defeated near the mouth of the Havel River"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Menfő",
+     "start_year": 1044,
+     "end_year": 1044,
+     "paragraph": 7,
+     "evidence": "In 1044 Henry III had fought the successful battle of Ménfő"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "reinstated",
+     "category": "rule_and_office",
+     "target": "Peter Orseolo",
+     "start_year": 1044,
+     "end_year": 1044,
+     "paragraph": 7,
+     "evidence": "put king Peter Orseolo back on the throne"
+    },
+    {
+     "source": "Otto Orseolo",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Peter Orseolo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "whose father had been the doge of Venice"
+    },
+    {
+     "source": "Andrew I of Hungary",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Peter Orseolo",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 8,
+     "evidence": "The new king of Hungary was Andreas, son of Vazul"
+    },
+    {
+     "source": "Andrew I of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1046,
+     "end_year": 1055,
+     "paragraph": 8,
+     "evidence": "The new king of Hungary was Andreas, son of Vazul"
+    },
+    {
+     "source": "Vazul",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Andrew I of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "The new king of Hungary was Andreas, son of Vazul"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "Vazul",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Vazul who was so brutally executed by Saint Stephen"
+    },
+    {
+     "source": "Pagan uprising in Hungary",
+     "predicate": "raged in",
+     "category": "place",
+     "target": "Hungary",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 8,
+     "evidence": "a pagan uprising was still raging across Hungary"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Hungarian wars of Henry III (1050-1053)",
+     "start_year": 1050,
+     "end_year": 1053,
+     "paragraph": 10,
+     "evidence": "Between 1050 and 1053 Henry attacked Hungary every year without much success"
+    },
+    {
+     "source": "Andrew I of Hungary",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Hungarian wars of Henry III (1050-1053)",
+     "start_year": 1050,
+     "end_year": 1053,
+     "paragraph": 10,
+     "evidence": "the Hungarians held out in their reinforced defensive structures"
+    },
+    {
+     "source": "Hungarian wars of Henry III (1050-1053)",
+     "predicate": "was fought at",
+     "category": "place",
+     "target": "Bratislava",
+     "start_year": 1050,
+     "end_year": 1053,
+     "paragraph": 10,
+     "evidence": "like the castle of Pressburg/Bratislava until the emperor had to turn back"
+    },
+    {
+     "source": "Hungarian wars of Henry III (1050-1053)",
+     "predicate": "was fought in",
+     "category": "place",
+     "target": "Great Hungarian Plain",
+     "start_year": 1050,
+     "end_year": 1053,
+     "paragraph": 10,
+     "evidence": "lured deep into the Great Hungarian Plain until the supply lines become overstretched"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "spoke up for",
+     "category": "alliance_and_politics",
+     "target": "Andrew I of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Even pope Leo IX intervenes on Andreas’ behalf"
+    },
+    {
+     "source": "Casimir I of Poland",
+     "predicate": "thought of rebelling against",
+     "category": "conflict",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "is contemplating rebellion, aka refusal to pay tribute"
+    },
+    {
+     "source": "Spytihněv II of Bohemia",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Andrew I of Hungary",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 12,
+     "evidence": "the new duke of Bohemia links up with Hungary in 1055"
+    },
+    {
+     "source": "Yaroslav the Wise",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Andrew I of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Andreas marries the daughter of Jaroslav, Grand Prince of Kiev"
+    },
+    {
+     "source": "Yaroslav the Wise",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Harald Hardrada",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Jaroslav had married one of his daughters to the king of Norway"
+    },
+    {
+     "source": "Yaroslav the Wise",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Henry I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "another to the king of France after Henry III had refused that self-same daughter"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "gave back Upper Lothringia to",
+     "category": "rule_and_office",
+     "target": "Godfrey the Bearded",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 14,
+     "evidence": "reinstated him as duke of Upper Lothringia"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Upper Lothringia",
+     "start_year": 1046,
+     "end_year": 1047,
+     "paragraph": 14,
+     "evidence": "reinstated him as duke of Upper Lothringia"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "issued",
+     "category": "participation",
+     "target": "Peace proclamation of Henry III in Rome",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 15,
+     "evidence": "While in Rome, Henry issued another one of his peace proclamations"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "was excluded from",
+     "category": "participation",
+     "target": "Peace proclamation of Henry III in Rome",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 15,
+     "evidence": "Godfrey the Bearded was explicitly excluded from this act of mercy"
+    },
+    {
+     "source": "Dietrich IV of Holland",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Bishopric of Utrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "at the expense of the empire and the bishop of Utrecht"
+    },
+    {
+     "source": "Henry I of France",
+     "predicate": "is rumoured to have supported",
+     "category": "alliance_and_politics",
+     "target": "Dietrich IV of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Rumours were going around that the King of France had offered Dietrich support"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second rebellion of Godfrey the Bearded",
+     "start_year": 1047,
+     "end_year": 1049,
+     "paragraph": 17,
+     "evidence": "Godfrey saw a way to restore his honour"
+    },
+    {
+     "source": "Dietrich IV of Holland",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second rebellion of Godfrey the Bearded",
+     "start_year": 1047,
+     "end_year": 1049,
+     "paragraph": 17,
+     "evidence": "He joined Dietrich of Holland who had gathered another set of magnates"
+    },
+    {
+     "source": "Baldwin V of Flanders",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second rebellion of Godfrey the Bearded",
+     "start_year": 1047,
+     "end_year": 1049,
+     "paragraph": 17,
+     "evidence": "Baldwin, the count of Flanders and Hermann, count of Hainault"
+    },
+    {
+     "source": "Hermann of Hainault",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Second rebellion of Godfrey the Bearded",
+     "start_year": 1047,
+     "end_year": 1049,
+     "paragraph": 17,
+     "evidence": "Baldwin, the count of Flanders and Hermann, count of Hainault"
+    },
+    {
+     "source": "Second rebellion of Godfrey the Bearded",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Henry III",
+     "start_year": 1047,
+     "end_year": 1049,
+     "paragraph": 17,
+     "evidence": "This is now a serious threat to the Imperial rule"
+    },
+    {
+     "source": "Second rebellion of Godfrey the Bearded",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Nijmegen Palace",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 17,
+     "evidence": "They devastate the imperial Pfalz in Nijmegen"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Nijmegen Palace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "where Theophanu died and Henry III had got married in 1036"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was married in",
+     "category": "place",
+     "target": "Nijmegen Palace",
+     "start_year": 1036,
+     "end_year": 1036,
+     "paragraph": 17,
+     "evidence": "where Theophanu died and Henry III had got married in 1036"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "burned",
+     "category": "conflict",
+     "target": "Verdun",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 17,
+     "evidence": "Godfrey burns the city of Verdun to the ground"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "made duke of Upper Lothringia",
+     "category": "rule_and_office",
+     "target": "Adalbert of Upper Lothringia",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 18,
+     "evidence": "He raises a previously unknown count, Adalbert of Longwy to be the new duke"
+    },
+    {
+     "source": "Adalbert of Upper Lothringia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Upper Lothringia",
+     "start_year": 1047,
+     "end_year": 1048,
+     "paragraph": 18,
+     "evidence": "He raises a previously unknown count, Adalbert of Longwy to be the new duke"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Adalbert of Upper Lothringia",
+     "start_year": 1048,
+     "end_year": 1048,
+     "paragraph": 18,
+     "evidence": "Godfrey killed Adalbert in an ambush within a year"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "made duke of Upper Lothringia",
+     "category": "rule_and_office",
+     "target": "Gerard of Upper Lothringia",
+     "start_year": 1048,
+     "end_year": 1048,
+     "paragraph": 18,
+     "evidence": "Henry III now appoints his brother, Gerard of Chatenois to be the new duke"
+    },
+    {
+     "source": "Gerard of Upper Lothringia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Upper Lothringia",
+     "start_year": 1048,
+     "end_year": 1048,
+     "paragraph": 18,
+     "evidence": "Henry III now appoints his brother, Gerard of Chatenois to be the new duke"
+    },
+    {
+     "source": "Gerard of Upper Lothringia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Adalbert of Upper Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry III now appoints his brother, Gerard of Chatenois to be the new duke"
+    },
+    {
+     "source": "Gerard of Upper Lothringia",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Emperor Francis I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "with Francis I’s marriage to Maria Theresa become the ancestors of the Habsburgs"
+    },
+    {
+     "source": "Emperor Francis I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Maria Theresa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "with Francis I’s marriage to Maria Theresa become the ancestors of the Habsburgs"
+    },
+    {
+     "source": "Maria Theresa",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "become the ancestors of the Habsburgs in the male line"
+    },
+    {
+     "source": "Bishopric of Utrecht",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "Dietrich IV of Holland",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 19,
+     "evidence": "gang up on Dietrich of Holland and lure him into a trap where he gets killed"
+    },
+    {
+     "source": "Bishopric of Liège",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "Dietrich IV of Holland",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 19,
+     "evidence": "gang up on Dietrich of Holland and lure him into a trap where he gets killed"
+    },
+    {
+     "source": "Bishopric of Metz",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "Dietrich IV of Holland",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 19,
+     "evidence": "gang up on Dietrich of Holland and lure him into a trap where he gets killed"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Godfrey the Bearded",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 20,
+     "evidence": "He excommunicated both Baldwin of Flanders and Godfrey the Bearded"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Baldwin V of Flanders",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 20,
+     "evidence": "He excommunicated both Baldwin of Flanders and Godfrey the Bearded"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "submitted to",
+     "category": "conflict",
+     "target": "Emperor Henry III",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 20,
+     "evidence": "Godfrey succumbed and surrendered to the imperial mercy in Aachen in 1049"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "surrendered in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 20,
+     "evidence": "Godfrey succumbed and surrendered to the imperial mercy in Aachen in 1049"
+    },
+    {
+     "source": "Baldwin V of Flanders",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "finally had to give up and sign a peace agreement with Henry III"
+    },
+    {
+     "source": "Baldwin V of Flanders",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Baldwin VI of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "He married his son and heir to the heiress of the county of Hainault"
+    },
+    {
+     "source": "Baldwin VI of Flanders",
+     "predicate": "gained by marriage",
+     "category": "rule_and_office",
+     "target": "County of Hainault",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "He married his son and heir to the heiress of the county of Hainault"
+    },
+    {
+     "source": "Baldwin V of Flanders",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Flemish war of 1053-1054",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 22,
+     "evidence": "In 1053 Baldwin and his son mount an aggressive attack into imperial territory"
+    },
+    {
+     "source": "Baldwin VI of Flanders",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Flemish war of 1053-1054",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 22,
+     "evidence": "In 1053 Baldwin and his son mount an aggressive attack into imperial territory"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Flemish war of 1053-1054",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 22,
+     "evidence": "Henry III retaliated in 1054 with a large army"
+    },
+    {
+     "source": "Flemish war of 1053-1054",
+     "predicate": "devastated the lands of",
+     "category": "conflict",
+     "target": "Bishopric of Liège",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 22,
+     "evidence": "burning down the lands of the bishop of Liège"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Flemish war of 1053-1054",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 23,
+     "evidence": "He even gets a role in the war against Baldwin of Flanders"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "perhaps reconciled the emperor with",
+     "category": "alliance_and_politics",
+     "target": "Godfrey the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "This gradual reconciliation may have been brought about by pope Leo IX"
+    },
+    {
+     "source": "Pope Stephen IX",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Godfrey the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Godfrey’s brother, Frederick was Leo IX’s chancellor"
+    },
+    {
+     "source": "Pope Stephen IX",
+     "predicate": "was chancellor of",
+     "category": "church",
+     "target": "Pope Leo IX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Godfrey’s brother, Frederick was Leo IX’s chancellor"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Beatrice of Tuscany",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 24,
+     "evidence": "In 1054 he married Beatrix, widow of the count Boniface"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Beatrice of Tuscany",
+     "start_year": null,
+     "end_year": 1052,
+     "paragraph": 25,
+     "evidence": "when he married Beatrix, a wealthy niece of Konrad II"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Beatrice of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "when he married Beatrix, a wealthy niece of Konrad II"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "gave Tuscany to",
+     "category": "rule_and_office",
+     "target": "Boniface of Canossa",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 25,
+     "evidence": "Konrad II had awarded Boniface the mighty county of Tuscany in 1027"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Tuscany",
+     "start_year": 1027,
+     "end_year": 1052,
+     "paragraph": 25,
+     "evidence": "Konrad II had awarded Boniface the mighty county of Tuscany in 1027"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Mantua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "including Mantua, Parma, Reggio, Modena, Pisa, Lucca, Florence, Brescia and Verona"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "granted to the family of Boniface",
+     "category": "rule_and_office",
+     "target": "Mantua",
+     "start_year": 960,
+     "end_year": 969,
+     "paragraph": 25,
+     "evidence": "Empress Adelheid who awarded them with Mantua and other counties in the 960s"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Odo II of Blois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "fought Odo of Blois for Konrad II"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "met",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 26,
+     "evidence": "after the two men met in Florence in 1046"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Benedict IX",
+     "start_year": 1047,
+     "end_year": 1047,
+     "paragraph": 26,
+     "evidence": "supported a futile attempt by the ex-pope Boniface IX to return to Rome"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "stayed in",
+     "category": "place",
+     "target": "Florence",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 26,
+     "evidence": "after the two men met in Florence in 1046"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "drove out of Italy",
+     "category": "conflict",
+     "target": "Godfrey the Bearded",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 29,
+     "evidence": "Henry mobilised all his supporters in Italy to oust Godfrey"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Italian expedition of Henry III",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 29,
+     "evidence": "In 1055 when Henry came down to Rome for a second time"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "arrested",
+     "category": "conflict",
+     "target": "Beatrice of Tuscany",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 29,
+     "evidence": "he had the dowager countess Beatrix and her daughter Matilda arrested and sent to Germany"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "arrested",
+     "category": "conflict",
+     "target": "Matilda of Tuscany",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 29,
+     "evidence": "he had the dowager countess Beatrix and her daughter Matilda arrested and sent to Germany"
+    },
+    {
+     "source": "Beatrice of Tuscany",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "he had the dowager countess Beatrix and her daughter Matilda arrested"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Frederick, the heir to the lands of Boniface died around that time"
+    },
+    {
+     "source": "Boniface of Canossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick of Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Frederick, the heir to the lands of Boniface died around that time"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "was heiress of",
+     "category": "family",
+     "target": "Frederick of Canossa",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 29,
+     "evidence": "making Matilda the heiress to one of the largest territorial lordships in Southern Europe"
+    },
+    {
+     "source": "Egon Boshof",
+     "predicate": "assessed",
+     "category": "other",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "According to Egon Boshof the political logic was that the empire needed these mid-layers"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "dissolved",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Franconia after the rebellion against Otto the Great"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "made duke of Bavaria",
+     "category": "rule_and_office",
+     "target": "Conrad I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "had been appointed directly by the emperor without regard to ancient Bavarian traditions"
+    },
+    {
+     "source": "Conrad I of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1052,
+     "end_year": 1052,
+     "paragraph": 33,
+     "evidence": "By 1052 the duke of Bavaria is Konrad"
+    },
+    {
+     "source": "Conrad I of Bavaria",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ezzonen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Konrad, member of the powerful Ezzonian family"
+    },
+    {
+     "source": "House of Ezzonen",
+     "predicate": "was descended from",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "tracing their line back to Otto the Great"
+    },
+    {
+     "source": "Conrad I of Bavaria",
+     "predicate": "quarrelled with",
+     "category": "conflict",
+     "target": "Gebhard III of Regensburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "he clashed with Gebhard, bishop of Regensburg who took a hard line"
+    },
+    {
+     "source": "Conrad I of Bavaria",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Conrad of Bavaria",
+     "start_year": 1053,
+     "end_year": 1055,
+     "paragraph": 34,
+     "evidence": "escalated into full-on revolt by the duke"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Conrad I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Henry III deposes Konrad who flees to Hungary"
+    },
+    {
+     "source": "Conrad I of Bavaria",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Henry III deposes Konrad who flees to Hungary"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "awards the duchy successively to his 2-year-old son Henry"
+    },
+    {
+     "source": "Conrad, son of Henry III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "then Henry’s little brother and finally his wife, Agnes of Poitou"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "ruled as duchess",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "then Henry’s little brother and finally his wife, Agnes of Poitou"
+    },
+    {
+     "source": "Conrad, son of Henry III",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "then Henry’s little brother"
+    },
+    {
+     "source": "Gebhard III of Regensburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rebellion of Conrad of Bavaria",
+     "start_year": 1054,
+     "end_year": 1055,
+     "paragraph": 35,
+     "evidence": "he joined the rebels as well, as did duke Welf of Carinthia"
+    },
+    {
+     "source": "Welf III of Carinthia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Rebellion of Conrad of Bavaria",
+     "start_year": 1054,
+     "end_year": 1055,
+     "paragraph": 35,
+     "evidence": "he joined the rebels as well, as did duke Welf of Carinthia"
+    },
+    {
+     "source": "Welf III of Carinthia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": 1055,
+     "paragraph": 35,
+     "evidence": "as did duke Welf of Carinthia"
+    },
+    {
+     "source": "Rebellion of Conrad of Bavaria",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Henry III",
+     "start_year": 1053,
+     "end_year": 1055,
+     "paragraph": 35,
+     "evidence": "putting plans together to have Henry murdered and Konrad to be made king"
+    },
+    {
+     "source": "John of Arras",
+     "predicate": "raided the lands of",
+     "category": "conflict",
+     "target": "Bishopric of Cambrai",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "One of his particular scourges was his neighbour, John of Arras"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "made count of Cambrai",
+     "category": "rule_and_office",
+     "target": "John of Arras",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He offered John the role of count of Cambrai if he would switch sides"
+    },
+    {
+     "source": "Wazo of Liège",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Liège",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 39,
+     "evidence": "bishop Wazo of Liège found himself exposed to imperial displeasure"
+    },
+    {
+     "source": "Wazo of Liège",
+     "predicate": "signed a truce with",
+     "category": "alliance_and_politics",
+     "target": "Godfrey the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "signed a truce with Godfrey the Bearded after a long siege"
+    },
+    {
+     "source": "Wazo of Liège",
+     "predicate": "questioned the right of",
+     "category": "church",
+     "target": "Emperor Henry III",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 42,
+     "evidence": "Wazo of Liège wonders in 1046 on what grounds Henry III can remove"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "presided over",
+     "category": "church",
+     "target": "Synod of Reims",
+     "start_year": 1049,
+     "end_year": 1049,
+     "paragraph": 41,
+     "evidence": "at a Synod in Reims, presided over by pope Leo IX"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Agnes of Poitou",
+     "start_year": 1043,
+     "end_year": 1043,
+     "paragraph": 43,
+     "evidence": "his uncanonical marriage to Agnes of Poitou who was too closely related"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "invested",
+     "category": "church",
+     "target": "Halinard of Lyon",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 44,
+     "evidence": "Henry III had to accept Halinard’s refusal and invests him without oath"
+    },
+    {
+     "source": "Gorze Abbey",
+     "predicate": "criticised",
+     "category": "church",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "publicly and privately criticised the marriage and the whole atmosphere at court"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "gave little support to",
+     "category": "alliance_and_politics",
+     "target": "Pope Leo IX",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 46,
+     "evidence": "Pope Leo IX was disappointed in the lacklustre support he received"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Civitate",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 46,
+     "evidence": "who ran for cover at Civitate"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Bodfeld",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 48,
+     "evidence": "Henry III died on October 5th at his palace in Bodfeld in the Harz Mountains"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He leaves behind his eldest son, Henry IV"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Agnes of Poitou bore him three daughters before the long-desired son arrived"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gunhilda of Denmark",
+     "start_year": 1036,
+     "end_year": 1036,
+     "paragraph": 49,
+     "evidence": "His first wife Gunhild only provided him with a daughter"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": 1050,
+     "end_year": 1050,
+     "paragraph": 49,
+     "evidence": "arrived on November 11th , 1050 in Goslar"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Royal election of Henry IV at Trebur",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 49,
+     "evidence": "after having been elected in Tribur in 1053"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Henry IV",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 49,
+     "evidence": "the now 4-year-old was anointed and crowned by the archbishop of Cologne in Aachen"
+    },
+    {
+     "source": "Hermann II of Cologne",
+     "predicate": "crowned the king at",
+     "category": "participation",
+     "target": "Coronation of Henry IV",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 49,
+     "evidence": "the now 4-year-old was anointed and crowned by the archbishop of Cologne in Aachen"
+    },
+    {
+     "source": "Coronation of Henry IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 49,
+     "evidence": "the now 4-year-old was anointed and crowned by the archbishop of Cologne in Aachen"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed three popes at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 42,
+     "evidence": "depose three popes in Sutri before appointing another"
+    }
+   ]
+  }
+ ]
+}

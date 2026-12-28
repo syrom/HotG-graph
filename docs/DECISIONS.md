@@ -33,6 +33,72 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 
 29. **Season 3 was made like seasons 4, 5, 6, 7, 9, 10 and 11.** Perplexity Computer read all 25 episodes. The model service was not tried again. Points 18 to 20 apply, with the notes in `seasons/03/notes/`.
 
+30. **Season 2 was made like seasons 3, 4, 5, 6, 7, 9, 10 and 11.** Perplexity Computer read all 21 episodes. The model service was not tried again. Points 18 to 20 apply, with the notes in `seasons/02/notes/`.
+31. **The legend of the overview image moves to the first free corner.** In season 2 it covered an entry in the upper left. The other seasons keep it where it was.
+
+## Judgements in season 2
+
+11 of the 21 episode pages still have addresses from 2021, the others were uploaded again in January 2026 in the same folder as episodes from other seasons. The website's season 2 category holds exactly episodes 22 to 42, and only those were read. The title is the website's own. The page of episode 25 is titled only "Speyer". Episode 41 calls itself "The Duke's Rebuke" when spoken.
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 22 | Conrad the Red married to a sister of Otto the Great | son-in-law, as later in the same episode |
+| 24 | Hermann of Swabia as stepbrother of Henry III | half-brother; the relation recorded is only the succession in Swabia |
+| 26 | Stephen of Hungary died in 1039 (paragraph 34) | 1038, as later in the same episode |
+| 28 | "Humbert of Hauteville" | Humphrey of Hauteville |
+| 28 | "Sergius V", "Mariucca" | Sergius IV, Marozia |
+| 29 | "ex-pope Boniface IX" | Benedict IX |
+| 30, 32 | "Honorius III" | Antipope Honorius II |
+| 30 | Ezzonen and Hezeliner as two families | one family |
+| 31 | Thietmar's plot in 1048 | 1047, as in 27 |
+| 31 | battle of Henry the Fowler in 934 | 933 |
+| 32 | Gregory VII threatened Henry I of France | Philip I, as in 33 |
+| 32 | Otto the Great died in 972 | 973 |
+| 33 | "Lambert" of Hersfeld, "Adelheid of Savoy" | Lampert, Adelaide of Susa |
+| 35 | Henry IV left Canossa in January 1078 | 1077 |
+| 35 | Rainulf of Aversa raised by Nicholas II | Richard of Aversa |
+| 36 | Victor III as Henry's pope | Clement III |
+| 36 | sack of Rome by the Goths in 408 | 410 |
+| 36 | Peace of God in 1082 | 1085 |
+| 36 | "Ian Richardson", "Hildebrand of Tours" | I. S. Robinson, Hildebert of Tours |
+| 36 | Berthold, former duke of Carinthia | his son, Berthold II of Zähringen |
+| 37 | Bertha died five years before 1094 | 1087 |
+| 39 | "king Roger of Sicily" | Count Roger I |
+| 39 | Frederick I of Swabia died the year before 1105 | 1105 |
+| 41 | "Welfenholz" | Battle of Welfesholz |
+| 41 | wedding of Henry V and Matilda told under 1113 | 1114 |
+| 42 | Otto of Freising as grandson of Henry V | not recorded, he was a grandson of Henry IV |
+
+Not recorded, because the statement cannot be right as told: Robert Guiscard as king of Sicily (28), and Aribo losing his position in 1039 (26).
+
+Conflicts and open points:
+
+- The Hungarian war of Conrad II is dated 1030 (25) and 1028 to 1031 (26). The graph has 1028 to 1031.
+- Conrad II stood before Milan in 1036 (25). The second Italian expedition is shown as 1036 to 1038 and the siege as 1037.
+- Henry III was 11 in 1027 (23), but 39 when he died in 1056. The graph has 1017. His illness is dated 1046 (26) and 1045 (27, 29).
+- Schleswig is a county (24) or a duchy (27). The graph has the county.
+- Henry IV set off for Rome in 1082 (34) or 1081 (35). The sieges are shown as 1081 to 1084.
+- The ban on lay investiture is told under the synod of 1074 (32) and under 1080 (35). Both are recorded.
+- The Saxon War is the war of 1073 to 1075 (31, 32), but episodes 36 and 42 speak of one war of 17 years. The graph has both, as "Saxon War of Henry IV" and "Saxon Wars of 1073-1089".
+- Frederick I of Swabia became duke in the account of 1077 (34), though it was 1079. No year was noted.
+- Urban II is called the direct successor of Gregory VII (36), but Victor III came between.
+- Prague is called an archbishopric (36), which it was not at that time. The relation is worded as said.
+- Jerusalem was captured by the Arabs in 636 as told (38). It is usually dated 637 or 638.
+- Godfrey of Bouillon is called crowned king (38). He is recorded as first ruler.
+- The attacks led by Volkmar and by Gottschalk cannot be told apart (38), and the relation says so.
+- Henry V was 21 in 1105 (40), but 39 when he died in 1125 (42). The graph has 1086.
+- Adalbert of Mainz's attack on Trifels is only alleged in 41, but stated as fact in 42. The graph follows 42.
+- Lampert and Bruno wrote against the king, and the podcast doubts Lampert's strict terms for Canossa. Accusations, including those of Eupraxia, are worded as accusations.
+- Legends are worded as such: Duke Ernst in Grippia, the cure of Constantine, Charlemagne's banner and the sleeping emperor.
+- Modern historians and mere comparisons have no year.
+
+Some names and years are not in the transcripts and were supplied from general knowledge:
+
+- Names: Pilgrim of Cologne, Rainier of Tuscany, Ernst I and Hermann II of Swabia, Frederick II of Upper Lothringia, Gunhilda, Spytihněv II, Baldwin V and VI of Flanders, Harald Hardrada, Hermann II of Cologne, Guido of Milan, Judith, Solomon, Conrad III of Carinthia, Henry I Count Palatine, Conrad of Pfullingen, Burchard II of Halberstadt, Werner of Magdeburg, Otto of Savoy, Géza I, Sancho Ramírez, Liutold of Eppenstein, Henry of Eppenstein, Alexios I, Robert II of Flanders, Robert Curthose, Coloman, Maximilla, Vladislaus I, Frederick I Archbishop of Cologne, Siegfried Count Palatine, and descriptive names for events, such as the battles of Bar, Mellrichstadt, Flarchheim and Civetot and the synods of Piacenza and the Lateran (1112).
+- Years: Liudolf's rebellion 953 to 954, First Crusade 1095 to 1099, death of Otto of Northeim 1083, Battle of Sorbara 1084, end of the war of Henry V and Lothar 1121 and end of the Kulturkampf 1878.
+
 ## Judgements in season 3
 
 All 25 episodes were uploaded to the website again in January 2026, in the same folder as episodes from other seasons. The website's season 3 category holds exactly episodes 43 to 67, and only those were read. The title is the website's own.
@@ -442,6 +508,20 @@ As for the other seasons read this way, this is Perplexity Computer checking its
 | 60 random relations read against the transcripts | all supported, one reworded as a story |
 | Entries and relations linked twice in opposite directions, and names listed twice | reviewed, 16 names merged, 35 pairs of relations joined |
 | Years of all relations compared with the dates of the people and events they link | reviewed, 11 entries set to "no year", 4 given a corrected span |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 2
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| Episodes covered | 22 to 42 only, 21 of 21 |
+| 60 random relations read against the transcripts | all supported |
+| Entries and relations linked twice in opposite directions, and names listed twice | reviewed, about 12 pairs joined in the notes |
+| Years of all relations compared with the dates of the people and events they link | reviewed, 4 entries set to "no year", 2 given a corrected span |
+| Entries without a link | none left; 24 passing mentions were left out |
 | Entities and relations missed | not measured, no test set |
 
 As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
