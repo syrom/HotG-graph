@@ -679,6 +679,13 @@
      "type": "LOCATION",
      "description": "City on Gotland that formed a division of the League with the Livonian cities.",
      "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Empire whose nobles and crusaders went to Livonia.",
+     "dates": []
     }
    ],
    "relations": [
@@ -1611,6 +1618,16 @@
      "end_year": null,
      "paragraph": 48,
      "evidence": "The Kontor of Novgorod that was so crucial to Lübeck and Visby"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was emperor of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": 1197,
+     "paragraph": 23,
+     "evidence": "Emperor Henry VI had died in 1197"
     }
    ]
   }

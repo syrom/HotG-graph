@@ -757,6 +757,21 @@
      "type": "ORGANIZATION",
      "description": "Military alliances between groups of Hanseatic cities.",
      "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom shaken by the Peasants' Revolt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1381,
+       "end_year": 1381
+      }
+     ]
     }
    ],
    "relations": [
@@ -1399,6 +1414,26 @@
      "end_year": null,
      "paragraph": 70,
      "evidence": "cities came together in such alliances, called Tohopesaten"
+    },
+    {
+     "source": "Peasants' Revolt",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of England",
+     "start_year": 1381,
+     "end_year": 1381,
+     "paragraph": 11,
+     "evidence": "let’s not forget the Peasants’ Revolt in England in 1381"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "stayed out of the artisan conflict in",
+     "category": "conflict",
+     "target": "Wrocław",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 39,
+     "evidence": "the Hanse did not get involved in the following conflicts between artisans and patricians"
     }
    ]
   }
