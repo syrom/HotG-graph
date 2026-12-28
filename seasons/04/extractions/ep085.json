@@ -1,0 +1,2046 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 85,
+ "title": "Episode 85 - Cortenuova",
+ "url": "https://historyofthegermans.com/2026/01/episode-85-cortenuova/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who went to war with the Lombard cities and reached his high point at Cortenuova.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather who turned the focus of the empire to northern Italy and failed at Legnano.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1152,
+       "end_year": 1189
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Father of Frederick, married to the heiress of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Henry (VII) of Germany",
+     "aliases": [
+      "his son Henry (VII)"
+     ],
+     "type": "PERSON",
+     "description": "Son sacrificed to win the princes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Imperial princes",
+     "aliases": [
+      "imperial princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes happy to fight in Italy for plunder, land and titles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "House of Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial house in its last great struggle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Conflict that cost the emperors the resources of the imperial church.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who did penance in Canossa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Walk to Canossa",
+     "aliases": [
+      "penance in Canossa"
+     ],
+     "type": "EVENT",
+     "description": "Penance of Henry IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Treaty with the ecclesiastical princes (1220)",
+     "aliases": [
+      "Confoederatio cum principibus ecclesiasticis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter handing imperial rights to the bishops for good.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1220,
+       "end_year": 1220
+      }
+     ]
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [
+      "northern Italy",
+      "Northern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Rich and disunited region, the basis the emperors sought for their rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1152,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [
+      "Lombardy"
+     ],
+     "type": "LOCATION",
+     "description": "Region of rich cities fighting each other.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Cremona",
+     "aliases": [
+      "Cremona"
+     ],
+     "type": "LOCATION",
+     "description": "Loyal city and winter quarters of Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "City on the emperor's side.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Leading city of the League, beaten at Cortenuova.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Laws of Roncaglia",
+     "aliases": [
+      "Laws of Roncaglia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Barbarossa's laws that put all imperial rights in the emperor's hands.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Crema",
+     "aliases": [
+      "Crema"
+     ],
+     "type": "LOCATION",
+     "description": "City flattened by Barbarossa, later in the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Lodi",
+     "aliases": [
+      "Lodi"
+     ],
+     "type": "LOCATION",
+     "description": "City of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [
+      "united into a league against Barbarossa",
+      "original Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First league of cities, dissolved in 1208.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1167,
+       "end_year": 1167
+      },
+      {
+       "kind": "ended",
+       "start_year": 1208,
+       "end_year": 1208
+      }
+     ]
+    },
+    {
+     "name": "Second Lombard League",
+     "aliases": [
+      "Lombard League had reformed in 1226",
+      "army of the League",
+      "the League",
+      "Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League re-formed in 1226 with fewer members.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1226,
+       "end_year": 1226
+      },
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that feared encirclement.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [
+      "pope Alexander III"
+     ],
+     "type": "PERSON",
+     "description": "Pope nearly caught by Barbarossa in 1167.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Barbarossa's march on Rome (1167)",
+     "aliases": [
+      "He took the city and nearly caught pope Alexander III"
+     ],
+     "type": "EVENT",
+     "description": "Campaign ended by dysentery.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by Barbarossa; its magistrates threw out the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Alessandria",
+     "aliases": [
+      "Alessandria"
+     ],
+     "type": "LOCATION",
+     "description": "The city of straw, a member of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Battle of Legnano",
+     "aliases": [
+      "final defeat at Legnano",
+      "great victory at Legnano"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Barbarossa by the Milanese.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Peace of Constance (1183)",
+     "aliases": [
+      "Peace of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Treaty giving the Lombard cities autonomy for an annual payment.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1183,
+       "end_year": 1183
+      }
+     ]
+    },
+    {
+     "name": "Empress Constance",
+     "aliases": [
+      "Constance, the heiress"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Sicily, wife of Henry VI.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "kingdom of Sicily",
+      "Kingdom of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Rich kingdom able to field about 3,000 knights the year round.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1235,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Saracen army of Lucera",
+     "aliases": [
+      "Saracens of Lucera",
+      "Saracen bowmen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Paid soldiers, allegedly 7,000.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Lucera",
+     "aliases": [
+      "Lucera"
+     ],
+     "type": "LOCATION",
+     "description": "Home of the Saracen soldiers.",
+     "dates": []
+    },
+    {
+     "name": "Ezzelino III da Romano",
+     "aliases": [
+      "Ezzelino da Romano",
+      "Ezzelino"
+     ],
+     "type": "PERSON",
+     "description": "Podesta and tyrant of Verona and most of the Veneto, one of the first Italian city despots.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibellines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Supporters of the emperor, often aristocratic knights in the cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelphs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Supporters of the papacy, often merchants and bankers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "type": "LOCATION",
+     "description": "City at the exit of the Brenner Pass, ruled by Ezzelino.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Veneto",
+     "aliases": [
+      "Veneto"
+     ],
+     "type": "LOCATION",
+     "description": "Region ruled almost entirely by Ezzelino.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Dante",
+     "aliases": [
+      "Dante"
+     ],
+     "type": "PERSON",
+     "description": "Poet who placed Ezzelino in the seventh circle of hell.",
+     "dates": []
+    },
+    {
+     "name": "Selvaggia",
+     "aliases": [
+      "Selvaggia"
+     ],
+     "type": "PERSON",
+     "description": "Illegitimate daughter of Frederick, married to Ezzelino in 1237.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice"
+     ],
+     "type": "LOCATION",
+     "description": "Maritime city turned against Frederick by Ezzelino's power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Empire of Byzantium"
+     ],
+     "type": "LOCATION",
+     "description": "Empire to which Venice formally belonged.",
+     "dates": []
+    },
+    {
+     "name": "Parma",
+     "aliases": [
+      "Parma"
+     ],
+     "type": "LOCATION",
+     "description": "City on Frederick's side.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Bergamo",
+     "aliases": [
+      "Bergamo"
+     ],
+     "type": "LOCATION",
+     "description": "City of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Brescia",
+     "aliases": [
+      "Brescia"
+     ],
+     "type": "LOCATION",
+     "description": "City of the League and next target of Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Vicenza",
+     "aliases": [
+      "Vicenza"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by Frederick in 1236.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Padua",
+     "aliases": [
+      "Padova",
+      "Padua"
+     ],
+     "type": "LOCATION",
+     "description": "Richest city of the Veneto besides Venice.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Treviso",
+     "aliases": [
+      "Treviso"
+     ],
+     "type": "LOCATION",
+     "description": "City that fell to Frederick after Vicenza.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Mantua",
+     "aliases": [
+      "Mantua"
+     ],
+     "type": "LOCATION",
+     "description": "Strategic city surrounded by marshes, which went over to the emperor in 1237.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Vercelli",
+     "aliases": [
+      "Vercelli"
+     ],
+     "type": "LOCATION",
+     "description": "City of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Ferrara",
+     "aliases": [
+      "Ferrara"
+     ],
+     "type": "LOCATION",
+     "description": "City that fell to Frederick after Vicenza.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Piacenza",
+     "aliases": [
+      "Piacenza"
+     ],
+     "type": "LOCATION",
+     "description": "City of the planned assembly, sworn never to accept an imperial podesta.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory IX",
+     "aliases": [
+      "Gregory IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope who gave the League tacit support and ranked the emperor below a priest.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1230,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Peace between Frederick II and Gregory IX (1230)",
+     "aliases": [
+      "mutual understanding in 1230"
+     ],
+     "type": "EVENT",
+     "description": "Settlement after the failed papal invasion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet of Mainz (1235)",
+     "aliases": [
+      "royal assembly at Mainz",
+      "gathered his vassals in Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Assembly at which the war against the League was declared.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Anagni",
+     "aliases": [
+      "Anagni"
+     ],
+     "type": "LOCATION",
+     "description": "Town from which Gregory IX wrote.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Hermann von Salza",
+     "aliases": [
+      "Hermann of Salza",
+      "Hermann von Salza"
+     ],
+     "type": "PERSON",
+     "description": "Tireless negotiator between emperor, pope and cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "War of Frederick II against the Lombard League",
+     "aliases": [
+      "go to war in Italy in 1236",
+      "on the verge of war"
+     ],
+     "type": "EVENT",
+     "description": "War opened in 1236.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1236,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Capture of Vicenza",
+     "aliases": [
+      "arrived at the city of Vicenza, got in"
+     ],
+     "type": "EVENT",
+     "description": "Surprise capture after a forced march in 1236.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1236,
+       "end_year": 1236
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Austria",
+     "aliases": [
+      "duke of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Duke who refused support and was deposed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1236,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "the duchy into his personal domain"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that Frederick tried to add to his own lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Conrad IV of Germany",
+     "aliases": [
+      "Konrad as king Konrad IV",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Second son, elected king at nine but not crowned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1237,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Election of Conrad IV",
+     "aliases": [
+      "elected Frederick’s second-eldest legitimate son Konrad"
+     ],
+     "type": "EVENT",
+     "description": "Election without any concession to the princes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Napoleon",
+     "aliases": [
+      "Napoleon"
+     ],
+     "type": "PERSON",
+     "description": "Commander who later spent almost two years on Mantua.",
+     "dates": []
+    },
+    {
+     "name": "Pontevico",
+     "aliases": [
+      "Pontevico"
+     ],
+     "type": "LOCATION",
+     "description": "Place where both armies faced each other for two months.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Oglio",
+     "aliases": [
+      "Oglio River",
+      "Oglio"
+     ],
+     "type": "LOCATION",
+     "description": "River from the Alps to the Po, crossed by the Milanese.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Battle of Cortenuova",
+     "aliases": [
+      "near the town of Cortenuova",
+      "Cortenuova"
+     ],
+     "type": "EVENT",
+     "description": "Complete victory of Frederick over the Milanese on 27 November 1237.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Cortenuova",
+     "aliases": [
+      "town of Cortenuova"
+     ],
+     "type": "LOCATION",
+     "description": "Town near the battlefield.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Carroccio of Milan",
+     "aliases": [
+      "carroccio",
+      "great carroccio of Milan"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ox cart with the standards of Milan, captured and shown in Cremona.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Pietro Tiepolo",
+     "aliases": [
+      "Pietro Tiepolo"
+     ],
+     "type": "PERSON",
+     "description": "Podesta of Milan and son of the doge, captured and paraded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Jacopo Tiepolo",
+     "aliases": [
+      "doge of Venice"
+     ],
+     "type": "PERSON",
+     "description": "Doge and father of Pietro Tiepolo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Triumph of Frederick II in Cremona",
+     "aliases": [
+      "Frederick entered Cremona a few days later"
+     ],
+     "type": "EVENT",
+     "description": "Roman-style triumph with an elephant pulling the carroccio.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowicz"
+     ],
+     "type": "PERSON",
+     "description": "Historian who saw the triumph as a turning point.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "where his grandfather Barbarossa and his father Henry VI had to leave things"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "where his grandfather Barbarossa and his father Henry VI had to leave things"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Henry (VII) of Germany",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 3,
+     "evidence": "Frederick has just apprehended and imprisoned his son Henry (VII)"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "did penance at",
+     "category": "participation",
+     "target": "Walk to Canossa",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 5,
+     "evidence": "Henry IV’s penance in Canossa"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Treaty with the ecclesiastical princes (1220)",
+     "start_year": 1220,
+     "end_year": 1220,
+     "paragraph": 5,
+     "evidence": "in 1220 Frederick II granted the Confoederatio cum principibus ecclesiasticis"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "turned his focus to",
+     "category": "rule_and_office",
+     "target": "Northern Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Barbarossa broke out of this gridlock by shifting his focus to Northern Italy"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "besieged and ultimately defeated Milan and its allies"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Laws of Roncaglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Barbarossa issued the Laws of Roncaglia"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Crema",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Crema and Milan were both flattened"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Crema and Milan were both flattened"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "buried their conflicts and united into a league against Barbarossa"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Lombard League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the papacy, worried about the presence of the emperor just north of Rome"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Barbarossa's march on Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 16,
+     "evidence": "In 1167 Barbarossa attempted to steal their thunder"
+    },
+    {
+     "source": "Barbarossa's march on Rome (1167)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Pope Alexander III",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 16,
+     "evidence": "He took the city and nearly caught pope Alexander III"
+    },
+    {
+     "source": "Barbarossa's march on Rome (1167)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 16,
+     "evidence": "He marched one of the largest medieval armies ever mustered down to Rome"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Legnano",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 16,
+     "evidence": "followed up by the final defeat at Legnano"
+    },
+    {
+     "source": "Milan",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Legnano",
+     "start_year": 1176,
+     "end_year": 1176,
+     "paragraph": 64,
+     "evidence": "They had done that at their great victory at Legnano"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Constance (1183)",
+     "start_year": 1183,
+     "end_year": 1183,
+     "paragraph": 17,
+     "evidence": "In 1183 Barbarossa signs the Peace of Constance"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "gained autonomy through",
+     "category": "participation",
+     "target": "Peace of Constance (1183)",
+     "start_year": 1183,
+     "end_year": 1183,
+     "paragraph": 17,
+     "evidence": "guaranteed the Lombard cities complete autonomy within the empire"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the marriage of his son Henry VI with Constance, the heiress of the kingdom of Sicily"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the marriage of his son Henry VI with Constance"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "revived",
+     "category": "creation",
+     "target": "Lombard League",
+     "start_year": 1226,
+     "end_year": 1226,
+     "paragraph": 23,
+     "evidence": "The Lombard League had reformed in 1226, but with fewer members"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "drew troops from",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1235,
+     "end_year": 1237,
+     "paragraph": 25,
+     "evidence": "the riches and military power of the kingdom of Sicily"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 25,
+     "evidence": "the Saracens of Lucera, who were paid soldiers"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lucera",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the Saracens of Lucera, who were paid soldiers"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "were rivals of",
+     "category": "conflict",
+     "target": "Guelphs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the fight between Ghibellines, supporters of the emperor, and Guelphs, supporters of the papacy"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the fight between Ghibellines, supporters of the emperor"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Guelphs, supporters of the papacy"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Verona",
+     "start_year": 1226,
+     "end_year": 1259,
+     "paragraph": 29,
+     "evidence": "he became podesta of the city of Verona in 1226"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Veneto",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "commanded almost the entirety of what is now the Italian region of Veneto"
+    },
+    {
+     "source": "Dante",
+     "predicate": "placed in hell",
+     "category": "creation",
+     "target": "Ezzelino III da Romano",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Dante placed him in the 7th circle of hell"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1232,
+     "end_year": 1232,
+     "paragraph": 30,
+     "evidence": "Ezzelino had declared for Frederick in 1232"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Selvaggia",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 30,
+     "evidence": "in 1237 marries Selvaggia, one of Frederick’s illegitimate daughters"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Selvaggia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Selvaggia, one of Frederick’s illegitimate daughters from a relationship with an unknown mother"
+    },
+    {
+     "source": "Venice",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Ezzelino III da Romano",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 31,
+     "evidence": "With Ezzelino came the enmity of Venice"
+    },
+    {
+     "source": "Venice",
+     "predicate": "formally belonged to",
+     "category": "membership",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "formally not part of the Holy Roman Empire but of the Empire of Byzantium"
+    },
+    {
+     "source": "Cremona",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "the Italian cities of Cremona, Pavia, Parma and a few more"
+    },
+    {
+     "source": "Pavia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "the Italian cities of Cremona, Pavia, Parma and a few more"
+    },
+    {
+     "source": "Parma",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "the Italian cities of Cremona, Pavia, Parma and a few more"
+    },
+    {
+     "source": "Imperial princes",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "On Frederick’s side are the imperial princes"
+    },
+    {
+     "source": "Milan",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "that means Milan, but also Lodi, Crema, Bergamo, Brescia"
+    },
+    {
+     "source": "Lodi",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "that means Milan, but also Lodi, Crema, Bergamo, Brescia"
+    },
+    {
+     "source": "Crema",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "that means Milan, but also Lodi, Crema, Bergamo, Brescia"
+    },
+    {
+     "source": "Bergamo",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "that means Milan, but also Lodi, Crema, Bergamo, Brescia"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "that means Milan, but also Lodi, Crema, Bergamo, Brescia"
+    },
+    {
+     "source": "Vicenza",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Padua",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Treviso",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Mantua",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Alessandria",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Vercelli",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 32,
+     "evidence": "Verona, Vicenza, Padova, Treviso, Mantua, Alessandria and Vercelli"
+    },
+    {
+     "source": "Venice",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1237,
+     "paragraph": 32,
+     "evidence": "Mantua, Alessandria and Vercelli and support from Venice"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace between Frederick II and Gregory IX (1230)",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 33,
+     "evidence": "They had agreed to a mutual understanding in 1230"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace between Frederick II and Gregory IX (1230)",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 33,
+     "evidence": "They had agreed to a mutual understanding in 1230"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "gave tacit support to",
+     "category": "alliance_and_politics",
+     "target": "Second Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 34,
+     "evidence": "the league had the tacit but not the formal support of Gregory IX"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "declared war at",
+     "category": "participation",
+     "target": "Imperial Diet of Mainz (1235)",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 36,
+     "evidence": "Frederick declares an imperial sanction against the cities of the Lombard League"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "War of Frederick II against the Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 36,
+     "evidence": "calls his vassals to go to war in Italy in 1236"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of Frederick II against the Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 36,
+     "evidence": "calls his vassals to go to war in Italy in 1236"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "claimed supremacy over",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 44,
+     "evidence": "the necks of kings and princes bent under the knee of the priest"
+    },
+    {
+     "source": "Pope Gregory IX",
+     "predicate": "stayed in",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 45,
+     "evidence": "Gregory is writing this letter from Anagni"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory IX",
+     "start_year": 1236,
+     "end_year": 1237,
+     "paragraph": 46,
+     "evidence": "The negotiations which Hermann of Salza was still conducting with the pope"
+    },
+    {
+     "source": "Hermann von Salza",
+     "predicate": "served",
+     "category": "rule_and_office",
+     "target": "Emperor Frederick II",
+     "start_year": 1236,
+     "end_year": 1237,
+     "paragraph": 54,
+     "evidence": "good old Hermann von Salza still tried to negotiate a settlement"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Capture of Vicenza",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 50,
+     "evidence": "arrived at the city of Vicenza, got in and bang, had conquered his first city"
+    },
+    {
+     "source": "Capture of Vicenza",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vicenza",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 50,
+     "evidence": "arrived at the city of Vicenza, got in and bang, had conquered his first city"
+    },
+    {
+     "source": "Capture of Vicenza",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "War of Frederick II against the Lombard League",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 51,
+     "evidence": "The fall of Vicenza had a big impact on the other eastern cities"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Vicenza",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 50,
+     "evidence": "He made Ezzelino the podesta of Vicenza"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Padua",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 51,
+     "evidence": "Ezzelino was made podesta of all of them and imperial vicar"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Treviso",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 51,
+     "evidence": "Ezzelino was made podesta of all of them and imperial vicar"
+    },
+    {
+     "source": "Ezzelino III da Romano",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Ferrara",
+     "start_year": 1236,
+     "end_year": 1236,
+     "paragraph": 51,
+     "evidence": "Ezzelino was made podesta of all of them and imperial vicar"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Frederick II of Austria",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 52,
+     "evidence": "Frederick deposed the duke of Austria"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "tried to take over",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 52,
+     "evidence": "attempted to incorporate the duchy into his personal domain"
+    },
+    {
+     "source": "Frederick II of Austria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the duke of Austria had refused to appear at the royal assembly"
+    },
+    {
+     "source": "Imperial princes",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Election of Conrad IV",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 53,
+     "evidence": "the princes, without any concessions, elected Frederick’s second-eldest legitimate son Konrad"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Election of Conrad IV",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 53,
+     "evidence": "the princes, without any concessions, elected Frederick’s second-eldest legitimate son Konrad"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Conrad IV of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "elected Frederick’s second-eldest legitimate son Konrad as king Konrad IV"
+    },
+    {
+     "source": "Venice",
+     "predicate": "blocked a settlement through",
+     "category": "alliance_and_politics",
+     "target": "Piacenza",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 54,
+     "evidence": "getting the podesta of Piacenza, who was a Venetian, to make the citizens swear"
+    },
+    {
+     "source": "Mantua",
+     "predicate": "went over to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 55,
+     "evidence": "the political weights in the city councils shifted and Mantua declares for the empire"
+    },
+    {
+     "source": "Napoleon",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Mantua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Napoleon will spend almost two years trying to break this fortress"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "faced the League at",
+     "category": "place",
+     "target": "Pontevico",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 58,
+     "evidence": "For two months the two armies had lain facing each other near Pontevico"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 61,
+     "evidence": "Finally he had the open battle he had craved"
+    },
+    {
+     "source": "Milan",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 66,
+     "evidence": "The Milanese, famed for their courage and ferocity, had left"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 67,
+     "evidence": "Very few medieval battles ended with such comprehensive defeat"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 65,
+     "evidence": "Meanwhile the 7,000 Saracen bowmen on foot had arrived"
+    },
+    {
+     "source": "Battle of Cortenuova",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 61,
+     "evidence": "they spotted them near the town of Cortenuova"
+    },
+    {
+     "source": "Battle of Cortenuova",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Oglio",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 61,
+     "evidence": "following the Oglio River upstream, shadowing the Milanese"
+    },
+    {
+     "source": "Battle of Cortenuova",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "War of Frederick II against the Lombard League",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 61,
+     "evidence": "On the 27th of November 1237 they spotted them"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Carroccio of Milan",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 66,
+     "evidence": "The carroccio stood undefended"
+    },
+    {
+     "source": "Carroccio of Milan",
+     "predicate": "belonged to",
+     "category": "other",
+     "target": "Milan",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 69,
+     "evidence": "The great carroccio of Milan is not pulled by oxen"
+    },
+    {
+     "source": "Pietro Tiepolo",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Battle of Cortenuova",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 66,
+     "evidence": "were taken prisoner, including Pietro Tiepolo, the podesta of Milan"
+    },
+    {
+     "source": "Pietro Tiepolo",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Milan",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 66,
+     "evidence": "Pietro Tiepolo, the podesta of Milan"
+    },
+    {
+     "source": "Jacopo Tiepolo",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Pietro Tiepolo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "who was also the son of the doge of Venice"
+    },
+    {
+     "source": "Jacopo Tiepolo",
+     "predicate": "ruled as doge",
+     "category": "rule_and_office",
+     "target": "Venice",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 66,
+     "evidence": "who was also the son of the doge of Venice"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "celebrated",
+     "category": "participation",
+     "target": "Triumph of Frederick II in Cremona",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 69,
+     "evidence": "Frederick entered Cremona a few days later in the manner of a Caesar"
+    },
+    {
+     "source": "Triumph of Frederick II in Cremona",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cremona",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 69,
+     "evidence": "the spoils of war are paraded through the streets of Cremona"
+    },
+    {
+     "source": "Carroccio of Milan",
+     "predicate": "was shown in",
+     "category": "participation",
+     "target": "Triumph of Frederick II in Cremona",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 69,
+     "evidence": "The great carroccio of Milan is not pulled by oxen, but by one of Frederick’s elephants"
+    },
+    {
+     "source": "Pietro Tiepolo",
+     "predicate": "was paraded in",
+     "category": "participation",
+     "target": "Triumph of Frederick II in Cremona",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 69,
+     "evidence": "leans Pietro Tiepolo, podesta of the city and most noble of prisoners"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Triumph of Frederick II in Cremona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Ernst Kantorowicz’ interpretation of the event"
+    }
+   ]
+  }
+ ]
+}

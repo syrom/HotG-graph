@@ -1,0 +1,2827 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 91,
+ "title": "Episode 91 - Hohenstaufen Epilogue",
+ "url": "https://historyofthegermans.com/2026/01/episode-91-hohenstaufen-epilogue/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death many refused to believe and whose heirs died out within 18 years.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "House of Hohenstaufen",
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ended with the execution of Conradin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1268
+      },
+      {
+       "kind": "ended",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Conrad IV of Germany",
+     "aliases": [
+      "Konrad IV",
+      "Konrad",
+      "King Conrad"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and of Sicily who secured the south and died young near Melfi.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1228,
+       "end_year": 1228
+      },
+      {
+       "kind": "death",
+       "start_year": 1254,
+       "end_year": 1254
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1237,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Henry (Carlotto) of Sicily",
+     "aliases": [
+      "his son Henry, a mere six years old",
+      "little Henry",
+      "his brother Henry"
+     ],
+     "type": "PERSON",
+     "description": "Young son of Frederick who died early amid rumours of poison.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Isabella of England",
+     "aliases": [
+      "Isabella of England"
+     ],
+     "type": "PERSON",
+     "description": "Mother of young Henry.",
+     "dates": []
+    },
+    {
+     "name": "Bianca Lancia",
+     "aliases": [
+      "Bianca Lancia"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Manfred, married to Frederick on her deathbed.",
+     "dates": []
+    },
+    {
+     "name": "Manfred of Sicily",
+     "aliases": [
+      "Manfred"
+     ],
+     "type": "PERSON",
+     "description": "King of Sicily from 1258, who fell at Benevento.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1266,
+       "end_year": 1266
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1258,
+       "end_year": 1266
+      },
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Frederick, son of Henry (VII)",
+     "aliases": [
+      "The son of Henry VII",
+      "one Frederick, his nephew"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of the emperor who died childless.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Henry (VII) of Germany",
+     "aliases": [
+      "Henry (VII)"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son who had opposed the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Salimbene di Parma",
+     "aliases": [
+      "Salimbene di Parma",
+      "Salimbene"
+     ],
+     "type": "PERSON",
+     "description": "Franciscan who could not believe the emperor was dead.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Joachim of Fiore",
+     "aliases": [
+      "Joachim of Fiore"
+     ],
+     "type": "PERSON",
+     "description": "Prophet of the Antichrist and the year 1260.",
+     "dates": []
+    },
+    {
+     "name": "False Fredericks",
+     "aliases": [
+      "false Fredericks"
+     ],
+     "type": "EVENT",
+     "description": "Impostors who appeared for decades.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent IV",
+     "aliases": [
+      "Innocent IV",
+      "Innocent"
+     ],
+     "type": "PERSON",
+     "description": "Pope who tried to wipe out the Hohenstaufen and take Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1254
+      },
+      {
+       "kind": "death",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Heinrich Raspe",
+     "aliases": [
+      "Heinrich Raspe"
+     ],
+     "type": "PERSON",
+     "description": "Earlier anti-king.",
+     "dates": []
+    },
+    {
+     "name": "William of Holland",
+     "aliases": [
+      "William of Holland",
+      "William"
+     ],
+     "type": "PERSON",
+     "description": "Anti-king later widely accepted, who drowned fighting the Frisians.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1247,
+       "end_year": 1256
+      },
+      {
+       "kind": "death",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Hochstaden",
+     "aliases": [
+      "Konrad of Hochstaden",
+      "archbishop of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Cologne, opponent of Konrad IV and later of William.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishops of Cologne and Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Main ally of the anti-kings.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishops of Cologne and Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Main ally of the anti-kings.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Coronation city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1248,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Imperial assembly in Augsburg (1251)",
+     "aliases": [
+      "royal assembly in Augsburg"
+     ],
+     "type": "EVENT",
+     "description": "Assembly called by Konrad IV before he went south.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "City of the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "kingdom of Sicily",
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom fought over by Hohenstaufen, popes and Anjou.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1250,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Lyon",
+     "aliases": [
+      "Lyon"
+     ],
+     "type": "LOCATION",
+     "description": "City that the pope left in 1251.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelphs",
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Party now detached from pope and emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibellines",
+      "Ghibelline"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Party that called for Manfred and Conradin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Naples",
+     "aliases": [
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "City that resisted Konrad IV until October 1253 and saw the execution of Conradin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Capua",
+     "aliases": [
+      "Capua"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by Konrad IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1253
+      }
+     ]
+    },
+    {
+     "name": "Messina",
+     "aliases": [
+      "Messina"
+     ],
+     "type": "LOCATION",
+     "description": "City that received papal privileges.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1251,
+       "end_year": 1251
+      }
+     ]
+    },
+    {
+     "name": "Suessa",
+     "aliases": [
+      "Suessa"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by Konrad IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1253
+      }
+     ]
+    },
+    {
+     "name": "San Germano",
+     "aliases": [
+      "San Germano"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by Konrad IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1253
+      }
+     ]
+    },
+    {
+     "name": "Konrad IV's recovery of Sicily",
+     "aliases": [
+      "gained control of the situation"
+     ],
+     "type": "EVENT",
+     "description": "Campaign with sieges that ended with the entry into Naples.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1252,
+       "end_year": 1253
+      }
+     ]
+    },
+    {
+     "name": "Matthew Paris",
+     "aliases": [
+      "Matthew Paris"
+     ],
+     "type": "PERSON",
+     "description": "English chronicler of the last Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "John the Moor",
+     "aliases": [
+      "John the Moor"
+     ],
+     "type": "PERSON",
+     "description": "Man whom the pope accused of murdering young Henry.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [
+      "Richard of Cornwall",
+      "Richard"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry III, elected king of the Romans with bribes and papal support.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1257,
+       "end_year": 1272
+      },
+      {
+       "kind": "death",
+       "start_year": 1272,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Charles I of Anjou",
+     "aliases": [
+      "Charles of Anjou",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Grim and ambitious prince who took Sicily and had Conradin beheaded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1268
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1266,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Edmund Crouchback",
+     "aliases": [
+      "Edmund"
+     ],
+     "type": "PERSON",
+     "description": "Six-year-old English prince offered the crown of Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1258
+      }
+     ]
+    },
+    {
+     "name": "Henry III of England",
+     "aliases": [
+      "King Henry III of England",
+      "King Henry III",
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "King who paid for a crown of Sicily for his son and met revolt at home.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1267
+      }
+     ]
+    },
+    {
+     "name": "Death of Conrad IV",
+     "aliases": [
+      "Konrad IV died on May 21"
+     ],
+     "type": "EVENT",
+     "description": "Death near Melfi with rumours of poison.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Melfi",
+     "aliases": [
+      "Melfi"
+     ],
+     "type": "LOCATION",
+     "description": "Place near which Konrad IV died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Papal invasion of Sicily (1254)",
+     "aliases": [
+      "the papal invasion"
+     ],
+     "type": "EVENT",
+     "description": "Attack by mercenaries paid with English money, beaten by Manfred.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1254,
+       "end_year": 1254
+      }
+     ]
+    },
+    {
+     "name": "Saracen army of Lucera",
+     "aliases": [
+      "Saracens of Lucera"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Soldiers who fought for their mere existence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Lucera",
+     "aliases": [
+      "Lucera"
+     ],
+     "type": "LOCATION",
+     "description": "Muslim town besieged by Charles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "John Lackland",
+     "aliases": [
+      "King John"
+     ],
+     "type": "PERSON",
+     "description": "Father of Henry III, remembered for foreign wars.",
+     "dates": []
+    },
+    {
+     "name": "Magna Carta",
+     "aliases": [
+      "Magna Carta"
+     ],
+     "type": "ARTIFACT",
+     "description": "Old charter dug up by the barons.",
+     "dates": []
+    },
+    {
+     "name": "Second Barons' War",
+     "aliases": [
+      "Second Barons’ War"
+     ],
+     "type": "EVENT",
+     "description": "English civil war linked to the Sicilian plan.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1264,
+       "end_year": 1267
+      }
+     ]
+    },
+    {
+     "name": "Simon de Montfort",
+     "aliases": [
+      "Simon de Montfort"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the English barons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1258,
+       "end_year": 1265
+      }
+     ]
+    },
+    {
+     "name": "Provisions of Oxford",
+     "aliases": [
+      "Provisions of Oxford"
+     ],
+     "type": "ARTIFACT",
+     "description": "Reform linked to the birth of parliament.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1258,
+       "end_year": 1258
+      }
+     ]
+    },
+    {
+     "name": "Testament of Frederick II",
+     "aliases": [
+      "Frederick II’s testament"
+     ],
+     "type": "ARTIFACT",
+     "description": "Will that settled the order of heirs.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Conradin",
+     "aliases": [
+      "Konradin",
+      "Conradin"
+     ],
+     "type": "PERSON",
+     "description": "Son of Konrad IV, last of the Hohenstaufen, beheaded at sixteen.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1252,
+       "end_year": 1252
+      },
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Elisabeth of Brunswick",
+     "aliases": [
+      "a Welf princess",
+      "the duke of Brunswick’s daughter"
+     ],
+     "type": "PERSON",
+     "description": "Welf wife of William of Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf",
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that gave William support in the north.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "Otto the Child",
+     "aliases": [
+      "duke of Brunswick"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose daughter married William of Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "prince-electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seven princes with the right to elect the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Sachsenspiegel",
+     "aliases": [
+      "Sachsenspiegel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law book that names six electors.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull of 1356"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law that formally recognised the electors.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Margaret II of Flanders",
+     "aliases": [
+      "countess of Flanders"
+     ],
+     "type": "PERSON",
+     "description": "Neighbour beaten by William.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1253,
+       "end_year": 1253
+      }
+     ]
+    },
+    {
+     "name": "Rhenish League of Cities",
+     "aliases": [
+      "Rheinische Bund"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of cities from Zurich to Bremen, led by Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "These, led by Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City leading the Rhenish League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Frisians",
+     "aliases": [
+      "Frisians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People against whom William fell.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Alfonso X of Castile",
+     "aliases": [
+      "Alfonso X of Castile",
+      "Alfonso X"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Philip of Swabia, elected king but never seen in Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1256,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Philip of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Alfonso X.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "duchy of Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy claimed by Alfonso X.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1255,
+       "end_year": 1255
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [
+      "Pisa"
+     ],
+     "type": "LOCATION",
+     "description": "City that offered Alfonso the crown and welcomed Conradin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1256,
+       "end_year": 1267
+      }
+     ]
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "Marseille"
+     ],
+     "type": "LOCATION",
+     "description": "City that seconded the offer to Alfonso.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "Double election of 1257",
+     "aliases": [
+      "The other 4 electors chose Richard of Cornwall"
+     ],
+     "type": "EVENT",
+     "description": "Election of two foreign kings.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Interregnum",
+     "aliases": [
+      "Interregnum"
+     ],
+     "type": "EVENT",
+     "description": "Period without an effective king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1254,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander IV",
+     "aliases": [
+      "pope Alexander IV",
+      "Alexander IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who for years left Sicily alone.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1254,
+       "end_year": 1261
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Manfred",
+     "aliases": [
+      "crowned in Palermo"
+     ],
+     "type": "EVENT",
+     "description": "Coronation as king of Sicily.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1258,
+       "end_year": 1258
+      }
+     ]
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo"
+     ],
+     "type": "LOCATION",
+     "description": "City of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1258,
+       "end_year": 1258
+      }
+     ]
+    },
+    {
+     "name": "Helena of Epirus",
+     "aliases": [
+      "daughter of the ruler of one of the successor states of the Byzantine Empire"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Manfred who brought him Corfu and Durazzo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Corfu",
+     "aliases": [
+      "Corfu"
+     ],
+     "type": "LOCATION",
+     "description": "Island gained by Manfred.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Durazzo",
+     "aliases": [
+      "Durazzo"
+     ],
+     "type": "LOCATION",
+     "description": "City in Albania gained by Manfred.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1259,
+       "end_year": 1259
+      }
+     ]
+    },
+    {
+     "name": "Constance of Sicily, queen of Aragon",
+     "aliases": [
+      "His daughter Constance",
+      "Manfred’s daughter Constance"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Manfred and wife of Peter of Aragon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1262,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Peter III of Aragon",
+     "aliases": [
+      "Peter, heir to the kingdom of Aragon"
+     ],
+     "type": "PERSON",
+     "description": "Heir of Aragon and husband of Constance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1262,
+       "end_year": 1262
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "aliases": [
+      "kingdom of Aragon",
+      "Aragon"
+     ],
+     "type": "LOCATION",
+     "description": "Realm that took in Hohenstaufen refugees.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1262,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Manfredonia",
+     "aliases": [
+      "Manfredonia"
+     ],
+     "type": "LOCATION",
+     "description": "Grain port founded by Manfred.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1256,
+       "end_year": 1256
+      }
+     ]
+    },
+    {
+     "name": "De arte venandi cum avibus",
+     "aliases": [
+      "De Arte Venandi cum Avibus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Falconry book whose surviving copy was made at Manfred's court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Battle of Montaperti",
+     "aliases": [
+      "battle of Montaperti"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Ghibelline Siena over Florence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Siena",
+     "aliases": [
+      "Sienese"
+     ],
+     "type": "LOCATION",
+     "description": "Thoroughly Ghibelline city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florence",
+      "Florentines"
+     ],
+     "type": "LOCATION",
+     "description": "Leader of the Guelph cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1260,
+       "end_year": 1260
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban IV",
+     "aliases": [
+      "Urban IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who sought a new king for Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1261,
+       "end_year": 1264
+      }
+     ]
+    },
+    {
+     "name": "Louis IX of France",
+     "aliases": [
+      "king Louis IX of France"
+     ],
+     "type": "PERSON",
+     "description": "Elder brother of Charles of Anjou.",
+     "dates": []
+    },
+    {
+     "name": "Provence",
+     "aliases": [
+      "Provence"
+     ],
+     "type": "LOCATION",
+     "description": "County of Charles of Anjou.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1246,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Statue of Charles of Anjou",
+     "aliases": [
+      "made a statue of him"
+     ],
+     "type": "ARTIFACT",
+     "description": "Statue with a stern expression, made for Rome.",
+     "dates": []
+    },
+    {
+     "name": "Arnolfo di Cambio",
+     "aliases": [
+      "Arnolfo di Cambio"
+     ],
+     "type": "PERSON",
+     "description": "Sculptor of the statue of Charles.",
+     "dates": []
+    },
+    {
+     "name": "Franciscan Order",
+     "aliases": [
+      "Franciscan brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Friars who preached the crusade against the Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1263,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Battle of Benevento",
+     "aliases": [
+      "encounter with Manfred’s forces at Benevento"
+     ],
+     "type": "EVENT",
+     "description": "Battle in February 1266 in which Manfred fell.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1266,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Benevento",
+     "aliases": [
+      "Benevento"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the battle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Constitutions of Melfi",
+     "aliases": [
+      "Constitutions of Melfi"
+     ],
+     "type": "ARTIFACT",
+     "description": "Laws that Charles kept in force until the 18th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1266,
+       "end_year": 1266
+      }
+     ]
+    },
+    {
+     "name": "Conradin's campaign in Italy",
+     "aliases": [
+      "And so he sets off",
+      "As Conradin travels south"
+     ],
+     "type": "EVENT",
+     "description": "March of the last Hohenstaufen to win back Sicily.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1267,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Battle of Tagliacozzo",
+     "aliases": [
+      "village of Tagliacozzo"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Charles overwhelmed Conradin.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Tagliacozzo",
+     "aliases": [
+      "Tagliacozzo"
+     ],
+     "type": "LOCATION",
+     "description": "Village of the battle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Giovanni Frangipani",
+     "aliases": [
+      "Giovanni Frangipani"
+     ],
+     "type": "PERSON",
+     "description": "Nobleman who captured Conradin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Execution of Conradin",
+     "aliases": [
+      "condemned the sixteen-year-old Conradin"
+     ],
+     "type": "EVENT",
+     "description": "Beheading of Conradin and his friends on 29 October 1268 in Naples.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Baden",
+     "aliases": [
+      "margrave of Baden"
+     ],
+     "type": "PERSON",
+     "description": "Friend of Conradin, beheaded with him.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Friedrich von Hürnheim",
+     "aliases": [
+      "Count Friedrich von Hürnheim"
+     ],
+     "type": "PERSON",
+     "description": "Companion beheaded with Conradin.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Wolfrad of Veringen",
+     "aliases": [
+      "count Wolrad of Veringen"
+     ],
+     "type": "PERSON",
+     "description": "Companion beheaded with Conradin.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Konrad Kropf von Flüglingen",
+     "aliases": [
+      "Konrad Kropf von Flüglingen"
+     ],
+     "type": "PERSON",
+     "description": "Marshal of Conradin, beheaded with him.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Piazza del Mercato, Naples",
+     "aliases": [
+      "Piazza del Mercato"
+     ],
+     "type": "LOCATION",
+     "description": "Square of the execution.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Enzo of Sardinia",
+     "aliases": [
+      "Enzio"
+     ],
+     "type": "PERSON",
+     "description": "Last living son of Frederick, betrayed by his blond hair when fleeing in a wine barrel, as the story goes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Bologna",
+     "aliases": [
+      "Bologna"
+     ],
+     "type": "LOCATION",
+     "description": "City that held Enzo.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Bentivoglio family",
+     "aliases": [
+      "Bentivoglio family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Bologna that claimed descent from Enzo.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Conrad IV of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "his son Konrad IV, elected king of the Romans"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry (Carlotto) of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "his son Henry, a mere six years old, but of most noble blood"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Manfred of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "his son Manfred from his relationship with Bianca Lancia"
+    },
+    {
+     "source": "Bianca Lancia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Manfred of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "his son Manfred from his relationship with Bianca Lancia"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Bianca Lancia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Bianca Lancia whom he had married on her deathbed"
+    },
+    {
+     "source": "Henry (VII) of Germany",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick, son of Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "there was a grandson, the child of his unlucky oldest son Henry (VII)"
+    },
+    {
+     "source": "Salimbene di Parma",
+     "predicate": "believed in",
+     "category": "other",
+     "target": "Joachim of Fiore",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "the Franciscan had bought wholesale into the prophecies of Joachim of Fiore"
+    },
+    {
+     "source": "False Fredericks",
+     "predicate": "claimed to be",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "For decades false Fredericks would appear all over the empire"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 5,
+     "evidence": "the threat from the House of Hohenstaufen is not yet banished"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "Conrad IV of Germany",
+     "start_year": 1251,
+     "end_year": 1254,
+     "paragraph": 5,
+     "evidence": "The crusade had to continue, first against king Konrad IV"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was rival king of",
+     "category": "conflict",
+     "target": "Conrad IV of Germany",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 9,
+     "evidence": "seeking a decisive battle against William of Holland and the archbishops"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "William of Holland had been crowned in Aachen by the correct archbishop"
+    },
+    {
+     "source": "Konrad of Hochstaden",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 9,
+     "evidence": "Konrad of Hochstaden, the archbishop of Cologne"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "William of Holland",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 7,
+     "evidence": "their only significant allies, the archbishops of Cologne and Mainz"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "William of Holland",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 7,
+     "evidence": "their only significant allies, the archbishops of Cologne and Mainz"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Imperial assembly in Augsburg (1251)",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 9,
+     "evidence": "He is gathering the princes for a royal assembly in Augsburg"
+    },
+    {
+     "source": "Imperial assembly in Augsburg (1251)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 9,
+     "evidence": "He is gathering the princes for a royal assembly in Augsburg"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1250,
+     "end_year": 1254,
+     "paragraph": 10,
+     "evidence": "He had become full king the second his father had breathed his last"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "governed as viceroy",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1250,
+     "end_year": 1250,
+     "paragraph": 10,
+     "evidence": "Sicily was run by his half-brother Manfred, at least ostensibly on his behalf"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Conrad IV of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Sicily was run by his half-brother Manfred"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "left",
+     "category": "place",
+     "target": "Lyon",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 11,
+     "evidence": "He had left Lyon almost as soon as he had heard about the emperor’s death"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "granted privileges to",
+     "category": "rule_and_office",
+     "target": "Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "issued privileges to the communes of Naples, Capua, Messina and several others"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "granted privileges to",
+     "category": "rule_and_office",
+     "target": "Capua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "issued privileges to the communes of Naples, Capua, Messina and several others"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "granted privileges to",
+     "category": "rule_and_office",
+     "target": "Messina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "issued privileges to the communes of Naples, Capua, Messina and several others"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Konrad IV's recovery of Sicily",
+     "start_year": 1252,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "together with his brother Manfred gained control of the situation"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Konrad IV's recovery of Sicily",
+     "start_year": 1252,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "together with his brother Manfred gained control of the situation"
+    },
+    {
+     "source": "Konrad IV's recovery of Sicily",
+     "predicate": "included the siege of",
+     "category": "conflict",
+     "target": "Suessa",
+     "start_year": 1252,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "Sieges of Suessa, Capua and San Germano were successful in 1252/53"
+    },
+    {
+     "source": "Konrad IV's recovery of Sicily",
+     "predicate": "included the siege of",
+     "category": "conflict",
+     "target": "Capua",
+     "start_year": 1252,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "Sieges of Suessa, Capua and San Germano were successful in 1252/53"
+    },
+    {
+     "source": "Konrad IV's recovery of Sicily",
+     "predicate": "included the siege of",
+     "category": "conflict",
+     "target": "San Germano",
+     "start_year": 1252,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "Sieges of Suessa, Capua and San Germano were successful in 1252/53"
+    },
+    {
+     "source": "Konrad IV's recovery of Sicily",
+     "predicate": "included the siege of",
+     "category": "conflict",
+     "target": "Naples",
+     "start_year": 1253,
+     "end_year": 1253,
+     "paragraph": 15,
+     "evidence": "it took until October 1253 before Konrad and Manfred could enter the city"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "was accused of murdering",
+     "category": "conflict",
+     "target": "Henry (Carlotto) of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "also his brother Henry, by the agency of John the Moor"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "was accused of murdering",
+     "category": "conflict",
+     "target": "Frederick, son of Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "having killed one Frederick, his nephew, by poison"
+    },
+    {
+     "source": "John the Moor",
+     "predicate": "was accused of murdering",
+     "category": "conflict",
+     "target": "Henry (Carlotto) of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "John the Moor, who first poisoned him, and afterwards"
+    },
+    {
+     "source": "Matthew Paris",
+     "predicate": "reported on",
+     "category": "creation",
+     "target": "Conrad IV of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Matthew Paris has kindly listed them"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "refused the crown of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "both turned him down again"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "refused the crown of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "both turned him down again"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "offered the crown of Sicily to",
+     "category": "rule_and_office",
+     "target": "Edmund Crouchback",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 20,
+     "evidence": "He offered the crown of Sicily to Edmund, son of King Henry III of England"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Edmund Crouchback",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Edmund, son of King Henry III of England"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "paid for",
+     "category": "alliance_and_politics",
+     "target": "Papal invasion of Sicily (1254)",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 20,
+     "evidence": "The English money provided the pope with the funds to muster a large mercenary army"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Papal invasion of Sicily (1254)",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 20,
+     "evidence": "to muster a large mercenary army to send south"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "died in",
+     "category": "participation",
+     "target": "Death of Conrad IV",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 23,
+     "evidence": "Konrad IV died on May 21st , 1254 near the castle of Melfi in Puglia"
+    },
+    {
+     "source": "Death of Conrad IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Melfi",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 23,
+     "evidence": "Konrad IV died on May 21st , 1254 near the castle of Melfi in Puglia"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "defeated",
+     "category": "participation",
+     "target": "Papal invasion of Sicily (1254)",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 24,
+     "evidence": "It was then down to Manfred to defeat the papal invasion, which he did successfully"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Manfred of Sicily",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 24,
+     "evidence": "the Saracens of Lucera, who were fighting for their mere existence"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Lucera",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the Saracens of Lucera, who were fighting for their mere existence"
+    },
+    {
+     "source": "John Lackland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "They remembered Henry’s father, King John"
+    },
+    {
+     "source": "Magna Carta",
+     "predicate": "was used against",
+     "category": "rule_and_office",
+     "target": "Henry III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "that old document most had by then forgotten called the Magna Carta"
+    },
+    {
+     "source": "Simon de Montfort",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Barons' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Second Barons’ War in which Simon de Montfort forced Henry to accept"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "was opposed in",
+     "category": "conflict",
+     "target": "Second Barons' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Second Barons’ War in which Simon de Montfort forced Henry to accept"
+    },
+    {
+     "source": "Simon de Montfort",
+     "predicate": "imposed",
+     "category": "rule_and_office",
+     "target": "Provisions of Oxford",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Simon de Montfort forced Henry to accept the Provisions of Oxford"
+    },
+    {
+     "source": "Isabella of England",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Henry (Carlotto) of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Henry, his son from his marriage to Isabella of England"
+    },
+    {
+     "source": "Testament of Frederick II",
+     "predicate": "named as third heir",
+     "category": "rule_and_office",
+     "target": "Manfred of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "his son Manfred from his relationship with Bianca Lancia should inherit everything"
+    },
+    {
+     "source": "Conrad IV of Germany",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Conradin",
+     "start_year": 1252,
+     "end_year": 1252,
+     "paragraph": 29,
+     "evidence": "Konradin, the just 2-year-old son of Konrad IV"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "William had gained some support in the north by marrying a Welf princess"
+    },
+    {
+     "source": "Elisabeth of Brunswick",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "William had gained some support in the north by marrying a Welf princess"
+    },
+    {
+     "source": "Otto the Child",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The marriage to the duke of Brunswick’s daughter"
+    },
+    {
+     "source": "Sachsenspiegel",
+     "predicate": "named",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "According to the Sachsenspiegel these are the three archbishops"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "recognised",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 31,
+     "evidence": "the prince-electors who will be formally recognised in the Golden Bull of 1356"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Margaret II of Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "start a war with his neighbour, the countess of Flanders, which he won"
+    },
+    {
+     "source": "Konrad of Hochstaden",
+     "predicate": "tried to kill",
+     "category": "conflict",
+     "target": "William of Holland",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 34,
+     "evidence": "In 1255 the archbishop of Cologne tried to kill him and the papal legate"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Rhenish League of Cities",
+     "start_year": 1255,
+     "end_year": 1255,
+     "paragraph": 34,
+     "evidence": "tried to align himself with the cities"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Rhenish League of Cities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "These, led by Cologne, had founded the Rheinische Bund"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "fell fighting",
+     "category": "conflict",
+     "target": "Frisians",
+     "start_year": 1256,
+     "end_year": 1256,
+     "paragraph": 34,
+     "evidence": "In a winter battle against the Frisians in 1256"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Alfonso X of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Alfonso X of Castile was a grandson of Philip of Swabia"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "the duchy of Swabia should come to him"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "offered the crown to",
+     "category": "alliance_and_politics",
+     "target": "Alfonso X of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The citizens of Pisa, strong allies of Frederick II"
+    },
+    {
+     "source": "Marseille",
+     "predicate": "offered the crown to",
+     "category": "alliance_and_politics",
+     "target": "Alfonso X of Castile",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "They were seconded by the citizens of Marseille"
+    },
+    {
+     "source": "Alfonso X of Castile",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Double election of 1257",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 35,
+     "evidence": "so he was elected by 3 princes and invited to come to Aachen"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Double election of 1257",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 36,
+     "evidence": "The other 4 electors chose Richard of Cornwall, brother of king Henry III"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Double election of 1257",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 36,
+     "evidence": "The other 4 electors chose Richard of Cornwall, brother of king Henry III"
+    },
+    {
+     "source": "Henry III of England",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Richard of Cornwall",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Richard of Cornwall, brother of king Henry III"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "bribed",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 37,
+     "evidence": "Richard had bribed the archbishops of Cologne and Mainz"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "bribed",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 37,
+     "evidence": "Richard had bribed the archbishops of Cologne and Mainz"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "ruled during",
+     "category": "rule_and_office",
+     "target": "Interregnum",
+     "start_year": 1257,
+     "end_year": 1272,
+     "paragraph": 38,
+     "evidence": "He travelled to Germany four times in his reign that lasted until 1272"
+    },
+    {
+     "source": "Pope Alexander IV",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Innocent IV",
+     "start_year": 1254,
+     "end_year": 1254,
+     "paragraph": 40,
+     "evidence": "Innocent IV’s successor, pope Alexander IV"
+    },
+    {
+     "source": "Pope Alexander IV",
+     "predicate": "made peace for a time with",
+     "category": "alliance_and_politics",
+     "target": "Manfred of Sicily",
+     "start_year": 1254,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "For about 6 years Manfred was left in peace by the popes"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "was crowned in",
+     "category": "participation",
+     "target": "Coronation of Manfred",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he has himself elected king of Sicily by his barons and crowned in Palermo"
+    },
+    {
+     "source": "Coronation of Manfred",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Palermo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "he has himself elected king of Sicily by his barons and crowned in Palermo"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1258,
+     "end_year": 1266,
+     "paragraph": 41,
+     "evidence": "he has himself elected king of Sicily by his barons"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Helena of Epirus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "marrying the daughter of the ruler of one of the successor states"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "gained by marriage",
+     "category": "rule_and_office",
+     "target": "Corfu",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "brings the island of Corfu and the city of Durazzo in Albania under his control"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "gained by marriage",
+     "category": "rule_and_office",
+     "target": "Durazzo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "brings the island of Corfu and the city of Durazzo in Albania under his control"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Constance of Sicily, queen of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "His daughter Constance marries Peter, heir to the kingdom of Aragon"
+    },
+    {
+     "source": "Constance of Sicily, queen of Aragon",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Peter III of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "His daughter Constance marries Peter, heir to the kingdom of Aragon"
+    },
+    {
+     "source": "Constance of Sicily, queen of Aragon",
+     "predicate": "ruled as queen",
+     "category": "rule_and_office",
+     "target": "Kingdom of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "fled to Aragon where Manfred’s daughter Constance ruled as queen"
+    },
+    {
+     "source": "Peter III of Aragon",
+     "predicate": "was heir to",
+     "category": "rule_and_office",
+     "target": "Kingdom of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Peter, heir to the kingdom of Aragon"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Manfredonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "He founded the city of Manfredonia that became an important grain port"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "had a copy made of",
+     "category": "creation",
+     "target": "De arte venandi cum avibus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "the remaining copy of the De Arte Venandi cum Avibus was created here"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "supported the winners of",
+     "category": "participation",
+     "target": "Battle of Montaperti",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "He got involved in the battle of Montaperti"
+    },
+    {
+     "source": "Siena",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Montaperti",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "the Sienese, a thoroughly Ghibelline city, defeated a coalition of Guelph cities"
+    },
+    {
+     "source": "Florence",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Montaperti",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "led by their perennial rival, Florence"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Montaperti",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "a thoroughly Ghibelline city, defeated a coalition of Guelph cities"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Montaperti",
+     "start_year": 1260,
+     "end_year": 1260,
+     "paragraph": 43,
+     "evidence": "a thoroughly Ghibelline city, defeated a coalition of Guelph cities"
+    },
+    {
+     "source": "Pope Urban IV",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Alexander IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Pope Alexander IV and his successor Urban IV became concerned"
+    },
+    {
+     "source": "Pope Urban IV",
+     "predicate": "offered the crown of Sicily to",
+     "category": "rule_and_office",
+     "target": "Charles I of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Their eye fell on that other great man of ambition"
+    },
+    {
+     "source": "Louis IX of France",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Charles I of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Charles of Anjou, younger brother of king Louis IX of France"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "younger brother of king Louis IX of France and count of Provence"
+    },
+    {
+     "source": "Arnolfo di Cambio",
+     "predicate": "made",
+     "category": "creation",
+     "target": "Statue of Charles of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The sculptor Arnolfo di Cambio made a statue of him"
+    },
+    {
+     "source": "Statue of Charles of Anjou",
+     "predicate": "shows",
+     "category": "creation",
+     "target": "Charles I of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "shows him with a stern, bleak expression"
+    },
+    {
+     "source": "Franciscan Order",
+     "predicate": "preached the crusade for",
+     "category": "church",
+     "target": "Charles I of Anjou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "had the Franciscan brothers preach the crusade against the Hohenstaufen"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Benevento",
+     "start_year": 1266,
+     "end_year": 1266,
+     "paragraph": 48,
+     "evidence": "marched towards an encounter with Manfred’s forces at Benevento"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "fell in",
+     "category": "participation",
+     "target": "Battle of Benevento",
+     "start_year": 1266,
+     "end_year": 1266,
+     "paragraph": 48,
+     "evidence": "He was cut down and died on the battlefield"
+    },
+    {
+     "source": "Battle of Benevento",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Benevento",
+     "start_year": 1266,
+     "end_year": 1266,
+     "paragraph": 48,
+     "evidence": "marched towards an encounter with Manfred’s forces at Benevento"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": 1266,
+     "end_year": 1268,
+     "paragraph": 49,
+     "evidence": "Charles quickly gained full control of Sicily"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "reissued",
+     "category": "rule_and_office",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "co-opted the Hohenstaufen bureaucracy and reissued the Constitutions of Melfi"
+    },
+    {
+     "source": "Manfred of Sicily",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Conradin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "he hears about the demise of his uncle Manfred"
+    },
+    {
+     "source": "Conradin",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "there is still one legitimate Hohenstaufen left, Conradin"
+    },
+    {
+     "source": "Conradin",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Conradin's campaign in Italy",
+     "start_year": 1267,
+     "end_year": 1268,
+     "paragraph": 52,
+     "evidence": "In 1267 he is welcomed enthusiastically in Pisa"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "welcomed",
+     "category": "alliance_and_politics",
+     "target": "Conradin",
+     "start_year": 1267,
+     "end_year": 1267,
+     "paragraph": 52,
+     "evidence": "In 1267 he is welcomed enthusiastically in Pisa"
+    },
+    {
+     "source": "Saracen army of Lucera",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Conradin",
+     "start_year": 1267,
+     "end_year": 1268,
+     "paragraph": 52,
+     "evidence": "threw out their French governor"
+    },
+    {
+     "source": "Ghibellines",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Conradin",
+     "start_year": 1267,
+     "end_year": 1268,
+     "paragraph": 53,
+     "evidence": "Ghibelline forces from all across Italy join his banner"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Lucera",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 53,
+     "evidence": "Charles is too busy besieging Lucera"
+    },
+    {
+     "source": "Conradin",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Tagliacozzo",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 55,
+     "evidence": "late in the battle Charles regroups his forces and overwhelms his enemy"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Tagliacozzo",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 55,
+     "evidence": "late in the battle Charles regroups his forces and overwhelms his enemy"
+    },
+    {
+     "source": "Battle of Tagliacozzo",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Tagliacozzo",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 55,
+     "evidence": "The two sides meet at the village of Tagliacozzo"
+    },
+    {
+     "source": "Battle of Tagliacozzo",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Conradin's campaign in Italy",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 55,
+     "evidence": "The two sides meet at the village of Tagliacozzo"
+    },
+    {
+     "source": "Giovanni Frangipani",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 56,
+     "evidence": "captured by Giovanni Frangipani"
+    },
+    {
+     "source": "Charles I of Anjou",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "The court of Charles of Anjou condemned the sixteen-year-old Conradin"
+    },
+    {
+     "source": "Conradin",
+     "predicate": "was beheaded in",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "The court of Charles of Anjou condemned the sixteen-year-old Conradin"
+    },
+    {
+     "source": "Frederick I of Baden",
+     "predicate": "was beheaded in",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "his friend, the margrave of Baden"
+    },
+    {
+     "source": "Friedrich von Hürnheim",
+     "predicate": "was beheaded in",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "Count Friedrich von Hürnheim, count Wolrad of Veringen"
+    },
+    {
+     "source": "Wolfrad of Veringen",
+     "predicate": "was beheaded in",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "Count Friedrich von Hürnheim, count Wolrad of Veringen"
+    },
+    {
+     "source": "Konrad Kropf von Flüglingen",
+     "predicate": "was beheaded in",
+     "category": "participation",
+     "target": "Execution of Conradin",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 60,
+     "evidence": "his marshal Konrad Kropf von Flüglingen"
+    },
+    {
+     "source": "Execution of Conradin",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Piazza del Mercato, Naples",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 61,
+     "evidence": "the 4 young men were brought to the Piazza del Mercato in Naples"
+    },
+    {
+     "source": "Piazza del Mercato, Naples",
+     "predicate": "lies in",
+     "category": "place",
+     "target": "Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the 4 young men were brought to the Piazza del Mercato in Naples"
+    },
+    {
+     "source": "Execution of Conradin",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 61,
+     "evidence": "the story of the Hohenstaufen kings and emperors ends"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Enzo of Sardinia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Only one of Frederick’s sons is still alive, his beloved Enzio"
+    },
+    {
+     "source": "Bologna",
+     "predicate": "held captive",
+     "category": "conflict",
+     "target": "Enzo of Sardinia",
+     "start_year": 1268,
+     "end_year": 1268,
+     "paragraph": 62,
+     "evidence": "his beloved Enzio, who is languishing in jail in Bologna"
+    },
+    {
+     "source": "Bentivoglio family",
+     "predicate": "claimed descent from",
+     "category": "family",
+     "target": "Enzo of Sardinia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "claims to be descendants of one of Enzio’s many dalliances"
+    }
+   ]
+  }
+ ]
+}

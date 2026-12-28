@@ -1,0 +1,1945 @@
+{
+ "season": 4,
+ "season_title": "Friedrich II and the Late Hohenstaufen (1190-1258)",
+ "episode": 93,
+ "title": "Episode 93 - Frederick II's Afterlife",
+ "url": "https://historyofthegermans.com/2026/01/frederickii_afterlife/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who lived on in legend, was long forgotten in Germany and returned to fame in 1927.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "False Frederick of Wetzlar",
+     "aliases": [
+      "a man who claimed to be the emperor Frederick II",
+      "the false Frederick in Wetzlar"
+     ],
+     "type": "PERSON",
+     "description": "Impostor with a court in the Rhineland, burned at Wetzlar in 1285.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1284,
+       "end_year": 1285
+      },
+      {
+       "kind": "death",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Burning of the false Frederick at Wetzlar",
+     "aliases": [
+      "the burning of the false Frederick in Wetzlar"
+     ],
+     "type": "EVENT",
+     "description": "Execution of 7 July 1285, after which followers found no bones.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Wetzlar",
+     "aliases": [
+      "Wetzlar"
+     ],
+     "type": "LOCATION",
+     "description": "City where the false emperor burned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Habsburg",
+     "aliases": [
+      "King Rudolf of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King who came with an army to end the affair.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Rhineland",
+     "aliases": [
+      "Rhineland"
+     ],
+     "type": "LOCATION",
+     "description": "Region where the impostor gathered followers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "False Fredericks",
+     "aliases": [
+      "The next sighting was in Lübeck in 1286"
+     ],
+     "type": "EVENT",
+     "description": "Series of impostors at Utrecht, Lübeck and elsewhere up to 1295.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1285,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Utrecht",
+     "aliases": [
+      "Utrecht"
+     ],
+     "type": "LOCATION",
+     "description": "Place where another impostor was hanged.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1285,
+       "end_year": 1285
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "Place where another impostor was killed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1286,
+       "end_year": 1286
+      }
+     ]
+    },
+    {
+     "name": "Legend of the sleeping emperor",
+     "aliases": [
+      "The myth of the emperor who lives and does not live"
+     ],
+     "type": "ARTIFACT",
+     "description": "Myth of the returning emperor, later moved from Frederick II to Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather to whom the legend was transferred.",
+     "dates": []
+    },
+    {
+     "name": "Kyffhäuser",
+     "aliases": [
+      "Kyffhäuser"
+     ],
+     "type": "LOCATION",
+     "description": "Mountain where Barbarossa waits in the legend.",
+     "dates": []
+    },
+    {
+     "name": "Mount Etna",
+     "aliases": [
+      "Mount Etna",
+      "Etna"
+     ],
+     "type": "LOCATION",
+     "description": "Volcano into which Frederick rode in the legend.",
+     "dates": []
+    },
+    {
+     "name": "Joachim of Fiore",
+     "aliases": [
+      "Joachim of Fiore"
+     ],
+     "type": "PERSON",
+     "description": "Prophet whose forecasts did not fit the emperor's death.",
+     "dates": []
+    },
+    {
+     "name": "Erythraean Sibyl",
+     "aliases": [
+      "Erythraean Sibyl"
+     ],
+     "type": "PERSON",
+     "description": "Prophetess credited with the words \"He lives\" and \"He does not live\".",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "type": "LOCATION",
+     "description": "City that took bets on Frederick being alive.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1257,
+       "end_year": 1257
+      }
+     ]
+    },
+    {
+     "name": "Oswald der Schreiber",
+     "aliases": [
+      "Oswald der Schreiber"
+     ],
+     "type": "PERSON",
+     "description": "Writer who summed up the prophecy of the returning emperor.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "Black Death"
+     ],
+     "type": "EVENT",
+     "description": "Plague that ended the age of growth.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1347,
+       "end_year": 1353
+      }
+     ]
+    },
+    {
+     "name": "Heinrich von Sybel",
+     "aliases": [
+      "Heinrich von Sybel"
+     ],
+     "type": "PERSON",
+     "description": "Historian in the great debate on the medieval empire.",
+     "dates": []
+    },
+    {
+     "name": "Julius Ficker",
+     "aliases": [
+      "Julius Ficker"
+     ],
+     "type": "PERSON",
+     "description": "Historian in the great debate on the medieval empire.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm von Giesebrecht",
+     "aliases": [
+      "Giesebrecht"
+     ],
+     "type": "PERSON",
+     "description": "Author of the popular history of the imperial age.",
+     "dates": []
+    },
+    {
+     "name": "Geschichte der deutschen Kaiserzeit",
+     "aliases": [
+      "Geschichte der Kaiserzeit"
+     ],
+     "type": "ARTIFACT",
+     "description": "Six-volume work that ends with the death of Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Great",
+     "aliases": [
+      "Frederick the Great",
+      "Frederick II the Great of Prussia"
+     ],
+     "type": "PERSON",
+     "description": "King of Prussia with whom Goethe confused the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "aliases": [
+      "Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "State whose historians had no use for Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Risorgimento",
+     "aliases": [
+      "Risorgimento"
+     ],
+     "type": "EVENT",
+     "description": "Italian unification, which made a hero of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Giuseppe Garibaldi",
+     "aliases": [
+      "Garibaldi"
+     ],
+     "type": "PERSON",
+     "description": "Leader of Italian unification.",
+     "dates": []
+    },
+    {
+     "name": "House of Savoy",
+     "aliases": [
+      "House of Savoy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Italian unification.",
+     "dates": []
+    },
+    {
+     "name": "Johann Wolfgang von Goethe",
+     "aliases": [
+      "Johann Wolfgang von Goethe",
+      "Goethe"
+     ],
+     "type": "PERSON",
+     "description": "Poet who took the praised Frederick II for the king of Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo"
+     ],
+     "type": "LOCATION",
+     "description": "City whose imperial tombs Goethe did not mention.",
+     "dates": []
+    },
+    {
+     "name": "Jacob Burckhardt",
+     "aliases": [
+      "Jacob Burckhardt"
+     ],
+     "type": "PERSON",
+     "description": "Swiss historian who called Frederick the first modern man.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Nietzsche",
+     "aliases": [
+      "Nietzsche"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher who ranked Frederick among the greatest figures.",
+     "dates": []
+    },
+    {
+     "name": "George Kreis",
+     "aliases": [
+      "George Kreis"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elitist circle of young men around the poet Stefan George.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1904,
+       "end_year": 1933
+      }
+     ]
+    },
+    {
+     "name": "Stefan George",
+     "aliases": [
+      "Stefan George",
+      "George"
+     ],
+     "type": "PERSON",
+     "description": "Poet and master of the circle, who asked Kantorowicz to write the biography.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1868,
+       "end_year": 1868
+      },
+      {
+       "kind": "activity",
+       "start_year": 1904,
+       "end_year": 1933
+      }
+     ]
+    },
+    {
+     "name": "Henrik Ibsen",
+     "aliases": [
+      "Ibsen"
+     ],
+     "type": "PERSON",
+     "description": "Playwright for whom George learned Norwegian.",
+     "dates": []
+    },
+    {
+     "name": "Dante",
+     "aliases": [
+      "Dante"
+     ],
+     "type": "PERSON",
+     "description": "Poet read by George in the original.",
+     "dates": []
+    },
+    {
+     "name": "Paul Verlaine",
+     "aliases": [
+      "Verlaine"
+     ],
+     "type": "PERSON",
+     "description": "French symbolist who influenced George.",
+     "dates": []
+    },
+    {
+     "name": "Stéphane Mallarmé",
+     "aliases": [
+      "Mallarmé"
+     ],
+     "type": "PERSON",
+     "description": "French symbolist who influenced George.",
+     "dates": []
+    },
+    {
+     "name": "Maximilian Kronberger",
+     "aliases": [
+      "Maximilian Kronberger"
+     ],
+     "type": "PERSON",
+     "description": "Youth who died at 16 and was declared a god by George.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1904,
+       "end_year": 1904
+      }
+     ]
+    },
+    {
+     "name": "Secret Germany",
+     "aliases": [
+      "Secret Germany",
+      "geheimes Deutschland"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Idea of a brotherhood of superior beings who stand for the true Germany.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Gundolf",
+     "aliases": [
+      "Friedrich Gundolf",
+      "Gundolf"
+     ],
+     "type": "PERSON",
+     "description": "Literary critic of the circle and biographer of Goethe.",
+     "dates": []
+    },
+    {
+     "name": "Arthur Salz",
+     "aliases": [
+      "Arthur Salz"
+     ],
+     "type": "PERSON",
+     "description": "Member of the circle, married to the sister of Kantorowicz.",
+     "dates": []
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowicz",
+      "Kantorowicz",
+      "Eka"
+     ],
+     "type": "PERSON",
+     "description": "German-Jewish writer of the famous biography, far to the right, later exiled and a defender of academic freedom.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1895,
+       "end_year": 1895
+      },
+      {
+       "kind": "activity",
+       "start_year": 1914,
+       "end_year": 1950
+      }
+     ]
+    },
+    {
+     "name": "Biography of Frederick II by Kantorowicz",
+     "aliases": [
+      "his biography of Frederick II",
+      "biography of Frederick II"
+     ],
+     "type": "ARTIFACT",
+     "description": "Hugely successful and disputed book of 1927, first printed without footnotes.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1927,
+       "end_year": 1927
+      },
+      {
+       "kind": "activity",
+       "start_year": 1927,
+       "end_year": 1932
+      }
+     ]
+    },
+    {
+     "name": "Adolf Hitler",
+     "aliases": [
+      "Hitler"
+     ],
+     "type": "PERSON",
+     "description": "Dictator said to have read the biography twice.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1933,
+       "end_year": 1944
+      }
+     ]
+    },
+    {
+     "name": "Joseph Goebbels",
+     "aliases": [
+      "Goebbels"
+     ],
+     "type": "PERSON",
+     "description": "Nazi leader with the biography on his bedside table.",
+     "dates": []
+    },
+    {
+     "name": "Benito Mussolini",
+     "aliases": [
+      "Mussolini"
+     ],
+     "type": "PERSON",
+     "description": "Dictator who was given a copy of the biography.",
+     "dates": []
+    },
+    {
+     "name": "Claus von Stauffenberg",
+     "aliases": [
+      "Claus von Stauffenberg",
+      "Claus Schenck von Stauffenberg"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the July plot and friend of Kantorowicz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1944,
+       "end_year": 1944
+      },
+      {
+       "kind": "death",
+       "start_year": 1944,
+       "end_year": 1944
+      }
+     ]
+    },
+    {
+     "name": "Wilhelm Canaris",
+     "aliases": [
+      "Admiral Canaris"
+     ],
+     "type": "PERSON",
+     "description": "Conspirator who asked for the biography before his execution.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "July plot of 1944",
+     "aliases": [
+      "July plot to assassinate Hitler"
+     ],
+     "type": "EVENT",
+     "description": "Attempt on Hitler by the group around Stauffenberg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1944,
+       "end_year": 1944
+      }
+     ]
+    },
+    {
+     "name": "Poznan",
+     "aliases": [
+      "Poznan"
+     ],
+     "type": "LOCATION",
+     "description": "Home town of Kantorowicz, Prussian until the First World War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1793,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Bolesław the Brave",
+     "aliases": [
+      "Boleslav the Brave"
+     ],
+     "type": "PERSON",
+     "description": "Polish ruler buried in Poznan.",
+     "dates": []
+    },
+    {
+     "name": "First World War",
+     "aliases": [
+      "World War I",
+      "First World War"
+     ],
+     "type": "EVENT",
+     "description": "War in which Kantorowicz volunteered.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1914,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Freikorps",
+     "aliases": [
+      "Freikorps"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ultra-right militias of 1919.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1918,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "Spartacists",
+     "aliases": [
+      "Spartacists"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Communists who fought in Berlin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1918,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "Karl Liebknecht",
+     "aliases": [
+      "Karl Liebknecht"
+     ],
+     "type": "PERSON",
+     "description": "Spartacist leader murdered by the Freikorps.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1919,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "Rosa Luxemburg",
+     "aliases": [
+      "Rosa Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "Spartacist leader murdered by the Freikorps.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1919,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "November Revolution",
+     "aliases": [
+      "November Revolution"
+     ],
+     "type": "EVENT",
+     "description": "German revolution of 1918.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1918,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "Weimar Republic",
+     "aliases": [
+      "Weimar Republic"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Republic seen by many as a failed experiment.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1918,
+       "end_year": 1933
+      }
+     ]
+    },
+    {
+     "name": "Berlin",
+     "aliases": [
+      "Berlin"
+     ],
+     "type": "LOCATION",
+     "description": "City of street fighting.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1918,
+       "end_year": 1919
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "LOCATION",
+     "description": "University town where Kantorowicz met the circle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1919,
+       "end_year": 1927
+      }
+     ]
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "university in Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University at which Kantorowicz studied.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1919,
+       "end_year": 1922
+      }
+     ]
+    },
+    {
+     "name": "Norman Cantor",
+     "aliases": [
+      "Norbert Cantor"
+     ],
+     "type": "PERSON",
+     "description": "Medievalist with a harsh verdict on Kantorowicz.",
+     "dates": []
+    },
+    {
+     "name": "Leopold von Ranke",
+     "aliases": [
+      "Leopold von Ranke"
+     ],
+     "type": "PERSON",
+     "description": "Historian behind the rule to tell the story as it was.",
+     "dates": []
+    },
+    {
+     "name": "Nazi Party",
+     "aliases": [
+      "the Nazis",
+      "NSDAP"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement with which the book was popular and which drove its author out.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1927,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "University of Frankfurt",
+     "aliases": [
+      "University of Frankfurt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that made Kantorowicz professor in 1932.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1932,
+       "end_year": 1935
+      }
+     ]
+    },
+    {
+     "name": "Lecture on the Secret Germany (1935)",
+     "aliases": [
+      "one seminar in 1935"
+     ],
+     "type": "EVENT",
+     "description": "Lecture that criticised the Nazis without naming them.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1935,
+       "end_year": 1935
+      }
+     ]
+    },
+    {
+     "name": "Reichskristallnacht",
+     "aliases": [
+      "Reichskristallnacht"
+     ],
+     "type": "EVENT",
+     "description": "Pogrom after which Kantorowicz fled.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1938,
+       "end_year": 1938
+      }
+     ]
+    },
+    {
+     "name": "Theresienstadt",
+     "aliases": [
+      "Theresienstadt"
+     ],
+     "type": "LOCATION",
+     "description": "Camp where his mother and sister died.",
+     "dates": []
+    },
+    {
+     "name": "University of California, Berkeley",
+     "aliases": [
+      "University of Berkeley",
+      "Berkeley"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University that asked for a loyalty oath in 1949.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1939,
+       "end_year": 1950
+      }
+     ]
+    },
+    {
+     "name": "Princeton",
+     "aliases": [
+      "Princeton"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Last place of work of Kantorowicz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1950,
+       "end_year": 1950
+      }
+     ]
+    },
+    {
+     "name": "Berkeley loyalty oath controversy",
+     "aliases": [
+      "declared his refusal to sign this oath"
+     ],
+     "type": "EVENT",
+     "description": "Dispute in which Kantorowicz refused the oath and lost his job.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1949,
+       "end_year": 1950
+      }
+     ]
+    },
+    {
+     "name": "Joseph McCarthy",
+     "aliases": [
+      "McCarthy"
+     ],
+     "type": "PERSON",
+     "description": "Senator of the hunt for communists.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1949,
+       "end_year": 1950
+      }
+     ]
+    },
+    {
+     "name": "House Un-American Activities Committee",
+     "aliases": [
+      "House Un-American Activities Committee"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Committee the university wanted to forestall.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1949,
+       "end_year": 1949
+      }
+     ]
+    },
+    {
+     "name": "Levi Roach",
+     "aliases": [
+      "Levi Roach"
+     ],
+     "type": "PERSON",
+     "description": "Historian who told the podcaster the story of Kantorowicz.",
+     "dates": []
+    },
+    {
+     "name": "Puglia",
+     "aliases": [
+      "Puglia"
+     ],
+     "type": "LOCATION",
+     "description": "Region visited by the podcaster's family because of the book.",
+     "dates": []
+    },
+    {
+     "name": "Crusade of Frederick II",
+     "aliases": [
+      "Sixth Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade described by Kantorowicz in a vivid scene.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1228,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Church of the Holy Sepulchre",
+     "aliases": [
+      "Church of the Holy Sepulchre"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the crowning in Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1229,
+       "end_year": 1229
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "False Frederick of Wetzlar",
+     "predicate": "claimed to be",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": 1285,
+     "end_year": 1285,
+     "paragraph": 1,
+     "evidence": "a man who claimed to be the emperor Frederick II"
+    },
+    {
+     "source": "False Frederick of Wetzlar",
+     "predicate": "was active in",
+     "category": "place",
+     "target": "Rhineland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "This man had shown up in the Rhineland, gathered followers"
+    },
+    {
+     "source": "False Frederick of Wetzlar",
+     "predicate": "was executed in",
+     "category": "participation",
+     "target": "Burning of the false Frederick at Wetzlar",
+     "start_year": 1285,
+     "end_year": 1285,
+     "paragraph": 1,
+     "evidence": "Just before the fires were lit the (fake) emperor called on his followers"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "ended",
+     "category": "participation",
+     "target": "Burning of the false Frederick at Wetzlar",
+     "start_year": 1285,
+     "end_year": 1285,
+     "paragraph": 1,
+     "evidence": "King Rudolf of Habsburg had to turn up in person at the head of an army"
+    },
+    {
+     "source": "Burning of the false Frederick at Wetzlar",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Wetzlar",
+     "start_year": 1285,
+     "end_year": 1285,
+     "paragraph": 1,
+     "evidence": "On July 7th , 1285, a sunny day in the city of Wetzlar"
+    },
+    {
+     "source": "False Fredericks",
+     "predicate": "claimed to be",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "He did not reappear in Frankfurt but in Utrecht, where the impostor was hanged"
+    },
+    {
+     "source": "False Frederick of Wetzlar",
+     "predicate": "was one of",
+     "category": "other",
+     "target": "False Fredericks",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "He did not reappear in Frankfurt but in Utrecht, where the impostor was hanged"
+    },
+    {
+     "source": "False Fredericks",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Utrecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "in Utrecht, where the impostor was hanged"
+    },
+    {
+     "source": "False Fredericks",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1286,
+     "end_year": 1286,
+     "paragraph": 2,
+     "evidence": "The next sighting was in Lübeck in 1286"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "was told of",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the myth transfers from Frederick II to Barbarossa"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "was told of",
+     "category": "other",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the myth transfers from Frederick II to Barbarossa"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "is set in",
+     "category": "place",
+     "target": "Kyffhäuser",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "who now dwelt in the Kyffhäuser mountain waiting to be called"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "is set in",
+     "category": "place",
+     "target": "Mount Etna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "had ridden in full armour into the burning crater of Mount Etna"
+    },
+    {
+     "source": "Erythraean Sibyl",
+     "predicate": "foretold",
+     "category": "other",
+     "target": "Legend of the sleeping emperor",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "As the Erythraean Sibyl had pronounced 1,000 years earlier"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "made prophecies about",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "it failed to match with the predictions of Joachim of Fiore"
+    },
+    {
+     "source": "Florence",
+     "predicate": "took bets on the life of",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": 1257,
+     "end_year": 1257,
+     "paragraph": 7,
+     "evidence": "betting shops in Florence were still taking odds that Frederick II was alive"
+    },
+    {
+     "source": "Oswald der Schreiber",
+     "predicate": "described",
+     "category": "creation",
+     "target": "Legend of the sleeping emperor",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Here is how Oswald der Schreiber summarises the prophecy"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Soon all these myths get transferred to the person of his grandfather"
+    },
+    {
+     "source": "Heinrich von Sybel",
+     "predicate": "debated with",
+     "category": "conflict",
+     "target": "Julius Ficker",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the famous debate between Heinrich von Sybel and Julius Ficker"
+    },
+    {
+     "source": "Wilhelm von Giesebrecht",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Geschichte der deutschen Kaiserzeit",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Giesebrecht’s 6-volume “Geschichte der Kaiserzeit”"
+    },
+    {
+     "source": "Geschichte der deutschen Kaiserzeit",
+     "predicate": "ends with",
+     "category": "creation",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "ends with the death of Barbarossa"
+    },
+    {
+     "source": "Frederick the Great",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Frederick II the Great of Prussia"
+    },
+    {
+     "source": "Risorgimento",
+     "predicate": "celebrated",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he became a hero of the Italian Risorgimento"
+    },
+    {
+     "source": "Giuseppe Garibaldi",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Risorgimento",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "As Garibaldi and the House of Savoy embarked on Italian reunification"
+    },
+    {
+     "source": "House of Savoy",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Risorgimento",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "As Garibaldi and the House of Savoy embarked on Italian reunification"
+    },
+    {
+     "source": "Johann Wolfgang von Goethe",
+     "predicate": "confused the emperor with",
+     "category": "other",
+     "target": "Frederick the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The great poet thinks they are talking about Frederick II the Great of Prussia"
+    },
+    {
+     "source": "Johann Wolfgang von Goethe",
+     "predicate": "visited",
+     "category": "place",
+     "target": "Palermo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "When Goethe comes to Palermo, neither the cathedral nor the imperial tombs"
+    },
+    {
+     "source": "Jacob Burckhardt",
+     "predicate": "judged",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "described him as the first modern man"
+    },
+    {
+     "source": "Friedrich Nietzsche",
+     "predicate": "judged",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Nietzsche lists him as one of the greatest figures in history"
+    },
+    {
+     "source": "Stefan George",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "George Kreis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "founded a literary school of his own, the George Kreis"
+    },
+    {
+     "source": "Stefan George",
+     "predicate": "learned Norwegian to read",
+     "category": "other",
+     "target": "Henrik Ibsen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "He taught himself Norwegian because he wanted to read Ibsen in the original"
+    },
+    {
+     "source": "Stefan George",
+     "predicate": "read",
+     "category": "other",
+     "target": "Dante",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "his favourite Renaissance poets, in particular Dante"
+    },
+    {
+     "source": "Paul Verlaine",
+     "predicate": "influenced",
+     "category": "creation",
+     "target": "Stefan George",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Verlaine and Mallarmé, who had a huge influence on him"
+    },
+    {
+     "source": "Stéphane Mallarmé",
+     "predicate": "influenced",
+     "category": "creation",
+     "target": "Stefan George",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Verlaine and Mallarmé, who had a huge influence on him"
+    },
+    {
+     "source": "Stefan George",
+     "predicate": "wrote poems about",
+     "category": "creation",
+     "target": "Maximilian Kronberger",
+     "start_year": 1904,
+     "end_year": 1904,
+     "paragraph": 28,
+     "evidence": "he wrote a whole cycle of poems to his glorification"
+    },
+    {
+     "source": "George Kreis",
+     "predicate": "believed in",
+     "category": "other",
+     "target": "Secret Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the one vaguely political and highly controversial concept the George Kreis endorsed"
+    },
+    {
+     "source": "Friedrich Gundolf",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "George Kreis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "One of their best-known members was Friedrich Gundolf"
+    },
+    {
+     "source": "Friedrich Gundolf",
+     "predicate": "wrote a biography of",
+     "category": "creation",
+     "target": "Johann Wolfgang von Goethe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "His main work, a biography of Goethe"
+    },
+    {
+     "source": "Arthur Salz",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "George Kreis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Arthur Salz, another member of the George Kreis"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Arthur Salz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "through his sister who had married Arthur Salz"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "George Kreis",
+     "start_year": 1920,
+     "end_year": 1920,
+     "paragraph": 34,
+     "evidence": "had joined the George Kreis in 1920 when he was 25 years old"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": 1927,
+     "end_year": 1927,
+     "paragraph": 3,
+     "evidence": "Ernst Kantorowicz, published his biography of Frederick II"
+    },
+    {
+     "source": "Biography of Frederick II by Kantorowicz",
+     "predicate": "is about",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "published his biography of Frederick II"
+    },
+    {
+     "source": "Stefan George",
+     "predicate": "encouraged and edited",
+     "category": "creation",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "had heavily edited the book"
+    },
+    {
+     "source": "Secret Germany",
+     "predicate": "counted among its heroes",
+     "category": "other",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "one of the select historic figures that populated the pantheon of greats"
+    },
+    {
+     "source": "Biography of Frederick II by Kantorowicz",
+     "predicate": "came out of",
+     "category": "creation",
+     "target": "George Kreis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the other great biographical work coming out of the George Kreis"
+    },
+    {
+     "source": "Adolf Hitler",
+     "predicate": "is said to have read",
+     "category": "other",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Hitler is said to have read it twice"
+    },
+    {
+     "source": "Joseph Goebbels",
+     "predicate": "owned",
+     "category": "other",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "it was always on Goebbels’ bedside table"
+    },
+    {
+     "source": "Benito Mussolini",
+     "predicate": "received as a gift",
+     "category": "other",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Mussolini received a copy as a gift"
+    },
+    {
+     "source": "Wilhelm Canaris",
+     "predicate": "asked before his execution for",
+     "category": "other",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "asked for the book to read before his execution"
+    },
+    {
+     "source": "Claus von Stauffenberg",
+     "predicate": "was a friend of",
+     "category": "other",
+     "target": "Ernst Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "was a friend of Kantorowicz and Admiral Canaris"
+    },
+    {
+     "source": "Claus von Stauffenberg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "July plot of 1944",
+     "start_year": 1944,
+     "end_year": 1944,
+     "paragraph": 3,
+     "evidence": "Claus von Stauffenberg, the leader of the July plot to assassinate Hitler"
+    },
+    {
+     "source": "Wilhelm Canaris",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "July plot of 1944",
+     "start_year": 1944,
+     "end_year": 1944,
+     "paragraph": 3,
+     "evidence": "Admiral Canaris, another key conspirator"
+    },
+    {
+     "source": "July plot of 1944",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Adolf Hitler",
+     "start_year": 1944,
+     "end_year": 1944,
+     "paragraph": 67,
+     "evidence": "who attempted to assassinate Hitler in 1944"
+    },
+    {
+     "source": "George Kreis",
+     "predicate": "influenced",
+     "category": "other",
+     "target": "July plot of 1944",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "the ideas of the George Kreis influence the July plotters"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Poznan",
+     "start_year": 1895,
+     "end_year": 1895,
+     "paragraph": 35,
+     "evidence": "He was born the son of a wealthy Jewish family from Poznan"
+    },
+    {
+     "source": "Bolesław the Brave",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Poznan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "home to the graves of ancient Polish rulers, including Boleslav the Brave"
+    },
+    {
+     "source": "Poznan",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Kingdom of Prussia",
+     "start_year": 1793,
+     "end_year": 1918,
+     "paragraph": 35,
+     "evidence": "it had been part of Prussia for a hundred years"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "First World War",
+     "start_year": 1914,
+     "end_year": 1918,
+     "paragraph": 37,
+     "evidence": "he volunteered within five days of the outbreak of World War I"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Freikorps",
+     "start_year": 1919,
+     "end_year": 1919,
+     "paragraph": 38,
+     "evidence": "Eka joined the Freikorps, though his exact role is a bit vague"
+    },
+    {
+     "source": "Freikorps",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Spartacists",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "open street fighting between the Spartacists and the ultra-right-wing Freikorps"
+    },
+    {
+     "source": "Freikorps",
+     "predicate": "murdered",
+     "category": "conflict",
+     "target": "Karl Liebknecht",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the Freikorps murder of the Spartacist leaders Karl Liebknecht and Rosa Luxemburg"
+    },
+    {
+     "source": "Freikorps",
+     "predicate": "murdered",
+     "category": "conflict",
+     "target": "Rosa Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the Freikorps murder of the Spartacist leaders Karl Liebknecht and Rosa Luxemburg"
+    },
+    {
+     "source": "Karl Liebknecht",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Spartacists",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the Spartacist leaders Karl Liebknecht and Rosa Luxemburg"
+    },
+    {
+     "source": "Rosa Luxemburg",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Spartacists",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the Spartacist leaders Karl Liebknecht and Rosa Luxemburg"
+    },
+    {
+     "source": "November Revolution",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Berlin, where the November Revolution was in full swing"
+    },
+    {
+     "source": "Weimar Republic",
+     "predicate": "arose from",
+     "category": "rule_and_office",
+     "target": "November Revolution",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Two republics had been declared in parallel, one was the Weimar Republic"
+    },
+    {
+     "source": "Spartacists",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "November Revolution",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the other a communist republic declared by the Spartacists"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Eka goes to university in Heidelberg, mainly to study economics"
+    },
+    {
+     "source": "University of Heidelberg",
+     "predicate": "lies in",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Eka goes to university in Heidelberg"
+    },
+    {
+     "source": "Norman Cantor",
+     "predicate": "judged",
+     "category": "creation",
+     "target": "Ernst Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "said of Kantorowicz that had he not been Jewish, he would have become a Nazi"
+    },
+    {
+     "source": "Leopold von Ranke",
+     "predicate": "set the standard used against",
+     "category": "creation",
+     "target": "Biography of Frederick II by Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "as Leopold von Ranke had stipulated"
+    },
+    {
+     "source": "Adolf Hitler",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Nazi Party",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "He did not dare to mention the NSDAP and Hitler by name"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "was professor at",
+     "category": "membership",
+     "target": "University of Frankfurt",
+     "start_year": 1932,
+     "end_year": 1932,
+     "paragraph": 56,
+     "evidence": "did he become a professor at the University of Frankfurt"
+    },
+    {
+     "source": "Nazi Party",
+     "predicate": "drove from office",
+     "category": "conflict",
+     "target": "Ernst Kantorowicz",
+     "start_year": 1933,
+     "end_year": 1933,
+     "paragraph": 57,
+     "evidence": "he was sent on leave shortly after the Nazis took power in 1933"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "gave",
+     "category": "participation",
+     "target": "Lecture on the Secret Germany (1935)",
+     "start_year": 1935,
+     "end_year": 1935,
+     "paragraph": 57,
+     "evidence": "he did manage to hold one seminar in 1935"
+    },
+    {
+     "source": "Lecture on the Secret Germany (1935)",
+     "predicate": "was about",
+     "category": "creation",
+     "target": "Secret Germany",
+     "start_year": 1935,
+     "end_year": 1935,
+     "paragraph": 57,
+     "evidence": "talking about the Secret Germany of Stefan George"
+    },
+    {
+     "source": "Lecture on the Secret Germany (1935)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Nazi Party",
+     "start_year": 1935,
+     "end_year": 1935,
+     "paragraph": 57,
+     "evidence": "it had nothing in common with the “current political system”"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "fled after",
+     "category": "participation",
+     "target": "Reichskristallnacht",
+     "start_year": 1938,
+     "end_year": 1938,
+     "paragraph": 58,
+     "evidence": "In 1938, shortly after the Reichskristallnacht he fled first to England"
+    },
+    {
+     "source": "Nazi Party",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Reichskristallnacht",
+     "start_year": 1938,
+     "end_year": 1938,
+     "paragraph": 58,
+     "evidence": "In 1938, shortly after the Reichskristallnacht he fled"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "lost his mother and sister in",
+     "category": "family",
+     "target": "Theresienstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "They perished in Theresienstadt"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "was professor at",
+     "category": "membership",
+     "target": "University of California, Berkeley",
+     "start_year": 1939,
+     "end_year": 1950,
+     "paragraph": 59,
+     "evidence": "first as a professor at Berkeley and then at Princeton"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "was professor at",
+     "category": "membership",
+     "target": "Princeton",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "first as a professor at Berkeley and then at Princeton"
+    },
+    {
+     "source": "Ernst Kantorowicz",
+     "predicate": "refused the oath in",
+     "category": "participation",
+     "target": "Berkeley loyalty oath controversy",
+     "start_year": 1949,
+     "end_year": 1950,
+     "paragraph": 61,
+     "evidence": "rose up and declared his refusal to sign this oath"
+    },
+    {
+     "source": "University of California, Berkeley",
+     "predicate": "demanded the oath in",
+     "category": "participation",
+     "target": "Berkeley loyalty oath controversy",
+     "start_year": 1949,
+     "end_year": 1949,
+     "paragraph": 60,
+     "evidence": "asks its staff to amend their oaths of office"
+    },
+    {
+     "source": "House Un-American Activities Committee",
+     "predicate": "was the reason for",
+     "category": "other",
+     "target": "Berkeley loyalty oath controversy",
+     "start_year": 1949,
+     "end_year": 1949,
+     "paragraph": 60,
+     "evidence": "to pre-empt an intervention by the House Un-American Activities Committee"
+    },
+    {
+     "source": "Joseph McCarthy",
+     "predicate": "set the climate for",
+     "category": "other",
+     "target": "Berkeley loyalty oath controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "We are in the middle of McCarthy’s witch hunt"
+    },
+    {
+     "source": "Levi Roach",
+     "predicate": "told the story of",
+     "category": "creation",
+     "target": "Ernst Kantorowicz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "When Levi Roach told me the story of Ernst Kantorowicz"
+    },
+    {
+     "source": "Biography of Frederick II by Kantorowicz",
+     "predicate": "inspired a journey to",
+     "category": "other",
+     "target": "Puglia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "he took his sons to Puglia in the 1950s"
+    },
+    {
+     "source": "Biography of Frederick II by Kantorowicz",
+     "predicate": "describes",
+     "category": "creation",
+     "target": "Crusade of Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "this example talking about the Sixth Crusade"
+    },
+    {
+     "source": "Biography of Frederick II by Kantorowicz",
+     "predicate": "describes",
+     "category": "creation",
+     "target": "Church of the Holy Sepulchre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "entered the Church of the Holy Sepulchre"
+    },
+    {
+     "source": "Legend of the sleeping emperor",
+     "predicate": "spread after",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The writers of these days following the Black Death"
+    },
+    {
+     "source": "Heinrich von Sybel",
+     "predicate": "left out of his debate",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "he does not feature in the famous debate between Heinrich von Sybel and Julius Ficker"
+    },
+    {
+     "source": "Julius Ficker",
+     "predicate": "left out of his debate",
+     "category": "creation",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "he does not feature in the famous debate between Heinrich von Sybel and Julius Ficker"
+    }
+   ]
+  }
+ ]
+}

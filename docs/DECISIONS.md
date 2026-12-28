@@ -29,6 +29,58 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 25. **Season 11 was made like seasons 6, 7, 9 and 10.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 35 episodes. Points 18 to 20 apply, with the notes in `seasons/11/notes/`.
 26. **An empty entry under `dates` in `overrides.json` means "no year".** Entries without a year borrow the years of the events they are linked to, which would date a modern historian to the war he wrote about. The empty entry now also stops that borrowing.
 27. **Season 5 was made like seasons 6, 7, 9, 10 and 11.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 14 episodes. Points 18 to 20 apply, with the notes in `seasons/05/notes/`.
+28. **Season 4 was made like seasons 5, 6, 7, 9, 10 and 11.** The paid model service had refused every test call for these seasons for lack of credit, so Perplexity Computer read all 24 episodes. Points 18 to 20 apply, with the notes in `seasons/04/notes/`.
+
+## Judgements in season 4
+
+All 24 episodes were uploaded to the website again in January 2026, in the same folder as episodes from other seasons. The website's season 4 category holds exactly episodes 70 to 93, and only those were read. The title is the website's own. In episode 93 the podcast calls the same series season 3.
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 71 | Frederick of Swabia died in early 1192 | 1191 |
+| 72, 73, 74 | siege of Naples in 1192 | 1191 |
+| 73 | "Folignano" | Foligno |
+| 75 | election and coronation at Mainz in November 1212 | December 1212, shown as 1212 |
+| 78 | Jerusalem Christian until 1241 | 1244, as in 88 |
+| 79 | the last Hauteville king died in 1190 | 1189 |
+| 79 | fleet to Damietta in 1225 | 1221 |
+| 82 | statute for the princes in 1232 | 1231, as in 81 |
+| 83 | Conrad IV born in 1227 | 1228 |
+| 83 | "Johann von Morra" | Henry of Morra |
+| 84 | "Sultan Al Malik", "Ibn Saib" | Al-Kamil, Ibn Sab'in |
+| 87 | coronation in Jerusalem in 1228 | 1229 |
+| 88 | "Goffredo of Santa Sabina" | Pope Celestine IV |
+| 89 | "Rainald of Viterbo" | Rainier of Viterbo |
+| 90 | the Guelphs run at Fossalta | the imperial side |
+| 92 | "Cadulus" | Cadalus of Parma |
+| 93 | "Norbert Cantor" | Norman Cantor |
+
+Two statements were withdrawn by the podcast itself and follow the correction: Pisa did not join the alliance of Genoa and Venice (86, corrected in 87), and Conrad IV was 22, not in his thirties (90, corrected in 91).
+
+Not recorded, because the statement cannot be right as told: Verona as a member of the Lombard League while Ezzelino ruled it (85), the year 1176 for Alessandria (85), the Hundred Years' War starting under Philip IV (92) and Goethe's Italian journey in the 1790s (93, it was 1786 to 1788).
+
+Conflicts and open points:
+
+- Henry the Lion's oath to stay away runs until 1192 (70) or 1193 (71).
+- Frederick II was born on 26 December (71, 76) or Christmas Day (72). The graph only holds the year, 1194.
+- Innocent III was 38 (75) or 37 (77) when elected. No birth year was calculated from this.
+- Episode 85 lists 12 cities of the Lombard League, 86 counts 13.
+- The coronation of 1220 is called the last in Rome for 150 years (77). This was not recorded.
+- The pretender in 73 is called Jordan and William the Monk. Both names are on one entry.
+- Thomas of Aquino, count of Acerra, is called the father of Thomas Aquinas (79). The relation is worded that way; history books give another member of the family.
+- "King Peter of Aragon" in Frederick's tomb (83) is a separate entry.
+- Legends, rumours and accusations are worded as such: Constance giving birth in a tent, the plot of 1194, the Assassins, experiments on people reported by Salimbene, the blood libel, the marriage to Bianca Lancia on her deathbed, the pope's part in the plot of 1246, the murder charges against John the Moor and Enzo's escape in a barrel.
+- Views of historians are worded as views: Hartmut Jericke on the offer of vassalage (72), and Kantorowicz on the boy roaming Palermo (76).
+- Modern historians and some chroniclers have no year unless the podcast gives one.
+
+Some years are calculated from ages in the podcast: the births of Isabella of England (1214) and Otto the Child (1204), and the death of Enzo (1271).
+
+Some names and years are not in the transcripts and were supplied from general knowledge:
+
+- Names: Leopold V and VI of Austria, Conrad of Urslingen, Sibylla of Acerra, Peace of Constance, Siegfried II of Eppstein, Berard of Castagna, Pelagius, Gerold of Lausanne, Treaty of Jaffa, Frederick of Isenberg, Jacopo Tiepolo, Gregory of Montelongo, John III Doukas Vatatzes, James of Palestrina, Adelasia of Torres, Wenceslaus I, Walter IV of Brienne, Baldwin II, Elisabeth of Brunswick, Helena of Epirus, Margaret II of Flanders, Edmund Crouchback, Frederick I of Baden, Michael VIII, and descriptive names for events.
+- Years: Sutri 1046, Kaiserswerth 1062, Mantua 1064, Dictatus Papae 1075, coronation mantle 1133, Roncaglia 1158, Albigensian Crusade 1209 to 1229, University of Naples 1224, end of the war in Sicily 1231, Decretals 1234, election of Heinrich Raspe 1246, birth of Conradin 1252, Interregnum 1254 to 1273, Provisions of Oxford 1258, coronation of Manfred 1258, end of Ezzelino 1259, Second Barons' War 1264 to 1267, Rudolf in Austria 1276, Avignon 1309 to 1377, Black Death 1347 to 1353, and the years of the popes in 92.
 
 ## Judgements in season 5
 
@@ -301,6 +353,18 @@ As for the other seasons read this way, this is Perplexity Computer checking its
 | Episodes covered | 95 to 108 only, 14 of 14 |
 | 60 random relations read against the transcripts | all supported |
 | Years of all relations compared with the dates of the people and events they link | 3 dates corrected, 9 borrowed years removed |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 4
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| Episodes covered | 70 to 93 only, 24 of 24 |
+| 60 random relations read against the transcripts | all supported, one year corrected |
+| Years of all relations compared with the dates of the people and events they link | reviewed, 8 entries set to "no year" |
 | Entities and relations missed | not measured, no test set |
 
 As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
