@@ -1,0 +1,62 @@
+# Data model
+
+`data/graph/hotg-graph.json` follows JSON Graph Format v2: `graph.nodes` is an object keyed by id, `graph.edges` is a list, and project fields sit under `metadata`.
+
+## Graph
+
+`graph.metadata.seasons` lists each season with its title and episodes (number, title, URL, publication date).
+
+## Nodes
+
+The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same when seasons are added.
+
+| Field in `metadata` | Meaning |
+|---|---|
+| `type` | PERSON, ORGANIZATION, LOCATION, EVENT or ARTIFACT |
+| `description` | The most detailed extracted note |
+| `notes` | Every extracted note with its episode |
+| `aliases` | Other names used in the podcast |
+| `dates` | See below |
+| `appearances` | List of `season`, `episode` and `source`: `extracted` (found by the model) or `text_match` (an unambiguous name found in the transcript) |
+| `mentions` | Number of sections in which the model extracted the entity |
+| `connections` | Number of distinct linked entities |
+| `x`, `y` | Layout position |
+
+### Dates
+
+All dates are whole years. `birth` and `death` are used for people, `start` and `end` for every type. Unknown values are `null`. `display` is the text shown to readers, and `calculated` lists years worked out from wording such as "ten years later".
+
+| `basis` | Meaning |
+|---|---|
+| `lifespan` | Birth and death are known |
+| `partial_lifespan` | Only one of them is known |
+| `appears` | Person: the years in which they appear in the story |
+| `event` | Event: the year or years it took place |
+| `narrative` | Other types: the years in which they appear in the story |
+| `inferred_from_events` | Estimated from linked events, shown with "c." |
+| `unknown` | The transcripts give no year |
+
+## Edges
+
+| Field | Meaning |
+|---|---|
+| `source`, `target` | Node ids |
+| `relation` | Short past-tense phrase, for example "was parent of" |
+| `directed` | False for symmetric relations such as marriage |
+| `metadata.category` | family, rule_and_office, conflict, alliance_and_politics, church, participation, place, membership, creation or other |
+| `metadata.start_year`, `end_year` | Years of the relation, if stated |
+| `metadata.evidence` | List of `season`, `episode`, `paragraph` and verbatim `quote` |
+
+## Corrections in `config/overrides.json`
+
+Mention corrections come first, then split, merge, rename and drop, in that order.
+
+| Key | Use |
+|---|---|
+| `mention` | One name means someone else in one episode |
+| `split` | Take names out of a wrong merge |
+| `merge` | Join entities that are the same |
+| `rename` | Change the display name |
+| `drop` | Remove an entity |
+| `drop_relations` | Remove a wrong relation |
+| `dates` | Set or clear dates |

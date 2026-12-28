@@ -1,0 +1,2681 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 138,
+ "title": "The Holy Roman Empire from 919 - 1250",
+ "url": "https://historyofthegermans.com/2024/02/hre-919-12150/",
+ "published": "2024-02-29",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire",
+      "the Empire"
+     ],
+     "type": "LOCATION",
+     "description": "The medieval empire of the Ottonians, Salians and Hohenstaufen, called the Holy Roman Empire by 1250 and made up of three kingdoms.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Carolingian ruler who conquered and converted the pagan Saxons in the late 8th century and ousted the last Lombard king.",
+     "dates": []
+    },
+    {
+     "name": "Saxony",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy of the German kingdom, conquered by Charlemagne and incorporated into the empire.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who believed he could grant the Teutonic Knights the lands of the pagan Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Military order granted the lands of the pagan Prussians by Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [
+      "pagan Prussians"
+     ],
+     "type": "LOCATION",
+     "description": "Pagan land far from the empire, separated by Poland, which Frederick II claimed he could grant to the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa",
+      "emperor Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whom the king of Armenia wanted to be crowned by, and who was crowned in Aachen, Monza, Arles and Rome.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Armenia",
+     "aliases": [
+      "king of Armenia"
+     ],
+     "type": "LOCATION",
+     "description": "Distant kingdom whose king wanted to be crowned by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Regnum Teutonicum",
+     "aliases": [
+      "the German Kingdom",
+      "German kingdom"
+     ],
+     "type": "LOCATION",
+     "description": "The German Kingdom, emerged from the East Francian sub-kingdom, comprising Franconia, Swabia, Bavaria, Saxony and later Lothringia.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy within the German kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy within the German kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy within the German kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Lothringia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region including the modern Netherlands, parts of Belgium, Luxemburg and eastern France, added to the German kingdom by Henry the Fowler.",
+     "dates": []
+    },
+    {
+     "name": "Henry I the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who added Lothringia to the German kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Elbe",
+     "aliases": [
+      "Elbe river"
+     ],
+     "type": "LOCATION",
+     "description": "River that originally marked the eastern end of the German kingdom.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern kingdom initially in vassalage to the emperor that escaped subordination in the 11th century by winning a war against Henry II.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern kingdom, roughly modern Czechia, that remained part of the empire; its ruler became one of the seven Electors.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern kingdom that escaped imperial vassalage in the 11th century by submitting to the pope.",
+     "dates": []
+    },
+    {
+     "name": "Henry II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who lost a war against Poland and whose reign was a brief interlude in which the emperor was not king of Italy.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Italy",
+     "aliases": [
+      "Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Originally the Lombard kingdom of Northern Italy, held by Charlemagne's descendants and then by the emperors.",
+     "dates": []
+    },
+    {
+     "name": "Lombards",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "People who had conquered Northern Italy from the Alpine passes to Rome and whose last king Charlemagne ousted.",
+     "dates": []
+    },
+    {
+     "name": "Otto I the Great",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who removed the last separate Italian king, after which the emperor was king of Italy.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Decentralized set of kingdoms and counties including Franche Comte, Western Switzerland, Rhone Valley and Provence; the last to join the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1030,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Konrad II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor under whom Burgundy joined the empire in the 1030s.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the King of the Romans was crowned and where Barbarossa was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Monza",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Barbarossa was crowned king of Italy.",
+     "dates": []
+    },
+    {
+     "name": "Arles",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Barbarossa was crowned for Burgundy.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City where the king of the Romans had to be crowned emperor by the Pope.",
+     "dates": []
+    },
+    {
+     "name": "Otto III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor thrown out of Rome in 1002.",
+     "dates": []
+    },
+    {
+     "name": "Expulsion of Otto III from Rome (1002)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Otto III was thrown out of the Holy City, after which no king of the Romans or emperor had real power in Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Napoleon",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Later ruler who resurrected the concept of King of Rome for his son.",
+     "dates": []
+    },
+    {
+     "name": "Goslar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where mining started in the 10th century, yielding silver for coins.",
+     "dates": []
+    },
+    {
+     "name": "Ore Mountains",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Mountains between Bohemia and Saxony with large silver and copper reserves found about 100 years after Goslar.",
+     "dates": []
+    },
+    {
+     "name": "Joachimsthal",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian mine that gave us the word Thaler, later Dollar.",
+     "dates": []
+    },
+    {
+     "name": "Falun",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Site of great Swedish deposits where German miners developed pits.",
+     "dates": []
+    },
+    {
+     "name": "Prince-Electors",
+     "aliases": [
+      "seven Electors",
+      "Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seven princes who elected the king; Bohemia's ruler became one.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charlemagne",
+     "predicate": "conquered and incorporated into the empire",
+     "category": "conflict",
+     "target": "Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "conquer and convert the pagan Saxons in the late 8th century and then incorporate Saxony into the empire"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "believed he could grant lands of Prussia to",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Frederick II believed he could grant the Teutonic Knights the lands of the pagan Prussians"
+    },
+    {
+     "source": "Kingdom of Armenia",
+     "predicate": "wanted its king to be crowned by",
+     "category": "alliance_and_politics",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "when the king of Armenia wanted to be crowned by emperor Barbarossa"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "added to the German kingdom",
+     "category": "rule_and_office",
+     "target": "Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Henry the Fowler added Lothringia"
+    },
+    {
+     "source": "Regnum Teutonicum",
+     "predicate": "included the duchy of",
+     "category": "place",
+     "target": "Duchy of Franconia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "comprising the duchies of Franconia, Swabia, Bavaria and Saxony"
+    },
+    {
+     "source": "Regnum Teutonicum",
+     "predicate": "included the duchy of",
+     "category": "place",
+     "target": "Duchy of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "comprising the duchies of Franconia, Swabia, Bavaria and Saxony"
+    },
+    {
+     "source": "Regnum Teutonicum",
+     "predicate": "included the duchy of",
+     "category": "place",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "comprising the duchies of Franconia, Swabia, Bavaria and Saxony"
+    },
+    {
+     "source": "Regnum Teutonicum",
+     "predicate": "included the duchy of",
+     "category": "place",
+     "target": "Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "comprising the duchies of Franconia, Swabia, Bavaria and Saxony"
+    },
+    {
+     "source": "Regnum Teutonicum",
+     "predicate": "included",
+     "category": "place",
+     "target": "Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Henry the Fowler added Lothringia"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "won a war against",
+     "category": "conflict",
+     "target": "Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Poland by refusing vassalage and winning a war against Henry II"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "escaped vassalage by submitting to the pope",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Hungary by submitting under the direct overlordship of the pope"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "remained part of",
+     "category": "membership",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Only Bohemia, roughly modern-day Czechia, remained part of the empire"
+    },
+    {
+     "source": "Kingdom of Bohemia",
+     "predicate": "had a ruler who became one of",
+     "category": "membership",
+     "target": "Prince-Electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "its ruler even became one of the seven Electors"
+    },
+    {
+     "source": "Lombards",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kingdom of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "originally the kingdom of the Lombards who had conquered Northern Italy"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "ousted the last king of",
+     "category": "conflict",
+     "target": "Lombards",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Charlemagne had ousted the last of the Lombard kings"
+    },
+    {
+     "source": "Otto I the Great",
+     "predicate": "removed the last separate king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Otto the Great removed the last of that line"
+    },
+    {
+     "source": "Konrad II",
+     "predicate": "brought into the empire",
+     "category": "rule_and_office",
+     "target": "Kingdom of Burgundy",
+     "start_year": 1030,
+     "end_year": 1039,
+     "paragraph": 12,
+     "evidence": "Burgundy was the last kingdom to join the empire in the 1030s under Konrad II"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Barbarossa who got crowned in Aachen, Monza and Arles as well as in Rome"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Monza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Barbarossa who got crowned in Aachen, Monza and Arles as well as in Rome"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Arles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Barbarossa who got crowned in Aachen, Monza and Arles as well as in Rome"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Barbarossa who got crowned in Aachen, Monza and Arles as well as in Rome"
+    },
+    {
+     "source": "Otto III",
+     "predicate": "was expelled in",
+     "category": "participation",
+     "target": "Expulsion of Otto III from Rome (1002)",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 14,
+     "evidence": "Otto III had been thrown out of the Holy City in 1002"
+    },
+    {
+     "source": "Expulsion of Otto III from Rome (1002)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 14,
+     "evidence": "Otto III had been thrown out of the Holy City in 1002"
+    },
+    {
+     "source": "Goslar",
+     "predicate": "was the site of mining that began in the 10th century",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Mining started in the 10th century near Goslar and its silver allowed for the minting of coins"
+    },
+    {
+     "source": "Joachimsthal",
+     "predicate": "was located in the Ore Mountains region of",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Famously the mine at Joachimsthal in Bohemia gave us the word Thaler"
+    },
+    {
+     "source": "Ore Mountains",
+     "predicate": "lay between Bohemia and",
+     "category": "place",
+     "target": "Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Ore Mountains between Bohemia and Saxony"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic league"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Trading league that brought scale to the trade in furs and beeswax from Novgorod and then to the salted and dried fish trade.",
+     "dates": []
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Source of furs and beeswax traded by the Hanseatic League.",
+     "dates": []
+    },
+    {
+     "name": "Via Regia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "East-West trade route connecting Smolensk, Kyiv and Moscow with Leipzig and Nürnberg via Krakow and Breslau.",
+     "dates": []
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western end of the Via Regia trade route.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City linked by the Via Regia to Eastern European cities.",
+     "dates": []
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose great trading centers, Bruges and Ghent, were sustained by trade in grain, wood and ash.",
+     "dates": []
+    },
+    {
+     "name": "Ottonian dynasty",
+     "aliases": [
+      "Ottonians",
+      "Ottonian kings and emperors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of kings and emperors who took over in the 10th century and used clerics in their chancellery.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 901,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Salian dynasty",
+     "aliases": [
+      "early Salians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that, like the Ottonians, used clerics in its chancellery.",
+     "dates": []
+    },
+    {
+     "name": "Otto I",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ottonian emperor, the first of those who could appoint the pope.",
+     "dates": []
+    },
+    {
+     "name": "Henry III",
+     "aliases": [
+      "Emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Salian emperor who deposed three popes in 1046 and replaced them with German prelates.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Gregory VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Reform pope who claimed the pope was head of all Christendom and could depose any monarch, even an emperor.",
+     "dates": []
+    },
+    {
+     "name": "Leo IX",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "German pope installed by Henry III who initiated the first set of papal reforms.",
+     "dates": []
+    },
+    {
+     "name": "Reform papacy",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Top-down movement that altered the role of the pope as vicar of Christ.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "college of cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body established through the reforms to elect the pope.",
+     "dates": []
+    },
+    {
+     "name": "Cluniacs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Monastic order that sought an austere, apostolic lifestyle.",
+     "dates": []
+    },
+    {
+     "name": "Cistercians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Monastic order that sought an austere, apostolic lifestyle.",
+     "dates": []
+    },
+    {
+     "name": "Franciscans",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Monastic order that sought an austere, apostolic lifestyle.",
+     "dates": []
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Conflict between pope and emperor over who could invest bishops and abbots, and over superiority.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "1122 compromise: bishops and abbots invested with spiritual authority by the pope and secular authority by the emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1122,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire",
+      "medieval empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire stretching from Rome to Hamburg, administered largely through bishops.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Medieval monarchy where church and monarch reconciled after a similar compromise.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Medieval monarchy where church and monarch reconciled after a similar compromise.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hanseatic League",
+     "predicate": "brought scale to the fur and beeswax trade from",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "brought scale to the trade in furs and beeswax from Novgorod"
+    },
+    {
+     "source": "Via Regia",
+     "predicate": "connected to",
+     "category": "place",
+     "target": "Leipzig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "connected Smolensk, Kyiv and Moscow with Leipzig and Nürnberg"
+    },
+    {
+     "source": "Via Regia",
+     "predicate": "connected to",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "connected Smolensk, Kyiv and Moscow with Leipzig and Nürnberg"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "administration of an empire that stretched from Rome to Hamburg and from Magdeburg to Lyon required letters"
+    },
+    {
+     "source": "Otto I",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Ottonian dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "From Otto I until Henry III the emperors could appoint the pope"
+    },
+    {
+     "source": "Henry III",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Salian dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "The Ottonians and later the early Salians were very happy to use clerics in their chancellery"
+    },
+    {
+     "source": "Henry III",
+     "predicate": "appointed Leo IX as pope",
+     "category": "church",
+     "target": "Leo IX",
+     "start_year": 1046,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "He replaced them with a sequence of German prelates, one of whom, Leo IX initiated"
+    },
+    {
+     "source": "Leo IX",
+     "predicate": "initiated reforms of",
+     "category": "church",
+     "target": "Reform papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Leo IX initiated a first set of reforms that were then pushed further by his successors"
+    },
+    {
+     "source": "Gregory VII",
+     "predicate": "was a leading figure of",
+     "category": "church",
+     "target": "Reform papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Usually focused on Gregory VII but starting much earlier and persisting well beyond his time in office"
+    },
+    {
+     "source": "Reform papacy",
+     "predicate": "established",
+     "category": "creation",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "a college of cardinals was established to elect the pope"
+    },
+    {
+     "source": "Gregory VII",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Investiture Controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Gregory VII and his successors took the view that the pope is the head of all Christendom"
+    },
+    {
+     "source": "Investiture Controversy",
+     "predicate": "was ended in theory by",
+     "category": "conflict",
+     "target": "Concordat of Worms",
+     "start_year": 1122,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The Concordat of Worms from 1122 is supposed to have put this conflict to bed."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who came to the throne in 1039, during whose reign the first structural conflict with high aristocrats began.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1039,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [
+      "Henry IV’s"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who fought the Saxon aristocrats and Pope Gregory VII, did penance at Canossa, and was later deposed by his son Henry V.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fowler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Began his rule in 919 as a first amongst equals, father of Otto the Great.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 919,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Henry the Fowler who took a more elevated position by sitting on Charlemagne's throne in Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the throne of Charlemagne stood.",
+     "dates": []
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Unfree men trained as fighters or administrators, used by the emperors from the 1050s to build castles and control local aristocrats.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1050,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Site of valuable silver mines around which the emperors secured an imperial territory.",
+     "dates": []
+    },
+    {
+     "name": "Otto von Northeim",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Leader of the Saxon aristocrats who said the ruler had become a tyrant.",
+     "dates": []
+    },
+    {
+     "name": "Saxony",
+     "aliases": [
+      "Saxon"
+     ],
+     "type": "LOCATION",
+     "description": "Northern German region whose aristocrats rebelled against the emperor and which became a powerful principality.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Hildebrand",
+      "Gregor VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who excommunicated and deposed Henry IV in the investiture conflict over the bishop of Milan.",
+     "dates": []
+    },
+    {
+     "name": "Canossa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle where Henry IV intercepted Gregory VII and did penance for three days in the snow.",
+     "dates": []
+    },
+    {
+     "name": "Penance at Canossa",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Henry IV's journey and three-day penance in the snow that forced Gregory VII to lift the ban.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Large Lombard city, whose bishop's appointment triggered the conflict, destroyed by Barbarossa in 1162 and later rebuilt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Henry V",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Henry IV who deposed his father and stabilized the situation; died without a male heir.",
+     "dates": []
+    },
+    {
+     "name": "Lothar III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Successor of Henry V who had to fight Frederick and Konrad of Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Frederick von Hohenstaufen",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen who felt cheated of the throne and fought Lothar III; father of Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Konrad of Hohenstaufen",
+     "aliases": [
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen who fought Lothar III and then became king of the Romans, fighting the Welfs.",
+     "dates": []
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Lothar III's heirs, in constant war with Konrad of Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Frederick I, Barbarossa",
+      "Barbarossa",
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "King who took the throne in 1152, settled the civil war and campaigned in Italy, making peace in 1177 after Legnano.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1152,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Judith of Welf",
+     "aliases": [
+      "Judith"
+     ],
+     "type": "PERSON",
+     "description": "Member of the house of Welf and mother of Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Territory granted new ducal prerogatives by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Meranien",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory granted new ducal prerogatives by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Zähringen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory granted new ducal prerogatives by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land of powerful cities where Barbarossa tried to create his own power base.",
+     "dates": []
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Alliance of Italian cities formed to oust Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who fled to Benevento when Barbarossa captured Rome and later made peace in 1177.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City captured by Barbarossa's army in 1167.",
+     "dates": []
+    },
+    {
+     "name": "Capture of Rome (1167)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Barbarossa's army captured Rome on July 24th, 1167 after a brutal fight in which St. Peter was set alight.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Benevento",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which Pope Alexander III fled.",
+     "dates": []
+    },
+    {
+     "name": "Rainald von Dassel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chancellor of Barbarossa and archbishop of Cologne who died of dysentery in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Legnano (1176)",
+     "aliases": [
+      "Legnano"
+     ],
+     "type": "EVENT",
+     "description": "Final defeat of Barbarossa by the Lombard League.",
+     "dates": []
+    },
+    {
+     "name": "Peace of 1177",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peace Barbarossa had to make with the pope and the Lombard cities after Legnano.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1177,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "Countess Matilda's inheritance",
+     "aliases": [
+      "inheritance of the great countess Matilda"
+     ],
+     "type": "ARTIFACT",
+     "description": "Inheritance comprising Tuscany and chunks of Emilia Romagna, disputed between pope and emperor.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto the Great",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "already his son Otto the Great had assumed a more elevated position"
+    },
+    {
+     "source": "Otto the Great",
+     "predicate": "sat on the throne of Charlemagne in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "when he sat himself down on the throne of Charlemagne in Aachen"
+    },
+    {
+     "source": "Henry III",
+     "predicate": "came to the throne in",
+     "category": "rule_and_office",
+     "target": "Henry III",
+     "start_year": 1039,
+     "end_year": 1039,
+     "paragraph": 41,
+     "evidence": "When Henry III comes to the throne in 1039"
+    },
+    {
+     "source": "Otto von Northeim",
+     "predicate": "led the rebellion of",
+     "category": "conflict",
+     "target": "Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Saxon aristocrats. They felt, as their leader Otto von Northeim said"
+    },
+    {
+     "source": "Otto von Northeim",
+     "predicate": "accused of tyranny",
+     "category": "conflict",
+     "target": "Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the ruler had moved from being a king to being a tyrant"
+    },
+    {
+     "source": "Ministeriales",
+     "predicate": "were used to secure territory around",
+     "category": "place",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "their use in securing an imperial territory around the unimaginably valuable silver mines of Goslar"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "excommunicated and deposed",
+     "category": "church",
+     "target": "Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Pope Gregory VII responded by excommunicating and deposing Henry IV."
+    },
+    {
+     "source": "Henry IV",
+     "predicate": "did penance at",
+     "category": "participation",
+     "target": "Penance at Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "did penance for three days in the snow, thereby forcing the pope to forgive him"
+    },
+    {
+     "source": "Penance at Canossa",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Henry IV’s famous journey to the castle of Canossa"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Penance at Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "where he intercepted Gregory VII, did penance for three days in the snow"
+    },
+    {
+     "source": "Henry V",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "finally deposed by his son Henry V"
+    },
+    {
+     "source": "Lothar III",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Konrad of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Lothar III had to fight with Frederick and Konrad of Hohenstaufen"
+    },
+    {
+     "source": "Lothar III",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Frederick von Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Lothar III had to fight with Frederick and Konrad of Hohenstaufen"
+    },
+    {
+     "source": "Konrad of Hohenstaufen",
+     "predicate": "fought a constant war with",
+     "category": "conflict",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "in a constant war with Lothar’s heirs, the house of Welf"
+    },
+    {
+     "source": "Frederick von Hohenstaufen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "a son of Frederick von Hohenstaufen and of Judith, from the house of Welf"
+    },
+    {
+     "source": "Judith of Welf",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "a son of Frederick von Hohenstaufen and of Judith, from the house of Welf"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "granted ducal prerogatives to",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "granting new ducal prerogatives to Austria, Meranien and Zähringen"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "granted ducal prerogatives to",
+     "category": "rule_and_office",
+     "target": "Meranien",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "granting new ducal prerogatives to Austria, Meranien and Zähringen"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "granted ducal prerogatives to",
+     "category": "rule_and_office",
+     "target": "Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "granting new ducal prerogatives to Austria, Meranien and Zähringen"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 57,
+     "evidence": "He took and destroyed the largest of the Lombard cities, if not the largest and richest city in Europe, Milan in 1162."
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "was formed to oust",
+     "category": "conflict",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "formed the Lombard League with the explicit aim to oust the invader"
+    },
+    {
+     "source": "Pope Alexander III",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Lombard League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The Lombard cities found strong support from their neighbor further south, the pope."
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Capture of Rome (1167)",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 60,
+     "evidence": "On July 24th , 1167 his army captured Rome after a brutal fight"
+    },
+    {
+     "source": "Capture of Rome (1167)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 60,
+     "evidence": "his army captured Rome after a brutal fight during which St. Peter was set alight"
+    },
+    {
+     "source": "Pope Alexander III",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Benevento",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 60,
+     "evidence": "The pope had fled to Benevento"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "died of dysentery in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 60,
+     "evidence": "the great chancellor of Barbarossa and archbishop of Cologne, Rainald von Dassel, perished"
+    },
+    {
+     "source": "Rainald von Dassel",
+     "predicate": "served as chancellor to",
+     "category": "rule_and_office",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "the great chancellor of Barbarossa and archbishop of Cologne, Rainald von Dassel"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Legnano (1176)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "in 1177 after the final defeat in Legnano"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "made peace with the pope and Lombard cities in",
+     "category": "participation",
+     "target": "Peace of 1177",
+     "start_year": 1177,
+     "end_year": 1177,
+     "paragraph": 61,
+     "evidence": "in 1177 after the final defeat in Legnano he had to make peace with the pope"
+    },
+    {
+     "source": "Pope Alexander III",
+     "predicate": "disputed with the emperor over",
+     "category": "conflict",
+     "target": "Countess Matilda's inheritance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "pope and emperor had a longstanding dispute over the inheritance of the great countess Matilda"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who built up a family power base in Germany after losing the battle for Italy.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "the Lion",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Welf duke of Saxony and Bavaria, the largest landowner in the empire, who lost his lands after conflict with his vassals.",
+     "dates": []
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Noble dynasty of Henry the Lion and Otto IV.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that received Bavaria after Henry the Lion's fall.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that received Westphalia from Henry the Lion's lands.",
+     "dates": []
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that received the eastern part of Henry the Lion's lands.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Henry the Lion, then given to the Wittelsbach.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Henry the Lion, whose lands were divided up.",
+     "dates": []
+    },
+    {
+     "name": "Westphalia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Part of Henry the Lion's lands given to the archbishop of Cologne.",
+     "dates": []
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lands around it were all that was left to Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Increasingly important Franconian city included in Barbarossa's dominion.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Rome",
+     "aliases": [
+      "siege of Rome"
+     ],
+     "type": "EVENT",
+     "description": "Siege that caused catastrophic losses among German nobles, leaving counties without successors.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty of Barbarossa, Henry VI, Philipp and Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Barbarossa, emperor who took Sicily through marriage and died aged 32.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1197,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Rich kingdom comprising most of Southern Italy, which surrounded the papal lands.",
+     "dates": []
+    },
+    {
+     "name": "Richard Lionheart",
+     "aliases": [
+      "king Richard Lionheart"
+     ],
+     "type": "PERSON",
+     "description": "King of England whose ransom funded Henry VI's Sicilian campaign.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "Frederick",
+      "young Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry VI, born 1194, king of Sicily and later emperor who issued the Mainzer Landfrieden.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1194,
+       "end_year": 1194
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "pope"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The papal office, surrounded by imperial-controlled lands and hostile to the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Agreement whose implementation was disputed between pope and emperor.",
+     "dates": []
+    },
+    {
+     "name": "Philipp of Swabia",
+     "aliases": [
+      "Philipp"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia and brother of Henry VI, who became king of the Romans and was assassinated in 1208.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1208,
+       "end_year": 1208
+      }
+     ]
+    },
+    {
+     "name": "Otto IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Welf son of Henry the Lion, papal-backed king and emperor, later excommunicated and deposed.",
+     "dates": []
+    },
+    {
+     "name": "Palermo",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Sicily, entered by Henry VI in 1193.",
+     "dates": []
+    },
+    {
+     "name": "Civil war between Philipp of Swabia and Otto IV",
+     "aliases": [
+      "civil war"
+     ],
+     "type": "EVENT",
+     "description": "Conflict between rival kings during which royal privileges were handed out to princes.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who sent young Frederick north to depose Otto IV.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Bouvines",
+     "aliases": [
+      "battle of Bouvines"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Otto IV was defeated, without Frederick participating.",
+     "dates": []
+    },
+    {
+     "name": "Holy Land",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "Crusader region, with Jerusalem gained by Frederick II through negotiation.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Otto IV was crowned emperor and which Frederick II threatened.",
+     "dates": []
+    },
+    {
+     "name": "Henry (VII)",
+     "aliases": [
+      "Henry",
+      "his son Henry"
+     ],
+     "type": "PERSON",
+     "description": "Son of Frederick II, made king of the Romans at age 9, who rebelled against his father.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry was crowned king.",
+     "dates": []
+    },
+    {
+     "name": "Engelbert of Cologne",
+     "aliases": [
+      "archbishop Engelbert of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Cologne who educated young King Henry.",
+     "dates": []
+    },
+    {
+     "name": "Louis of Bavaria",
+     "aliases": [
+      "duke Louis of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria who educated King Henry after Engelbert.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "1235 document in Latin and German defining the status of princes and framework for peace in the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Germany",
+     "aliases": [
+      "Regnum Teutonicum"
+     ],
+     "type": "LOCATION",
+     "description": "The kingdom north of the Alps, secondary in importance to Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The empire whose constitution was formalised in the Mainzer Landfrieden.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "acquired lands in",
+     "category": "rule_and_office",
+     "target": "Kingdom of Germany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Barbarossa began gathering his own territory in the German kingdom"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "including large parts of Franconia including the increasingly important city of Nürnberg"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Henry the Lion from the House of Welf, duke of Saxony and duke of Bavaria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "duke of Saxony and duke of Bavaria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Henry the Lion from the House of Welf"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Bavaria went to the Wittelsbach"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Westphalia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Westphalia to the archbishop of Cologne"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "received the eastern part of the lands of",
+     "category": "rule_and_office",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the eastern part of his lands to the Ascanians"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was left with lands around",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Only the lands around Brunswick were left to the Lion, who was also exiled."
+    },
+    {
+     "source": "Henry VI",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Frederick I Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Barbarossa’s son, Henry VI had married the aunt of the king of Sicily"
+    },
+    {
+     "source": "Henry VI",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick II",
+     "start_year": 1194,
+     "end_year": 1194,
+     "paragraph": 66,
+     "evidence": "the superannuated empress gave birth to a son, Frederick, in 1194"
+    },
+    {
+     "source": "Richard Lionheart",
+     "predicate": "paid ransom to",
+     "category": "conflict",
+     "target": "Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Henry VI used the ransom king Richard Lionheart had to pay him for his release"
+    },
+    {
+     "source": "Henry VI",
+     "predicate": "marched into",
+     "category": "conflict",
+     "target": "Palermo",
+     "start_year": 1193,
+     "end_year": 1193,
+     "paragraph": 69,
+     "evidence": "from the day Henry VI marched into Palermo in 1193"
+    },
+    {
+     "source": "Henry VI",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": 1193,
+     "end_year": 1193,
+     "paragraph": 66,
+     "evidence": "to fund a campaign to gain his wife’s inheritance"
+    },
+    {
+     "source": "Philipp of Swabia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Henry VI’ brother, Philipp, duke of Swabia"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "the son of Henry the Lion, Otto IV who enjoys papal backing"
+    },
+    {
+     "source": "Philipp of Swabia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war between Philipp of Swabia and Otto IV",
+     "start_year": null,
+     "end_year": 1208,
+     "paragraph": 70,
+     "evidence": "Another civil war follows during which both pretenders hand over royal privileges"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Civil war between Philipp of Swabia and Otto IV",
+     "start_year": null,
+     "end_year": 1208,
+     "paragraph": 70,
+     "evidence": "Another civil war follows during which both pretenders hand over royal privileges"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "backed",
+     "category": "alliance_and_politics",
+     "target": "Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Otto IV who enjoys papal backing"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "was crowned emperor in",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "was even crowned emperor in Rome"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Otto IV decided to go after Sicily"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Otto IV is excommunicated and runs back to Germany"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "sent north to depose Otto IV",
+     "category": "alliance_and_politics",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Pope Innocent III sends young Frederick, the son of Henry VI"
+    },
+    {
+     "source": "Otto IV",
+     "predicate": "was defeated at",
+     "category": "conflict",
+     "target": "Battle of Bouvines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "thanks to the battle of Bouvines he did not even participate in, Otto IV is ousted"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "became emperor after the ousting of",
+     "category": "rule_and_office",
+     "target": "Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Otto IV is ousted and Frederick becomes Frederick II, emperor"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "the pope had already lost patience and excommunicated him"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "gained by negotiation",
+     "category": "conflict",
+     "target": "Holy Land",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "Frederick II managed to gain Jerusalem by negotiation, rather than by force"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "after defeating the papal invasion and threatening Rome itself"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "fought Otto IV in",
+     "category": "conflict",
+     "target": "Kingdom of Germany",
+     "start_year": 1212,
+     "end_year": 1220,
+     "paragraph": 77,
+     "evidence": "Frederick II had stayed there from 1212 to 1220 when he fought against Otto IV"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "he had his son Henry elected king of the Romans and crowned in Aachen"
+    },
+    {
+     "source": "Henry (VII)",
+     "predicate": "was crowned at",
+     "category": "rule_and_office",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "elected king of the Romans and crowned in Aachen"
+    },
+    {
+     "source": "Engelbert of Cologne",
+     "predicate": "educated",
+     "category": "other",
+     "target": "Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "was educated by senior German princes, first archbishop Engelbert of Cologne"
+    },
+    {
+     "source": "Louis of Bavaria",
+     "predicate": "educated",
+     "category": "other",
+     "target": "Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "then duke Louis of Bavaria"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Henry (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "Frederick II came up to Germany and defeated his son"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Mainzer Landfrieden",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 80,
+     "evidence": "a document called the Mainzer Landfrieden of 1235, issued in both Latin and German"
+    },
+    {
+     "source": "Mainzer Landfrieden",
+     "predicate": "defined the hierarchy of",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "Under the Mainzer Landfrieden the hierarchy of the empire differentiates between imperial princes and other lords."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [
+      "Mainzer Landfriede",
+      "Mainzer Landfrieden",
+      "this constitution"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial peace law of 1235 that granted princes regalian rights and heritable fiefs and regulated feuds.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1235,
+       "end_year": 1235
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "Frederick",
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who issued the Mainzer Landfrieden, was excommunicated by the pope, and died in 1250.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1250,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [
+      "Konrad IV",
+      "young Konrad IV"
+     ],
+     "type": "PERSON",
+     "description": "Second son of Frederick II, elected King of the Romans, who left for Sicily a year after his father's death.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich (VII)",
+     "aliases": [
+      "His older brother"
+     ],
+     "type": "PERSON",
+     "description": "Older son of Frederick II and predecessor of Konrad IV as king, imprisoned in Puglia where he died by driving his horse down a cliff.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent IV",
+     "aliases": [
+      "Pope Innocent IV"
+     ],
+     "type": "PERSON",
+     "description": "Pope who fled to Lyon and called a council in 1245 to depose Frederick II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1245,
+       "end_year": 1245
+      }
+     ]
+    },
+    {
+     "name": "Council of Lyon (1245)",
+     "aliases": [
+      "church council"
+     ],
+     "type": "EVENT",
+     "description": "Church council called by the pope in 1245 to excommunicate and depose Frederick II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1245,
+       "end_year": 1245
+      }
+     ]
+    },
+    {
+     "name": "Lyon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City technically in the empire but outside imperial reach, where the pope took refuge.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich Raspe",
+     "aliases": [
+      "Heinrich Raspe"
+     ],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia elected anti-king in 1245 at the pope's behest; defeated Konrad IV in a battle.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1245,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory ruled by Heinrich Raspe.",
+     "dates": []
+    },
+    {
+     "name": "Second Lombard League",
+     "aliases": [
+      "Lombard cities",
+      "second Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of Lombard cities reunited against Frederick II, which defeated him at Parma in 1248.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1248,
+       "end_year": 1248
+      }
+     ]
+    },
+    {
+     "name": "Battle of Parma (1248)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Massive defeat inflicted on Frederick II by the Lombard cities before the walls of Parma.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1248,
+       "end_year": 1248
+      }
+     ]
+    },
+    {
+     "name": "Parma",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city before whose walls Frederick II was defeated in 1248.",
+     "dates": []
+    },
+    {
+     "name": "Petrus de Vinea",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Closest advisor of Frederick II, accused of treason, tortured and killed.",
+     "dates": []
+    },
+    {
+     "name": "Konradin",
+     "aliases": [
+      "Konradin"
+     ],
+     "type": "PERSON",
+     "description": "Little son of Konrad IV, last Hohenstaufen north of the Alps, who perished trying to regain Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Realm where Frederick II abolished feuds, Konrad IV went in 1251, and Konradin tried to regain.",
+     "dates": []
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen",
+      "Hohenstaufens"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling dynasty of the empire that the pope sought to destroy.",
+     "dates": []
+    },
+    {
+     "name": "William of Holland",
+     "aliases": [
+      "King William of Holland"
+     ],
+     "type": "PERSON",
+     "description": "King who replaced Heinrich Raspe, focused on growing his own territory and died on a frozen Frisian lake.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso of Castile",
+     "aliases": [
+      "Alfonso of Castile"
+     ],
+     "type": "PERSON",
+     "description": "Spanish king elected king in the empire who never set foot there.",
+     "dates": []
+    },
+    {
+     "name": "Richard of Cornwall",
+     "aliases": [
+      "King Richard of Cornwall",
+      "Richard"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry III of England, elected king, entangled in English politics and died in 1272.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1272,
+       "end_year": 1272
+      }
+     ]
+    },
+    {
+     "name": "Henry III of England",
+     "aliases": [
+      "King Henry III of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England and brother of Richard of Cornwall.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Enormous realm from Rome to Hamburg and Rostock to Arles, in decline after 50 years of neglect.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fowler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Took on the kingdom of East Francia, mentioned as comparison for taking the crown.",
+     "dates": []
+    },
+    {
+     "name": "Interregnum",
+     "aliases": [
+      "Interregnum"
+     ],
+     "type": "EVENT",
+     "description": "The 'time without an emperor' after the Hohenstaufen, topic of next season.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law of 1356 marking the end of the period covered in the coming season.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Imperial princes",
+     "aliases": [
+      "imperial princes",
+      "princes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes of the empire who received regalian rights and heritable fiefs.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Mainzer Landfrieden",
+     "predicate": "granted regalian rights to",
+     "category": "rule_and_office",
+     "target": "Imperial princes",
+     "start_year": 1235,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "imperial princes automatically received the right to exercise the imperial regalia in their fiefs"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "allowed female inheritance of fiefs to",
+     "category": "rule_and_office",
+     "target": "Imperial princes",
+     "start_year": 1235,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "the emperor allowed the princes to pass their fief on to their daughters or even other relatives"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Mainzer Landfrieden",
+     "start_year": 1235,
+     "end_year": 1235,
+     "paragraph": 92,
+     "evidence": "exactly the situation Frederick II had tried to avoid by making all these concessions in 1235"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "had his second son, Konrad IV elected King of the Romans"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Heinrich (VII)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "His older brother and predecessor was led away to prison in Puglia"
+    },
+    {
+     "source": "Konrad IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konradin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "leaving behind his little boy, Konradin as the last representative of the Hohenstaufen"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Lyon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 91,
+     "evidence": "Pope Innocent IV finally left Italy for the safety of Lyon"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "called",
+     "category": "church",
+     "target": "Council of Lyon (1245)",
+     "start_year": 1245,
+     "end_year": 1245,
+     "paragraph": 92,
+     "evidence": "In 1245 the pope called a church council to excommunicate and depose Frederick II."
+    },
+    {
+     "source": "Council of Lyon (1245)",
+     "predicate": "excommunicated and deposed",
+     "category": "church",
+     "target": "Frederick II",
+     "start_year": 1245,
+     "end_year": 1245,
+     "paragraph": 92,
+     "evidence": "called a church council to excommunicate and depose Frederick II"
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "was elected anti-king against",
+     "category": "conflict",
+     "target": "Frederick II",
+     "start_year": 1245,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "some of the Imperial princes elected an anti-king, Heinrich Raspe, the Landgrave of Thuringia"
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "ruled as landgrave",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 92,
+     "evidence": "Heinrich Raspe, the Landgrave of Thuringia"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Parma (1248)",
+     "start_year": 1248,
+     "end_year": 1248,
+     "paragraph": 93,
+     "evidence": "in 1248 inflicted a massive defeat on him before the walls of Parma"
+    },
+    {
+     "source": "Second Lombard League",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick II",
+     "start_year": 1248,
+     "end_year": 1248,
+     "paragraph": 93,
+     "evidence": "in 1248 inflicted a massive defeat on him before the walls of Parma"
+    },
+    {
+     "source": "Battle of Parma (1248)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Parma",
+     "start_year": 1248,
+     "end_year": 1248,
+     "paragraph": 93,
+     "evidence": "inflicted a massive defeat on him before the walls of Parma"
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Konrad IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "Konrad IV too lost a battle against Heinrich Raspe, though that was less decisive."
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "had tortured and killed",
+     "category": "conflict",
+     "target": "Petrus de Vinea",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "had accused his closest advisor Petrus de Vinea of treason, had him tortured and killed"
+    },
+    {
+     "source": "Konrad IV",
+     "predicate": "left for",
+     "category": "place",
+     "target": "Kingdom of Sicily",
+     "start_year": 1251,
+     "end_year": 1251,
+     "paragraph": 94,
+     "evidence": "Konrad IV left for Sicily only a year after his father’s death"
+    },
+    {
+     "source": "Konradin",
+     "predicate": "perished attempting to regain",
+     "category": "conflict",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "perished in his attempt to regain Sicily for his family"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Heinrich Raspe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 95,
+     "evidence": "Heinrich Raspe had been replaced by King William of Holland"
+    },
+    {
+     "source": "Richard of Cornwall",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 95,
+     "evidence": "Richard of Cornwall, brother of King Henry III of England"
+    },
+    {
+     "source": "Pope Innocent IV",
+     "predicate": "sought to destroy",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 94,
+     "evidence": "the pope was hell-bent to have the Hohenstaufens destroyed, root and stem"
+    }
+   ]
+  }
+ ]
+}

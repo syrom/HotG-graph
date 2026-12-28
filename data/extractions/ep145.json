@@ -1,0 +1,1762 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 145,
+ "title": "Episode 145 – How to make Friends and Influence People",
+ "url": "https://historyofthegermans.com/2024/04/the-luxemburgs-gain-bohemia/",
+ "published": "2024-04-18",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry VII of Luxembourg",
+     "aliases": [
+      "Henry",
+      "Henry VII",
+      "count Henry VII of Luxembourg"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxembourg elected King of the Romans in 1308 who sought the imperial crown and a journey to Rome.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1308,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Carolingian emperor, named as Henry's great forebear.",
+     "dates": []
+    },
+    {
+     "name": "Berengar of Friuli",
+     "aliases": [
+      "emperor Berengar of Friuli"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death began the 10th-century interregnum before Otto the Great.",
+     "dates": []
+    },
+    {
+     "name": "Otto the Great",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler crowned emperor in 962, transferring the imperial honour to the German lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Otto the Great (962)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Imperial coronation of Otto the Great ending the 10th-century interregnum.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "John of Salisbury",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Writer quoted as questioning who appointed the Germans judges over the peoples of the earth.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor whose early reign style of consensual rule Henry VII emulates.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that Henry VII's family won as a valuable prize.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archbishops of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop was among the electors at Frankfurt in 1308.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishops of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop took part in the 1308 election.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishops of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop took part in the 1308 election.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector who took part in the 1308 election of Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Margrave of Brandenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral margrave who took part in the 1308 election.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duke of Saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral duke who took part in the 1308 election.",
+     "dates": []
+    },
+    {
+     "name": "Election of Henry VII (1308)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Unanimous election of Henry VII of Luxembourg as King of the Romans by the princes on 27 November 1308.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the election took place in the Dominican monastery.",
+     "dates": []
+    },
+    {
+     "name": "Dominican monastery in Frankfurt",
+     "aliases": [
+      "monastery of the Dominicans in Frankfurt",
+      "Dominican church"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery and church in Frankfurt where Henry was elected and seated on the high altar.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxembourg",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Henry's brother and archbishop of Trier, at whose court an illuminated manuscript of the election scene was made.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "King Adolf von Nassau"
+     ],
+     "type": "PERSON",
+     "description": "Earlier king who disregarded promises made to the electors.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "King Albrecht I von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Earlier king who disregarded promises made to the electors.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Henry VII (1309)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Solemn coronation of Henry VII as king on 6 January 1309.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII was crowned king.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Royal city where Henry held a great diet.",
+     "dates": []
+    },
+    {
+     "name": "Diet of Cologne (1309)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Great diet held by Henry in Cologne where nobles and burghers swore allegiance.",
+     "dates": []
+    },
+    {
+     "name": "Speyer",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Cathedral city and burial place of kings and emperors where Henry held court.",
+     "dates": []
+    },
+    {
+     "name": "Philipp the Fair",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of France whose son Charles controlled the Franche Comte.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Valois",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Philipp the Fair, in de facto control of the Franche Comte.",
+     "dates": []
+    },
+    {
+     "name": "Franche Comte",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory once part of Empress Beatrix's dowry, by 1309 under French control.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French king"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom expanding along the western border of the empire and sending troops into Lyon.",
+     "dates": []
+    },
+    {
+     "name": "Lyon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Nominally imperial city into which French troops were sent.",
+     "dates": []
+    },
+    {
+     "name": "Angevins",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Cousins of the French king holding the kingdom of Naples and exerting power in Italy.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom held by the Angevins.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Election of Henry VII (1308)",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Henry VII of Luxembourg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "There they elected count Henry VII of Luxembourg unanimously."
+    },
+    {
+     "source": "Election of Henry VII (1308)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Dominican monastery in Frankfurt",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "gathered in the monastery of the Dominicans in Frankfurt"
+    },
+    {
+     "source": "Dominican monastery in Frankfurt",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "gathered in the monastery of the Dominicans in Frankfurt"
+    },
+    {
+     "source": "Archbishopric of Trier",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the archbishops of Trier, Cologne and Mainz"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the archbishops of Trier, Cologne and Mainz"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the archbishops of Trier, Cologne and Mainz"
+    },
+    {
+     "source": "Count Palatine of the Rhine",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the Count Palatinate on the Rhine, the Margrave of Brandenburg and the duke of Saxony"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the Margrave of Brandenburg and the duke of Saxony"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 8,
+     "evidence": "the Margrave of Brandenburg and the duke of Saxony"
+    },
+    {
+     "source": "Balduin of Luxembourg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "produced at the court of Henry’s brother Balduin, the archbishop of Trier"
+    },
+    {
+     "source": "Balduin of Luxembourg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Henry’s brother Balduin, the archbishop of Trier"
+    },
+    {
+     "source": "Coronation of Henry VII (1309)",
+     "predicate": "crowned",
+     "category": "rule_and_office",
+     "target": "Henry VII of Luxembourg",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 13,
+     "evidence": "January 6th 1309 saw the solemn coronation of the new king in Aachen"
+    },
+    {
+     "source": "Coronation of Henry VII (1309)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 13,
+     "evidence": "January 6th 1309 saw the solemn coronation of the new king in Aachen"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "held a diet in",
+     "category": "rule_and_office",
+     "target": "Cologne",
+     "start_year": 1309,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "The next stop on Henry’s journey was the royal city of Cologne, where he held a great diet"
+    },
+    {
+     "source": "Diet of Cologne (1309)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "royal city of Cologne, where he held a great diet"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "held court in",
+     "category": "rule_and_office",
+     "target": "Speyer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Again he holds court, issues judgements and grants rights and privileges."
+    },
+    {
+     "source": "Philipp the Fair",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "under control of Philipp the Fair’s son Charles"
+    },
+    {
+     "source": "Charles of Valois",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Franche Comte",
+     "start_year": 1309,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "was now de facto under control of Philipp the Fair’s son Charles"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "sent troops into",
+     "category": "conflict",
+     "target": "Lyon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The king of France even sent troops into Lyon, nominally an imperial city."
+    },
+    {
+     "source": "Angevins",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the Angevins, cousins of the French king held the kingdom of Naples"
+    },
+    {
+     "source": "Coronation of Otto the Great (962)",
+     "predicate": "was the coronation of",
+     "category": "participation",
+     "target": "Otto the Great",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 2,
+     "evidence": "the coronation of Otto the Great in 962"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "was the successor to",
+     "category": "rule_and_office",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "promises they had received from King Adolf von Nassau, who had disregarded them"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "disregarded promises made to electors, like",
+     "category": "other",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "King Albrecht I von Habsburg who had disregarded them too"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who declared in 1300 \"We are emperor\".",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pope who some years later stated that Italy had no connection to the Kingdom of the Germans.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans raised at the French court, who planned his journey to Rome for the imperial coronation from the first day of his reign.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "Philipp IV",
+      "Philip the Fair"
+     ],
+     "type": "PERSON",
+     "description": "French king who had Pope Clement V more or less in his power and was feared to take him to Rome for an imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "French-leaning pope who in 1309 recognised Henry VII as king and promised to crown him emperor in 1312.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Charles of Valois",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "French candidate for king of the Romans whose candidacy Clement V supported only lacklustrely.",
+     "dates": []
+    },
+    {
+     "name": "Amadeus V of Savoy",
+     "aliases": [
+      "count Amadeus of Savoy"
+     ],
+     "type": "PERSON",
+     "description": "Count of Savoy who led the delegation to obtain Clement V's invitation to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Dauphin of Vienne",
+     "aliases": [
+      "the dauphin of Vienne"
+     ],
+     "type": "PERSON",
+     "description": "Member of the delegation sent by Henry VII to Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Count of Saarbrücken",
+     "aliases": [
+      "the count of Saarbrücken"
+     ],
+     "type": "PERSON",
+     "description": "Member of the delegation sent by Henry VII to Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Chur",
+     "aliases": [
+      "the bishops of Chur and Basel"
+     ],
+     "type": "PERSON",
+     "description": "Bishop in the delegation sent to Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Basel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Bishop in the delegation sent to Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Delegation to Clement V (1309)",
+     "aliases": [
+      "Henry's embassy"
+     ],
+     "type": "EVENT",
+     "description": "Embassy from Henry VII that obtained a formal invitation to be crowned emperor in Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Imperial Coronation of Henry VII (planned 1312)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation that Clement V announced he would perform in St. Peter's Basilica on 2 February 1312.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peters Basilica"
+     ],
+     "type": "LOCATION",
+     "description": "Church in Rome where Clement V planned to crown Henry.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII wanted to be crowned emperor.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French crown"
+     ],
+     "type": "LOCATION",
+     "description": "Powerful monarchy tracing its roots to Charlemagne that was denied the imperial title.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire whose power waned after Frederick II and which was threatened by French and papal ambitions.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last emperor, excommunicated and deposed about sixty years before 1309.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler from whom the French monarchy traces its roots.",
+     "dates": []
+    },
+    {
+     "name": "Justinian",
+     "aliases": [
+      "emperor Justinian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose Codex declared the emperor omnipotent.",
+     "dates": []
+    },
+    {
+     "name": "Codex Iuris of Justinian",
+     "aliases": [
+      "Codex Iuris"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law code declaring the emperor omnipotent, which French lawyers could exploit.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Old duchy that, with Luxemburg, might be brought under French vassalage.",
+     "dates": []
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Henry VII's homeland, at risk of French vassalage.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Burgundy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Western realm whose territories fell into French influence and from which Henry's envoys came.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Powerful dynasty, count Palatinate and duke of Bavaria, appeased by Henry with an alliance, marriage proposal and money.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty holding Austria and Styria for about 30 years, courted by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht I",
+      "Albrecht von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Former king murdered by Johann Parricida, who claimed Thuringia and was given a funeral in Speyer by Henry.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king whose descendants held Austria and Styria.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "king Adolf of Nassau"
+     ],
+     "type": "PERSON",
+     "description": "Former king who tried to dislodge the Habsburgs and claimed Thuringia, reburied with honours at Speyer under Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Johann Parricida",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Murderer of Albrecht I, declared an outlaw by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Habsburg duke who agreed a standstill with Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Habsburgs, whose enfeoffment Henry promised to reconfirm.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Habsburgs, whose enfeoffment Henry promised to reconfirm.",
+     "dates": []
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Cathedral where Albrecht I's funeral was staged and Adolf was buried with full honours.",
+     "dates": []
+    },
+    {
+     "name": "Peasants of the Gotthard valleys",
+     "aliases": [
+      "rugged peasants in the alpine valleys"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alpine peasants who rose against Habsburg rule and were granted imperial immediacy by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Thuringia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wealthy territory claimed by Adolf and Albrecht, whose claims Henry renounced.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory claimed along with Thuringia first by Adolf and then by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht the Degenerate",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Previous prince of Thuringia whose legitimate heirs were bypassed.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "heirs to the house of Wettin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Albrecht the Degenerate's heirs, with whom Henry signed a peace agreement.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose kings were the most powerful family; one of the two largest remaining issues.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "declared \"We are emperor\"",
+     "category": "church",
+     "target": "Holy Roman Empire",
+     "start_year": 1300,
+     "end_year": 1300,
+     "paragraph": 24,
+     "evidence": "Pope Boniface VIII declared in 1300 that “ We are emperor ”"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "met in person at the French court",
+     "category": "alliance_and_politics",
+     "target": "Pope Clement V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Henry VII had met pope Clement V personally when he served at the French court."
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "gave lacklustre support to the candidacy of",
+     "category": "alliance_and_politics",
+     "target": "Charles of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Clement V’s lacklustre support for Charles of Valois candidacy"
+    },
+    {
+     "source": "Amadeus V of Savoy",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "a delegation, led by count Amadeus of Savoy"
+    },
+    {
+     "source": "Dauphin of Vienne",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "the dauphin of Vienne, the count of Saarbrücken and the bishops of Chur and Basel"
+    },
+    {
+     "source": "Count of Saarbrücken",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "the dauphin of Vienne, the count of Saarbrücken and the bishops of Chur and Basel"
+    },
+    {
+     "source": "Bishop of Chur",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "the count of Saarbrücken and the bishops of Chur and Basel"
+    },
+    {
+     "source": "Bishop of Basel",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "the count of Saarbrücken and the bishops of Chur and Basel"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "sent",
+     "category": "alliance_and_politics",
+     "target": "Delegation to Clement V (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 34,
+     "evidence": "was sent to obtain a formal invitation to come to Rome"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "announced he would crown Henry at",
+     "category": "church",
+     "target": "Imperial Coronation of Henry VII (planned 1312)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 35,
+     "evidence": "He would be crowning Henry in St. Peters Basilica in Rome"
+    },
+    {
+     "source": "Imperial Coronation of Henry VII (planned 1312)",
+     "predicate": "was planned to take place at",
+     "category": "place",
+     "target": "St. Peter's Basilica",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 35,
+     "evidence": "He would be crowning Henry in St. Peters Basilica in Rome"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "recognised as king",
+     "category": "church",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 35,
+     "evidence": "recognises his most beloved son, the elected Henry to be king"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "made an alliance with",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Henry VII offered them an alliance underpinned by a marriage proposal and a busload of cash."
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "promised to reconfirm the enfeoffment of",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Henry promised them to reconfirm their enfeoffment with the two duchies"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "declared an outlaw",
+     "category": "rule_and_office",
+     "target": "Johann Parricida",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "declared the murderer Johann Parricida an outlaw"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "granted immediacy to",
+     "category": "rule_and_office",
+     "target": "Peasants of the Gotthard valleys",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Henry VII felt compelled to grant these guys immediacy"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "agreed a standstill with",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Henry managed to achieve a standstill agreement with Frederick the Handsome and his brothers"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "allowed honourable burial of",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he allowed king Adolf of Nassau whose body had been dumped on a monastery near Speyer"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "renounced royal claims to",
+     "category": "rule_and_office",
+     "target": "Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Henry formally renounced all royal claims to the territory"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "signed a peace agreement with",
+     "category": "alliance_and_politics",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "signed a peace agreement with the heirs to the house of Wettin"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The descendants of Rudolf and Albrecht had now been in possession of Austria and Styria"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [
+      "the Carinthian"
+     ],
+     "type": "PERSON",
+     "description": "Brother-in-law of Wenceslaus III, chosen king of Bohemia by the nobles, expelled and returned, then faced opposition and was deposed in 1310.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1308,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Rich and hard-to-govern realm whose crown the Premyslids lost and the Luxembourgs gained.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslids"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old Slavic dynasty of Bohemia that died out with the murder of Wenceslaus III.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus III of Bohemia",
+     "aliases": [
+      "Wenceslaus III"
+     ],
+     "type": "PERSON",
+     "description": "Last Premyslid king of Bohemia, murdered.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht I",
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who declared Bohemia a vacant fief and was murdered by his nephew.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Habsburg",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht I, briefly king of Bohemia before dying of a digestive ailment.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that sought to take Bohemia and was feared as acquisitive.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxembourg",
+     "aliases": [
+      "Henry VII",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who arranged the Bohemian succession for his son and set off for Rome in 1310 to be crowned emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Diet of Heilbronn (1309)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Diet where a delegation of Bohemian nobles asked Henry VII for help.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Heilbronn",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City hosting the diet of June 1309.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II",
+      "the golden King",
+      "the iron king"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian king known as golden abroad and iron at home, who rose against by his people under pressure from Rudolf I.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I of Habsburg",
+     "aliases": [
+      "Rudolf I"
+     ],
+     "type": "PERSON",
+     "description": "King who pressured Ottokar II of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Peter von Aspelt",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz, advisor of Premyslid kings and of Henry VII, negotiated the Bohemian deal and organised the campaign in Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Peter von Aspelt, one of the prince electors.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Bohemia",
+     "aliases": [
+      "Elisabeth",
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid princess married to John of Luxembourg at Speyer to bring him the Bohemian crown.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "House of Luxembourg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Henry VII that gained Bohemia and a 130-year reign over the empire.",
+     "dates": []
+    },
+    {
+     "name": "Diet of Frankfurt (1310)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Diet where the princes and electors consented to deposing Henry of Carinthia and enfeoffing a relative of Henry VII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the July 1310 diet was held.",
+     "dates": []
+    },
+    {
+     "name": "Walram von Luxemburg",
+     "aliases": [
+      "Walram"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry VII, first envisaged as king of Bohemia and later accompanied Henry to Italy.",
+     "dates": []
+    },
+    {
+     "name": "John of Luxembourg",
+     "aliases": [
+      "John",
+      "little John"
+     ],
+     "type": "PERSON",
+     "description": "Oldest son of Henry VII, aged 14, married to Elisabeth to become king of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of John of Luxembourg and Elisabeth (1310)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Politically significant marriage on September 1, 1310 giving the Luxembourgs a claim to Bohemia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "Cathedral where John and Elisabeth were married.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Destination of Henry VII's journey for imperial coronation.",
+     "dates": []
+    },
+    {
+     "name": "Adolf of Nassau",
+     "aliases": [
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Earlier king compared with Henry VII as one who pursued family fortunes.",
+     "dates": []
+    },
+    {
+     "name": "Colmar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Henry VII and John shared a last meal on September 20, 1310.",
+     "dates": []
+    },
+    {
+     "name": "Farewell meal at Colmar (1310)",
+     "aliases": [
+      "last meal"
+     ],
+     "type": "EVENT",
+     "description": "Last meal and embrace of Henry VII and John before departing.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Codex Balduini",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Illustrated codex showing the farewell embrace of Henry and John.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxembourg",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and brother of Henry VII who joined the Italian expedition.",
+     "dates": []
+    },
+    {
+     "name": "Amadeus V of Savoy",
+     "aliases": [
+      "Count Amadeus of Savoy",
+      "Amadeus of Savoy"
+     ],
+     "type": "PERSON",
+     "description": "Brother-in-law of Henry VII, count of Savoy with capital at Turin.",
+     "dates": []
+    },
+    {
+     "name": "Leopold I of Habsburg",
+     "aliases": [
+      "Leopold of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Only great imperial prince to join Henry VII for the whole Italian expedition.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V."
+     ],
+     "type": "PERSON",
+     "description": "Pope who invited Henry VII to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Turin",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Amadeus of Savoy where the army arrived in November 1310.",
+     "dates": []
+    },
+    {
+     "name": "Dante Alighieri",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Poet who wrote a letter praising Henry VII as comfort of the nations.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII's Italian expedition (1310)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Army of about 5,000 men led to Italy and Rome to gain the imperial crown.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince electors",
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of electors who consented to the deposition of Henry of Carinthia.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "declared vacant the fief of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "King Albrecht I as king of the Romans declared Bohemia a vacant fief and expelled Henry of Carinthia."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "expelled",
+     "category": "conflict",
+     "target": "Henry of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "declared Bohemia a vacant fief and expelled Henry of Carinthia"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Albrecht’s son Rudolf, he of the sensitive stomach then became king."
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "became king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Albrecht’s son Rudolf, he of the sensitive stomach then became king."
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 46,
+     "evidence": "in 1308 Henry of Carinthia was sitting in Prague as king of Bohemia."
+    },
+    {
+     "source": "Wenceslaus III of Bohemia",
+     "predicate": "was last king of",
+     "category": "rule_and_office",
+     "target": "Premyslid dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the old Slavic dynasty of the Premyslids had died out when king Wenceslaus III had been murdered"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Henry of Carinthia, the brother-in-law of the last king to wear the crown"
+    },
+    {
+     "source": "Diet of Heilbronn (1309)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Heilbronn",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 47,
+     "evidence": "a delegation from the nobles of Bohemia approached him at a diet in Heilbronn in June 1309"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Diet of Heilbronn (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 47,
+     "evidence": "a delegation from the nobles of Bohemia approached him at a diet in Heilbronn in June 1309"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the archbishop of Mainz, Peter von Aspelt"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "one of his closest advisors and supporters, the archbishop of Mainz, Peter von Aspelt"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "negotiated the Bohemian deal with",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Peter von Aspelt, Henry VII and the Bohemian representatives negotiated a deal."
+    },
+    {
+     "source": "Diet of Frankfurt (1310)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 51,
+     "evidence": "In July 1310 at a diet in Frankfurt"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "consented to the deposition of",
+     "category": "alliance_and_politics",
+     "target": "Henry of Carinthia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 51,
+     "evidence": "consent of the imperial princes and in particular of the Prince electors to depose Henry of Carinthia"
+    },
+    {
+     "source": "Walram von Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Walram, Henry VII’s brother"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Henry VII’s oldest son, John"
+    },
+    {
+     "source": "Marriage of John of Luxembourg and Elisabeth (1310)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 53,
+     "evidence": "Elizabeth was brought across from Prague to marry little John in Speyer Cathedral on September 1, 1310."
+    },
+    {
+     "source": "John of Luxembourg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 53,
+     "evidence": "Elizabeth was brought across from Prague to marry little John in Speyer Cathedral on September 1, 1310."
+    },
+    {
+     "source": "Elisabeth of Bohemia",
+     "predicate": "was a princess of",
+     "category": "family",
+     "target": "Premyslid dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "one of the remaining available Premyslid princesses, Elisabeth"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "organised the campaign in",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "It fell to Peter von Aspelt and others to organise the campaign in Bohemia"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "set off for",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 53,
+     "evidence": "Henry VII set off for Rome just 20 days later"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "had a last meal with John at",
+     "category": "place",
+     "target": "Colmar",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 55,
+     "evidence": "On September 20, 1310 at Colmar father and son together with their wives have a last meal."
+    },
+    {
+     "source": "Codex Balduini",
+     "predicate": "depicts",
+     "category": "other",
+     "target": "Farewell meal at Colmar (1310)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "The codex Balduini shows the scene the next morning when Henry and John share a last embrace"
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Henry VII's Italian expedition (1310)",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 56,
+     "evidence": "The army Henry VII led to Italy counted some 5,000 men."
+    },
+    {
+     "source": "Balduin of Luxembourg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Henry VII's Italian expedition (1310)",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 56,
+     "evidence": "his brothers, Balduin, the archbishop of Trier and Walram von Luxemburg"
+    },
+    {
+     "source": "Amadeus V of Savoy",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Henry VII's Italian expedition (1310)",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 56,
+     "evidence": "his brother-in-law, count Amadeus of Savoy"
+    },
+    {
+     "source": "Leopold I of Habsburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Henry VII's Italian expedition (1310)",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 56,
+     "evidence": "Of the great imperial princes, only Leopold of Austria joins for the whole endeavour."
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "invited",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Henry VII had come upon the invitation of pope Clement V."
+    },
+    {
+     "source": "Henry VII of Luxembourg",
+     "predicate": "arrived at",
+     "category": "place",
+     "target": "Turin",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 58,
+     "evidence": "arrive in Count Amadeus of Savoy’s capital, the city of Turin in the first week of November 1310"
+    },
+    {
+     "source": "Dante Alighieri",
+     "predicate": "wrote a letter praising",
+     "category": "other",
+     "target": "Henry VII of Luxembourg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Dante Alighieri writes a letter calling him “ the comfort of the nations, and the glory of thy people”"
+    }
+   ]
+  }
+ ]
+}

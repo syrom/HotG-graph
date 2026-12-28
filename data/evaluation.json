@@ -1,0 +1,120 @@
+{
+ "ep144-1": {
+  "entities": {
+   "precision": 0.81,
+   "recall": 0.91,
+   "f1": 0.85,
+   "gold": 32,
+   "extracted": 36
+  },
+  "relations": {
+   "recall": 0.68,
+   "gold": 25,
+   "extracted_pairs": 31
+  },
+  "missed_entities": [
+   "campaign",
+   "crown_thorns",
+   "st_denis"
+  ],
+  "missed_relations": [
+   [
+    "henry7",
+    "paris"
+   ],
+   [
+    "sainte_chapelle",
+    "crown_thorns"
+   ],
+   [
+    "uni_paris",
+    "paris"
+   ],
+   [
+    "henry7",
+    "campaign"
+   ],
+   [
+    "duke_brabant",
+    "margarete"
+   ],
+   [
+    "philipp4",
+    "clement5"
+   ],
+   [
+    "cologne_abp",
+    "worringen"
+   ],
+   [
+    "henry7",
+    "france"
+   ]
+  ],
+  "extra_entities": [
+   "event:anglo-french-war-12941297",
+   "event:marriage-of-henry-vii-and-margarete-of-brabant",
+   "location:duchy-of-bavaria",
+   "location:duchy-of-saxony",
+   "location:kingdom-of-england",
+   "location:margraviate-of-brandenburg",
+   "organization:count-palatine-of-the-rhine"
+  ]
+ },
+ "ep160-1": {
+  "entities": {
+   "precision": 1.0,
+   "recall": 0.84,
+   "f1": 0.91,
+   "gold": 31,
+   "extracted": 26
+  },
+  "relations": {
+   "recall": 0.56,
+   "gold": 18,
+   "extracted_pairs": 13
+  },
+  "missed_entities": [
+   "canossa",
+   "copy",
+   "investiture",
+   "italy",
+   "papacy"
+  ],
+  "missed_relations": [
+   [
+    "golden_bull",
+    "mainz_abp"
+   ],
+   [
+    "bartholomew",
+    "frankfurt"
+   ],
+   [
+    "golden_bull",
+    "papacy"
+   ],
+   [
+    "golden_bull",
+    "landfrieden"
+   ],
+   [
+    "henry4",
+    "canossa"
+   ],
+   [
+    "council",
+    "golden_bull"
+   ],
+   [
+    "copy",
+    "wenceslaus4"
+   ],
+   [
+    "golden_bull",
+    "bartholomew"
+   ]
+  ],
+  "extra_entities": []
+ }
+}

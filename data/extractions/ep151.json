@@ -1,0 +1,1983 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 151,
+ "title": "Episode 151 – Kurverein zu Rhens",
+ "url": "https://historyofthegermans.com/2024/06/151-2/",
+ "published": "2024-06-06",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV",
+     "aliases": [
+      "the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and emperor elect who won at Mühldorf and sought a papal invitation to be crowned in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII",
+      "Jacques Duèze",
+      "Jacques"
+     ],
+     "type": "PERSON",
+     "description": "Born Jacques Duèze in Cahors, a lawyer and cardinal elected pope in his seventies, who justified church property by claiming Jesus and the apostles owned property.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1316,
+       "end_year": 1334
+      }
+     ]
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Habsburg cousin and rival of Ludwig IV, defeated at Mühldorf.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "battle of Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Ludwig IV defeated his cousin Frederick the Handsome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Cahors",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Jacques Duèze was born as the son of a merchant and banker.",
+     "dates": []
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Jacques Duèze studied law.",
+     "dates": []
+    },
+    {
+     "name": "Charles II of Naples",
+     "aliases": [
+      "king Charles II of Naples",
+      "king of Naples"
+     ],
+     "type": "PERSON",
+     "description": "King of Naples who made Jacques Duèze his chancellor and sponsored him.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in the county of Provence where John XXII became bishop and where Clement V set up the papal court.",
+     "dates": []
+    },
+    {
+     "name": "County of Provence",
+     "aliases": [
+      "Provence"
+     ],
+     "type": "LOCATION",
+     "description": "Territory owned by the king of Naples, containing Avignon.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V",
+      "Clement"
+     ],
+     "type": "PERSON",
+     "description": "Pope who moved the papal court to Avignon, made John XXII a cardinal, was nepotistic, and died in 1314.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of cardinals split into Italian, Gascon and French factions in 1314 that failed to agree on a new pope for two years.",
+     "dates": []
+    },
+    {
+     "name": "Edward II of England",
+     "aliases": [
+      "king Edward II of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England and duke of Gascony, to whom the Gascon cardinals were sympathetic.",
+     "dates": []
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "king Philip the Fair",
+      "Philipp the Fair"
+     ],
+     "type": "PERSON",
+     "description": "King of France whose heirs died in quick succession and whose younger son forced the cardinals into a conclave.",
+     "dates": []
+    },
+    {
+     "name": "Conclave of Carpentras (1314)",
+     "aliases": [
+      "first conclave in Carpentras"
+     ],
+     "type": "EVENT",
+     "description": "Conclave that ended when a mob of Gascons attacked the Italian cardinals, leaving the papacy vacant for two years.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1314,
+       "end_year": 1316
+      }
+     ]
+    },
+    {
+     "name": "Carpentras",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of the first conclave after Clement V's death.",
+     "dates": []
+    },
+    {
+     "name": "Lyon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the cardinals were locked in a monastery until they chose a pope.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of the Capetian kings, with whom John XXII had a working relationship.",
+     "dates": []
+    },
+    {
+     "name": "Capetian dynasty",
+     "aliases": [
+      "Capetian kings of France"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French royal dynasty supported by 6 French cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Templars",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order suppressed, tortured and burned under Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Thinker who stated that power comes from election by the people.",
+     "dates": []
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Participant in the debate on whether Jesus owned property.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Thinker featured in the episode, participant in the poverty debate with John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Leo X",
+     "aliases": [
+      "Leo X"
+     ],
+     "type": "PERSON",
+     "description": "Pope quoted as saying God gave us the papacy, let us enjoy it.",
+     "dates": []
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "M. Luther"
+     ],
+     "type": "PERSON",
+     "description": "Professor of bible studies at Wittenberg who spoiled Leo X's enjoyment of the papacy.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ludwig IV",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "he had just won the battle of Mühldorf against his cousin and rival Frederick the Handsome"
+    },
+    {
+     "source": "Ludwig IV",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "he had just won the battle of Mühldorf against his cousin and rival Frederick the Handsome"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "battle of Mühldorf against his cousin and rival Frederick the Handsome from the house of Habsburg"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Frederick the Handsome from the house of Habsburg"
+    },
+    {
+     "source": "Ludwig IV",
+     "predicate": "sought a coronation invitation from",
+     "category": "alliance_and_politics",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Ludwig sought a papal invitation to be crowned above the grave of St. Peter."
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Cahors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Pope John XXII was born Jacques Duèze in the city of Cahors"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "studied law in",
+     "category": "place",
+     "target": "Montpellier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "He studied law in Montpellier"
+    },
+    {
+     "source": "Charles II of Naples",
+     "predicate": "made chancellor",
+     "category": "rule_and_office",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "king Charles II of Naples who made him his chancellor"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "became bishop of",
+     "category": "rule_and_office",
+     "target": "Avignon",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 8,
+     "evidence": "In 1310 he became bishop of Avignon"
+    },
+    {
+     "source": "Charles II of Naples",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "County of Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "part of the county of Provence which in turn was owned by his sponsor the king of Naples"
+    },
+    {
+     "source": "Avignon",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "County of Provence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Avignon, part of the county of Provence"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "set up the papal court in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "pope Clement V set up shop in his city, the city of Avignon"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "elevated to cardinal",
+     "category": "church",
+     "target": "Pope John XXII",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 9,
+     "evidence": "In 1312 he was elevated to become a cardinal"
+    },
+    {
+     "source": "Edward II of England",
+     "predicate": "was duke of Gascony and lord of the sympathetic cardinals of",
+     "category": "alliance_and_politics",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "sympathetic to their duke, who happened to be king Edward II of England"
+    },
+    {
+     "source": "Capetian dynasty",
+     "predicate": "was supported by French cardinals in",
+     "category": "alliance_and_politics",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "a further 6 French cardinals supportive of the Capetian kings of France"
+    },
+    {
+     "source": "Conclave of Carpentras (1314)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Carpentras",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 12,
+     "evidence": "The first conclave in Carpentras ended when a mob of Gascons attacked their fellow cardinals"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Conclave of Carpentras (1314)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "a mob of Gascons attacked their fellow cardinals"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "was father of the son who locked the cardinals in a monastery in",
+     "category": "place",
+     "target": "Lyon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the younger son of Philipp the Fair had enough, rounded the cardinals up and locked them into a monastery in Lyon"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "elected as pope",
+     "category": "church",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "until they had selected a new pope. And that pope was Jacques Duèze"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Clement V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "get involved in the election of Clement’s successor when the old pope died in 1314"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "established a working relationship with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "He established a working relationship with the French king that granted him significantly more independence"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "suppressed",
+     "category": "conflict",
+     "target": "Templars",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "suppressing, torturing and burning the Templars"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "argued that power comes from election by the people",
+     "category": "other",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "power comes from election by the people"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "debated poverty of Jesus with",
+     "category": "other",
+     "target": "William of Ockham",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "pope John XXII, Michael of Cesena, William of Ockham and the cast of Umberto Eco’s the Name of the Rose discuss"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "debated poverty of Jesus with",
+     "category": "other",
+     "target": "Michael of Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "pope John XXII, Michael of Cesena, William of Ockham and the cast of Umberto Eco’s the Name of the Rose discuss"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "spoiled the enjoyment of the papacy of",
+     "category": "conflict",
+     "target": "Pope Leo X",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "which btw he did not thanks to the actions of a professor of bible studies at the university of Wittenberg called M. Luther"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "St. Francis",
+     "aliases": [
+      "Francis"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Franciscans who laid down a rule of absolute poverty for his friars.",
+     "dates": []
+    },
+    {
+     "name": "Franciscans",
+     "aliases": [
+      "Franciscan friars",
+      "Franciscan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Religious order bound by the rule of poverty that received gifts of land and treasure and clashed with the pope over ownership.",
+     "dates": []
+    },
+    {
+     "name": "Sacro Convento (Assisi)",
+     "aliases": [
+      "Sacro Convento"
+     ],
+     "type": "ARTIFACT",
+     "description": "Great Franciscan monastery in Assisi, an example of 13th and 14th century art.",
+     "dates": []
+    },
+    {
+     "name": "Assisi",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where the Sacro Convento was built.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII",
+      "the pope"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope and canon lawyer who used the concept of usufruct to break the Franciscan doctrine of poverty and excommunicated Ludwig IV.",
+     "dates": []
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Minister general of the Franciscans who refused to breach St. Francis's rule and fled Avignon in 1327.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1327,
+       "end_year": 1327
+      }
+     ]
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [
+      "William"
+     ],
+     "type": "PERSON",
+     "description": "English scholar famed for his razor who reviewed John XXII's statements and judged them heretical.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1327,
+       "end_year": 1327
+      }
+     ]
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papal court with its display of wealth, from which the Franciscan leaders fled.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the fleeing Franciscans met Ludwig IV in 1327.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig",
+      "Ludwig IV",
+      "Ludwig of Bavaria",
+      "king Ludwig IV"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who won the crown against his cousin, was excommunicated by John XXII and sheltered the Franciscans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1327,
+       "end_year": 1327
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface VIII"
+     ],
+     "type": "PERSON",
+     "description": "Earlier pope who declared that every human creature must be subject to the Roman Pontiff for salvation.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle where Ludwig won the crown against Frederick, with dead and wounded, two years before the trouble with the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1322,
+       "end_year": 1322
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm whose ruler John XXII claimed required papal approval.",
+     "dates": []
+    },
+    {
+     "name": "Visconti of Milan",
+     "aliases": [
+      "Visconti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Milan, removed as imperial vicars by the pope and confirmed by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Della Scala of Verona",
+     "aliases": [
+      "Della Scala"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Verona relieved of the post of imperial vicar by John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Este of Ferrara",
+     "aliases": [
+      "Este"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Ferrara relieved of the post of imperial vicar by John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Northern Italian city placed under interdict by John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where imperial vicars held office and where Ludwig and the pope fell out.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose journey to Italy led to the appointment of imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Habsburgs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose hopes for the throne were revived by Ludwig's excommunication.",
+     "dates": []
+    },
+    {
+     "name": "Leopold of Habsburg",
+     "aliases": [
+      "duke Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke who hoped to gain the throne after Ludwig's excommunication.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and Ludwig's main ally, angered when Ludwig made his son margrave of Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory given by Ludwig to his son as margrave.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg rival for the crown held captive at Trausnitz, who in the chivalric version agreed to renounce his claim.",
+     "dates": []
+    },
+    {
+     "name": "Schloss Trausnitz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle where Frederick was held in honorable captivity.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which Frederick was to return to win support for the agreement.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "St. Francis",
+     "predicate": "laid down the rule of poverty for",
+     "category": "church",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "He laid it down in the rule of the Franciscans No Franciscan friar was to own anything"
+    },
+    {
+     "source": "Sacro Convento (Assisi)",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Assisi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "starting with the Sacro Convento in Assisi, that miracle of 13th and 14th century art"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "used usufruct to undermine the poverty doctrine of",
+     "category": "conflict",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "usufruct was the lever John XXII used to break the Franciscan doctrine of the poverty of Christ"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The Franciscans, led by their minister general, Michael of Cesena"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "refused to comply with",
+     "category": "conflict",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "refused to breach the rule of St. Francis and end up in hell just in order to comply"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "asked a review of the pope's statements from",
+     "category": "other",
+     "target": "William of Ockham",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "William was asked by Michael of Cesena to review the various statements made by pope John XXII"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "accused of heresy",
+     "category": "conflict",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "These accusations made the pope a heretic, and a heretic was automatically no longer pope."
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "fled from",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1327,
+     "end_year": 1327,
+     "paragraph": 26,
+     "evidence": "running away from Avignon immediately after posting the report to the papal palace"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "gave protection to Michael of Cesena at",
+     "category": "alliance_and_politics",
+     "target": "Pisa",
+     "start_year": 1327,
+     "end_year": 1327,
+     "paragraph": 27,
+     "evidence": "they met this protector in Pisa, and that protector was none other than our friend"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "gave protection to",
+     "category": "alliance_and_politics",
+     "target": "William of Ockham",
+     "start_year": 1327,
+     "end_year": 1327,
+     "paragraph": 28,
+     "evidence": "Ludwig took these learned and holy men in with great joy"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "agreed with",
+     "category": "church",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "he also believed that Boniface VIII had been right when he had declared"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "opposed the rule of",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "John XXII believed it was a requirement. And Ludwig did not."
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": 1322,
+     "end_year": 1322,
+     "paragraph": 33,
+     "evidence": "2 years after his great success at Mühldorf, king Ludwig IV was again in trouble"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "removed from imperial vicariate",
+     "category": "rule_and_office",
+     "target": "Visconti of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "he relieved the Visconti of Milan, the Della Scala of Verona and the Este of Ferrara"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "removed from imperial vicariate",
+     "category": "rule_and_office",
+     "target": "Della Scala of Verona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "he relieved the Visconti of Milan, the Della Scala of Verona and the Este of Ferrara"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "removed from imperial vicariate",
+     "category": "rule_and_office",
+     "target": "Este of Ferrara",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the Este of Ferrara from their position as imperial vicars in Northern Italy"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "placed under interdict",
+     "category": "church",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the pope placed Milan under interdict and put together a crusade against the Visconti"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "launched a failed crusade against",
+     "category": "conflict",
+     "target": "Visconti of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "put together a crusade against the Visconti, which however failed"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "confirmed as imperial vicar",
+     "category": "rule_and_office",
+     "target": "Visconti of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The Visconti appealed to the now established Ludwig the Bavarian who confirmed them as imperial vicar."
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "excommunicated Ludwig of Bavaria for disobedience"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "angered",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Ludwig had angered his main ally, king John of Bohemia when he had made his son the new margrave"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "made his son margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "he had made his son the new margrave of Brandenburg"
+    },
+    {
+     "source": "Leopold of Habsburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Habsburgs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "revived the hopes of the Habsburgs, specifically duke Leopold"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was held captive at",
+     "category": "place",
+     "target": "Schloss Trausnitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Frederick the Handsome was held in honorable captivity at Schloss Trausnitz"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "was legendarily said to have agreed to renounce claim to the crown to",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Frederick would give up any claim on the imperial crown and would return some of the imperial lands"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Frederick the Fair",
+     "aliases": [
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg claimant to the German crown, held captive in Bavaria after Mühldorf, who became Ludwig's co-king.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV of Bavaria",
+     "aliases": [
+      "Ludwig",
+      "Ludwig IV"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach king who made Frederick his co-king, was excommunicated, and was crowned emperor in Rome in 1328.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1328,
+       "end_year": 1328
+      }
+     ]
+    },
+    {
+     "name": "Leopold of Habsburg",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Frederick who argued that promises to the excommunicated Ludwig could be broken and continued the war.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope who excommunicated Ludwig, claimed authority over choosing the emperor, and reserved clerical appointments.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm whose king gave financial support to the Habsburgs and effectively influenced the Avignon pope.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Dürnkrut (1278)",
+     "aliases": [
+      "Dürnkrut"
+     ],
+     "type": "EVENT",
+     "description": "Battle that decided the imperial succession by force of arms.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [
+      "Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle that decided the imperial succession by force of arms.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle that was the third time the succession was settled by arms, with Frederick captured.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papacy under John XXII, to which first-year clerical incomes were sent.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Earlier emperor who began the concept of the emperor as first among equals of the princes.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The realm that increasingly became a collective responsibility of the princes.",
+     "dates": []
+    },
+    {
+     "name": "Prince-Electors",
+     "aliases": [
+      "Prince electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who saw themselves as the ultimate deciders of the emperor and opposed the pope's claim.",
+     "dates": []
+    },
+    {
+     "name": "German clergy",
+     "aliases": [
+      "German church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishops, abbots and lower clergy of Germany who disliked John XXII's appointment policy and joined the coalition supporting Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Basel",
+     "aliases": [
+      "bishop of Basel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose holder in the example became archbishop of Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric filled in the example by the former bishop of Basel.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Lavant",
+     "aliases": [
+      "bishop of Lavant"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric used in the example, its holder moving to Basel.",
+     "dates": []
+    },
+    {
+     "name": "Einsiedeln Abbey",
+     "aliases": [
+      "abbot of Einsiedeln"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey whose abbot in the example became bishop of Lavant.",
+     "dates": []
+    },
+    {
+     "name": "Trient",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City Ludwig travelled to in December 1326 on his way to Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1326,
+       "end_year": 1326
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city where Ludwig was crowned king of Italy.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxembourg",
+     "aliases": [
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Earlier emperor whose Italian campaign sought genuine political control and who had cardinals with him for his coronation.",
+     "dates": []
+    },
+    {
+     "name": "Visconti of Milan",
+     "aliases": [
+      "Visconti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Milan confirmed by Ludwig as imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Della Scala of Verona",
+     "aliases": [
+      "della Scala"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Verona confirmed by Ludwig as imperial vicars.",
+     "dates": []
+    },
+    {
+     "name": "Margarete of Holland",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ludwig's new wife, crowned with him in Milan.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Ludwig IV as King of Italy (1327)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation staged by the Italians in Milan for Ludwig and Margarete.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that initially resisted Ludwig but opened its gates in autumn 1327.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1327,
+       "end_year": 1327
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Ludwig arrived in spring 1328 and was crowned emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1328,
+       "end_year": 1328
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Ludwig IV (1328)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Ludwig's coronation as emperor by the Senate and People of Rome, a secular act without papal involvement.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1328,
+       "end_year": 1328
+      }
+     ]
+    },
+    {
+     "name": "Senate and People of Rome",
+     "aliases": [
+      "Roman Senate"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Roman body from which Ludwig accepted the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Sciarra Colonna",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Antipapal head of the Roman Senate who crowned Ludwig and had earlier apprehended Boniface VIII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope allegedly slapped by Sciarra Colonna when apprehended.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who fled Avignon and joined Ludwig's court.",
+     "dates": []
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who fled Avignon and joined Ludwig's court.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Radical thinker at Ludwig's court since 1323 who wrote the Defensor Pacis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1323,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Defensor Pacis",
+     "aliases": [
+      "Defender of peace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Marsilius's work arguing that all power comes from the people and the church has no temporal power.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Frederick and Leopold, one of the three great families.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Frederick returned to captivity.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Frederick went back to persuade his brothers.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Frederick the Fair",
+     "predicate": "returned to captivity in",
+     "category": "place",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "returned to captivity in Bavaria"
+    },
+    {
+     "source": "Frederick the Fair",
+     "predicate": "went back to",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Frederick did go back to Vienna"
+    },
+    {
+     "source": "Leopold of Habsburg",
+     "predicate": "argued that promises to the excommunicated Ludwig could be broken, opposing",
+     "category": "conflict",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "He argued that Ludwig was excommunicated and hence any promise made to him could be broken."
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "gave financial support to",
+     "category": "alliance_and_politics",
+     "target": "Leopold of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "financial support from the king of France to continue the war"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "made co-king",
+     "category": "rule_and_office",
+     "target": "Frederick the Fair",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Ludwig and Frederick should rule jointly."
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Ludwig was excommunicated"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "threatened the role of",
+     "category": "conflict",
+     "target": "Prince-Electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "threatened the role of the Prince-Electors"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "reserved appointments of bishops and abbots against",
+     "category": "conflict",
+     "target": "German clergy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "selection of bishops and increasingly abbots and even lower clergy had to be the preserve of the pope"
+    },
+    {
+     "source": "Prince-Electors",
+     "predicate": "formed a coalition with",
+     "category": "alliance_and_politics",
+     "target": "German clergy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "These disaffected imperial princes and the German church founded a coalition"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "travelled to",
+     "category": "place",
+     "target": "Trient",
+     "start_year": 1326,
+     "end_year": 1326,
+     "paragraph": 45,
+     "evidence": "In December 1326 he travelled to Trient and then to Milan"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "travelled to",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1326,
+     "end_year": 1327,
+     "paragraph": 45,
+     "evidence": "In December 1326 he travelled to Trient and then to Milan"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "confirmed",
+     "category": "alliance_and_politics",
+     "target": "Visconti of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "He confirmed the Visconti of Milan, the della Scala of Verona"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "confirmed",
+     "category": "alliance_and_politics",
+     "target": "Della Scala of Verona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "He confirmed the Visconti of Milan, the della Scala of Verona"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was crowned king of Italy at",
+     "category": "participation",
+     "target": "Coronation of Ludwig IV as King of Italy (1327)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the Italians staged a lovely coronation as king of Italy for Ludwig"
+    },
+    {
+     "source": "Coronation of Ludwig IV as King of Italy (1327)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he travelled to Trient and then to Milan"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margarete of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Ludwig and his new wife Margarete of Holland"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "proceeded to",
+     "category": "place",
+     "target": "Pisa",
+     "start_year": 1327,
+     "end_year": 1327,
+     "paragraph": 46,
+     "evidence": "From there he proceeded to Pisa which resisted initially"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 46,
+     "evidence": "In the spring of 1328 Ludwig reached Rome."
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Ludwig IV (1328)",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 48,
+     "evidence": "he accepted the imperial crown from the Senate and the People of Rome"
+    },
+    {
+     "source": "Imperial coronation of Ludwig IV (1328)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 46,
+     "evidence": "In the spring of 1328 Ludwig reached Rome."
+    },
+    {
+     "source": "Senate and People of Rome",
+     "predicate": "conferred the imperial crown at",
+     "category": "participation",
+     "target": "Imperial coronation of Ludwig IV (1328)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he accepted the imperial crown from the Senate and the People of Rome"
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "performed",
+     "category": "participation",
+     "target": "Imperial coronation of Ludwig IV (1328)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "The coronation was performed by the now superannuated Sciarra Colonna"
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "apprehended",
+     "category": "conflict",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the same man who had apprehended and allegedly slapped pope Boniface VIII"
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "headed",
+     "category": "rule_and_office",
+     "target": "Senate and People of Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "he performed the ceremony in his role as the head of the Roman Senate"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "joined the court of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "William of Ockham and Michael of Cesena who had joined him after they had fled from Avignon"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "joined the court of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "William of Ockham and Michael of Cesena who had joined him after they had fled from Avignon"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "served at the court of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV of Bavaria",
+     "start_year": 1323,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Marsilius of Padua who had been at Ludwig’s court since 1323"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Defensor Pacis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "His main work the Defensor Pacis, the Defender of peace"
+    },
+    {
+     "source": "Ludwig IV of Bavaria",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Dürnkrut, Göllheim and now Mühldorf."
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "began the process of the empire becoming the princes' collective responsibility in",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "This process had begun long ago with Barbarossa and his concept of being the capstone"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig",
+      "Ludwig IV",
+      "the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach king and emperor who was crowned in Rome, clashed with the papacy and secured the Kurverein zu Rhens.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1330,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII",
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope who excommunicated Ludwig, was deposed by him, held unorthodox views on purgatory and died in 1334.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1334,
+       "end_year": 1334
+      }
+     ]
+    },
+    {
+     "name": "Antipope Nicholas V",
+     "aliases": [
+      "Nicolas V"
+     ],
+     "type": "PERSON",
+     "description": "Radical Franciscan elevated by Ludwig as antipope, who crowned him in St. Peter's and later submitted to John XXII.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who argued that a heretic pope ceased to be pope, and who stayed in Munich with Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who helped Ludwig develop political concepts and who died in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Intellectual who helped Ludwig develop political concepts and who died in Munich.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "King John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and prince-elector who did not attend the meeting at Rhens in 1338.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1338,
+       "end_year": 1338
+      }
+     ]
+    },
+    {
+     "name": "Prince-Electors",
+     "aliases": [
+      "seven electors",
+      "college of electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven electors who choose the king and emperor and swore at Rhens to defend this right.",
+     "dates": []
+    },
+    {
+     "name": "Kurverein zu Rhens",
+     "aliases": [
+      "meeting at Rhens"
+     ],
+     "type": "EVENT",
+     "description": "Meeting of the electors at Rhens in 1338 that declared the elected king to hold all imperial rights without papal approbation.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1338,
+       "end_year": 1338
+      }
+     ]
+    },
+    {
+     "name": "Rhens",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where the electors met on 16 July 1338.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Bavaria which Ludwig reached around Christmas 1330 and where his intellectuals died.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of the papacy at the time, whose prelates reacted to John XXII's views.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire",
+      "Reich"
+     ],
+     "type": "LOCATION",
+     "description": "The empire under interdict whose constitution began to develop with the Rhens declaration.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Countess of Tirol, whose life will be the subject of the next episode.",
+     "dates": []
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose penance at Canossa began the long conflict between emperors and popes.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose reign was dominated by the struggle with the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose reign was dominated by the struggle with the papacy.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Pope John XXII",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 54,
+     "evidence": "he became old school again and deposed pope John XXII for papal overreach and heresy"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "elevated as antipope",
+     "category": "church",
+     "target": "Antipope Nicholas V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "In his stead he elevated a radical Franciscan to become pope as antipope Nicolas V"
+    },
+    {
+     "source": "Antipope Nicholas V",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "who crowned him with full regalia in St. Peter"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "returned to",
+     "category": "place",
+     "target": "Munich",
+     "start_year": 1330,
+     "end_year": 1330,
+     "paragraph": 56,
+     "evidence": "He reached Munich around Christmas 1330"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "refused to lift the excommunication of",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Pope John XXII refused to lift the excommunication of the emperor and all of his supporters."
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "argued that a heretic pope ceased to be pope, supporting Ludwig against",
+     "category": "alliance_and_politics",
+     "target": "Pope John XXII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "a heretic pope ceased to be pope the moment he became a heretic"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "pretty much all the prelates in Avignon issued a collective groan"
+    },
+    {
+     "source": "Prince-Electors",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Kurverein zu Rhens",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 64,
+     "evidence": "the Prince Electors, minus King John of Bohemia came together and solemnly swore to defend their right"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was absent from",
+     "category": "participation",
+     "target": "Kurverein zu Rhens",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 64,
+     "evidence": "the Prince Electors, minus King John of Bohemia came together"
+    },
+    {
+     "source": "Kurverein zu Rhens",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhens",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 64,
+     "evidence": "In a meeting at Rhens on July 16th , 1338"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "shaped much of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "in reality he shaped much of what we know as the Holy Roman Empire"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "gave the nickname 'the Bavarian' to",
+     "category": "other",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "derogatory nickname “the Bavarian” given to him by pope John XXII"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "they stayed in Munich and died there and their graves are still in the city"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "they stayed in Munich and died there and their graves are still in the city"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "they stayed in Munich and died there and their graves are still in the city"
+    },
+    {
+     "source": "Prince-Electors",
+     "predicate": "wrote to the pope asserting their right to elect the emperor in",
+     "category": "alliance_and_politics",
+     "target": "Holy Roman Empire",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 63,
+     "evidence": "it was the right of the people, represented by the seven electors to choose the emperor"
+    }
+   ]
+  }
+ ]
+}

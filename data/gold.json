@@ -1,0 +1,92 @@
+{
+  "note": "Labelled by the assistant from the transcript text before the model output for these sections was viewed. Not reviewed by a historian. Each entity lists accepted names; relations are undirected pairs, wording ignored.",
+  "sections": {
+    "ep144-1": {
+      "entities": {
+        "worringen": ["Battle of Worringen", "Battle of Worringen (1288)"],
+        "limburg": ["Duchy of Limburg", "Limburg"],
+        "henry6": ["Henry VI of Luxemburg", "Count Henry VI", "Henry VI, Count of Luxemburg"],
+        "henry7": ["Henry VII", "Henry VII of Luxemburg", "Heinrich VII", "Henry VII von Luxemburg"],
+        "ermesinde": ["Ermesinde", "Ermesinde of Luxemburg"],
+        "county_lux": ["County of Luxemburg", "Luxemburg"],
+        "house_lux": ["House of Luxemburg", "Luxemburgs"],
+        "philipp4": ["Philipp IV the Fair", "Philipp the Fair", "Philipp IV", "King Philipp the Fair", "Philip IV the Fair", "Philipp IV of France"],
+        "france": ["Kingdom of France", "France"],
+        "paris": ["Paris"],
+        "sainte_chapelle": ["Sainte Chapelle", "Sainte-Chapelle"],
+        "louis9": ["Louis IX", "King Louis IX", "Louis IX of France"],
+        "crown_thorns": ["Crown of Thorns"],
+        "uni_paris": ["University of Paris"],
+        "aquinas": ["Thomas Aquinas"],
+        "cologne_cathedral": ["Cologne Cathedral", "Dom in Cologne"],
+        "amiens": ["Amiens Cathedral", "Cathedral of Amiens"],
+        "st_denis": ["St. Denis", "Saint-Denis", "Saint Denis"],
+        "adolf": ["Adolf von Nassau"],
+        "albrecht": ["Albrecht I von Habsburg", "Albrecht von Habsburg"],
+        "margarete": ["Margarete of Brabant", "Margarete", "Margarete von Brabant", "Margaret of Brabant"],
+        "duke_brabant": ["Duke of Brabant", "John I of Brabant", "Duchy of Brabant", "Johann I of Brabant"],
+        "balduin": ["Balduin", "Balduin of Luxemburg", "Balduin von Luxemburg", "Balduin of Trier"],
+        "trier": ["Archbishopric of Trier", "Trier"],
+        "clement5": ["Pope Clement V", "Clement V"],
+        "electors": ["Prince-electors", "College of Prince-Electors", "Prince Electors", "Prince-Electors"],
+        "cologne_abp": ["Archbishopric of Cologne", "Archbishop of Cologne"],
+        "mainz_abp": ["Archbishopric of Mainz", "Archbishop of Mainz"],
+        "verdun": ["Verdun", "City of Verdun"],
+        "carinthia": ["Henry of Carinthia", "Heinrich of Carinthia"],
+        "election1308": ["Election of Henry VII (1308)", "Election of Henry VII as King of the Romans (1308)", "Royal election of 1308", "Election of 1308", "Election of Henry VII as King of the Romans", "Election of Henry VII"],
+        "campaign": ["French campaign against the English (1294-1297)", "War between France and England (1294-1297)", "French campaign against the English", "Anglo-French War (1294-1297)", "Campaign against the English (1294-1297)"]
+      },
+      "relations": [
+        ["henry6", "worringen"], ["house_lux", "worringen"], ["worringen", "limburg"], ["henry7", "paris"],
+        ["louis9", "sainte_chapelle"], ["sainte_chapelle", "crown_thorns"], ["sainte_chapelle", "paris"],
+        ["cologne_cathedral", "amiens"], ["uni_paris", "paris"], ["aquinas", "uni_paris"],
+        ["henry7", "philipp4"], ["henry7", "campaign"], ["henry7", "adolf"], ["henry7", "margarete"],
+        ["duke_brabant", "margarete"], ["duke_brabant", "worringen"], ["henry7", "balduin"], ["balduin", "trier"],
+        ["clement5", "balduin"], ["philipp4", "clement5"], ["balduin", "uni_paris"], ["cologne_abp", "worringen"],
+        ["henry7", "election1308"], ["philipp4", "balduin"], ["henry7", "france"]
+      ]
+    },
+    "ep160-1": {
+      "entities": {
+        "golden_bull": ["Golden Bull", "Golden Bull of 1356", "Golden Bull (1356)"],
+        "electors": ["Prince-electors", "College of Prince-Electors", "Prince Electors", "Prince-Electors"],
+        "frankfurt": ["Frankfurt"],
+        "mainz_abp": ["Archbishopric of Mainz", "Archbishop of Mainz"],
+        "council": ["City Council of Frankfurt", "Frankfurt City Council"],
+        "bartholomew": ["Church of St. Bartholomeu", "Kaiserdom", "St. Bartholomeu", "Church of St. Bartholomew", "Church of St. Bartholomeu (Kaiserdom)", "Kaiserdom (St. Bartholomeu, Frankfurt)"],
+        "aachen": ["Aachen"],
+        "nuremberg": ["Nuremberg", "Nürnberg"],
+        "hanse": ["Hanseatic League"],
+        "knights": ["Reichsritter", "Imperial Knights"],
+        "karl4": ["Karl IV", "Emperor Karl IV"],
+        "landfrieden": ["Mainzer Landfrieden"],
+        "frederick2": ["Frederick II", "Emperor Frederick II"],
+        "wenceslaus4": ["Wenceslaus IV", "Wenceslaus IV of Bohemia"],
+        "copy": ["Wenceslaus IV's copy of the Golden Bull", "Golden Bull copy of Wenceslaus IV", "Copy of the Golden Bull for Wenceslaus IV"],
+        "leo9": ["Pope Leo IX", "Leo IX"],
+        "innocent3": ["Pope Innocent III", "Innocent III"],
+        "henry4": ["Henry IV", "Emperor Henry IV"],
+        "henry5": ["Henry V", "Emperor Henry V"],
+        "barbarossa": ["Frederick Barbarossa", "Frederick I Barbarossa"],
+        "otto4": ["Otto IV"],
+        "ludwig": ["Ludwig the Bavarian", "Ludwig IV the Bavarian", "Ludwig IV, the Bavarian"],
+        "lothar3": ["Lothar III"],
+        "henry6": ["Henry VI", "Emperor Henry VI"],
+        "henry7": ["Henry VII", "Henry VII of Luxemburg"],
+        "canossa": ["Canossa", "Penance at Canossa", "Canossa (1077)", "Walk to Canossa"],
+        "papacy": ["Papacy"],
+        "sicily": ["Kingdom of Sicily"],
+        "investiture": ["Investiture Controversy"],
+        "saxon": ["Saxon Rebellions", "Saxon rebellions of the mid-11th century"],
+        "italy": ["Northern Italy"]
+      },
+      "relations": [
+        ["golden_bull", "electors"], ["golden_bull", "frankfurt"], ["golden_bull", "mainz_abp"], ["golden_bull", "aachen"],
+        ["golden_bull", "nuremberg"], ["bartholomew", "frankfurt"], ["golden_bull", "hanse"], ["golden_bull", "knights"],
+        ["golden_bull", "papacy"], ["frederick2", "landfrieden"], ["golden_bull", "landfrieden"], ["karl4", "wenceslaus4"],
+        ["karl4", "golden_bull"], ["henry4", "canossa"], ["council", "frankfurt"], ["council", "golden_bull"],
+        ["copy", "wenceslaus4"], ["golden_bull", "bartholomew"]
+      ]
+    }
+  }
+}

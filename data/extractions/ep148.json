@@ -1,0 +1,2363 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 148,
+ "title": "Episode 148 – Imperial Swansong",
+ "url": "https://historyofthegermans.com/2024/05/148-imperial_swansong/",
+ "published": "2024-05-16",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII",
+      "emperor elect"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburger king of the Romans who in 1312 is travelling to Rome for his imperial coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Margarete of Brabant",
+     "aliases": [
+      "Queen Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Henry VII who died in Genoa and had been his support and counsel.",
+     "dates": []
+    },
+    {
+     "name": "Walram of Luxemburg",
+     "aliases": [
+      "Walram"
+     ],
+     "type": "PERSON",
+     "description": "Knightly younger brother of Henry VII who died during the Italian campaign.",
+     "dates": []
+    },
+    {
+     "name": "Robert of Naples",
+     "aliases": [
+      "king Robert of Naples",
+      "Robert"
+     ],
+     "type": "PERSON",
+     "description": "King of Naples and leader of the Guelphs who opposes Henry VII and occupied Rome with troops.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "pope Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who promised Henry VII the imperial crown and whom the Guelph Orsini serve.",
+     "dates": []
+    },
+    {
+     "name": "Wernher von Homberg",
+     "aliases": [
+      "count of Homberg"
+     ],
+     "type": "PERSON",
+     "description": "Count appointed by Henry VII as his representative for Lombardy, also known from the Codex Manesse and Swiss history.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1312,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [
+      "archbishop Balduin of Trier"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and brother of Henry VII, one of his remaining loyal supporters.",
+     "dates": []
+    },
+    {
+     "name": "Amadeus of Savoy",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Loyal supporter who stayed with Henry VII's depleted army.",
+     "dates": []
+    },
+    {
+     "name": "Robert of Bavaria",
+     "aliases": [
+      "Robert duke of Bavaria",
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and Count Palatine of the Rhine who joined Henry VII in Pisa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Sciarra Colonna",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Colonna who allegedly slapped Pope Boniface VIII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "pope Boniface VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope allegedly slapped by Sciarra Colonna.",
+     "dates": []
+    },
+    {
+     "name": "Frederick III of Sicily",
+     "aliases": [
+      "Frederick, the King of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "King of Sicily whose delegation came to Henry's camp after the Naples delegation left.",
+     "dates": []
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genova",
+      "commune of Genoa",
+      "Genoese"
+     ],
+     "type": "LOCATION",
+     "description": "Maritime republic that made Henry VII podesta for 20 years and suffered disease and embargo.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1284,
+       "end_year": 1284
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [
+      "Pisans"
+     ],
+     "type": "LOCATION",
+     "description": "Staunchly Ghibelline maritime republic that hosted Henry VII until April 1312.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "commune of Florence"
+     ],
+     "type": "LOCATION",
+     "description": "Rising Guelph commune leading the Tuscan alliance against Henry VII and Pisa.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Southern Italian realm ruled by Robert.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm ruled by Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City where Henry VII intended to be crowned, split between Colonna and Orsini.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII's army suffered siege and disease.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Brescia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Siege during which disease killed many of Henry VII's men.",
+     "dates": []
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the imperial position collapsed.",
+     "dates": []
+    },
+    {
+     "name": "Verona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City ruled by the della Scala.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milanese"
+     ],
+     "type": "LOCATION",
+     "description": "City of the Visconti, which had borne imperial court costs less graciously than Pisa.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose Guelph cities opposed Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Romagna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region with Guelph cities allied against Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peters"
+     ],
+     "type": "LOCATION",
+     "description": "Traditional coronation site in Rome occupied by Neapolitan troops.",
+     "dates": []
+    },
+    {
+     "name": "Della Scala",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Verona that stayed loyal to Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Milan that stayed loyal to Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Spinola",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Warring family of Genoa.",
+     "dates": []
+    },
+    {
+     "name": "Doria",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Warring family of Genoa.",
+     "dates": []
+    },
+    {
+     "name": "Colonna",
+     "aliases": [
+      "Colonna family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ghibelline Roman family fighting the Orsini on the imperial side.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Guelph Roman family loyal to the pope.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Italian faction opposed to the emperor, led by Florence and Robert of Naples.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibelline"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pro-imperial Italian faction now led by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Liège",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishop of Liège, unnamed, supported Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Geneva",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Bishop of Geneva, unnamed, supported Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "County of Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Two counts of Flanders remained with Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Codex Manesse",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Manuscript depicting Wernher von Homberg in a famous image.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was husband of",
+     "category": "family",
+     "target": "Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "severely shaken by the death of his wife the Queen Margarete"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Walram of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his younger brother, the knightly Walram"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Balduin of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "His brother, archbishop Balduin of Trier"
+    },
+    {
+     "source": "Florence",
+     "predicate": "led the Guelph alliance against",
+     "category": "conflict",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "alliance of Guelph cities in Tuscany and Romagna, led by Florence"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "blocked land routes to Rome against",
+     "category": "conflict",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "king Robert of Naples have blocked all possible land routes to Rome"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "promised imperial coronation in Rome to",
+     "category": "church",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "to be crowned emperor as pope Clement V had promised he would be"
+    },
+    {
+     "source": "Genoa",
+     "predicate": "made podesta for 20 years",
+     "category": "rule_and_office",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "He was made podesta of the city for 20 years."
+    },
+    {
+     "source": "Spinola",
+     "predicate": "was a warring family of",
+     "category": "membership",
+     "target": "Genoa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "reconciling the warring families of Genoa, the Spinola and the Doria"
+    },
+    {
+     "source": "Doria",
+     "predicate": "was a warring family of",
+     "category": "membership",
+     "target": "Genoa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "reconciling the warring families of Genoa, the Spinola and the Doria"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "appointed as representative for Lombardy",
+     "category": "rule_and_office",
+     "target": "Wernher von Homberg",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Henry VII appointed Wernher von Homberg as his representative for Lombardy"
+    },
+    {
+     "source": "Della Scala",
+     "predicate": "stayed loyal to Henry VII in",
+     "category": "alliance_and_politics",
+     "target": "Verona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "only the della Scala in Verona and the Visconti of Milan stayed loyal"
+    },
+    {
+     "source": "Visconti",
+     "predicate": "stayed loyal to Henry VII in",
+     "category": "alliance_and_politics",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "only the della Scala in Verona and the Visconti of Milan stayed loyal"
+    },
+    {
+     "source": "Wernher von Homberg",
+     "predicate": "was depicted in",
+     "category": "other",
+     "target": "Codex Manesse",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Codex Manesse where he is depicted in one of the most famous images"
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "remained loyal supporter of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "archbishop Balduin of Trier, two counts of Flanders"
+    },
+    {
+     "source": "Amadeus of Savoy",
+     "predicate": "remained loyal supporter of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Amadeus of Savoy were his remaining loyal supporters"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Siege of Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "disease they had picked up during the siege of Brescia"
+    },
+    {
+     "source": "Siege of Brescia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Brescia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "disease they had picked up during the siege of Brescia"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "was staunch supporter of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "The only ally that could help him to get to Rome was Pisa."
+    },
+    {
+     "source": "Genoa",
+     "predicate": "inflicted a near fatal defeat on the fleet of",
+     "category": "conflict",
+     "target": "Pisa",
+     "start_year": 1284,
+     "end_year": 1284,
+     "paragraph": 14,
+     "evidence": "In 1284 Genoa had inflicted a near fatal defeat on the Pisan fleet."
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "stayed in",
+     "category": "place",
+     "target": "Pisa",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 16,
+     "evidence": "Henry VII stayed in Pisa until April 1312."
+    },
+    {
+     "source": "Robert of Bavaria",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Robert duke of Bavaria and Count Palatinate on the Rhine joined"
+    },
+    {
+     "source": "Colonna",
+     "predicate": "were the Ghibelline family of",
+     "category": "membership",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The Ghibellines were the Colonna"
+    },
+    {
+     "source": "Orsini",
+     "predicate": "were the Guelph family of",
+     "category": "membership",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The Guelphs were the Orsini, the bears."
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "allegedly slapped",
+     "category": "conflict",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Sciarra Colonna, the guy who allegedly slapped pope Boniface VIII"
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "was member of",
+     "category": "membership",
+     "target": "Colonna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "forgot about their pope slapping ancestor"
+    },
+    {
+     "source": "Colonna",
+     "predicate": "fought for the emperor against",
+     "category": "conflict",
+     "target": "Orsini",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 19,
+     "evidence": "in 1312 the Colonna were very much in the imperial camp fighting the Orsini"
+    },
+    {
+     "source": "Orsini",
+     "predicate": "were loyal servants of",
+     "category": "church",
+     "target": "Pope Clement V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "as Guelphs loyal servants of pope Clement V"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "sent an army to occupy St. Peter's in",
+     "category": "conflict",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Robert of Naples had sent an army under the command of his youngest son into Rome"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Robert of Naples had sent an army"
+    },
+    {
+     "source": "Frederick III of Sicily",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "a delegation from Frederick, the King of Sicily had shown up"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "sent a delegation to negotiate with",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Robert had sent a delegation to negotiate some sort of agreement"
+    },
+    {
+     "source": "Frederick III of Sicily",
+     "predicate": "sent a delegation to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "a delegation from Frederick, the King of Sicily had shown up in Henry’s camp"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Charles of Anjou",
+     "aliases": [
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Ruthless conqueror of the kingdom of Sicily who killed young Konradin and lost the island of Sicily in 1282.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "Konradin of Hohenstaufen",
+     "aliases": [
+      "Konradin"
+     ],
+     "type": "PERSON",
+     "description": "Young Hohenstaufen killed by Charles of Anjou.",
+     "dates": []
+    },
+    {
+     "name": "Sicilian Vespers",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Bloody uprising in 1282 in which the island of Sicily was lost by Charles of Anjou.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1282,
+       "end_year": 1282
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [
+      "old Norman kingdom of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Norman and Hohenstaufen realm containing the island of Sicily and the Southern Italian mainland, divided after 1282.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Mainland part of the old Sicilian kingdom, ruled by the Anjou, whose rulers also called themselves kings of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Island of Sicily",
+     "aliases": [
+      "kingdom of the island of Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Island kingdom ruled by the House of Aragon and descendants of Frederick II after 1282.",
+     "dates": []
+    },
+    {
+     "name": "House of Aragon",
+     "aliases": [
+      "Spanish dynasty of the House of Aragon"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Spanish dynasty whose members ruled the island of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose descendants ruled the island of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "the Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Descendants of Charles of Anjou who ruled the kingdom of Naples, cousins of the kings of France.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm whose kings were cousins of the Anjou.",
+     "dates": []
+    },
+    {
+     "name": "Frederick III of Sicily",
+     "aliases": [
+      "Frederick of the island of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "King of the island of Sicily who sent Henry VII a silver table and declarations of loyalty.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Luxembourg king travelling to Rome in 1312 to be crowned emperor, fighting the Guelphs there.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Robert of Naples",
+     "aliases": [
+      "king Robert"
+     ],
+     "type": "PERSON",
+     "description": "King of Naples who hardened against Henry VII and sent soldiers to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City where the Guelph and imperial forces fought over Henry VII's coronation.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tuscan city Henry VII reached before marching south.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines of Tuscany",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial faction in Tuscany that supported Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph army",
+      "Guelph cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Anti-imperial alliance with Naples that sought to prevent Henry VII's coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Guelph city that sent 200 knights to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Lucca",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Guelph city that sent 300 cavalry and 1000 foot soldiers to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [
+      "Sienese"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Guelph city that sent 200 horse and 600 foot to Rome; its remaining soldiers were too disunited to attack Henry.",
+     "dates": []
+    },
+    {
+     "name": "Colonna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Roman family supporting Henry VII and fortifying positions around the Lateran.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Roman family that fought against Henry VII alongside the Neapolitans.",
+     "dates": []
+    },
+    {
+     "name": "Capitoline Hill",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Roman hill occupied by Guelphs and later taken by force by imperial troops.",
+     "dates": []
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castello di Sant Angelo",
+      "Castel St. Angelo"
+     ],
+     "type": "LOCATION",
+     "description": "Former mausoleum of Hadrian and Rome's main fortress, held by the Guelphs.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peter",
+      "Saint Peters",
+      "St. Peters"
+     ],
+     "type": "ARTIFACT",
+     "description": "Traditional coronation church of the emperors, which the cardinals insisted on.",
+     "dates": []
+    },
+    {
+     "name": "Vatican",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Area in Rome occupied by the Guelphs.",
+     "dates": []
+    },
+    {
+     "name": "Lateran Palace",
+     "aliases": [
+      "Lateran"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace in Rome where Henry VII took up residence.",
+     "dates": []
+    },
+    {
+     "name": "Lateran Basilica",
+     "aliases": [
+      "Lateran church"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church built by Constantine, proposed as alternative coronation venue.",
+     "dates": []
+    },
+    {
+     "name": "Viterbo",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City Henry VII reached on 1 May 1312.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Milvian Bridge",
+     "aliases": [
+      "Milvian bridge"
+     ],
+     "type": "LOCATION",
+     "description": "Bridge Henry fought across to enter Rome, site of Constantine's battle against Maxentius.",
+     "dates": []
+    },
+    {
+     "name": "Constantine",
+     "aliases": [
+      "emperor Constantine"
+     ],
+     "type": "PERSON",
+     "description": "Roman emperor who fought Maxentius at the Milvian bridge and built the Lateran Basilica.",
+     "dates": []
+    },
+    {
+     "name": "Maxentius",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Opponent of Constantine at the Milvian bridge.",
+     "dates": []
+    },
+    {
+     "name": "Torre delle Milizie",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Largest medieval tower in Rome, taken by imperial forces and later residence of the cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Bishop of Liège",
+     "aliases": [
+      "bishop of Liege"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of Henry VII and great warrior, captured and killed in the fighting at the bridge of Sant'Angelo.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Bridge of Sant'Angelo (1312)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Huge melee in Rome between imperial forces and Guelphs, ending in Henry VII's retreat.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Giorgio Villani",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler who described the fight as a combat without plan or structure.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope in Avignon in whose name the cardinals demanded the Guelphs make St. Peter's available.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Seat of Clement V, weeks away by letter.",
+     "dates": []
+    },
+    {
+     "name": "Cardinals",
+     "aliases": [
+      "three cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Three cardinals in Rome who insisted the coronation be at St. Peter's.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Charles of Anjou",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Konradin of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the ruthless conqueror of the kingdom and killer of young Konradin of Hohenstaufen"
+    },
+    {
+     "source": "Charles of Anjou",
+     "predicate": "lost the island of Sicily in",
+     "category": "conflict",
+     "target": "Sicilian Vespers",
+     "start_year": 1282,
+     "end_year": 1282,
+     "paragraph": 23,
+     "evidence": "in 1282 Charles of Anjou, the ruthless conqueror of the kingdom and killer of young Konradin of Hohenstaufen lost the island of Sicily"
+    },
+    {
+     "source": "House of Aragon",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Island of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "ruled by members of the Spanish dynasty of the House of Aragon and descendants of emperor Frederick II"
+    },
+    {
+     "source": "House of Anjou",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "This kingdom of Naples was ruled by Charles’ descendants, the Anjou"
+    },
+    {
+     "source": "Frederick III of Sicily",
+     "predicate": "sent a silver table and declarations of loyalty to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "he sent him a table made from solid silver and declarations of eternal loyalty to the imperial cause"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "turned against",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "reached Robert of Naples and his position hardened against Henry VII"
+    },
+    {
+     "source": "Ghibellines of Tuscany",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the Ghibellines of Tuscany lent him their support"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "declared their aim to prevent the coronation of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 25,
+     "evidence": "their main objective was now to prevent the coronation of Henry VII in Rome"
+    },
+    {
+     "source": "Florence",
+     "predicate": "sent troops to join the Guelph army in",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 26,
+     "evidence": "Florence sent 200 knights"
+    },
+    {
+     "source": "Lucca",
+     "predicate": "sent troops to join the Guelph army in",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 26,
+     "evidence": "Lucca sent 300 cavalry and another 1000 foot soldiers"
+    },
+    {
+     "source": "Siena",
+     "predicate": "sent troops to join the Guelph army in",
+     "category": "participation",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 26,
+     "evidence": "Siena 200 horse and 600 on foot"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Castel Sant'Angelo",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 26,
+     "evidence": "occupied the key strongholds, the Capitoline Hill, the Castel Sant’Angelo, St. Peter and the Vatican"
+    },
+    {
+     "source": "Colonna",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the Colonna, the supporters of Henry VII fortified their positions"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Viterbo",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 28,
+     "evidence": "He reached Viterbo on May 1st , 1312"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "fought his way across",
+     "category": "conflict",
+     "target": "Milvian Bridge",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 28,
+     "evidence": "He entered the city by fighting his way across the famous Milvian bridge"
+    },
+    {
+     "source": "Constantine",
+     "predicate": "fought a battle against",
+     "category": "conflict",
+     "target": "Maxentius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Constantine fought the famous battle against Maxentius"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "took up residence in",
+     "category": "place",
+     "target": "Lateran Palace",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 29,
+     "evidence": "He took up residence in the Lateran palace"
+    },
+    {
+     "source": "Constantine",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Lateran Basilica",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "a church the emperor Constantine had built for the bishops of Rome"
+    },
+    {
+     "source": "Bishop of Liège",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The bishop of Liege, Henry’s cousin and a great warrior"
+    },
+    {
+     "source": "Bishop of Liège",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of the Bridge of Sant'Angelo (1312)",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 32,
+     "evidence": "The bishop of Liege, Henry’s cousin and a great warrior attacked the bridge defenses"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of the Bridge of Sant'Angelo (1312)",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 32,
+     "evidence": "Henry then brought more of his forces to bear to relieve his cousin"
+    },
+    {
+     "source": "Orsini",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Battle of the Bridge of Sant'Angelo (1312)",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 32,
+     "evidence": "as did the Neapolitans and the Orsini"
+    },
+    {
+     "source": "Battle of the Bridge of Sant'Angelo (1312)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 32,
+     "evidence": "raged inside the densely populated city quarter around the bridge of Sant Angelo"
+    },
+    {
+     "source": "Giorgio Villani",
+     "predicate": "described",
+     "category": "other",
+     "target": "Battle of the Bridge of Sant'Angelo (1312)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "as Giorgio Villani wrote, a combat without a plan or any kind of structure"
+    },
+    {
+     "source": "Guelphs",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Bishop of Liège",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 32,
+     "evidence": "plunged his sword into the bishop’s stomach"
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "insisted on St. Peter's for the coronation, refusing the proposal of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 35,
+     "evidence": "They insisted on St. Peter as the only suitable location for a coronation."
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "wrote to",
+     "category": "church",
+     "target": "Pope Clement V",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 35,
+     "evidence": "The cardinals then wrote to pope Clement V asking him to tell the Guelphs"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "was based in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "that letter would take weeks to get to Avignon"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry",
+      "Henry the VII",
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who was crowned emperor in the Lateran in 1312 and then besieged Florence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "Niccolo de Buonsignori",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Loyal supporter of Henry who addressed the people of Rome below the Capitol.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII was crowned emperor amid street fighting.",
+     "dates": []
+    },
+    {
+     "name": "Capitol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hill in Rome below which the people gathered to hear Niccolo.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelph"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Faction nominally loyal to the pope that opposed Henry VII in Italian cities.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibelline"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pro-imperial faction in Italian cities supporting Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Cardinals",
+     "aliases": [
+      "cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papal cardinals in Rome who refused to crown Henry anywhere but St. Peter's until threatened by the populace.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peters"
+     ],
+     "type": "LOCATION",
+     "description": "Church in Rome where the cardinals insisted the coronation take place.",
+     "dates": []
+    },
+    {
+     "name": "Tower of the Milizii",
+     "aliases": [
+      "tower of the Milizii"
+     ],
+     "type": "LOCATION",
+     "description": "Tower in Rome beneath which the populace threatened the cardinals.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Henry VII as emperor (1312)",
+     "aliases": [
+      "coronation"
+     ],
+     "type": "EVENT",
+     "description": "Imperial coronation of Henry VII in the Lateran on 29 June 1312.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "St. John Lateran",
+     "aliases": [
+      "Lateran",
+      "Lateran palace"
+     ],
+     "type": "LOCATION",
+     "description": "Church and palace in Rome where Henry was crowned and feasted.",
+     "dates": []
+    },
+    {
+     "name": "Aventine Hill",
+     "aliases": [
+      "Aventine",
+      "Aventine hill"
+     ],
+     "type": "LOCATION",
+     "description": "Hill in Rome from which Henry processed and which enemies later captured.",
+     "dates": []
+    },
+    {
+     "name": "Cardinal bishop of Ostia",
+     "aliases": [
+      "cardinal bishop of Ostia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unnamed cardinal bishop who placed the miter and imperial diadem on Henry.",
+     "dates": []
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Lombard family supporting Henry and fighting wars of conquest.",
+     "dates": []
+    },
+    {
+     "name": "della Scala",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Lombard family supporting Henry and fighting wars of conquest against neighbouring cities.",
+     "dates": []
+    },
+    {
+     "name": "Wernher of Homberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Imperial governor of Northern Italy.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry VII who had just acquired the Bohemian crown.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemian crown"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose crown John had acquired.",
+     "dates": []
+    },
+    {
+     "name": "Black Guelphs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Faction ruling Florence and resisting Henry.",
+     "dates": []
+    },
+    {
+     "name": "Robert of Naples",
+     "aliases": [
+      "king Robert of Naples"
+     ],
+     "type": "PERSON",
+     "description": "King of Naples, cousin of Philip IV of France, vassal of Pope Clement V and enemy of Henry.",
+     "dates": []
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "French King Philip the Handsome"
+     ],
+     "type": "PERSON",
+     "description": "French king, cousin of Robert of Naples, who had cooled towards Henry.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "pope Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope whose vassal was Robert of Naples.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Guelph city in Tuscany ruled by the Black Guelphs and besieged by Henry.",
+     "dates": []
+    },
+    {
+     "name": "Naples",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom of Robert, whose forces opposed Henry.",
+     "dates": []
+    },
+    {
+     "name": "Tivoli",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town to which Henry first retreated from Rome.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Roman noble family encroaching on Henry's position.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region Henry entered in August 1312.",
+     "dates": []
+    },
+    {
+     "name": "Arezzo",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fiercely Ghibelline city where Henry collected followers.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Florence (1312)",
+     "aliases": [
+      "siege of Florence"
+     ],
+     "type": "EVENT",
+     "description": "Failed siege of Florence by Henry VII beginning 19 September 1312.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1312,
+       "end_year": 1312
+      }
+     ]
+    },
+    {
+     "name": "San Casciano",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place to which Henry withdrew after his illness.",
+     "dates": []
+    },
+    {
+     "name": "Poggibonsi",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Henry was surrounded by enemies before fighting his way out.",
+     "dates": []
+    },
+    {
+     "name": "Siena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose forces were among Henry's enemies at Poggibonsi.",
+     "dates": []
+    },
+    {
+     "name": "San Gimignano",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Location of a Neapolitan force.",
+     "dates": []
+    },
+    {
+     "name": "Colle di Val d'Elsa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Location of a Neapolitan force.",
+     "dates": []
+    },
+    {
+     "name": "Count of Flanders",
+     "aliases": [
+      "one of the three counts of Flanders"
+     ],
+     "type": "PERSON",
+     "description": "Unnamed count of Flanders who left Henry's campaign after losing a brother.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Loyal city where Henry regrouped.",
+     "dates": []
+    },
+    {
+     "name": "Padova",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city targeted by Visconti and della Scala.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city targeted by Visconti and della Scala.",
+     "dates": []
+    },
+    {
+     "name": "Cremona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city targeted by Visconti and della Scala.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Niccolo de Buonsignori",
+     "predicate": "was a loyal supporter of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "one of Henry’s loyal supporter, Niccolo de Buonsignori laid it out for them"
+    },
+    {
+     "source": "Cardinals",
+     "predicate": "refused to crown Henry anywhere but",
+     "category": "church",
+     "target": "St. Peter's Basilica",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The cardinals were refusing to crown the emperor anywhere else but St. Peters."
+    },
+    {
+     "source": "Coronation of Henry VII as emperor (1312)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "St. John Lateran",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 39,
+     "evidence": "proceed from the Aventine to St. John Lateran"
+    },
+    {
+     "source": "Cardinal bishop of Ostia",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Henry VII",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 39,
+     "evidence": "the cardinal bishop of Ostia placed first a white miter and then the imperial diadem"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Henry VII as emperor (1312)",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 39,
+     "evidence": "Henry the VII, King of the Romans and duly elected emperor"
+    },
+    {
+     "source": "Coronation of Henry VII as emperor (1312)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 38,
+     "evidence": "threatened to kill the cardinals should they continue to refuse the coronation"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "His son John has acquired the Bohemian crown but only just."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "acquired the crown of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "His son John has acquired the Bohemian crown but only just."
+    },
+    {
+     "source": "Wernher of Homberg",
+     "predicate": "was imperial governor of Northern Italy for",
+     "category": "rule_and_office",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Wernher of Homberg, the imperial governor of Northern Italy"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Philip IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Robert of Naples was a cousin of the French King Philip the Handsome"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "was a vassal of",
+     "category": "rule_and_office",
+     "target": "Pope Clement V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Robert of Naples was a vassal of pope Clement V"
+    },
+    {
+     "source": "Black Guelphs",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the Black Guelphs who ruled Florence and king Robert of Naples"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "retreated to",
+     "category": "place",
+     "target": "Tivoli",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 48,
+     "evidence": "Henry VII first retreated to Tivoli"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "collected followers in",
+     "category": "place",
+     "target": "Arezzo",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 48,
+     "evidence": "collecting followers in the fiercely Ghibelline city of Arezzo"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "began",
+     "category": "conflict",
+     "target": "Siege of Florence (1312)",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 48,
+     "evidence": "on September 19th began a siege of Florence"
+    },
+    {
+     "source": "Siege of Florence (1312)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Florence",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 48,
+     "evidence": "on September 19th began a siege of Florence"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "San Casciano",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "withdrew first to San Casciano, then to Poggibonsi"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "Poggibonsi",
+     "start_year": 1312,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "withdrew first to San Casciano, then to Poggibonsi"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "fought his way back to",
+     "category": "place",
+     "target": "Pisa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "his much diminished army fought their way back to Pisa"
+    },
+    {
+     "source": "Count of Flanders",
+     "predicate": "abandoned the campaign of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "took his remaining vassals and left for home"
+    },
+    {
+     "source": "Visconti",
+     "predicate": "were followers of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "His followers in Lombardy, the Visconti and the della Scala"
+    },
+    {
+     "source": "della Scala",
+     "predicate": "were followers of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "His followers in Lombardy, the Visconti and the della Scala"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry",
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who in 1312-13 prepared a campaign against Robert of Naples and died at Buonconvento.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1312,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Robert of Naples",
+     "aliases": [
+      "king Robert of Naples",
+      "king Robert",
+      "Robert"
+     ],
+     "type": "PERSON",
+     "description": "Anjou king of Naples, dominant power in Italy, papal vassal and cousin of the French king, convicted of high treason by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V",
+      "Clement",
+      "Clemen V"
+     ],
+     "type": "PERSON",
+     "description": "Pope residing in Avignon under French pressure, who supported Henry VII's election but refused to excommunicate Robert.",
+     "dates": []
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "king Philip IV of France",
+      "Philip IV"
+     ],
+     "type": "PERSON",
+     "description": "French king who opposed Henry's election and made Clement suppress the Templars.",
+     "dates": []
+    },
+    {
+     "name": "Frederick of Sicily",
+     "aliases": [
+      "king Frederick of Sicily",
+      "king of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "King of Sicily, arch enemy of the Anjou and grandson of Frederick II, allied with Henry VII and planned a southern invasion of Naples.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Earlier emperor, grandfather of Frederick of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Trier",
+     "aliases": [
+      "Balduin",
+      "archbishop of Trier"
+     ],
+     "type": "PERSON",
+     "description": "Henry VII's brother and archbishop of Trier who raised reinforcements in Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Tino de Camaino",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sculptor of Henry VII's funerary monument.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor to be discussed in the next episode, sponsor of William of Ockham.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Philosopher of razor fame sponsored by Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial fief held by Robert of Anjou, target of Henry's campaign.",
+     "dates": []
+    },
+    {
+     "name": "County of Provence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial fief held by Robert of Naples, seized by Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of Frederick of Sicily, which planned to attack Naples from the south.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Papal residence outside France, across the Rhone from the French army.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose crown came to control the papacy in Avignon.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry was to be crowned and to which the pope hoped to return.",
+     "dates": []
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city that supported Henry with mercenaries and men and where he is buried.",
+     "dates": []
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Italian city that sent a fleet to Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Buonconvento",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small Tuscan town near Siena where Henry VII fell ill and died.",
+     "dates": []
+    },
+    {
+     "name": "Calabria",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region invaded by the king of Sicily, who captured Reggio.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region Henry passed through before falling ill.",
+     "dates": []
+    },
+    {
+     "name": "Order of the Templars",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order suppressed by Philip IV with Clement V's consent, its property seized.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Robert of Naples, seen as hated French occupiers.",
+     "dates": []
+    },
+    {
+     "name": "Guelphs and Ghibellines",
+     "aliases": [
+      "Guelphs",
+      "Ghibellines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Italian factions whose distinction disappeared after Henry's death.",
+     "dates": []
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family that consolidated surrounding cities into a territorial principality.",
+     "dates": []
+    },
+    {
+     "name": "Della Scala",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family that consolidated surrounding cities into a territorial principality.",
+     "dates": []
+    },
+    {
+     "name": "Este",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family that consolidated surrounding cities into a territorial principality.",
+     "dates": []
+    },
+    {
+     "name": "Gonzaga",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family that consolidated surrounding cities into a territorial principality.",
+     "dates": []
+    },
+    {
+     "name": "Funerary monument of Henry VII",
+     "aliases": [
+      "magnificent funerary monument"
+     ],
+     "type": "ARTIFACT",
+     "description": "Tomb monument by Tino de Camaino in Pisa, with a cast in the V&A.",
+     "dates": []
+    },
+    {
+     "name": "Victoria and Albert Museum",
+     "aliases": [
+      "V&A"
+     ],
+     "type": "ORGANIZATION",
+     "description": "London museum whose Cast Court holds a cast of Henry VII's monument.",
+     "dates": []
+    },
+    {
+     "name": "Death of Henry VII (1313)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Henry VII fell ill and died at Buonconvento, ending his campaign.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry VII",
+     "predicate": "asked but failed to get excommunication of Robert of Naples from",
+     "category": "church",
+     "target": "Pope Clement V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "He had asked Clement V to excommunicate king Robert for Naples for opposing the coronation, but Clement had refused"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "was opposed in Henry's election by",
+     "category": "conflict",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "gaining the election as King of the Romans in defiance of king Philip IV of France"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "he no longer resided on French territory but had moved to Avignon"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "suppressed",
+     "category": "conflict",
+     "target": "Order of the Templars",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "when he allowed him to suppress the order of the Templars and seize their property"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "convicted of high treason",
+     "category": "conflict",
+     "target": "Robert of Naples",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 60,
+     "evidence": "formally convicted king Robert of Naples of high treason and seized his imperial fiefs"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Kingdom of Naples",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 60,
+     "evidence": "seized his imperial fiefs, the kingdom of Naples and the county of Provence"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "County of Provence",
+     "start_year": 1312,
+     "end_year": 1312,
+     "paragraph": 60,
+     "evidence": "seized his imperial fiefs, the kingdom of Naples and the county of Provence"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "entered into an alliance with",
+     "category": "alliance_and_politics",
+     "target": "Frederick of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Henry also entered into an alliance with king Frederick of Sicily"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Frederick of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "the arch enemy of the Anjou and grandson of emperor Frederick II"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "supported with mercenaries and men",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 61,
+     "evidence": "Pisa was pulling out all the stops, hiring mercenaries and providing their own men."
+    },
+    {
+     "source": "Genoa",
+     "predicate": "sent a fleet to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 61,
+     "evidence": "Genoa sent a fleet."
+    },
+    {
+     "source": "Balduin of Trier",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "drummed up by Henry’s brother Balduin, the archbishop of Trier"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Buonconvento",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 63,
+     "evidence": "Henry VII, on his way through Tuscany fell ill in the small town of Buonconvento"
+    },
+    {
+     "source": "Death of Henry VII (1313)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Buonconvento",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 63,
+     "evidence": "fell ill in the small town of Buonconvento eight miles from Siena"
+    },
+    {
+     "source": "Frederick of Sicily",
+     "predicate": "abandoned his invasion of",
+     "category": "conflict",
+     "target": "Calabria",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 64,
+     "evidence": "The king of Sicily abandoned his invasion of Calabria that had already captured Reggio"
+    },
+    {
+     "source": "Pisa",
+     "predicate": "brought Henry's body back to",
+     "category": "place",
+     "target": "Henry VII",
+     "start_year": 1313,
+     "end_year": 1313,
+     "paragraph": 64,
+     "evidence": "the Pisan knights brought the body of the first emperor in 60 years back to their city"
+    },
+    {
+     "source": "Tino de Camaino",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Funerary monument of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "This monument by the sculptor Tino de Camaino"
+    },
+    {
+     "source": "Funerary monument of Henry VII",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Pisa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "It is in Pisa that he still lies, in a magnificent funerary monument."
+    },
+    {
+     "source": "Victoria and Albert Museum",
+     "predicate": "holds a cast of",
+     "category": "other",
+     "target": "Funerary monument of Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "you can go to see it at the Victoria and Albert Museum in London"
+    },
+    {
+     "source": "Ludwig the Bavarian",
+     "predicate": "sponsored",
+     "category": "other",
+     "target": "William of Ockham",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Ludwig the Bavarian, sponsor to William of Ockham of razor’s fame"
+    },
+    {
+     "source": "Robert of Naples",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "king Robert of Naples"
+    }
+   ]
+  }
+ ]
+}

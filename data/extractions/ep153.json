@@ -1,0 +1,1187 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 153,
+ "title": "Episode 153– The Rise of Nürnberg",
+ "url": "https://historyofthegermans.com/2024/06/153-2/",
+ "published": "2024-06-27",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "city of Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial castle city far from main transport links that rose to be one of the three most important urban centres in Germany and a node on the east-west trade route.",
+     "dates": []
+    },
+    {
+     "name": "Matthäus Dresser",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Writer who in 1581 described Nürnberg as the navel of Germany, as Jerusalem is of the world.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1581,
+       "end_year": 1581
+      }
+     ]
+    },
+    {
+     "name": "Johannes Regiomontanus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Astronomer who moved to Nürnberg in 1471 because of its learned men and cosmopolitan merchants.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "Enea Silvio Piccolomini"
+     ],
+     "type": "PERSON",
+     "description": "Enea Silvio Piccolomini, cardinal legate in the empire and future pope, who praised German cities and created the ideal city of Pienza.",
+     "dates": []
+    },
+    {
+     "name": "Pienza",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Ideal city in Tuscany created by Enea Silvio Piccolomini.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Germany's largest city, one of the three largest and commercially most important, which consumed 5-7,000 oxen per year.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "One of the three largest German cities, linked to the Elbe by a canal built in 1398.",
+     "dates": []
+    },
+    {
+     "name": "Canal linking Lübeck to the Elbe",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Canal connecting Lübeck to the Elbe river, built in 1398.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1398,
+       "end_year": 1398
+      }
+     ]
+    },
+    {
+     "name": "Elbe",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River east of which German settlers moved in the eastward expansion and to which Lübeck was linked by canal.",
+     "dates": []
+    },
+    {
+     "name": "Locatores",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Professional organisers of emigration employed by local lords to settle immigrants in new villages and towns in the east.",
+     "dates": []
+    },
+    {
+     "name": "Via regia",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Long-distance trade road begun in the 13th century connecting Kyiv and Moscow with Bruges and Santiago de Compostela.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1200,
+       "end_year": 1299
+      }
+     ]
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Key node on the east-west trade route across the middle of Germany.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City further east linked into pan-European commercial networks.",
+     "dates": []
+    },
+    {
+     "name": "Breslau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City further east linked into pan-European commercial networks.",
+     "dates": []
+    },
+    {
+     "name": "Krakow",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City further east linked into pan-European commercial networks.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ruler of Tyrol in whose time the Tyrolean silver and base metal deposits went into production.",
+     "dates": []
+    },
+    {
+     "name": "Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose silver and base metal deposits went into production in Margarete Maultasch's time.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Trading league whose leg of the food trade was discussed in an earlier series.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Matthäus Dresser",
+     "predicate": "described as the navel of Germany",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": 1581,
+     "end_year": 1581,
+     "paragraph": 1,
+     "evidence": "is Nürnberg the navel of Germany” is how Matthäus Dresser described the city in 1581"
+    },
+    {
+     "source": "Johannes Regiomontanus",
+     "predicate": "moved to",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": 1471,
+     "end_year": 1471,
+     "paragraph": 1,
+     "evidence": "The astronomer Johannes Regiomontanus moved to Nürnberg in 1471"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Pienza",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the future pope and creator of his own ideal city, the lovely Pienza in Tuscany"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "praised the German cities including",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "The ones he is likely to have referred to were the three largest and commercially most important ones, Cologne, Lübeck and Nürnberg."
+    },
+    {
+     "source": "Locatores",
+     "predicate": "organised emigration eastward of settlers from the Rhineland",
+     "category": "other",
+     "target": "Elbe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "The emigration was organised by professional Locatores who were employed by the local lords"
+    },
+    {
+     "source": "Canal linking Lübeck to the Elbe",
+     "predicate": "connected to the Elbe",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 15,
+     "evidence": "the canal linking Lübeck to the Elbe that was built in 1398"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "was ruler during the production of deposits in",
+     "category": "rule_and_office",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "By the time of Margarete Maultasch the deposits of silver and base metals in Tyrol were also going into production."
+    },
+    {
+     "source": "Leipzig",
+     "predicate": "was a key node with Nürnberg on the east-west trade route",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "later across the middle of Germany along the key nodes of Leipzig and Nürnberg"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Champagne fairs",
+     "aliases": [
+      "trading fairs in Champagne",
+      "fairs of Champagne"
+     ],
+     "type": "EVENT",
+     "description": "Trading fairs in Champagne where Italian luxury-goods merchants met Flemish cloth merchants, which declined from 1284 and collapsed within about 20 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1284,
+       "end_year": 1304
+      }
+     ]
+    },
+    {
+     "name": "Philipp IV the Fair",
+     "aliases": [
+      "Philipp the Fair"
+     ],
+     "type": "PERSON",
+     "description": "King of France who dissolved the Templars, helped raise Henry VII to the throne, and damaged the Champagne fairs through taxation and war on Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King lifted onto the throne with the help of Philipp the Fair.",
+     "dates": []
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order dissolved under Philipp the Fair.",
+     "dates": []
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose cities Philipp the Fair waged war against and whose merchants he barred from France.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose north-east was devastated in the Hundred Years War, disrupting trade routes from Italy to Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years War",
+     "aliases": [
+      "100 years war"
+     ],
+     "type": "EVENT",
+     "description": "Long conflict that kicked off in earnest in 1337 and devastated north-eastern France, disrupting trade routes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1337,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "German city whose fair became the great place of exchange between East and West and North and South.",
+     "dates": []
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "German city on the via imperii that benefitted from trade routed north from Italy.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nurnberger"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial castle and city that grew into the foremost trading city of the southern empire despite poor natural advantages.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1050,
+       "end_year": 1050
+      }
+     ]
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "German city on the via imperii that benefitted from direct trade from Italy.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city on the Baltic that rose to prominence against the older Haithabu.",
+     "dates": []
+    },
+    {
+     "name": "Haithabu",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Already established city that competed with Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Henry III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor during whose reign Nürnberg first appears as an imperial castle in 1050.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1050,
+       "end_year": 1050
+      }
+     ]
+    },
+    {
+     "name": "Lothar III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who unsuccessfully besieged Konrad III in Nürnberg during the wars with the Hohenstaufen.",
+     "dates": []
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen king who was besieged at Nürnberg and later favoured it as a residence and administrative centre.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Nürnberg",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Unsuccessful siege of Konrad III in Nürnberg by Emperor Lothar III.",
+     "dates": []
+    },
+    {
+     "name": "Burggrave of Nürnberg",
+     "aliases": [
+      "Burggrave",
+      "Burgraves"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office entrusted with administering the imperial lands around Nürnberg, held from 1190 by the counts of Zollern.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1190,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Counts of Zollern",
+     "aliases": [
+      "Zollern"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty who held the Burggrave office from 1190 and were ancestors of the Hohenzollern.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1190,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Hohenzollern",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of kings of Prussia and German emperors descended from the counts of Zollern.",
+     "dates": []
+    },
+    {
+     "name": "Hohenstaufen",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that used Nürnberg castle as a central location and sponsored it.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who came to Nürnberg 12 times and held 5 imperial diets there.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Hohenstaufen emperor who expanded Nürnberg castle.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who in 1219 granted Nürnberg and its merchants imperial protection and toll exemptions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1219,
+       "end_year": 1219
+      }
+     ]
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig IV, the Bavarian"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who issued the 1332 charter referencing Nürnberg citizens' trading privileges in over 70 cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Charter of 1332",
+     "aliases": [
+      "document issued by Ludwig IV"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter referencing special trading rights for Nürnberg citizens in over 70 imperial cities.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Hanse",
+     "aliases": [
+      "Hanse merchants"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of trading cities built on trust and social control, with collective trading privileges.",
+     "dates": []
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Flemish city where the Hanse gained trading rights.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Realm with rich silver, copper and gold mines where Nürnberg merchants gained a foothold.",
+     "dates": []
+    },
+    {
+     "name": "Florentines",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Florentine merchants who competed with Nürnberg for Hungarian mining rights and were expelled.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund",
+     "aliases": [
+      "king Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King who expelled the Florentines, seized their money and granted Nürnberg a mining monopoly in Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Saiger process",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Secret method developed by Nürnberg firms to separate silver from copper ore.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg merchant families",
+     "aliases": [
+      "Pfinzing",
+      "Mendel",
+      "Stromeir",
+      "Kress",
+      "Rummel",
+      "Pirkheimer",
+      "Koler",
+      "Grantel",
+      "Imhof"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great Nürnberg trading and banking families, each with its own connections and foreign offices, who advised rulers on finance and mining.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "taxed Italian merchants heavily, causing the decline of",
+     "category": "other",
+     "target": "Champagne fairs",
+     "start_year": 1284,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "he placed heavy taxation on the Italian merchants coming to Champagne"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "waged war against the cities of",
+     "category": "conflict",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "waged war against the cities of Flanders"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "dissolved",
+     "category": "church",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "he who had the Templars dissolved"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "helped raise to the throne",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "had lifted Henry VII on the throne"
+    },
+    {
+     "source": "Hundred Years War",
+     "predicate": "devastated north-eastern",
+     "category": "place",
+     "target": "Kingdom of France",
+     "start_year": 1337,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The resulting devastation of in particular north-eastern France disrupted the traditional routes"
+    },
+    {
+     "source": "Frankfurt",
+     "predicate": "took over the role of the Champagne fairs as",
+     "category": "other",
+     "target": "Champagne fairs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The fair at Frankfurt took their role as the great place of exchange"
+    },
+    {
+     "source": "Henry III",
+     "predicate": "was emperor when Nürnberg first appeared as an imperial castle",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": 1050,
+     "end_year": 1050,
+     "paragraph": 23,
+     "evidence": "The city first appears as an imperial castle in 1050, during the reign of emperor Henry III."
+    },
+    {
+     "source": "Lothar III",
+     "predicate": "unsuccessfully besieged",
+     "category": "conflict",
+     "target": "Konrad III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the emperor besieged Konrad III in Nürnberg, unsuccessfully"
+    },
+    {
+     "source": "Siege of Nürnberg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the emperor besieged Konrad III in Nürnberg, unsuccessfully"
+    },
+    {
+     "source": "Lothar III",
+     "predicate": "conducted",
+     "category": "participation",
+     "target": "Siege of Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the emperor besieged Konrad III in Nürnberg, unsuccessfully"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "made administrative centre of imperial lands",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Nürnberg became a popular place for him to stay and was made the administrative centre"
+    },
+    {
+     "source": "Counts of Zollern",
+     "predicate": "held the office of",
+     "category": "rule_and_office",
+     "target": "Burggrave of Nürnberg",
+     "start_year": 1190,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "From 1190 onwards the position of Burggrave was given to the counts of Zollern"
+    },
+    {
+     "source": "Counts of Zollern",
+     "predicate": "were direct ancestors of",
+     "category": "family",
+     "target": "Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "counts of Zollern, direct ancestors of the Hohenzollern kings of Prussia"
+    },
+    {
+     "source": "Frederick I Barbarossa",
+     "predicate": "held imperial diets at",
+     "category": "participation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Frederick Barbarossa came here 12 times and held 5 imperial diets here."
+    },
+    {
+     "source": "Henry VI",
+     "predicate": "expanded the castle of",
+     "category": "creation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Sponsorship by the Hohenstaufen continued under Henry VI who expanded the castle."
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "granted imperial protection and toll exemption to",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": 1219,
+     "end_year": 1219,
+     "paragraph": 25,
+     "evidence": "Frederick II granted the city and its merchants imperial protection and exemption from various tolls."
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Charter of 1332",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 27,
+     "evidence": "a document issued by Ludwig IV, the Bavarian in 1332"
+    },
+    {
+     "source": "Charter of 1332",
+     "predicate": "referenced trading privileges for citizens of",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 27,
+     "evidence": "special trading rights and privileges for citizens of Nürnberg in over 70 other cities"
+    },
+    {
+     "source": "Hanse",
+     "predicate": "gained trading rights in",
+     "category": "alliance_and_politics",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the Hanse gained rights for instance in Bruges by coordinated action"
+    },
+    {
+     "source": "Nürnberg merchant families",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Saiger process",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "they had developed the Saiger process, a secret method to separate silver from the copper ore"
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "received its first trading privilege in",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Hungary",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 30,
+     "evidence": "Nürnberg merchants received their first trading privilege there in 1357"
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "competed for Hungarian mining rights with",
+     "category": "conflict",
+     "target": "Florentines",
+     "start_year": 1357,
+     "end_year": 1407,
+     "paragraph": 30,
+     "evidence": "the Nurnberger and the Florentines competed for the right to exploit the rich silver, copper and gold mines"
+    },
+    {
+     "source": "Sigismund",
+     "predicate": "expelled",
+     "category": "conflict",
+     "target": "Florentines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "king Sigismund decided to expel the Florentines, seize their money"
+    },
+    {
+     "source": "Sigismund",
+     "predicate": "granted a mining monopoly in Hungary to",
+     "category": "rule_and_office",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "grant Nürnberg a monopoly on mining in Hungary"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nuremberg"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial city whose mining, metalwork, wire-drawing and trading industries made it prosperous and closely tied to the emperors.",
+     "dates": []
+    },
+    {
+     "name": "Peter Stromeier",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mining entrepreneur who proposed sowing cleared forests with fast-growing spruce.",
+     "dates": []
+    },
+    {
+     "name": "Peter Henlein",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nürnberg craftsman who produced the first watch in the late 15th/early 16th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1475,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Albrecht Dürer",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Artist from Nürnberg's golden age famed for his prints.",
+     "dates": []
+    },
+    {
+     "name": "Hartmann Schedel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Producer of the Nuremberg chronicle.",
+     "dates": []
+    },
+    {
+     "name": "Nuremberg Chronicle",
+     "aliases": [
+      "Nuremberg chronicle"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle by Hartmann Schedel that showed what some cities looked like.",
+     "dates": []
+    },
+    {
+     "name": "Martin Behaim",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nürnberg man who produced the first terrestrial globe.",
+     "dates": []
+    },
+    {
+     "name": "Nicolaus Copernicus",
+     "aliases": [
+      "Kopernikus"
+     ],
+     "type": "PERSON",
+     "description": "Astronomer whose works claiming the sun at the centre of the solar system were published in Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV der Bayer",
+     "aliases": [
+      "Ludwig IV",
+      "the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who relied on Nürnberg patricians' finances and held many imperial diets in the city.",
+     "dates": []
+    },
+    {
+     "name": "Konrad Gross",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nürnberg banker of Ludwig IV who became indispensable in his ventures.",
+     "dates": []
+    },
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and Ludwig's successor who issued the golden bull in Nürnberg and set the rule for first imperial diets there.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [
+      "golden bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law issued by Charles IV in Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who entrusted the imperial regalia to Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Regalia of the Holy Roman Empire kept in Nürnberg until brought to Vienna at the empire's end.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose rulers held diets in Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which the imperial regalia were brought at the end of the Holy Roman Empire.",
+     "dates": []
+    },
+    {
+     "name": "Rintfleisch massacres (1298)",
+     "aliases": [
+      "Rintfleisch massacres"
+     ],
+     "type": "EVENT",
+     "description": "Notorious pogroms against Jews, including the first in Nürnberg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "black death"
+     ],
+     "type": "EVENT",
+     "description": "Plague in the wake of which the most severe mass murders of Jews occurred in Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Jewish community of Nürnberg",
+     "aliases": [
+      "Jewish community"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community of Jewish moneylenders in Nürnberg, competitors of the bankers and victims of pogroms.",
+     "dates": []
+    },
+    {
+     "name": "Enea Silvio Piccolomini",
+     "aliases": [
+      "Pius II",
+      "future pope Pius II"
+     ],
+     "type": "PERSON",
+     "description": "Future Pope Pius II who claimed Nürnberg rivalled Florence, Venice or Milan.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Peter Stromeier",
+     "predicate": "proposed sowing cleared forests with spruce in",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "mining entrepreneur Peter Stromeier came up with the idea of sowing the cleared forests with fast-growing spruce"
+    },
+    {
+     "source": "Peter Henlein",
+     "predicate": "produced the first watch in",
+     "category": "creation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Peter Henlein produced the first ever watch"
+    },
+    {
+     "source": "Hartmann Schedel",
+     "predicate": "produced",
+     "category": "creation",
+     "target": "Nuremberg Chronicle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Hartmann Schedel produced the Nuremberg chronicle"
+    },
+    {
+     "source": "Martin Behaim",
+     "predicate": "produced the first terrestrial globe in",
+     "category": "creation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "it was the city where Martin Behaim produced the very first terrestrial globe"
+    },
+    {
+     "source": "Nicolaus Copernicus",
+     "predicate": "published his astronomical works in",
+     "category": "creation",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Kopernikus published his astronomical works claiming the sun and, not the earth sits at the centre"
+    },
+    {
+     "source": "Albrecht Dürer",
+     "predicate": "was active in the golden age of",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Albrecht Dürer dazzled the world with his prints"
+    },
+    {
+     "source": "Ludwig IV der Bayer",
+     "predicate": "relied on the finances of patricians of",
+     "category": "alliance_and_politics",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Ludwig IV who relied on the financial muscle of the Nürnberg patricians"
+    },
+    {
+     "source": "Konrad Gross",
+     "predicate": "was banker of",
+     "category": "rule_and_office",
+     "target": "Ludwig IV der Bayer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "His banker, Konrad Gross became indispensable in the various adventures of the Bavarian."
+    },
+    {
+     "source": "Ludwig IV der Bayer",
+     "predicate": "held many imperial diets in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He stayed in Nürnberg an astonishing 72 times and held a plethora of imperial diets there."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Ludwig IV der Bayer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "continued with Ludwig’s successor, Charles IV"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Charles made Nürnberg one of the central locations of the empire when he issued his golden bull in the city"
+    },
+    {
+     "source": "Golden Bull",
+     "predicate": "was issued in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "he issued his golden bull in the city"
+    },
+    {
+     "source": "Sigismund",
+     "predicate": "entrusted the imperial regalia to",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The emperor Sigismund then entrusted the imperial regalia to the city of Nürnberg"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were brought to",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "until the end of the Holy Roman Empire when they were brought to Vienna"
+    },
+    {
+     "source": "Jewish community of Nürnberg",
+     "predicate": "was victim of pogroms in",
+     "category": "conflict",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "led to a number of pogroms, the first as part of the notorious Rintfleisch massacres of 1298"
+    },
+    {
+     "source": "Rintfleisch massacres (1298)",
+     "predicate": "included the first pogrom in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 41,
+     "evidence": "the first as part of the notorious Rintfleisch massacres of 1298"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "was followed by the most severe massacres in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "most severely during the mass murders in the wake of the black death"
+    },
+    {
+     "source": "Enea Silvio Piccolomini",
+     "predicate": "claimed Nürnberg rivalled Florence, Venice or Milan, referring to",
+     "category": "other",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Did Nürnberg indeed rival Florence, Venice or Milan, as Enea Silvio Piccolomini had claimed."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1522 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 144,
+ "title": "Episode 144 – The Rise of the House of Luxemburg",
+ "url": "https://historyofthegermans.com/2024/04/144_rise_of_luxemburg/",
+ "published": "2024-04-11",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII",
+      "Henry, count of Luxemburg",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg, elected king of the Romans in 1308 as the only viable candidate, brother of Archbishop Balduin of Trier.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1308,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs",
+      "Luxemburgers",
+      "House of Luxembourg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Noble dynasty tracing back to Carolingian times, counts of Luxemburg who rose to the royal title in 1308.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [
+      "Luxemburg",
+      "Luxembourg"
+     ],
+     "type": "LOCATION",
+     "description": "Principality ruled by the Luxemburg counts, centred on the castle of Luxemburg, consolidated under Ermesinde.",
+     "dates": []
+    },
+    {
+     "name": "Election of Henry VII (1308)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Unanimous election of Henry of Luxemburg as king of the Romans by the prince electors at Frankfurt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Prince electors",
+     "aliases": [
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of electors who chose the king of the Romans, wanting a king of modest means.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry of Luxemburg was elected king.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Henry VII was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Henry VII at Aachen (1309)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Crowning of Henry VII as king on January 6.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1309,
+       "end_year": 1309
+      }
+     ]
+    },
+    {
+     "name": "Charles IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Later Luxemburg ruler, described as a builder of cities and empires.",
+     "dates": []
+    },
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "blind king John of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Blind Luxemburg king of Bohemia, emblem of chivalric pride.",
+     "dates": []
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Reformer murdered under a later Luxemburg emperor.",
+     "dates": []
+    },
+    {
+     "name": "Kunigunde of Luxemburg",
+     "aliases": [
+      "Kunigunde"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Siegfried, wife of Emperor Henry II, canonised in 1199, ran Bavaria for a while.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1199,
+       "end_year": 1199
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "emperor Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor married to Kunigunde, who fell out with her brother.",
+     "dates": []
+    },
+    {
+     "name": "Ermesinde of Luxemburg",
+     "aliases": [
+      "Ermesinde"
+     ],
+     "type": "PERSON",
+     "description": "Countess who ruled Luxemburg for almost 50 years, consolidating territory and creating a bureaucracy.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": null,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Henry IV of Luxemburg",
+     "aliases": [
+      "count Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg, father of Ermesinde who died soon after her birth.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht I",
+      "Albrecht",
+      "King Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king of the Romans, murdered by his nephew Johann Parricida aged 53.",
+     "dates": []
+    },
+    {
+     "name": "Johann Parricida",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Nephew who killed King Albrecht I with his sword.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich the Handsome",
+     "aliases": [
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Eldest surviving son of Albrecht I, left out of the running for the kingship.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Occupant of the Bohemian throne, at war with Albrecht at his death.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archbishop of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rhenish electoral archbishopric and immediate neighbour of Luxemburg, close to the French border.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rhenish electoral archbishopric and a regional power near Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rhenish electoral archbishopric that fought Albrecht I.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Elector who fought a war against Albrecht I with the Rhenish archbishops.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Recently elected archbishop of Trier who suggested his brother Henry as candidate.",
+     "dates": []
+    },
+    {
+     "name": "Philipp IV the Fair",
+     "aliases": [
+      "Philipp the Fair",
+      "King Philipp IV the Fair of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France who backed his brother Charles of Valois and dominated Pope Clement V.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Valois",
+     "aliases": [
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Philipp the Fair, French-backed candidate for king of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Frenchman who became pope in 1305, under the influence of Philipp the Fair, residing in Poitiers.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1305,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope humiliated in 1303.",
+     "dates": []
+    },
+    {
+     "name": "Giorgio Villani",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler cited as saying Clement was bound to Philipp before his election.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom expanding west, ruled by Philipp the Fair.",
+     "dates": []
+    },
+    {
+     "name": "Poitiers",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Clement V spent most of his time.",
+     "dates": []
+    },
+    {
+     "name": "Lyon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Clement V was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Knights Templar",
+     "aliases": [
+      "Knight's Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order persecuted by Philipp the Fair with Clement V's agreement.",
+     "dates": []
+    },
+    {
+     "name": "Siegfried of Luxemburg",
+     "aliases": [
+      "Siegfried"
+     ],
+     "type": "PERSON",
+     "description": "Nobleman who acquired the Lucilinburuh in 963 and founded the Luxemburg line.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Lucilinburuh",
+     "aliases": [
+      "castle of Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle acquired by Siegfried from St. Maximin, which grew into the city of Luxemburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Monastery of St. Maximin",
+     "aliases": [
+      "St. Maximin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial monastery near Trier that exchanged the Lucilinburuh with Siegfried.",
+     "dates": []
+    },
+    {
+     "name": "Hermann von Salm",
+     "aliases": [
+      "Hermann"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of the count of Luxemburg, anti-king against Henry IV.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor opposed by anti-king Hermann von Salm.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "King Adolf von Nassau",
+      "count Adolf von Nassau"
+     ],
+     "type": "PERSON",
+     "description": "King and predecessor but one of Henry VII; ancestor of the grand dukes of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [
+      "count Rudolf von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Count of Habsburg who became king, father of Albrecht I.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy run by Kunigunde then given to her brother Henry.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Worringen",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Disastrous battle that diminished the county of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Stavelot",
+     "aliases": [
+      "monastery of Stavelot"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Well-endowed monastery that Luxemburg counts acquired territory from.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Prince electors",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 17,
+     "evidence": "Henry, count of Luxemburg was unanimously elected king in Frankfurt"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 17,
+     "evidence": "Henry, count of Luxemburg was unanimously elected king in Frankfurt"
+    },
+    {
+     "source": "Election of Henry VII (1308)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 17,
+     "evidence": "Henry, count of Luxemburg was unanimously elected king in Frankfurt"
+    },
+    {
+     "source": "Coronation of Henry VII at Aachen (1309)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 17,
+     "evidence": "he was crowned in Aachen on January 6"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Henry VII at Aachen (1309)",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 17,
+     "evidence": "he was crowned in Aachen on January 6"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Balduin, suggested his brother, Henry, the count of Luxembourg."
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "proposed as king",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 16,
+     "evidence": "Balduin, suggested his brother, Henry, the count of Luxembourg."
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was archbishop of",
+     "category": "rule_and_office",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The only recently elected archbishop of Trier, Balduin"
+    },
+    {
+     "source": "Johann Parricida",
+     "predicate": "killed",
+     "category": "conflict",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Johann Parricida’s sword cracked open the skull of his uncle, King Albrecht I"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Friedrich the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "ensure the succession of his eldest surviving son, Friedrich, called the handsome"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "still two years younger than his father had been when he had become king"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought a war against",
+     "category": "conflict",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "he had fought an outright war with the Rhenish electors, the archbishops of Cologne, Trier and Mainz"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought a war against",
+     "category": "conflict",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "he had fought an outright war with the Rhenish electors, the archbishops of Cologne, Trier and Mainz"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought a war against",
+     "category": "conflict",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "he had fought an outright war with the Rhenish electors, the archbishops of Cologne, Trier and Mainz"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought a war against",
+     "category": "conflict",
+     "target": "Count Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "and the Count Palatinate on the Rhine"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was at war with",
+     "category": "conflict",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Henry of Carinthia, was at war with Albrecht at the time he was murdered"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Charles of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "King Philipp IV the Fair of France suggested his brother, Charles of Valois"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "backed as king of the Romans",
+     "category": "alliance_and_politics",
+     "target": "Charles of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "he supported Charles’ campaign with soft words and hard cash."
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "King Philipp IV the Fair of France"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "became pope in",
+     "category": "rule_and_office",
+     "target": "Pope Clement V",
+     "start_year": 1305,
+     "end_year": 1305,
+     "paragraph": 13,
+     "evidence": "Clement had become pope in 1305"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Lyon",
+     "start_year": 1305,
+     "end_year": 1305,
+     "paragraph": 13,
+     "evidence": "His coronation took place in Lyon"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "spent most of his time in",
+     "category": "place",
+     "target": "Poitiers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he spent most of his time in Poitiers"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "persecuted",
+     "category": "conflict",
+     "target": "Knights Templar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Clement V had to agree to Philipp’s persecution of the Knight’s Templars"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "hinted at a preference for",
+     "category": "church",
+     "target": "Charles of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "hinted at a preference for Charles of Valois"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "acknowledged",
+     "category": "church",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1309,
+     "end_year": 1309,
+     "paragraph": 17,
+     "evidence": "The pope acknowledged him on January 11th"
+    },
+    {
+     "source": "Siegfried of Luxemburg",
+     "predicate": "acquired",
+     "category": "place",
+     "target": "Lucilinburuh",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 20,
+     "evidence": "a certain Siegfried, a man of noble descent acquired the Lucilinburuh"
+    },
+    {
+     "source": "Monastery of St. Maximin",
+     "predicate": "exchanged the castle with",
+     "category": "other",
+     "target": "Siegfried of Luxemburg",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 20,
+     "evidence": "by way of an exchange with the imperial monastery of St. Maximin near Trier"
+    },
+    {
+     "source": "Siegfried of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Kunigunde of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Kunigunde, daughter of the aforementioned Siegfried and the wife of emperor Henry II"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was husband of",
+     "category": "family",
+     "target": "Kunigunde of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Kunigunde, daughter of the aforementioned Siegfried and the wife of emperor Henry II"
+    },
+    {
+     "source": "Kunigunde of Luxemburg",
+     "predicate": "ran for a while",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "including running the duchy of Bavaria for a while"
+    },
+    {
+     "source": "Hermann von Salm",
+     "predicate": "was elected anti-king against",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "election of Hermann von Salm as anti-king against emperor Henry IV"
+    },
+    {
+     "source": "Ermesinde of Luxemburg",
+     "predicate": "was daughter of",
+     "category": "family",
+     "target": "Henry IV of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Ermesinde was born the daughter and only child of count Henry IV"
+    },
+    {
+     "source": "Ermesinde of Luxemburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Ermesinde remained in charge of the county of Luxemburg for almost 50 years"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was count of",
+     "category": "rule_and_office",
+     "target": "County of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry, the seventh of his name to become count of Luxemburg"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "with that the House of Luxemburg finally rose to the royal title"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Henry",
+      "count Henry"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg, educated at the French court, elected king of the Romans in 1308.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1308,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Battle of Worringen (1288)",
+     "aliases": [
+      "battle of Worringen"
+     ],
+     "type": "EVENT",
+     "description": "Battle over the succession to the duchy of Limburg in which the Luxemburgs, allied with Cologne, were defeated by Brabant.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "Henry VI of Luxemburg",
+     "aliases": [
+      "Count Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg and father of Henry VII, killed at Worringen.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "Ermesinde",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Luxemburg figure whose death at Worringen is used to date the downturn; the text says she died there.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "County of Luxemburg",
+     "aliases": [
+      "Luxemburg",
+      "Luxembourg"
+     ],
+     "type": "LOCATION",
+     "description": "County ruled by Henry VII's family, run by a guardian after 1288.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "the Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Comital dynasty of Luxemburg that fought at Worringen and later gained the German crown.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Limburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy whose succession caused the war leading to Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose archbishop led the coalition lost at Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Philipp IV the Fair",
+     "aliases": [
+      "Philipp the Fair",
+      "Philipp IV",
+      "king Philipp the Fair",
+      "Philipp"
+     ],
+     "type": "PERSON",
+     "description": "King of France who hosted Henry VII, arranged his marriage and backed Balduin's election as archbishop.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of the Capetian kings and the cultural trendsetter of Europe.",
+     "dates": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "French capital, cultural center of Europe with a royal court and university.",
+     "dates": []
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "Paris university"
+     ],
+     "type": "ORGANIZATION",
+     "description": "International university organized in nations, where Balduin studied.",
+     "dates": []
+    },
+    {
+     "name": "Louis IX",
+     "aliases": [
+      "king Louis IX"
+     ],
+     "type": "PERSON",
+     "description": "French king who built the Sainte Chapelle to house the crown of thorns.",
+     "dates": []
+    },
+    {
+     "name": "Sainte Chapelle",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Private chapel in Paris built by Louis IX to house the crown of thorns.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Aquinas",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Theologian who reshaped theology at the University of Paris.",
+     "dates": []
+    },
+    {
+     "name": "Cologne Cathedral",
+     "aliases": [
+      "the Dom in Cologne"
+     ],
+     "type": "ARTIFACT",
+     "description": "German Gothic cathedral inspired by Amiens cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Amiens Cathedral",
+     "aliases": [
+      "cathedral of Amiens"
+     ],
+     "type": "ARTIFACT",
+     "description": "French cathedral that inspired the Cologne Dom.",
+     "dates": []
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "king Adolf von Nassau",
+      "King Adolf von Nassau",
+      "Adolf of Nassau"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans to whom Henry VII swore allegiance, technically an ally of the English.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King whose court is named as less promising for Henry than Paris.",
+     "dates": []
+    },
+    {
+     "name": "Margarete of Brabant",
+     "aliases": [
+      "Margarete"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the duke of Brabant, married to Henry VII by Philipp's arrangement.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Brabant",
+     "aliases": [
+      "duke of Brabant"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose duke won the battle of Worringen.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of Henry VII and Margarete of Brabant",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Politically significant marriage that brought peace between Luxemburg and Brabant.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin",
+      "Henry's brother"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry VII, studied in Paris and became archbishop of Trier at 22.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archiepiscopal seat of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric to which Balduin was raised.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "Pope described as Philipp's personal pope who pressured Trier's chapter to choose Balduin.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "Prince electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Seven princes who elected the king of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric seeking protection of Rhine trade, which supported Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Verdun",
+     "aliases": [
+      "city of Verdun"
+     ],
+     "type": "LOCATION",
+     "description": "City that offered itself to become part of Henry VII's territories.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "Wittelsbach Count Palatinate on the Rhine"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Wittelsbach elector who was persuaded he had no chance.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duke of Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy ruled by the Wittelsbach brother of the Count Palatine.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate won over with promises.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate won over with promises.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Current king of Bohemia who did not cast a vote in 1308.",
+     "dates": []
+    },
+    {
+     "name": "Election of Henry VII (1308)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Henry VII of Luxemburg as king of the Romans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Anglo-French War (1294–1297)",
+     "aliases": [
+      "his campaign against the English"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of Philipp the Fair against the English in which Henry VII served.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1294,
+       "end_year": 1297
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "English"
+     ],
+     "type": "LOCATION",
+     "description": "Realm fighting France, allied technically with Adolf of Nassau.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Duchy of Brabant",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 42,
+     "evidence": "the daughter of the duke of Brabant, the victor of the battle of Worringen"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 31,
+     "evidence": "their side lost, and they lost badly"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "joined a coalition led by",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 31,
+     "evidence": "the Luxemburgs had joined a coalition led by the archbishop of Cologne"
+    },
+    {
+     "source": "Henry VI of Luxemburg",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 31,
+     "evidence": "Count Henry VI and three of his brothers as well as many of his vassals perished."
+    },
+    {
+     "source": "Ermesinde",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Worringen (1288)",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 31,
+     "evidence": "forty years after Ermesinde’s death at the battle of Worringen (1288)"
+    },
+    {
+     "source": "Battle of Worringen (1288)",
+     "predicate": "was fought over the succession to",
+     "category": "conflict",
+     "target": "Duchy of Limburg",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 31,
+     "evidence": "War had broken out over the succession to the duchy of Limburg"
+    },
+    {
+     "source": "Henry VI of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The heir to the county, our Henry VII, the future king of the Romans was just 9 years old"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was heir to",
+     "category": "rule_and_office",
+     "target": "County of Luxemburg",
+     "start_year": 1288,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The heir to the county, our Henry VII"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was educated at the court of",
+     "category": "place",
+     "target": "Philipp IV the Fair",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Henry VII was sent to Paris to be educated at the court of king Philipp the Fair."
+    },
+    {
+     "source": "Louis IX",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Sainte Chapelle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the private chapel built by king Louis IX, to house the crown of thorns"
+    },
+    {
+     "source": "Sainte Chapelle",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Just go to the Sainte Chapelle"
+    },
+    {
+     "source": "Thomas Aquinas",
+     "predicate": "reshaped theology at",
+     "category": "participation",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Paris also had its university where until recently the great Thomas Aquinas had reshaped theology."
+    },
+    {
+     "source": "Amiens Cathedral",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "Cologne Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the Dom in Cologne was inspired by a French cathedral, in that case the cathedral of Amiens"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "accompanied Philipp IV in",
+     "category": "participation",
+     "target": "Anglo-French War (1294–1297)",
+     "start_year": 1294,
+     "end_year": 1297,
+     "paragraph": 38,
+     "evidence": "He accompanied the French king on his campaign against the English in 1294 to 1297"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "knighted",
+     "category": "rule_and_office",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "was knighted by him. On that occasion he swore allegiance to the French monarch."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Philipp IV the Fair",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "On that occasion he swore allegiance to the French monarch."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "swore allegiance to",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "He had also sworn allegiance to king Adolf von Nassau when he had reached adulthood."
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "King Adolf von Nassau was an ally of the English in the war"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "arranged",
+     "category": "family",
+     "target": "Marriage of Henry VII and Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "First he organized his marriage to Margarete, the daughter of the duke of Brabant"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margarete of Brabant",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "his marriage to Margarete, the daughter of the duke of Brabant"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "helped elevate to the archbishopric",
+     "category": "church",
+     "target": "Balduin of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Philipp IV helped elevate Henry’s brother to gain the archiepiscopal seat of Trier"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "became archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "gain the archiepiscopal seat of Trier, making him one of the seven electors"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "pressured the cathedral chapter to choose",
+     "category": "church",
+     "target": "Balduin of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Clement V exerted his influence on the cathedral chapter to choose Balduin"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Balduin had studied at the university of Paris"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Balduin, the brother of Henry VII"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "proposed as candidate",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 46,
+     "evidence": "his brother Balduin liked him a lot and proposed him as an option"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was elected king of the Romans at",
+     "category": "rule_and_office",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 49,
+     "evidence": "to become king of the Romans in 1308"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "elected Henry VII at",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 49,
+     "evidence": "by electing the count of Luxembourg, the vassal of the king of France"
+    },
+    {
+     "source": "Philipp IV the Fair",
+     "predicate": "proposed his own brother as candidate against",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 44,
+     "evidence": "when the king of France had proposed his own brother as candidate?"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "fought alongside",
+     "category": "conflict",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1288,
+     "end_year": 1288,
+     "paragraph": 46,
+     "evidence": "Henry VII’s family had fought with the archbishop of Cologne at the battle of Worringen"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 47,
+     "evidence": "That endeared him to the archbishop of Mainz who looked for support"
+    },
+    {
+     "source": "Verdun",
+     "predicate": "offered itself to",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the city of Verdun at some point offered itself up to become part of his territories"
+    },
+    {
+     "source": "Count Palatine of the Rhine",
+     "predicate": "was dissuaded from standing against",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 48,
+     "evidence": "explaining briefly to the Wittelsbach Count Palatinate on the Rhine and his brother the duke of Bavaria"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "was won over by promises to support",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 48,
+     "evidence": "Brandenburg and Saxony who were too far north to actually really care about who was king could be convinced"
+    },
+    {
+     "source": "Duchy of Saxony",
+     "predicate": "was won over by promises to support",
+     "category": "alliance_and_politics",
+     "target": "Henry VII",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 48,
+     "evidence": "Brandenburg and Saxony who were too far north to actually really care about who was king could be convinced"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "did not vote in",
+     "category": "participation",
+     "target": "Election of Henry VII (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 48,
+     "evidence": "The current king of Bohemia, Henry of Carinthia did not cast a vote."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "made a name for himself as an energetic and competent territorial prince"
+    }
+   ]
+  }
+ ]
+}

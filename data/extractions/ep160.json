@@ -1,0 +1,1431 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 160,
+ "title": "Episode 160 – The Golden Bull of 1356",
+ "url": "https://historyofthegermans.com/2024/08/golden-bull/",
+ "published": "2024-08-22",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull",
+      "the Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial decree of Karl IV regulating the election of the emperor by seven electors, valid until 1806.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1356,
+       "end_year": 1356
+      },
+      {
+       "kind": "ended",
+       "start_year": 1806,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and King of Bohemia who issued the Golden Bull at the Nuremberg diet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1355,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet of Nuremberg (1356)",
+     "aliases": [
+      "imperial diet in Nuremberg",
+      "festive Imperial Diet in Nuremberg"
+     ],
+     "type": "EVENT",
+     "description": "Imperial diet called by Karl IV in January 1356 where the first 23 chapters of the Golden Bull were issued.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Diet of Metz (1357)",
+     "aliases": [
+      "subsequent diet in Metz"
+     ],
+     "type": "EVENT",
+     "description": "Diet almost a year after Nuremberg that added 8 chapters to the Golden Bull.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1357,
+       "end_year": 1357
+      }
+     ]
+    },
+    {
+     "name": "Nuremberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the imperial diet of January 1356 was held.",
+     "dates": []
+    },
+    {
+     "name": "Metz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the later diet added chapters to the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the Empire",
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The realm ruled by Karl IV, whose emperor was chosen under the Golden Bull until 1806.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Karl IV's second realm, where his plan for a fundamental law failed against the barons.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Nobles of Bohemia who resisted Karl IV's plan for a fundamental law.",
+     "dates": []
+    },
+    {
+     "name": "Imperial coronation of Karl IV (1355)",
+     "aliases": [
+      "imperial coronation in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Karl IV's coronation as emperor in Rome in summer 1355 with the pope's blessing.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1355,
+       "end_year": 1355
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Karl IV was crowned emperor in 1355.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Powerful imperial dynasty with Bavarian and Palatinate lines; denied electoral status for the Bavarian line.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Powerful imperial dynasty with which Karl IV made peace.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "the French"
+     ],
+     "type": "LOCATION",
+     "description": "Western neighbour against which Karl IV asserted imperial power on the frontier.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "seven electors",
+      "electors",
+      "Prince lectors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven princes entitled to elect the emperor, whose procedures the Golden Bull regulated.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "One of the three ecclesiastical electorates.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "One of the three ecclesiastical electorates.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "One of the three ecclesiastical electorates.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate whose vote the Golden Bull assigned to Sachsen-Wittenberg.",
+     "dates": []
+    },
+    {
+     "name": "Count Palatine of the Rhine",
+     "aliases": [
+      "count Palatinate on the Rhine",
+      "Palatinate"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral office whose vote could only be exercised by the Count Palatine on the Rhine.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Margrave of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate held by the Margrave of Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Sachsen-Wittenberg",
+     "aliases": [
+      "Sachsen-Wittenbergs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Branch of the ducal house of Saxony given the Saxon electoral vote by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Sachsen-Lauenburg",
+     "aliases": [
+      "Sachsen Lauenburgs",
+      "Sachsen-Lauenburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Branch of the ducal house of Saxony that had claimed the right to elect but was reduced to imperial princes.",
+     "dates": []
+    },
+    {
+     "name": "Bavarian Wittelsbachs",
+     "aliases": [
+      "Bavarian line"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bavarian line of the Wittelsbachs, told they were only imperial princes.",
+     "dates": []
+    },
+    {
+     "name": "Election of Rudolf von Habsburg (1273)",
+     "aliases": [
+      "election of Rudolf von Habsburg"
+     ],
+     "type": "EVENT",
+     "description": "1273 royal election by seven electors, cited as the start of standard practice.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1273,
+       "end_year": 1273
+      }
+     ]
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King elected in 1273 by the seven electors.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose election saw ambitious candidates produce unexpected electors.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of Rimini",
+     "aliases": [
+      "golden bull of Rimini"
+     ],
+     "type": "ARTIFACT",
+     "description": "Golden bull that granted the Teutonic Knights ownership of Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order granted Prussia by the golden bull of Rimini.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory granted to the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of Sicily (1212)",
+     "aliases": [
+      "the one that turned Bohemia into an inheritable kingdom in 1212"
+     ],
+     "type": "ARTIFACT",
+     "description": "Golden bull of 1212 that made Bohemia an inheritable kingdom.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1212,
+       "end_year": 1212
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 4,
+     "evidence": "we have issued the laws written down here at our festive Imperial Diet in Nuremberg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Imperial Diet of Nuremberg (1356)",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 14,
+     "evidence": "He called an imperial diet to Nuremberg for January 1356"
+    },
+    {
+     "source": "Imperial Diet of Nuremberg (1356)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Nuremberg",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 16,
+     "evidence": "first issued at the imperial diet in Nuremberg on January 10, 1356"
+    },
+    {
+     "source": "Diet of Metz (1357)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Metz",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 16,
+     "evidence": "amended by a further 8 chapters at a subsequent diet in Metz"
+    },
+    {
+     "source": "Diet of Metz (1357)",
+     "predicate": "amended",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": 1357,
+     "end_year": 1357,
+     "paragraph": 16,
+     "evidence": "then amended by a further 8 chapters at a subsequent diet in Metz"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Karl IV (1355)",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 12,
+     "evidence": "When Karl IV returned from his imperial coronation in Rome in the summer of 1355"
+    },
+    {
+     "source": "Imperial coronation of Karl IV (1355)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1355,
+     "end_year": 1355,
+     "paragraph": 12,
+     "evidence": "imperial coronation in Rome in the summer of 1355"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": 1355,
+     "paragraph": 12,
+     "evidence": "he had made peace with the other powerful imperial families, the Wittelsbachs and the Habsburgs"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": 1355,
+     "paragraph": 12,
+     "evidence": "he had made peace with the other powerful imperial families, the Wittelsbachs and the Habsburgs"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "asserted imperial power against",
+     "category": "conflict",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": 1355,
+     "paragraph": 12,
+     "evidence": "he had asserted his and the empire’s power on the western frontier against the acquisitive French"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "failed to pass a fundamental law because of resistance from",
+     "category": "conflict",
+     "target": "Bohemian barons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "his plan to pass a fundamental law, almost a constitution for Bohemia had floundered on the resistance of the Bohemian barons"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he wanted to use his power to put his two realms, that of Bohemia and the Empire"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "his two realms, that of Bohemia and the Empire onto a more stable footing"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "regulated the election of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": 1356,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The majority of the document deals with the process of the imperial election and the role of the prince electors."
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "assigned the Saxon electoral vote to",
+     "category": "rule_and_office",
+     "target": "Sachsen-Wittenberg",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 22,
+     "evidence": "the vote for Saxony rested with the Sachsen -Wittenberg"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "reduced to imperial princes",
+     "category": "rule_and_office",
+     "target": "Sachsen-Lauenburg",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 22,
+     "evidence": "The Sachsen Lauenburgs and the Bavarian Wittelsbachs were told that they were just imperial princes"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "reduced to imperial princes",
+     "category": "rule_and_office",
+     "target": "Bavarian Wittelsbachs",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 22,
+     "evidence": "The Sachsen Lauenburgs and the Bavarian Wittelsbachs were told that they were just imperial princes"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "tied the Palatinate vote to",
+     "category": "rule_and_office",
+     "target": "Count Palatine of the Rhine",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 22,
+     "evidence": "the Palatinate vote could only ever be exercised by whoever is the count Palatinate on the Rhine"
+    },
+    {
+     "source": "Election of Rudolf von Habsburg (1273)",
+     "predicate": "was held by",
+     "category": "participation",
+     "target": "Prince-electors",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 18,
+     "evidence": "had been standard practice since at least the election of Rudolf von Habsburg, way back in 1273"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was elected at",
+     "category": "participation",
+     "target": "Election of Rudolf von Habsburg (1273)",
+     "start_year": 1273,
+     "end_year": 1273,
+     "paragraph": 18,
+     "evidence": "since at least the election of Rudolf von Habsburg, way back in 1273"
+    },
+    {
+     "source": "Golden Bull of Rimini",
+     "predicate": "granted Prussia to",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the golden bull of Rimini that granted the Teutonic Knights ownership of Prussia"
+    },
+    {
+     "source": "Golden Bull of Sicily (1212)",
+     "predicate": "made Bohemia an inheritable kingdom",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1212,
+     "end_year": 1212,
+     "paragraph": 14,
+     "evidence": "the one that turned Bohemia into an inheritable kingdom in 1212"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial law of Karl IV that granted the prince electors sovereign-like rights and set detailed rules for electing the King of the Romans.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Prince electors",
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The seven princes entitled to elect the King of the Romans, granted near-royal rights in their territories by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office whose archbishop called the royal election and voted last.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the Golden Bull required elections of the king to take place.",
+     "dates": []
+    },
+    {
+     "name": "City council of Frankfurt",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Council tasked with keeping the peace between the electors' retinues during the election.",
+     "dates": []
+    },
+    {
+     "name": "Church of St. Bartholomew",
+     "aliases": [
+      "church of St. Bartholomeu",
+      "Kaiserdom"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Frankfurt where electors were to hear mass and vote; now called the Kaiserdom.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where the coronation of the king should take place under the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Nuremberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where the new king should hold his first diet.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who issued the Golden Bull, banned city leagues and father of Wenceslaus IV.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King and son of Karl IV, for whom an illustrated copy of the Golden Bull was produced.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "League of cities cited as an example of associations effectively outlawed by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Reichsritter",
+     "aliases": [
+      "the knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial knights whose associations against territorial princes were banned by the Golden Bull.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who included a ban on feuding in the Mainzer Landfrieden and was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Mainzer Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Peace law of Frederick II containing a ban on feuding and privileges for princes.",
+     "dates": []
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "Leo IX"
+     ],
+     "type": "PERSON",
+     "description": "First pope to take charge of cleaning up the church's Pornocracy.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1002,
+       "end_year": 1002
+      },
+      {
+       "kind": "death",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [
+      "Innocent III"
+     ],
+     "type": "PERSON",
+     "description": "Pope who declared that monarchs receive lustre as the moon reflects the papal sun.",
+     "dates": []
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose reign saw the first bust-up with the papacy, including kneeling in the snow; excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Henry V",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Otto IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who was excommunicated.",
+     "dates": []
+    },
+    {
+     "name": "Lothar III",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who came close to excommunication.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who came close to excommunication.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who came close to excommunication.",
+     "dates": []
+    },
+    {
+     "name": "Saxon rebellions",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Mid-11th century rebellions that were the first eruption of internal conflicts in the empire.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom over whose control popes and emperors clashed intensely.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 32,
+     "evidence": "the son of Karl IV"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "granted imperial rights in their territories to",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "grant them pretty much all the imperial rights within their territories"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "required elections to be held in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The election has to take place in Frankfurt."
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "was to call the election of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The election is to be called by the archbishop of Mainz"
+    },
+    {
+     "source": "City council of Frankfurt",
+     "predicate": "was tasked with keeping the peace in",
+     "category": "rule_and_office",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The city council of Frankfurt is tasked with keeping the peace"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "were to vote at",
+     "category": "participation",
+     "target": "Church of St. Bartholomew",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Upon arrival the electors are to hear mass at the church of St. Bartholomeu"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "voted last among",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "with the archbishop of Mainz voting last"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "set coronation location at",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "The coronation should take place in Aachen"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "set first diet location at",
+     "category": "place",
+     "target": "Nuremberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the king should hold his first diet in Nuremberg"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "outlawed city leagues such as",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "effectively outlawing city leagues, like for instance the Hanseatic League"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "banned associations of",
+     "category": "conflict",
+     "target": "Reichsritter",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "it also banned the associations that the Reichsritter, the knights had formed"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Mainzer Landfrieden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "ban on feuding that Frederick II had included in the Mainzer Landfrieden"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "king Wenceslaus IV, the son of Karl IV"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "took charge of cleaning up the church as the first pope to do so",
+     "category": "church",
+     "target": "Pope Leo IX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "was the first pope who took charge of the task to clean up"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "declared papal superiority over",
+     "category": "church",
+     "target": "Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Innocent III declared that, like the moon, the monarchs received their lustre"
+    },
+    {
+     "source": "Henry IV",
+     "predicate": "was excommunicated by the pope",
+     "category": "church",
+     "target": "Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Henry IV, Henry V, Frederick Barbarossa, Otto IV, Frederick II, Ludwig the Bavarian were excommunicated"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull",
+      "the document"
+     ],
+     "type": "ARTIFACT",
+     "description": "Imperial constitution issued by Karl IV that fixed the rules of royal election and confirmed the electors' rights, launching a second phase of the Holy Roman Empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor who issued the Golden Bull and promised not to interfere with the papal states at his coronation in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Henry IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor under whom the aristocratic resistance against a centralising monarchy broke out in the open again.",
+     "dates": []
+    },
+    {
+     "name": "Otto von Nordheim",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Aristocrat who vehemently demanded the freedoms of the princes in 1077.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "prince electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "College of princes who elect the King of the Romans; confirmed in the Golden Bull as acting like kings in their territories.",
+     "dates": []
+    },
+    {
+     "name": "Kurverein zu Rhense (1338)",
+     "aliases": [
+      "Kurverein zu Rhense"
+     ],
+     "type": "EVENT",
+     "description": "1338 meeting where the prince electors declared that an elected King of the Romans needs no papal approval.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1338,
+       "end_year": 1338
+      }
+     ]
+    },
+    {
+     "name": "Rhense",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where the electors met in 1338.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg dynasty",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty with enough Hausmacht to meet the imperial expenses.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg dynasty",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that later had enough Hausmacht to meet imperial expenses.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "The empire that entered a second phase of development after the Golden Bull, lasting until 1806.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1806,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church leadership in conflict with the emperors, whose moral authority eroded after its victory over Frederick II and its move to Avignon.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose dynasty was totally defeated by the church.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which the papacy moved, which accelerated the loss of moral authority.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who condemned the poverty of the Franciscans.",
+     "dates": []
+    },
+    {
+     "name": "Franciscans",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Religious order whose poverty was condemned by John XXII.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French king"
+     ],
+     "type": "LOCATION",
+     "description": "Realm on whose king the Avignon papacy was politically dependent.",
+     "dates": []
+    },
+    {
+     "name": "Flagellants",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Penitential movement that emerged during the years of the plague.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Early reformer whose writings circulated among the educated classes.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Early reformer whose writings circulated among the educated classes.",
+     "dates": []
+    },
+    {
+     "name": "Petrarch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of a scathing critique of the Avignon papacy.",
+     "dates": []
+    },
+    {
+     "name": "St. Bridget of Sweden",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Visionary whose visions circulated among the educated classes.",
+     "dates": []
+    },
+    {
+     "name": "John Wycliff",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Reformer who blamed the unworthy clergy for the plague in an early work.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl's grandfather, the last emperor to attempt effective power in Northern Italy, who suffered a catastrophic defeat.",
+     "dates": []
+    },
+    {
+     "name": "Northern Italy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where emperors no longer exerted effective power after Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian family declared imperial vicars for cash.",
+     "dates": []
+    },
+    {
+     "name": "Este",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian family declared imperial vicars for cash.",
+     "dates": []
+    },
+    {
+     "name": "Gonzaga",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Italian family elevated to margrave for cash.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent VI",
+     "aliases": [
+      "Innocent VI"
+     ],
+     "type": "PERSON",
+     "description": "Pope to whom Karl signalled he would not interfere with the papal states.",
+     "dates": []
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "papal states"
+     ],
+     "type": "LOCATION",
+     "description": "Territory of the pope that Karl promised not to interfere with.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "City where Karl was crowned emperor.",
+     "dates": []
+    },
+    {
+     "name": "Reichstag",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial institution serving as political coordination mechanism between the imperial estates.",
+     "dates": []
+    },
+    {
+     "name": "Allgemeine Landfrieden",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Imperial peace tool providing policing and justice across the empire.",
+     "dates": []
+    },
+    {
+     "name": "Reichshofgericht",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial court providing justice across the empire.",
+     "dates": []
+    },
+    {
+     "name": "Kreise",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Imperial circles providing policing and justice across the empire.",
+     "dates": []
+    },
+    {
+     "name": "Die Goldene Bulle Politik, Wahrnehmung Rezeption",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Comprehensive compendium of over 1,000 pages on the Golden Bull, published in 2006.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 2006,
+       "end_year": 2006
+      }
+     ]
+    },
+    {
+     "name": "Rudolf IV of Austria",
+     "aliases": [
+      "Richard IV of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Karl's son-in-law, called the Founder, angry at peers being elevated above him; the podcast calls him Richard IV.",
+     "dates": []
+    },
+    {
+     "name": "Julius Caesar",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Roman figure whose supposed letters were unearthed by Richard IV of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Nero",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Roman emperor whose supposed letters were unearthed by Richard IV of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where the Golden Bull was received with irritation by Richard IV.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 49,
+     "evidence": "By the time the Golden Bull was issued, the papacy had lost the ability to effectively fight the emperor."
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "reconfirmed and strengthened the rights of",
+     "category": "rule_and_office",
+     "target": "Prince-electors",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 44,
+     "evidence": "Issuing the Golden Bull reconfirmed and strengthened the rights of the electors to act like kings in their own territories."
+    },
+    {
+     "source": "Otto von Nordheim",
+     "predicate": "demanded the freedoms of the princes in",
+     "category": "conflict",
+     "target": "Henry IV",
+     "start_year": 1077,
+     "end_year": 1077,
+     "paragraph": 44,
+     "evidence": "the freedoms of the princes that Otto von Nordheim had so vehemently demanded in 1077."
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "declared papal approval unnecessary at",
+     "category": "alliance_and_politics",
+     "target": "Kurverein zu Rhense (1338)",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 46,
+     "evidence": "At the Kurverein zu Rhense in 1338 the prince electors"
+    },
+    {
+     "source": "Kurverein zu Rhense (1338)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rhense",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 46,
+     "evidence": "At the Kurverein zu Rhense in 1338"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "moved to",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "And once they had moved to Avignon that trend became an avalanche."
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "condemned the poverty of",
+     "category": "church",
+     "target": "Franciscans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "John XXII condemnation of the poverty of the Franciscans"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "won total victory over",
+     "category": "conflict",
+     "target": "Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "after its total victory over Frederick II and his descendants"
+    },
+    {
+     "source": "Petrarch",
+     "predicate": "criticised",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Petrarch scathing critique of the Avignon papacy"
+    },
+    {
+     "source": "John Wycliff",
+     "predicate": "blamed the unworthy clergy for the plague",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "John Wycliff blamed the unworthy clergy for the plague in one of his earliest works."
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Karl’s grandfather Henry VII"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "signalled non-interference to",
+     "category": "alliance_and_politics",
+     "target": "Pope Innocent VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "he sent a clear signal to Innocent VI that he would not interfere with the papal states."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "left after his coronation",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "when Karl left the eternal city on the day of his coronation"
+    },
+    {
+     "source": "Rudolf IV of Austria",
+     "predicate": "was son-in-law of",
+     "category": "family",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "Karl’s son-in-law Richard IV of Austria, called the Founder"
+    },
+    {
+     "source": "Rudolf IV of Austria",
+     "predicate": "was irritated by the Golden Bull in",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "in particular in Vienna where Karl’s son-in-law Richard IV of Austria"
+    },
+    {
+     "source": "Golden Bull of 1356",
+     "predicate": "launched the second phase of",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": 1356,
+     "end_year": 1806,
+     "paragraph": 53,
+     "evidence": "it was the kick-off document that launched the second phase of the Holy Roman Empire"
+    }
+   ]
+  }
+ ]
+}

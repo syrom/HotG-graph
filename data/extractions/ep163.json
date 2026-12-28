@@ -1,0 +1,1459 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 163,
+ "title": "Episode 163 – Succession and Legacy",
+ "url": "https://historyofthegermans.com/2024/09/succession/",
+ "published": "2024-09-12",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Charles IV",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg Holy Roman Emperor and King of Bohemia who died in 1378 and obsessively promoted his son Wenceslaus.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus",
+     "aliases": [
+      "Wenzeslaus",
+      "Wenceslaus of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "Son and heir of Karl IV, born in 1361 in Nürnberg, crowned king of Bohemia as a small child and made elector of Brandenburg.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1361,
+       "end_year": 1361
+      }
+     ]
+    },
+    {
+     "name": "Blanche of Valois",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl IV's first wife, sister of Philip VI of France, who bore two daughters and died in 1348.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1348,
+       "end_year": 1348
+      }
+     ]
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "king Philip VI of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France and brother of Blanche of Valois.",
+     "dates": []
+    },
+    {
+     "name": "Anne of Bavaria",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl IV's second wife, daughter of the Count Palatine of the Rhine, who bore a son who died in infancy and died soon after.",
+     "dates": []
+    },
+    {
+     "name": "Anna of Schweidnitz",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Karl IV's third wife, a Silesian heiress, crowned empress in Rome in 1355 and mother of Wenceslaus, who died in childbirth a year after his birth.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Elizabeth of Pomerania",
+     "aliases": [
+      "Elisabeth of Pomerania"
+     ],
+     "type": "PERSON",
+     "description": "Karl IV's fourth wife, granddaughter of Kasimir the Great of Poland, who bore six children.",
+     "dates": []
+    },
+    {
+     "name": "Kasimir III the Great",
+     "aliases": [
+      "Kasimir the Great",
+      "king Kasimir the Great of Poland"
+     ],
+     "type": "PERSON",
+     "description": "King of Poland and grandfather of Elizabeth of Pomerania.",
+     "dates": []
+    },
+    {
+     "name": "Elizabeth of Luxemburg",
+     "aliases": [
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Karl IV and Anna of Schweidnitz, born in 1358.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1358,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Sigismund",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Eldest surviving son of Karl IV and Elizabeth of Pomerania, to feature in the next season.",
+     "dates": []
+    },
+    {
+     "name": "Johanna von Wittelsbach",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Fourteen-year-old Wittelsbach bride who married the nine-year-old Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Henry VI",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who succeeded his father Frederick Barbarossa in 1191.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1191,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor succeeded by his son Henry VI in 1191.",
+     "dates": []
+    },
+    {
+     "name": "Konrad IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Frederick II who was never crowned emperor and whose rule was confined to Swabia.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1250,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor whose son Konrad IV succeeded him in 1250.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl IV, for whose deceased members an altar mass was established in Aachen.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that lost hope of regaining the imperial throne and conspired against Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that conspired against Karl IV and was promised 500,000 florins for Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Habsburg conspiracy against Karl IV",
+     "aliases": [
+      "conspiracy"
+     ],
+     "type": "EVENT",
+     "description": "Attempt by Habsburgs and Wittelsbachs with Poland and Hungary to overthrow Karl IV, which failed.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that allied with the Habsburg conspirators and later reached a new arrangement with Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that joined the conspiracy against Karl IV.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial city where Wenceslaus was born and christened.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg Castle",
+     "aliases": [
+      "the imperial castle",
+      "the drafty castle"
+     ],
+     "type": "LOCATION",
+     "description": "Castle built by the Hohenstaufen emperors above Nürnberg, where Wenceslaus was born.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "One of the three symbolic cities of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial coronation city that received the baby's weight in gold and a new altar.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City from which the imperial regalia were brought to Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Insignia of the empire brought from Prague to Nürnberg to be exhibited.",
+     "dates": []
+    },
+    {
+     "name": "Church of St. Sebaldus",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Church in Nürnberg where Wenceslaus was christened.",
+     "dates": []
+    },
+    {
+     "name": "Christening of Wenceslaus",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Ceremony in Nürnberg attended by five electors and eighteen bishops, during which the infant reportedly soiled the holy water.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1361,
+       "end_year": 1361
+      }
+     ]
+    },
+    {
+     "name": "Diet of Nürnberg (1361)",
+     "aliases": [
+      "diet"
+     ],
+     "type": "EVENT",
+     "description": "Diet of electors, princes and city representatives called by Karl IV to coincide with Wenceslaus's birth.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1361,
+       "end_year": 1361
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "Lands of the Crown of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Karl IV, to which Wenceslaus was heir and later crowned king.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory bought from the Wittelsbachs for 500,000 florins; Wenceslaus became its elector.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1373,
+       "end_year": 1373
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Imperial law on royal elections, which did not provide for electing a successor during the emperor's lifetime and set electors' minimum age at 18.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "city of Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Germany's largest city, whose privileges Karl IV revoked and which he placed under the imperial ban.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "the archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electoral archbishopric whose vote Karl IV bought by revoking Cologne's privileges.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of electors whom Karl IV needed to bribe to elect Wenceslaus king of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Election of Wenceslaus as King of the Romans",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Karl IV's ambitious project to have his son elected king of the Romans during his own lifetime.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1376,
+       "end_year": 1376
+      }
+     ]
+    },
+    {
+     "name": "Burggrave of Nürnberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Unnamed Burggrave of Nürnberg whose daughter was first promised to Wenceslaus.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus",
+     "start_year": 1361,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "in 1361 she delivered the long awaited heir, a boy called Wenceslaus."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married",
+     "category": "family",
+     "target": "Blanche of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "His first marriage was to Blanche of Valois, the sister of king Philip VI of France"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Blanche of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Blanche of Valois, the sister of king Philip VI of France"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married",
+     "category": "family",
+     "target": "Anne of Bavaria",
+     "start_year": 1348,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "he was now free to marry Anne of Bavaria, the daughter of the Count Palatinate on the Rhine"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married",
+     "category": "family",
+     "target": "Anna of Schweidnitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Wife #3 was Anna of Schweidnitz, daughter and heiress of one of the Silesian dukedoms"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "married",
+     "category": "family",
+     "target": "Elizabeth of Pomerania",
+     "start_year": 1362,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "making way for Karl’s fourth marriage to Elizabeth of Pomerania"
+    },
+    {
+     "source": "Anna of Schweidnitz",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Wenceslaus",
+     "start_year": 1361,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "in 1361 she delivered the long awaited heir, a boy called Wenceslaus."
+    },
+    {
+     "source": "Anna of Schweidnitz",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Elizabeth of Luxemburg",
+     "start_year": 1358,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "after first giving birth to a daughter, Elizabeth, in 1358"
+    },
+    {
+     "source": "Kasimir III the Great",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Elizabeth of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "Elizabeth was the granddaughter of king Kasimir the Great of Poland"
+    },
+    {
+     "source": "Elizabeth of Pomerania",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Sigismund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "produced 6 children, 4 of which survived. The eldest of the two surviving sons, Sigismund"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry VI",
+     "start_year": 1191,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "in 1191 when Henry VI took over from Frederick Barbarossa"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Konrad IV",
+     "start_year": 1250,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Konrad IV took over from Frederick II in 1250"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Nürnberg Castle",
+     "start_year": 1361,
+     "end_year": 1361,
+     "paragraph": 14,
+     "evidence": "By ensuring his son was born in the imperial castle above the great imperial city"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "invited electors to",
+     "category": "participation",
+     "target": "Diet of Nürnberg (1361)",
+     "start_year": 1361,
+     "end_year": 1361,
+     "paragraph": 12,
+     "evidence": "he had invited the electors, imperial princes and representatives of the great cities for a diet"
+    },
+    {
+     "source": "Diet of Nürnberg (1361)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": 1361,
+     "end_year": 1361,
+     "paragraph": 12,
+     "evidence": "Karl had his heavily pregnant wife brought to Nürnberg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "summoned the regalia from Prague for",
+     "category": "participation",
+     "target": "Imperial regalia",
+     "start_year": 1361,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "He then called for the imperial regalia to be brought over from Prague to Nürnberg"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "was christened at",
+     "category": "participation",
+     "target": "Christening of Wenceslaus",
+     "start_year": 1361,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Reports about young Wenceslaus christening tell of the little boy being more than obstinate."
+    },
+    {
+     "source": "Christening of Wenceslaus",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Church of St. Sebaldus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "came to the church of St. Sebaldus in Nürnberg"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Christening of Wenceslaus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "5 electors, 18 bishops and numerous princes came to the church of St. Sebaldus"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "sent the baby's weight in gold to",
+     "category": "other",
+     "target": "Aachen",
+     "start_year": 1361,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "He had the baby weighed in gold, which he sent to Aachen"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "founded an altar for Wenceslaus in",
+     "category": "creation",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he creates a new altar for the coronation church in Aachen, dedicated to St. Wenceslaus"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "took part in",
+     "category": "conflict",
+     "target": "Habsburg conspiracy against Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "their attempt to overthrow Karl in alliance with the kings of Poland and Hungary"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "took part in",
+     "category": "conflict",
+     "target": "Habsburg conspiracy against Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "their attempt to overthrow Karl in alliance with the kings of Poland and Hungary"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "allied with the conspirators in",
+     "category": "alliance_and_politics",
+     "target": "Habsburg conspiracy against Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "in alliance with the kings of Poland and Hungary"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "allied with the conspirators in",
+     "category": "alliance_and_politics",
+     "target": "Habsburg conspiracy against Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "in alliance with the kings of Poland and Hungary"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made a new arrangement with",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "this union underpinned a new arrangement between Poland and the emperor"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "As soon as little Wenzeslaus could walk, he was crowned king of Bohemia."
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "became elector of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1373,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "3 years later Wenceslaus becomes the elector of Brandenburg"
+    },
+    {
+     "source": "Wenceslaus",
+     "predicate": "married",
+     "category": "family",
+     "target": "Johanna von Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Finally it is 14-year old Johanna von Wittelsbach who snatches the nine-year old heir."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "promised 500,000 florins to the Wittelsbachs for",
+     "category": "alliance_and_politics",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "500,000 florins Karl had promised the Wittelsbachs for the margraviate of Brandenburg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "pursued the election of his son in",
+     "category": "participation",
+     "target": "Election of Wenceslaus as King of the Romans",
+     "start_year": 1376,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "getting him elected and crowned king of the Romans"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "bribed",
+     "category": "alliance_and_politics",
+     "target": "Prince-electors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the bribes required came to a stunning quarter of a million florin"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "revoked privileges of",
+     "category": "rule_and_office",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Karl had to revoke a number of privileges for the city."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "placed under the imperial ban",
+     "category": "conflict",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Karl placed the whole city under the imperial ban."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "sought the vote of",
+     "category": "alliance_and_politics",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "To obtain the vote of the archbishop of Cologne, Karl had to revoke a number of privileges"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was promised the daughter of the Burggrave of Nürnberg for his son by",
+     "category": "family",
+     "target": "Burggrave of Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "promised in marriage to a daughter of the Burggrave of Nürnberg"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Schwäbische Bund",
+     "aliases": [
+      "Swabian cities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of Swabian imperial cities led by Ulm, formed as a defense against imperial overreach and pawning.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Ulm",
+     "aliases": [
+      "city of Ulm"
+     ],
+     "type": "LOCATION",
+     "description": "Swabian imperial city that led the Schwäbische Bund and withstood Wenceslaus's siege.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Son of Charles IV, elected and crowned king in 1376, who failed to take Ulm and inherited Bohemia, Moravia and Silesia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1376,
+       "end_year": 1376
+      }
+     ]
+    },
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Karl",
+      "Karl IV",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg emperor who died in Prague in 1378 after ruling the empire for 30 years.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Golden Bull",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Imperial law of Charles IV that forbade city alliances and recognized the power of the princes, a stripped-down version of his larger legislative concept.",
+     "dates": []
+    },
+    {
+     "name": "Imperial war against Ulm",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Wenceslaus's war against the Swabian cities, in which his army failed to overcome Ulm's defenses.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1376,
+       "end_year": 1376
+      }
+     ]
+    },
+    {
+     "name": "Ulmer Münster",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Parish church built by the citizens of Ulm, whose tower became the highest church tower in the world at 161 meters.",
+     "dates": []
+    },
+    {
+     "name": "Peter Parler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Master builder of St. Vitus cathedral and the Charles bridge in Prague.",
+     "dates": []
+    },
+    {
+     "name": "St. Vitus Cathedral",
+     "aliases": [
+      "its cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Prague built by Peter Parler.",
+     "dates": []
+    },
+    {
+     "name": "Charles Bridge",
+     "aliases": [
+      "its famous bridge"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bridge in Prague associated with Peter Parler and Charles IV's legacy.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "city of Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Splendid capital of Charles IV, greatly expanded under him, where he died in 1378.",
+     "dates": []
+    },
+    {
+     "name": "Rothenburg ob der Tauber",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Staunchly loyal imperial city that joined the Schwäbische Bund.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty counted among Karl's enemies, with whom the Swabian cities negotiated.",
+     "dates": []
+    },
+    {
+     "name": "Eberhard of Württemberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Count of Württemberg and enemy of Karl, with whom the Swabian cities negotiated.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Loyal imperial city, home of great bankers, where Karl held a diet in summer 1378.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Still-loyal imperial city that could have switched sides.",
+     "dates": []
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial city whose great bankers advised and financed Karl.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Imperial city whose great bankers advised and financed Karl.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Karl and Wenceslaus, at risk of isolation from the cities.",
+     "dates": []
+    },
+    {
+     "name": "Diet of Nürnberg (1378)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Diet held by Karl in summer 1378, poorly attended by Swabian cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Son of Charles IV who received Brandenburg in his testament.",
+     "dates": []
+    },
+    {
+     "name": "John of Görlitz",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Son of Charles IV made duke of Görlitz as a vassal of Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Johann Heinrich of Moravia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Brother of Charles IV and father of Jobst and other nephews.",
+     "dates": []
+    },
+    {
+     "name": "Jobst of Moravia",
+     "aliases": [
+      "Jobst"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Johann Heinrich, inherited Moravia as a vassal to Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that went to Wenceslaus along with Moravia and Silesia.",
+     "dates": []
+    },
+    {
+     "name": "Moravia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory given to Wenceslaus, and later inherited by Jobst as his vassal.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory that went to Wenceslaus with Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Brandenburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Margraviate that went to Sigismund in Karl's testament.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Görlitz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy given to John as a vassal to Wenceslaus.",
+     "dates": []
+    },
+    {
+     "name": "Wittelsbachs",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty against which Karl fought a civil war in his first two years.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "the empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire redefined by the Golden Bull and ruled by Charles IV.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor and predecessor of Karl who had already begun improving the relationship between pope and emperor.",
+     "dates": []
+    },
+    {
+     "name": "Avignon papacy",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Weak papacy whose weakness helped bring about pope-emperor cooperation.",
+     "dates": []
+    },
+    {
+     "name": "Tangermünde",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Intended capital of Karl for Brandenburg.",
+     "dates": []
+    },
+    {
+     "name": "Karlštejn",
+     "aliases": [
+      "Karl Steijn"
+     ],
+     "type": "ARTIFACT",
+     "description": "Castle of Charles IV near Prague that still breathes the spirit of its creator.",
+     "dates": []
+    },
+    {
+     "name": "Majestas Carolina",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Karl's abandoned project for a new legal framework for the Kingdom of Bohemia, incorporating a general Landfrieden.",
+     "dates": []
+    },
+    {
+     "name": "Constitutions of Melfi",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Legal code implemented by Frederick II in Sicily, from which the Majestas Carolina took provisions.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who implemented the Constitutions of Melfi in his kingdom of Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sicily",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom where Frederick II implemented the Constitutions of Melfi.",
+     "dates": []
+    },
+    {
+     "name": "Charles University",
+     "aliases": [
+      "its university"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University of Prague among the legacies of Karl.",
+     "dates": []
+    },
+    {
+     "name": "Baron of Bohemia",
+     "aliases": [
+      "barons in Bohemia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian barons whose resistance made the Majestas Carolina reforms fail.",
+     "dates": []
+    },
+    {
+     "name": "Landfrieden",
+     "aliases": [
+      "general peace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Concept of a general peace requiring disputes to go before judges and giving the ruler a monopoly of violence, which Karl failed to implement.",
+     "dates": []
+    },
+    {
+     "name": "Vaclav Zurek",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Researcher at the Prague Academy of Sciences who wrote a biography of Karl IV.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ulm",
+     "predicate": "led the formation of",
+     "category": "alliance_and_politics",
+     "target": "Schwäbische Bund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "18 Swabian cities, led by the city of Ulm formed the Schwäbische Bund"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "launched",
+     "category": "conflict",
+     "target": "Imperial war against Ulm",
+     "start_year": 1376,
+     "end_year": 1376,
+     "paragraph": 35,
+     "evidence": "Wenceslaus responded by declaring an imperial war against the cities and brought an army before the walls of Ulm."
+    },
+    {
+     "source": "Imperial war against Ulm",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Ulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "brought an army before the walls of Ulm"
+    },
+    {
+     "source": "Ulm",
+     "predicate": "withstood",
+     "category": "conflict",
+     "target": "Imperial war against Ulm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His forces were – as so often in this period – unable to overcome the city’s defenses."
+    },
+    {
+     "source": "Ulm",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Ulmer Münster",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "they began work on the Ulmer Münster, a parish church that was to outshine all other churches"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "was son of the architect of",
+     "category": "creation",
+     "target": "Ulmer Münster",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Their architect was none other than the Father of Peter Parler"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "was master builder of",
+     "category": "creation",
+     "target": "St. Vitus Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the master builder responsible for St. Vitus cathedral and the Charles bridge in Prague"
+    },
+    {
+     "source": "Peter Parler",
+     "predicate": "was master builder of",
+     "category": "creation",
+     "target": "Charles Bridge",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the master builder responsible for St. Vitus cathedral and the Charles bridge in Prague"
+    },
+    {
+     "source": "Rothenburg ob der Tauber",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Schwäbische Bund",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 37,
+     "evidence": "Even the staunchly loyal city of Rothenburg ob der Tauber joined the alliance."
+    },
+    {
+     "source": "Schwäbische Bund",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 37,
+     "evidence": "They had even entered into negotiations with Karl’s enemies, the Habsburgs and count Eberhard of Württemberg."
+    },
+    {
+     "source": "Schwäbische Bund",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Eberhard of Württemberg",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 37,
+     "evidence": "They had even entered into negotiations with Karl’s enemies, the Habsburgs and count Eberhard of Württemberg."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "promised with his son that cities of the league could not be pawned to",
+     "category": "alliance_and_politics",
+     "target": "Schwäbische Bund",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 40,
+     "evidence": "father and son cave and solemnly promise that the imperial cities of the Schwäbische Bund cannot ever be pawned"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "pass all his possessions plus the lands of his half-brother, the duke of Luxemburg to his beloved Wenceslaus"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Brandenburg went to Wenceslaus half-brother Sigismund."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Görlitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "A third brother, John was made duke of Görlitz, but as a vassal to his older brother."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "bequeathed Bohemia to",
+     "category": "rule_and_office",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "Wenceslaus did get the lion’s share, i.e., the kingdom of Bohemia with Moravia and Silesia."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "bequeathed Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "Brandenburg went to Wenceslaus half-brother Sigismund."
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "made duke of Görlitz",
+     "category": "rule_and_office",
+     "target": "John of Görlitz",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "A third brother, John was made duke of Görlitz"
+    },
+    {
+     "source": "Johann Heinrich of Moravia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jobst of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the children of his brother Johann Heinrich of Moravia. The eldest of them, Jobst"
+    },
+    {
+     "source": "Jobst of Moravia",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Jobst, went on to inherit Moravia, technically as a vassal to Wenceslaus"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 44,
+     "evidence": "On November 29, 1378 Charles IV passed away in his splendid capital, the city of Prague"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "fought a civil war against",
+     "category": "conflict",
+     "target": "Wittelsbachs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "not counting the first 2 years of civil war against the Wittelsbachs"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "The Golden Bull became the bedrock of a newly defined empire"
+    },
+    {
+     "source": "Ludwig the Bavarian",
+     "predicate": "paved the way for Charles IV's pope-emperor accord",
+     "category": "church",
+     "target": "Charles IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "his predecessor Ludwig the Bavarian had already cut a path here"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Charles University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "its university and the various monasteries and churches he founded"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Karlštejn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the castle of Karl Steijn near Prague"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "planned a capital at",
+     "category": "creation",
+     "target": "Tangermünde",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "his intended capital for Brandenburg in Tangermünde"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "abandoned",
+     "category": "creation",
+     "target": "Majestas Carolina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the Majestas Carolina, his abandoned project to create a new legal framework for Bohemia kingdom"
+    },
+    {
+     "source": "Majestas Carolina",
+     "predicate": "drew provisions from",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "This concept incorporated a lot of the provisions from the Constitutions of Melfi"
+    },
+    {
+     "source": "Frederick II",
+     "predicate": "implemented",
+     "category": "creation",
+     "target": "Constitutions of Melfi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Constitutions of Melfi (episode 80) that Frederick II had implemented in his kingdom of Sicily"
+    },
+    {
+     "source": "Baron of Bohemia",
+     "predicate": "resisted",
+     "category": "conflict",
+     "target": "Majestas Carolina",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "These reforms failed on the resistance of the barons in Bohemia"
+    },
+    {
+     "source": "Vaclav Zurek",
+     "predicate": "wrote a biography of",
+     "category": "other",
+     "target": "Charles IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "who has just written a biography of Karl IV"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3136 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 154,
+ "title": "Episode 154– The Blind King John of Bohemia",
+ "url": "https://historyofthegermans.com/2024/07/154-2/",
+ "published": "2024-07-11",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John of Luxemburg",
+      "King of Bohemia",
+      "the Blind King",
+      "King John of Bohemia",
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Blind king of Bohemia, son of Henry VII, born count of Luxemburg, who died at Crecy.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1296,
+       "end_year": 1296
+      },
+      {
+       "kind": "death",
+       "start_year": 1346,
+       "end_year": 1346
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1310,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Battle of Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle on August 26th, 1346 where the blind King John of Bohemia charged into the English and died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "King Philip"
+     ],
+     "type": "PERSON",
+     "description": "French king at Crecy who ordered the killing of the routed Genoese.",
+     "dates": []
+    },
+    {
+     "name": "Genoese",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Genoese troops in French service who were routed at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Lord Charles of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Son of John of Bohemia who bore the title of King of Germany and left the battlefield at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Froissart",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler whose description of the Battle of Crecy is quoted.",
+     "dates": []
+    },
+    {
+     "name": "Edward, the Prince of Wales",
+     "aliases": [
+      "Black Prince",
+      "Edward"
+     ],
+     "type": "PERSON",
+     "description": "Prince of Wales who adopted the Bohemian ostrich feathers and motto 'Ich Dien' after Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Ich Dien",
+     "aliases": [
+      "Bohemian ostrich feathers"
+     ],
+     "type": "ARTIFACT",
+     "description": "Motto and ostrich feather symbols of the Blind King added to the Black Prince's coat of arms.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII",
+      "Emperor Henry of Luxemburg",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Count of Luxemburg, father of John, elected king of the Romans in 1308 and seeking the imperial crown.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1308,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [
+      "town of Luxemburg"
+     ],
+     "type": "LOCATION",
+     "description": "Town and county of Luxemburg, birthplace of John.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the counts of Luxemburg, allied to the Capetian French kings.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Worringen",
+     "aliases": [
+      "battle of Worringen"
+     ],
+     "type": "EVENT",
+     "description": "Catastrophic defeat recently suffered by Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "Philip the Fair",
+      "King Philip the Fair of France",
+      "French king"
+     ],
+     "type": "PERSON",
+     "description": "Capetian king of France to whom Henry VII swore loyalty and who later clashed with him over the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm of the Capetian monarchs, whose court John joined as a boy.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Uncle of John, made archbishop of Trier at age 22 through French influence.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archiepiscopal seat of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric to which Balduin was elevated.",
+     "dates": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "court of the king of France"
+     ],
+     "type": "LOCATION",
+     "description": "Cultural capital of Europe, where John was raised and later returned for tournaments.",
+     "dates": []
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "celebrated university of Paris"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University where John allegedly studied the liberal arts.",
+     "dates": []
+    },
+    {
+     "name": "Election of Henry VII as King of the Romans (1308)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of John's father as king of the Romans in 1308, initially endorsed by France.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia",
+      "crown of Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Richest and largest principality in the empire, whose crown was offered to John.",
+     "dates": []
+    },
+    {
+     "name": "Zbraslav Abbey",
+     "aliases": [
+      "Aula Regia",
+      "abbey of Aula Regia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cistercian abbey whose abbot led the Bohemian delegation to Henry VII.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian capital, one of the two largest cities.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "One of the two largest Bohemian cities whose burghers joined the delegation.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Bohemia",
+     "aliases": [
+      "Elisabeth"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid princess, 18, married to John with the Bohemian crown.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid king of Bohemia, father of Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus III of Bohemia",
+     "aliases": [
+      "Wenceslaus III"
+     ],
+     "type": "PERSON",
+     "description": "Murdered Premyslid king, brother of Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Walram of Luxemburg",
+     "aliases": [
+      "Walram"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Henry VII, proposed by him as king of Bohemia instead of John.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Politician who failed to tame the Bohemian estates.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Politician who failed to tame the Bohemian estates.",
+     "dates": []
+    },
+    {
+     "name": "Marie of Luxemburg",
+     "aliases": [
+      "Marie"
+     ],
+     "type": "PERSON",
+     "description": "John's sister, who outright refused a marriage.",
+     "dates": []
+    },
+    {
+     "name": "Peter von Aspelt",
+     "aliases": [
+      "Peter"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz, elector and former chancellor of Bohemian kings, chief advisor to young John.",
+     "dates": []
+    },
+    {
+     "name": "Werner von Castell",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Western imperial nobleman loyal to Luxemburg who accompanied John to Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Count of Henneberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Count of Henneberg who accompanied John to Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Landgraf of Leuchtenberg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Landgraf of Leuchtenberg who accompanied John to Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslid kings of Bohemia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling dynasty of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of John and Elisabeth (1310)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Politically weighty marriage of John to Elisabeth in 1310.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1310,
+       "end_year": 1310
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Peter von Aspelt.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought and died at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 4,
+     "evidence": "he came so close to the enemy that he was able to use his sword several times"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "ordered the killing of the Genoese at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 1,
+     "evidence": "the rout of the Genoese and the confusion which followed King Philip’s order to kill them"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "ordered the killing of",
+     "category": "conflict",
+     "target": "Genoese",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 1,
+     "evidence": "the rout of the Genoese and the confusion which followed King Philip’s order to kill them"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Not so the good King his father"
+    },
+    {
+     "source": "Charles IV",
+     "predicate": "fled from",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 3,
+     "evidence": "when he saw that things were going badly for his side, he turned and left"
+    },
+    {
+     "source": "Froissart",
+     "predicate": "described",
+     "category": "creation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "this scene from Froissart’s description of the Battle of Crecy on August 26th , 1346"
+    },
+    {
+     "source": "Edward, the Prince of Wales",
+     "predicate": "adopted the symbols of",
+     "category": "other",
+     "target": "Ich Dien",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "adding the Bohemian ostrich feathers and the dead king’s motto “Ich Dien”, to his own coat of arms"
+    },
+    {
+     "source": "Edward, the Prince of Wales",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 6,
+     "evidence": "This deed made such an impression on Edward, the Prince of Wales"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "His father was count Henry VII of Luxemburg"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Luxemburg",
+     "start_year": 1296,
+     "end_year": 1296,
+     "paragraph": 11,
+     "evidence": "born as a mere count of Luxemburg on August 10, 1296 in the town of Luxemburg"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "swore an oath of loyalty to",
+     "category": "alliance_and_politics",
+     "target": "Philip IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "His father had fought in various battles for king Philip the Fair, had sworn an oath of loyalty to him."
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "helped elevate Balduin to",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "the French king used his influence with the pope to elevate John’s uncle Balduin to the archiepiscopal seat of Trier"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "became archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "elevate John’s uncle Balduin to the archiepiscopal seat of Trier at the tender age of 22"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "John’s uncle Balduin"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was sent to live at the court in",
+     "category": "place",
+     "target": "Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "by the age of 8 or 9 he is sent to live at the court of the king of France"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "allegedly studied at",
+     "category": "membership",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "He allegedly also studied the liberal arts at the celebrated university of Paris."
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "was elected king of the Romans in",
+     "category": "rule_and_office",
+     "target": "Election of Henry VII as King of the Romans (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 14,
+     "evidence": "his father was elected king of the Romans in 1308"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Philip IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "which put him on a collision course with King Philip the Fair of France"
+    },
+    {
+     "source": "Zbraslav Abbey",
+     "predicate": "sent its abbot to lead a delegation offering the crown to Henry VII's son",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 16,
+     "evidence": "The visitors, led by the abbot of the Cistercian abbey of Aula Regia"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "gave the Bohemian crown to",
+     "category": "rule_and_office",
+     "target": "John of Bohemia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 19,
+     "evidence": "Henry VII relented and gave the boy to the Bohemians"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "became king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 19,
+     "evidence": "enfeoffed with Luxemburg and Bohemia and given a modest military detachment to gain his kingdom"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "married",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 19,
+     "evidence": "Within a month the young man was married to the hastily dispatched Elisabeth"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Elisabeth, daughter of the great Premyslid king Wenceslaus II and sister to the murdered king Wenceslaus III"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "daughter of the great Premyslid king Wenceslaus II and sister to the murdered king Wenceslaus III"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "proposed as alternative candidate for Bohemia",
+     "category": "alliance_and_politics",
+     "target": "Walram of Luxemburg",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 18,
+     "evidence": "Henry proposed his brother, Walram, instead"
+    },
+    {
+     "source": "Walram of Luxemburg",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry proposed his brother, Walram, instead"
+    },
+    {
+     "source": "Marie of Luxemburg",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Cases of outright refusal as we have seen in the case of John’s sister Marie"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "was advisor to",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "his father had surrounded him with his most experienced advisors. Chief amongst them Peter von Aspelt"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Peter von Aspelt, the archbishop of Mainz, most senior of the electors"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "served as chancellor to",
+     "category": "rule_and_office",
+     "target": "Premyslid dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the former chancellor of the Premyslid kings of Bohemia"
+    },
+    {
+     "source": "Werner von Castell",
+     "predicate": "was advisor to",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Alongside him rode the count of Henneberg, Werner von Castell and the Landgraf of Leuchtenberg"
+    },
+    {
+     "source": "Count of Henneberg",
+     "predicate": "was advisor to",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Alongside him rode the count of Henneberg"
+    },
+    {
+     "source": "Landgraf of Leuchtenberg",
+     "predicate": "was advisor to",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1310,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Alongside him rode the count of Henneberg, Werner von Castell and the Landgraf of Leuchtenberg"
+    },
+    {
+     "source": "Marriage of John and Elisabeth (1310)",
+     "predicate": "united",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": 1310,
+     "end_year": 1310,
+     "paragraph": 19,
+     "evidence": "Within a month the young man was married to the hastily dispatched Elisabeth"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "John of Luxemburg"
+     ],
+     "type": "PERSON",
+     "description": "John of Luxemburg, son of Emperor Henry VII, who became king of Bohemia, married to Elisabeth, and was known for his restless changes of policy.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Elected king of Bohemia, father of Margarete Maultasch and husband of Elisabeth's older sister, who yielded the throne to John.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Daughter of Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Bohemia",
+     "aliases": [
+      "Elisabeth",
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid daughter of Wenceslaus II, forced to marry John of Luxemburg, who plotted a failed coup against him with the citizens of Prague.",
+     "dates": []
+    },
+    {
+     "name": "Peter von Aspelt",
+     "aliases": [
+      "Aspelt"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Mainz and John's mentor, who crowned him and tried to restore royal power in Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1317,
+       "end_year": 1317
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus III of Bohemia",
+     "aliases": [
+      "Wenceslaus III"
+     ],
+     "type": "PERSON",
+     "description": "Last Premyslid king of Bohemia, who died in 1306.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1306,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Wenceslaus III, who installed centralised command structures in Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II"
+     ],
+     "type": "PERSON",
+     "description": "Father of Elisabeth, rich Premyslid king crowned king of Poland who claimed Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "Emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and father of John of Luxemburg, who died in Italy in 1313.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1313,
+       "end_year": 1313
+      }
+     ]
+    },
+    {
+     "name": "Ludwig the Bavarian",
+     "aliases": [
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach candidate chosen by the Luxemburg party for the imperial crown; supported by John.",
+     "dates": []
+    },
+    {
+     "name": "Charles IV",
+     "aliases": [
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Son of John, during whose reign royal power in Bohemia was not limited by the barons' financial control.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by John of Luxemburg, where the high aristocracy asserted rights over king and taxes.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Hradčany/Hradschin"
+     ],
+     "type": "LOCATION",
+     "description": "Bohemian capital with its royal castle on the Hradčany, whose citizens helped John gain entry and later attempted a coup.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian city with great silver mines, which closed its gates to John and later supported Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "John's home territory and nominal base.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs",
+      "Luxemburg party"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of John, one of three political groupings contesting the lead of the empire.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "Habsburg dukes of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty with a dormant claim on Bohemia, natural opponents of John.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of three political groupings contesting the lead of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslid"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Bohemian kings that ended with Wenceslaus III.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian barons",
+     "aliases": [
+      "barons",
+      "Bohemian high aristocracy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "High aristocracy of Bohemia that asserted rights to elect and remove the king and rebelled against John.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of John of Bohemia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "John was crowned king of Bohemia by Peter von Aspelt after Henry of Carinthia yielded.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian Magna Carta",
+     "aliases": [
+      "Magna Carta for Bohemia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Agreement John made with the nobles giving barons control of the kingdom's finances.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian baronial rebellion",
+     "aliases": [
+      "uprising"
+     ],
+     "type": "EVENT",
+     "description": "Revolt of Bohemian barons against John after he reinstated his German advisors.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1313,
+       "end_year": 1317
+      }
+     ]
+    },
+    {
+     "name": "Coup of Elisabeth and the citizens of Prague",
+     "aliases": [
+      "coup"
+     ],
+     "type": "EVENT",
+     "description": "Failed coup attempt by Elisabeth and Prague citizens against John.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Archbishopric to which Peter von Aspelt returned.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French king"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king's support John needed to expand in the west.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the father of Margarete Maultasch"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "ruled as elected king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "had been elected king and had no intention to yield his position"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "yielded the throne to",
+     "category": "rule_and_office",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Henry of Carinthia realized that he did not have enough support to repel John and his supporters and yielded."
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "crowned",
+     "category": "rule_and_office",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "was crowned king of Bohemia by Peter von Aspelt"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "ruled as king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "was crowned king of Bohemia by Peter von Aspelt"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "a few days later was crowned king of Bohemia by Peter von Aspelt"
+    },
+    {
+     "source": "Coronation of John of Bohemia",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "John of Luxemburg entered the royal castle and a few days later was crowned king"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was married to the sister of",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Henry was married to Elisabeth’s older sister"
+    },
+    {
+     "source": "Wenceslaus III of Bohemia",
+     "predicate": "was last king of",
+     "category": "rule_and_office",
+     "target": "Premyslid dynasty",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 26,
+     "evidence": "The last of the Premyslid kings of Bohemia, Wenceslaus III had died in 1306"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "his grandfather Ottokar II had installed"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Elisabeth had grown up at the court of her father Wenceslaus II"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "John’s father, the emperor Henry VII had perished in Italy in 1313"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the marriage of John and Elisabeth reached breaking point"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "interrupted only during the reign of John’s son Charles"
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "was mentor of",
+     "category": "other",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "John, or more precisely his mentor, Peter von Aspelt tried to push back the power of the barons"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "John of Bohemia",
+     "start_year": 1313,
+     "end_year": 1317,
+     "paragraph": 31,
+     "evidence": "The barons took up arms and threatened to put a call into the Habsburg dukes"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Bohemian baronial rebellion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The barons took up arms"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Bohemian baronial rebellion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "John finally reappeared with Luxemburg troops. But these prove again to be insufficient"
+    },
+    {
+     "source": "Bohemian baronial rebellion",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "pushed back into the westernmost quarter of the kingdom"
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "threatened to offer the Bohemian crown to",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "threatened to put a call into the Habsburg dukes of Austria whether they would like to become king"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "agreed to",
+     "category": "alliance_and_politics",
+     "target": "Bohemian Magna Carta",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "He capitulated and agreed with the nobles on a kind of Magna Carta for Bohemia."
+    },
+    {
+     "source": "Bohemian barons",
+     "predicate": "gained financial control under",
+     "category": "alliance_and_politics",
+     "target": "Bohemian Magna Carta",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "The barons were to take control of the financial management of the kingdom"
+    },
+    {
+     "source": "Elisabeth of Bohemia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Coup of Elisabeth and the citizens of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Elisabeth and her allies, the citizens of Prague attempted a coup against her own husband."
+    },
+    {
+     "source": "Coup of Elisabeth and the citizens of Prague",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "attempted a coup against her own husband. But that coup failed."
+    },
+    {
+     "source": "Peter von Aspelt",
+     "predicate": "returned to",
+     "category": "place",
+     "target": "Archbishopric of Mainz",
+     "start_year": 1317,
+     "end_year": 1317,
+     "paragraph": 31,
+     "evidence": "Aspelt made a last attempt to sort things out in 1317 but returned to Mainz"
+    },
+    {
+     "source": "Elisabeth of Bohemia",
+     "predicate": "rallied supporters in",
+     "category": "alliance_and_politics",
+     "target": "Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "tried to rally her supporters in Prague and Kutna Hora"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "needed support of",
+     "category": "alliance_and_politics",
+     "target": "Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "if he wanted to expand Bohemia into Poland or Hungary, he needed the support of Ludwig the Bavarian"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "needed support of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "If he wanted to expand in the west of the empire, he needed the support of the French king"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Being opposed to the Habsburgs meant that John had to support Ludwig the Bavarian."
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "chose as imperial candidate",
+     "category": "alliance_and_politics",
+     "target": "Ludwig the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Ludwig had been chosen by the Luxemburg party as their candidate for the imperial crown"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was opposed to",
+     "category": "conflict",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Habsburgs were his natural opponents"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the Wittelsbach, the Habsburg and his own family, the Luxemburgs"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg king of Bohemia, the blind king, who expanded his territory in Silesia and Lusatia and campaigned in Italy and elsewhere.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1330,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig",
+      "Ludwig the Bavarian",
+      "the emperor"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach king and emperor who granted Brandenburg to his son and fell out with John of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Handsome",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Habsburg rival king defeated at Mühldorf, later offered joint rule by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Mühldorf (1322)",
+     "aliases": [
+      "Mühldorf"
+     ],
+     "type": "EVENT",
+     "description": "Battle where Ludwig and John of Bohemia fought Frederick the Handsome.",
+     "dates": []
+    },
+    {
+     "name": "Eger",
+     "aliases": [
+      "Cheb"
+     ],
+     "type": "LOCATION",
+     "description": "City and surrounding lands given to John as reward for his support, later part of the Sudetenland.",
+     "dates": []
+    },
+    {
+     "name": "Lusatia",
+     "aliases": [
+      "lower and upper Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory north of Bohemia acquired by John.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electoral margraviate whose Anhalt line died out in 1319, granted by Ludwig to his son.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1319,
+       "end_year": 1319
+      }
+     ]
+    },
+    {
+     "name": "House of Anhalt",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose last margrave of Brandenburg died in 1319.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of John of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs",
+      "House of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Frederick the Handsome and Leopold, rivals of Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose king backed John, and where the Capetian line died out in 1328.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the Pope",
+      "pope"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Papal office that backed John and excommunicated Ludwig in 1325.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1325,
+       "end_year": 1325
+      }
+     ]
+    },
+    {
+     "name": "Leopold of Habsburg",
+     "aliases": [
+      "Leopold"
+     ],
+     "type": "PERSON",
+     "description": "Energetic Habsburg whose loss weakened the House of Austria.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom recovering from fragmentation, whose king contested Silesia with John.",
+     "dates": []
+    },
+    {
+     "name": "Boleslaw III Wrymouth",
+     "aliases": [
+      "Boleslaw Wrymouth"
+     ],
+     "type": "PERSON",
+     "description": "Polish duke whose death began Poland's long fragmentation.",
+     "dates": []
+    },
+    {
+     "name": "Wladislaw I Lokietek",
+     "aliases": [
+      "Wladislaw Lokietek",
+      "Ladislas the elbow-high",
+      "Ladislaus"
+     ],
+     "type": "PERSON",
+     "description": "First king of the reunited Poland who resisted Silesia's defection to Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Casimir III the Great",
+     "aliases": [
+      "Casimir the Great",
+      "Kasimir",
+      "king Casimir the great of Poland"
+     ],
+     "type": "PERSON",
+     "description": "Polish king who ceded Silesian overlordship to John in return for the dropping of his claim to the Polish crown and cash.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Fragmented Polish region whose dukes became vassals of John.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1327,
+       "end_year": 1335
+      }
+     ]
+    },
+    {
+     "name": "Lithuanians",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Allies of Poland in an attack on Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Military order allied with John in winter crusades in Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Winter crusades in Lithuania",
+     "aliases": [
+      "three winter crusades"
+     ],
+     "type": "EVENT",
+     "description": "Three crusades in which John took part alongside the Teutonic Knights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1328,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Kurverein zu Rhens",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Electors' union that Ludwig had initially refused to sign off on and agreed to in exchange for approving John's Silesia deal.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by John that almost doubled in size by acquiring Silesia.",
+     "dates": []
+    },
+    {
+     "name": "Frederick II the Great",
+     "aliases": [
+      "Frederick the Great"
+     ],
+     "type": "PERSON",
+     "description": "Prussian king who seized Silesia in 1740.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1740,
+       "end_year": 1740
+      }
+     ]
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke of Carinthia and predecessor of John as king of Bohemia, father of Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Johann-Heinrich of Luxemburg",
+     "aliases": [
+      "Johann-Heinrich"
+     ],
+     "type": "PERSON",
+     "description": "Son of John married to Margarete Maultasch.",
+     "dates": []
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Daughter of Henry of Carinthia, married to John's son.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory of Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Lombard city that broke Henry VII's army and invited John to protect it in 1330.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1330,
+       "end_year": 1330
+      }
+     ]
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and father of John, whose army was broken at Brescia.",
+     "dates": []
+    },
+    {
+     "name": "Lombardy",
+     "aliases": [
+      "Northern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Region where John briefly became ruler.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1330,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Visconti",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Milan.",
+     "dates": []
+    },
+    {
+     "name": "della Scala",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Verona.",
+     "dates": []
+    },
+    {
+     "name": "Este",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Ferrara.",
+     "dates": []
+    },
+    {
+     "name": "Italian expedition of John of Bohemia (1330–1332)",
+     "aliases": [
+      "Bohemian Rhapsody"
+     ],
+     "type": "EVENT",
+     "description": "John's brief Lombard adventure with 400 knights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1330,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Balduin",
+      "his uncle Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Trier and uncle of John, drifting toward the imperial camp.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Balduin.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric John wanted for Balduin.",
+     "dates": []
+    },
+    {
+     "name": "Palatinate",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory John wanted to acquire; core to Ludwig's interests.",
+     "dates": []
+    },
+    {
+     "name": "Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory John offered in trade, irritating the Tyrolians.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "100 years’ War"
+     ],
+     "type": "EVENT",
+     "description": "Major 14th century conflict triggered by the French dynastic change, in which John became involved.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1337,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Philip IV the Fair",
+     "aliases": [
+      "King Philip the Fair",
+      "king Philip IV"
+     ],
+     "type": "PERSON",
+     "description": "French king who burned the Templars, died 1314.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1314,
+       "end_year": 1314
+      }
+     ]
+    },
+    {
+     "name": "House of Capet",
+     "aliases": [
+      "house of Hugh Capet"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French dynasty that died out by February 1328.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1328,
+       "end_year": 1328
+      }
+     ]
+    },
+    {
+     "name": "Philip VI of Valois",
+     "aliases": [
+      "Philip of Valois"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Philip III who won the French throne against Edward III.",
+     "dates": []
+    },
+    {
+     "name": "Charles of Valois",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Father of Philip of Valois.",
+     "dates": []
+    },
+    {
+     "name": "Philip III of France",
+     "aliases": [
+      "king Philip III"
+     ],
+     "type": "PERSON",
+     "description": "French king, grandfather of Philip of Valois.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "Edward III"
+     ],
+     "type": "PERSON",
+     "description": "King of England claiming France through his mother Isabella.",
+     "dates": []
+    },
+    {
+     "name": "Isabella of France",
+     "aliases": [
+      "Isabella"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Philip IV and mother of Edward III.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig of Brandenburg",
+     "aliases": [
+      "his son"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ludwig the Bavarian, granted Brandenburg margraviate.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "John of Bohemia fought with Ludwig at Mühldorf against Frederick the Handsome"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "John of Bohemia fought with Ludwig at Mühldorf against Frederick the Handsome"
+    },
+    {
+     "source": "Frederick the Handsome",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Mühldorf (1322)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "fought with Ludwig at Mühldorf against Frederick the Handsome"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "rewarded John with",
+     "category": "rule_and_office",
+     "target": "Eger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "he had received the lands around the city of Eger/Cheb"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "He did acquire first lower and then upper Lusatia to the north"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "granted Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Ludwig of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "hence granted the margraviate to his son"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "granted the margraviate to his son"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "offered joint rule to",
+     "category": "alliance_and_politics",
+     "target": "Frederick the Handsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Ludwig offered Frederick the Handsome the curious joint rule"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "gained backing from",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he got himself the backing of the king of France and the Pope"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "gained backing from",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "he got himself the backing of the king of France and the Pope"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": 1325,
+     "end_year": 1325,
+     "paragraph": 46,
+     "evidence": "the pope had excommunicated Ludwig"
+    },
+    {
+     "source": "Wladislaw I Lokietek",
+     "predicate": "consolidated",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "were consolidating the dozens of duchies back into a functioning kingdom"
+    },
+    {
+     "source": "Silesia",
+     "predicate": "became vassal to",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1327,
+     "end_year": 1335,
+     "paragraph": 47,
+     "evidence": "17 Silesian dukes became vassals of the king of Bohemia between 1327 and 1335"
+    },
+    {
+     "source": "Wladislaw I Lokietek",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Lithuanians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "allied with the Lithuanians in an attack on Bohemia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "John allied with the Teutonic Knights"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Winter crusades in Lithuania",
+     "start_year": 1328,
+     "end_year": 1346,
+     "paragraph": 47,
+     "evidence": "participated in three winter crusades in Lithuania in1328/29, 1335 and 1345/46"
+    },
+    {
+     "source": "Casimir III the Great",
+     "predicate": "ceded overlordship of Silesia to",
+     "category": "rule_and_office",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "John gained the overlordship over Silesia from king Casimir the great of Poland"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "approved John's overlordship of Silesia in exchange for approval of",
+     "category": "alliance_and_politics",
+     "target": "Kurverein zu Rhens",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He got the same approval from Ludwig the Bavarian in exchange for his ultimate sign off"
+    },
+    {
+     "source": "Frederick II the Great",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "Silesia",
+     "start_year": 1740,
+     "end_year": 1740,
+     "paragraph": 49,
+     "evidence": "in 1740 Frederick the Great seized Silesia in an unprovoked attack"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "married his son Johann-Heinrich to Henry’s daughter, Margarete Maultasch"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann-Heinrich of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "married his son Johann-Heinrich to Henry’s daughter"
+    },
+    {
+     "source": "Johann-Heinrich of Luxemburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Margarete Maultasch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "married his son Johann-Heinrich to Henry’s daughter, Margarete Maultasch"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "preceded John as king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "his predecessor as king of Bohemia, Henry of Carinthia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "became ruler of",
+     "category": "rule_and_office",
+     "target": "Lombardy",
+     "start_year": 1330,
+     "end_year": 1332,
+     "paragraph": 51,
+     "evidence": "John of Bohemia became the ruler of Lombardy"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Italian expedition of John of Bohemia (1330–1332)",
+     "start_year": 1330,
+     "end_year": 1332,
+     "paragraph": 51,
+     "evidence": "in 1330 with 400 armored knights and headed for Brescia"
+    },
+    {
+     "source": "Brescia",
+     "predicate": "called John to protect it",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1330,
+     "end_year": 1330,
+     "paragraph": 51,
+     "evidence": "Brescia had called for John to come and to take over the protection of the city"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "his wife, the mother of John of Bohemia"
+    },
+    {
+     "source": "Visconti",
+     "predicate": "threatened the cities that sought John's protection as",
+     "category": "conflict",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "protection against the increasingly overbearing Visconti of Milan"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Trier",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "his uncle Balduin, the Archbishop of Trier"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Even his uncle Balduin, the Archbishop of Trier"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "tried to help Balduin obtain",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "to help his uncle Balduin to become archbishop of Mainz"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "tried to acquire",
+     "category": "conflict",
+     "target": "Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "he wanted to get hold of the Palatinate"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "offered in trade",
+     "category": "alliance_and_politics",
+     "target": "Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Later he put the Tyrol on the table"
+    },
+    {
+     "source": "Philip IV the Fair",
+     "predicate": "died in",
+     "category": "other",
+     "target": "House of Capet",
+     "start_year": 1314,
+     "end_year": 1314,
+     "paragraph": 57,
+     "evidence": "King Philip the Fair, he of the burning of the Templars had died in 1314"
+    },
+    {
+     "source": "Philip VI of Valois",
+     "predicate": "was grandson of",
+     "category": "family",
+     "target": "Philip III of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Philip of Valois, grandson of king Philip III through his father, Charles of Valois"
+    },
+    {
+     "source": "Charles of Valois",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip VI of Valois",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "grandson of king Philip III through his father, Charles of Valois"
+    },
+    {
+     "source": "Isabella of France",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Edward III of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "grandson of king Philip IV through his mother Isabella"
+    },
+    {
+     "source": "Philip VI of Valois",
+     "predicate": "contended for the French crown against",
+     "category": "conflict",
+     "target": "Edward III of England",
+     "start_year": 1328,
+     "end_year": 1328,
+     "paragraph": 58,
+     "evidence": "Two contenders for the crown now faced up to each other."
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "fought",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": 1337,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "The war did not really get going before 1337"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "became involved in",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "It was his involvement in the most significant conflict of the 14th century"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "John of Bohemia",
+     "aliases": [
+      "John",
+      "King John",
+      "the king of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Luxemburg king of Bohemia, blind chivalric hero who died fighting for the French at Crecy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Philip VI of France",
+     "aliases": [
+      "Philip of Valois",
+      "Philip VI",
+      "the King of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France, boyhood friend of John of Bohemia, who demanded his military assistance.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII",
+     "aliases": [
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor, father of John of Bohemia, who had sworn loyalty to the French king.",
+     "dates": []
+    },
+    {
+     "name": "Marie of Luxemburg",
+     "aliases": [
+      "Marie"
+     ],
+     "type": "PERSON",
+     "description": "Sister of John of Bohemia who refused to marry Henry of Carinthia and wed Charles IV of France.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Man whom John's sister Marie refused to marry.",
+     "dates": []
+    },
+    {
+     "name": "Charles IV of France",
+     "aliases": [
+      "Charles IV"
+     ],
+     "type": "PERSON",
+     "description": "Last of the Capetian kings, husband of Marie of Luxemburg.",
+     "dates": []
+    },
+    {
+     "name": "Jutta of Luxemburg",
+     "aliases": [
+      "Jutta",
+      "Bonne"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of John of Bohemia, married in 1332 to the dauphin Jean, who changed her name to Bonne and died before he became king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Jean II of France",
+     "aliases": [
+      "Jean, called the Good",
+      "jean",
+      "the dauphin"
+     ],
+     "type": "PERSON",
+     "description": "Dauphin and future king of France, married to Jutta in 1332.",
+     "dates": []
+    },
+    {
+     "name": "Charles V of France",
+     "aliases": [
+      "Charles V"
+     ],
+     "type": "PERSON",
+     "description": "King of France, child of Jutta and Jean.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig IV the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "the emperor",
+      "emperor Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Excommunicated emperor, opponent and later reconciled with John of Bohemia, who gained Lower Bavaria and Tyrol's orbit.",
+     "dates": []
+    },
+    {
+     "name": "Guyenne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "French territory in southwest France, of which John was made governor in 1338.",
+     "dates": []
+    },
+    {
+     "name": "Gascony",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the English faced the French.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "the English"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Edward III, opponent of France in Gascony.",
+     "dates": []
+    },
+    {
+     "name": "Eger",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory acquired by John and recognized by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Silesia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory acquired by John and recognized by Ludwig.",
+     "dates": []
+    },
+    {
+     "name": "Carinthia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy lost by John to the Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "the Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that received Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "the Luxemburgs",
+      "Luxemburg family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of John of Bohemia, vassals of the French king and rising in the 1340s.",
+     "dates": []
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Baltic region where John went on crusade (Reise) and fought.",
+     "dates": []
+    },
+    {
+     "name": "Breslau",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where John consulted a physician in 1338.",
+     "dates": []
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where a physician blinded John's remaining eye in 1340.",
+     "dates": []
+    },
+    {
+     "name": "Johann Ludwig",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of John of Bohemia, expelled from Tyrol in 1341.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1341,
+       "end_year": 1341
+      }
+     ]
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Tyrolean ruler granted a civil divorce by Ludwig the Bavarian.",
+     "dates": []
+    },
+    {
+     "name": "Tyrol",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory from which Johann Ludwig was ousted in 1341.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1341,
+       "end_year": 1341
+      }
+     ]
+    },
+    {
+     "name": "Henry of Lower Bavaria",
+     "aliases": [
+      "duke Henry of Lower Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke and son-in-law of John, whose duchy passed to Ludwig on his death.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Lower Bavaria",
+     "aliases": [
+      "this duchy"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that went to Ludwig the Bavarian after Henry's death.",
+     "dates": []
+    },
+    {
+     "name": "Balduin of Luxemburg",
+     "aliases": [
+      "Uncle Balduin"
+     ],
+     "type": "PERSON",
+     "description": "Uncle of John who had to give up his ambitions for the archbishopric of Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that Balduin sought.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl",
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Son of John, elected king of the Romans in 1346, modern calculating ruler who fled Crecy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Samigitia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where John fought despite blindness.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "the King of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm whose king confronted John.",
+     "dates": []
+    },
+    {
+     "name": "Edward III of England",
+     "aliases": [
+      "Edward III",
+      "king Edward III of England"
+     ],
+     "type": "PERSON",
+     "description": "English king who assembled an invasion force and fought at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Edward the Black Prince",
+     "aliases": [
+      "the Black Prince"
+     ],
+     "type": "PERSON",
+     "description": "English prince who fought at Crecy.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Crecy (1346)",
+     "aliases": [
+      "Crecy",
+      "the field of Crecy"
+     ],
+     "type": "EVENT",
+     "description": "Battle in August 1346 where English longbowmen defeated the French and John of Bohemia died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1346
+      }
+     ]
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "100-Years War"
+     ],
+     "type": "EVENT",
+     "description": "Conflict between France and England getting going for real in the 1340s.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "French"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Philip VI.",
+     "dates": []
+    },
+    {
+     "name": "Froissart",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chronicler who noted that Karl left Crecy when things went badly.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Crusading order for which John fought.",
+     "dates": []
+    },
+    {
+     "name": "Altmünster Abbey",
+     "aliases": [
+      "abbey of Altmünster"
+     ],
+     "type": "ARTIFACT",
+     "description": "Abbey in Luxemburg where John was buried, destroyed in 1543.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1543,
+       "end_year": 1543
+      }
+     ]
+    },
+    {
+     "name": "Luxemburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Home territory of John, taken by French revolutionary troops in 1795; his remains were returned in 1945.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1795,
+       "end_year": 1795
+      }
+     ]
+    },
+    {
+     "name": "Pierre Joseph Boch",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Industrialist and founder of Villeroy and Boch who saved John's bones.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1795,
+       "end_year": 1795
+      }
+     ]
+    },
+    {
+     "name": "Villeroy and Boch",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Porcelain company founded by Pierre Joseph Boch.",
+     "dates": []
+    },
+    {
+     "name": "Mettlach",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where John's remains stayed in the Boch family attic until 1833.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1833,
+       "end_year": 1833
+      }
+     ]
+    },
+    {
+     "name": "Friedrich Wilhelm IV of Prussia",
+     "aliases": [
+      "Frederick Wilhelm IV",
+      "the Prussian king"
+     ],
+     "type": "PERSON",
+     "description": "Prussian king who claimed John as ancestor and ordered a chapel built for his remains.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1833,
+       "end_year": 1833
+      }
+     ]
+    },
+    {
+     "name": "Karl Friedrich Schinkel",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Chief architect ordered to build a chapel for John's remains.",
+     "dates": []
+    },
+    {
+     "name": "Chapel at Kastel-Staadt",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Chapel near Kastel-Staadt where John was reburied until 1945.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "Notre-Dame Cathedral, Luxemburg",
+     "aliases": [
+      "Notre-dame Cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral in Luxemburg where John's remains lie.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Philip VI of France",
+     "predicate": "was childhood friend of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "They ere the same age and had grown up together at the Paris court"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Even his father, the emperor Henry VII had at some point sworn unconditional loyalty"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "swore loyalty to",
+     "category": "alliance_and_politics",
+     "target": "Philip VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "had at some point sworn unconditional loyalty to the French king"
+    },
+    {
+     "source": "Henry VII",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Marie of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "John’s sister Marie, the beautiful girl who had refused to marry Henry of Carinthia"
+    },
+    {
+     "source": "Marie of Luxemburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Charles IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "had ultimately wed the last of the Capetian kings, Charles IV"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Jutta of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "John of Bohemia had married his daughter Jutta to the dauphin"
+    },
+    {
+     "source": "Jutta of Luxemburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Jean II of France",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 61,
+     "evidence": "in 1332 John of Bohemia had married his daughter Jutta to the dauphin"
+    },
+    {
+     "source": "Jean II of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Charles V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "her children, the king Charles V, the dukes of Berry, Anjou and most significantly of Burgundy"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "John tried to leverage the French relations and hence influence over the papacy in his negotiations with Ludwig the Bavarian"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was made governor of",
+     "category": "rule_and_office",
+     "target": "Guyenne",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 63,
+     "evidence": "In 1338, John was made governor of Guyenne"
+    },
+    {
+     "source": "Guyenne",
+     "predicate": "was faced off against the English in",
+     "category": "conflict",
+     "target": "Gascony",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 63,
+     "evidence": "facing off against the English in Gascony"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": 1339,
+     "end_year": 1340,
+     "paragraph": 64,
+     "evidence": "In 1339/1340 John returned to the empire and reconciled with the emperor Ludwig the Bavarian"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "recognized John's acquisition of",
+     "category": "alliance_and_politics",
+     "target": "Eger",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 64,
+     "evidence": "The emperor recognized John’s acquisitions in Eger and Silesia"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "recognized John's acquisition of",
+     "category": "alliance_and_politics",
+     "target": "Silesia",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 64,
+     "evidence": "The emperor recognized John’s acquisitions in Eger and Silesia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "accepted the loss of Carinthia to",
+     "category": "alliance_and_politics",
+     "target": "House of Habsburg",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 64,
+     "evidence": "John accepted the loss of Carinthia to the Habsburgs"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "went on crusade in",
+     "category": "participation",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "During his second crusade in Prussia he had suddenly experienced loss of vision in his right eye"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "consulted a physician in",
+     "category": "place",
+     "target": "Breslau",
+     "start_year": 1338,
+     "end_year": 1338,
+     "paragraph": 65,
+     "evidence": "he consulted a physician in Breslau in 1338 who made sure he lost all sight in the right eye"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "went blind after visiting a physician in",
+     "category": "place",
+     "target": "Montpellier",
+     "start_year": 1340,
+     "end_year": 1340,
+     "paragraph": 65,
+     "evidence": "In 1340 ... he went to another physician in Montpellier who knocked out the remaining good eye"
+    },
+    {
+     "source": "Johann Ludwig",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "His son Johann Ludwig was chucked out of Tyrol in 1341"
+    },
+    {
+     "source": "Johann Ludwig",
+     "predicate": "was expelled from",
+     "category": "conflict",
+     "target": "Tyrol",
+     "start_year": 1341,
+     "end_year": 1341,
+     "paragraph": 67,
+     "evidence": "His son Johann Ludwig was chucked out of Tyrol in 1341"
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "granted a civil divorce to",
+     "category": "rule_and_office",
+     "target": "Margarete Maultasch",
+     "start_year": 1341,
+     "end_year": 1341,
+     "paragraph": 67,
+     "evidence": "Ludwig the Bavarian brought it into his orbit by granting Margarete Maultasch a civil divorce"
+    },
+    {
+     "source": "Henry of Lower Bavaria",
+     "predicate": "was son-in-law of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "His son-in-law, duke Henry of Lower Bavaria died and this duchy too went to the emperor Ludwig."
+    },
+    {
+     "source": "Ludwig IV the Bavarian",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Lower Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "this duchy too went to the emperor Ludwig"
+    },
+    {
+     "source": "Balduin of Luxemburg",
+     "predicate": "gave up ambitions for",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Uncle Balduin had to give up his ambitions for the archbishopric of Mainz."
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "John of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "It was his son Karl who took the lead in the next leg of the ascent of the House of Luxemburg"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "broke with",
+     "category": "conflict",
+     "target": "Ludwig IV the Bavarian",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 68,
+     "evidence": "leading to the final break with emperor Ludwig the Bavarian and Karl’s election as king of the Romans in 1346"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Samigitia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "fighting despite his blindness in Samigitia"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "confronted",
+     "category": "conflict",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "even ended up in another confrontation with the King of Poland"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "demanded military assistance from",
+     "category": "alliance_and_politics",
+     "target": "John of Bohemia",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 69,
+     "evidence": "The King of France demanded the military assistance the king of Bohemia had promised"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "started",
+     "category": "conflict",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "king Edward III of England was putting together an invasion force. The 100-Years War was finally getting going"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 70,
+     "evidence": "in August 1346, 50 years old and blind, John and his son Karl found themselves on the field of Crecy"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 70,
+     "evidence": "John and his son Karl found themselves on the field of Crecy"
+    },
+    {
+     "source": "Edward III of England",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 70,
+     "evidence": "facing Edward III and the Black Prince with their longbowmen"
+    },
+    {
+     "source": "Edward the Black Prince",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 70,
+     "evidence": "facing Edward III and the Black Prince with their longbowmen"
+    },
+    {
+     "source": "Philip VI of France",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 71,
+     "evidence": "At the end of the battle the French had lost nine princes, 10 counts"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Crecy (1346)",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 71,
+     "evidence": "King John died how he liked to live, fighting for honor"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "fought for",
+     "category": "participation",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Fighting for the Teutonic Knights out of a crusading vow"
+    },
+    {
+     "source": "Froissart",
+     "predicate": "recorded that Karl left",
+     "category": "other",
+     "target": "Battle of Crecy (1346)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "when he saw that things were going badly for his side, he turned and left."
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was buried at",
+     "category": "place",
+     "target": "Altmünster Abbey",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 79,
+     "evidence": "his body was brought to Luxemburg where he was buried at the abbey of Altmünster"
+    },
+    {
+     "source": "Pierre Joseph Boch",
+     "predicate": "saved the bones of",
+     "category": "other",
+     "target": "John of Bohemia",
+     "start_year": 1795,
+     "end_year": 1795,
+     "paragraph": 79,
+     "evidence": "It was a local industrialist from across the border, Pierre Joseph Boch"
+    },
+    {
+     "source": "Pierre Joseph Boch",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Villeroy and Boch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "founder of what would later become Villeroy and Boch"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "had his remains kept in the attic at",
+     "category": "place",
+     "target": "Mettlach",
+     "start_year": 1833,
+     "end_year": 1833,
+     "paragraph": 79,
+     "evidence": "John’s remains stayed in the attic of the Boch family in Mettlach until 1833"
+    },
+    {
+     "source": "Friedrich Wilhelm IV of Prussia",
+     "predicate": "ordered the building of",
+     "category": "creation",
+     "target": "Chapel at Kastel-Staadt",
+     "start_year": 1833,
+     "end_year": 1833,
+     "paragraph": 79,
+     "evidence": "ordered his chief architect Karl Friedrich Schinkel to build a chapel near Kastel-Staadt"
+    },
+    {
+     "source": "Karl Friedrich Schinkel",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Chapel at Kastel-Staadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 79,
+     "evidence": "ordered his chief architect Karl Friedrich Schinkel to build a chapel near Kastel-Staadt"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was reburied in",
+     "category": "place",
+     "target": "Chapel at Kastel-Staadt",
+     "start_year": 1833,
+     "end_year": 1945,
+     "paragraph": 79,
+     "evidence": "where the old king was buried again and remained until 1945"
+    },
+    {
+     "source": "John of Bohemia",
+     "predicate": "was reburied in",
+     "category": "place",
+     "target": "Notre-Dame Cathedral, Luxemburg",
+     "start_year": 1945,
+     "end_year": 1945,
+     "paragraph": 79,
+     "evidence": "brought them back to Luxemburg, where they still lie in Notre-dame Cathedral"
+    }
+   ]
+  }
+ ]
+}

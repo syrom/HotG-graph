@@ -1,0 +1,2116 @@
+{
+ "season": 8,
+ "season_title": "From the Interregnum to the Golden Bull (1250-1356)",
+ "episode": 143,
+ "title": "Episode 143 – The Murder of a King",
+ "url": "https://historyofthegermans.com/2024/04/albrecht_von_habsburg/",
+ "published": "2024-04-04",
+ "model": "claude-sonnet-5-5",
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht",
+      "Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Rudolf von Habsburg, duke of Austria and Styria, who was elected King of the Romans in 1298 after Adolf's fall.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1298,
+       "end_year": null
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1282,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf of Nassau",
+      "King Adolf von Nassau",
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans deposed by the electors and killed at Göllheim, whom Albrecht replaced.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [
+      "king Rudolf",
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and father of Albrecht, who ousted Wenceslaus's father from Austria and Styria.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "King Wenceslaus II of Bohemia",
+      "Wenceslaus",
+      "Wenceslaus II",
+      "king Wenceslaus of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia and elector who demanded the return of Austria and Styria and funded a noble uprising against Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [
+      "battle of Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle on 2 July 1298 in which Adolf von Nassau was killed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Albrecht I (1298)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation of Albrecht as King of the Romans at Aachen six weeks after Göllheim.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Albrecht was crowned.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "the archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose unnamed archbishop crowned Albrecht in Aachen and who was one of the electors.",
+     "dates": []
+    },
+    {
+     "name": "Prince-Electors",
+     "aliases": [
+      "prince electors",
+      "the electors",
+      "Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body of electors (archbishops of Cologne, Mainz, Trier, king of Bohemia, duke of Saxony, margrave of Brandenburg, Count Palatine) who resisted hereditary kingship and turned against Adolf.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Albrecht from 1282, previously held by Wenceslaus's father.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held together with Austria by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Vienna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Austrian city whose citizens resisted Albrecht and were blockaded.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf II of Habsburg",
+     "aliases": [
+      "his brother Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Albrecht who ruled Austria and Styria jointly with him in 1282-1283.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1282,
+       "end_year": 1283
+      }
+     ]
+    },
+    {
+     "name": "Blockade of Vienna",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Albrecht's closing of the Danube bridges to cut Vienna off from trade and food, forcing the city to submit.",
+     "dates": []
+    },
+    {
+     "name": "Danube",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River whose bridges Albrecht's soldiers closed.",
+     "dates": []
+    },
+    {
+     "name": "Austrian nobility uprising (1295)",
+     "aliases": [
+      "another uprising of the nobility"
+     ],
+     "type": "EVENT",
+     "description": "Uprising funded by Wenceslaus II during Albrecht's illness, put down by Albrecht.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1295,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Viennese uprising (1291/92)",
+     "aliases": [
+      "Another uprising"
+     ],
+     "type": "EVENT",
+     "description": "Uprising after Rudolf's death, put down by Albrecht.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1292
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemians"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom ruled by Wenceslaus II.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Albrecht I, oldest son of king Rudolf von Habsburg"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 7,
+     "evidence": "Last week we ended with the battle of Göllheim on July 2nd , 1298."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 7,
+     "evidence": "The deposed king Adolf von Nassau was dead."
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "crowned Albrecht at",
+     "category": "church",
+     "target": "Coronation of Albrecht I (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 7,
+     "evidence": "6 weeks later he was crowned in Aachen by the archbishop of Cologne."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Albrecht I (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 7,
+     "evidence": "6 weeks later he was crowned in Aachen"
+    },
+    {
+     "source": "Coronation of Albrecht I (1298)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 7,
+     "evidence": "he was crowned in Aachen by the archbishop of Cologne."
+    },
+    {
+     "source": "Prince-Electors",
+     "predicate": "blocked Albrecht's succession after Rudolf's death",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1291,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "where the son of a king was not to become king, full stop."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became champion of",
+     "category": "alliance_and_politics",
+     "target": "Prince-Electors",
+     "start_year": 1298,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "So Albrecht became the electors champion in removing Adolf von Nassau."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1282,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Albrecht had become duke of Austria and Styria in 1282"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": 1282,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Albrecht had become duke of Austria and Styria in 1282"
+    },
+    {
+     "source": "Rudolf II of Habsburg",
+     "predicate": "ruled jointly with Albrecht in",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1282,
+     "end_year": 1283,
+     "paragraph": 15,
+     "evidence": "initially jointly with his brother Rudolf and from 1283 on his own"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "enforced the blockade of",
+     "category": "conflict",
+     "target": "Blockade of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "he had his soldiers close the bridges across the Danube"
+    },
+    {
+     "source": "Blockade of Vienna",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "effectively closing the city off from trade and supply of food"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "suppressed",
+     "category": "conflict",
+     "target": "Viennese uprising (1291/92)",
+     "start_year": 1291,
+     "end_year": 1292,
+     "paragraph": 20,
+     "evidence": "Another uprising occurred in 1291/92 following king Rudolf’s death, which Albrecht was again able to put down."
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "demanded return of",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Wenceslaus wanted the duchies back."
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was elector for",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Wenceslaus II of Bohemia had been one of the electors of Adolf of Nassau."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "handed over regalia to",
+     "category": "alliance_and_politics",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "handed over the imperial regalia Adolf needed to make his coronation valid"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "ordered Austria and Styria returned to the crown",
+     "category": "conflict",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1295,
+     "end_year": 1295,
+     "paragraph": 23,
+     "evidence": "ordered Austria and Styria to be returned to the crown"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "funded",
+     "category": "conflict",
+     "target": "Austrian nobility uprising (1295)",
+     "start_year": 1295,
+     "end_year": 1295,
+     "paragraph": 23,
+     "evidence": "Wenceslaus II then funded another uprising of the nobility"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "put down",
+     "category": "conflict",
+     "target": "Austrian nobility uprising (1295)",
+     "start_year": 1295,
+     "end_year": 1295,
+     "paragraph": 24,
+     "evidence": "He gathered his forces and put down the uprising."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "ousted Wenceslaus's father from",
+     "category": "conflict",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "his father had held the duchies of Austria and Styria until Albrecht’s father had ousted him"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "King Wenceslaus II of Bohemia had been one of the electors"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king of the Romans who won at Göllheim, was elected in 1298, and sought alliance with France and expansion of his lands.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Adolf von Nassau",
+     "aliases": [
+      "Adolf",
+      "King Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Deposed king of the Romans who died in battle against Albrecht at Göllheim.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [
+      "Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Albrecht defeated King Adolf of Nassau.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "The electors of the king of the Romans, who elected Albrecht twice and opposed his policies.",
+     "dates": []
+    },
+    {
+     "name": "Second election of Albrecht I (1298)",
+     "aliases": [
+      "second election"
+     ],
+     "type": "EVENT",
+     "description": "Repeat election of Albrecht as king in the presence of all electors except the Bohemian king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface VIII",
+      "Boniface",
+      "the pope"
+     ],
+     "type": "PERSON",
+     "description": "Pope who asserted papal supremacy, resided at Anagni, demanded Tuscany from Albrecht, was arrested by French forces and died months later.",
+     "dates": []
+    },
+    {
+     "name": "Anagni",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small town where Boniface VIII held his court after fleeing Rome and where he was arrested.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "the eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "City from which the pope had to flee.",
+     "dates": []
+    },
+    {
+     "name": "Unam Sanctam",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Papal bull of Boniface VIII declaring that every human creature must be subject to the Roman pontiff.",
+     "dates": []
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region, the inheritance of Countess Matilda, demanded by the pope as the price for confirming Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "the great countess Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Countess whose famous inheritance was still disputed.",
+     "dates": []
+    },
+    {
+     "name": "Floris V of Holland",
+     "aliases": [
+      "Floris"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holland, son of William of Holland, murdered by his nobles in 1296.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1296,
+       "end_year": 1296
+      }
+     ]
+    },
+    {
+     "name": "William of Holland",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Previous king of the Romans and father of Floris V.",
+     "dates": []
+    },
+    {
+     "name": "John I of Holland",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "Young son of Floris V who died aged 15, allegedly of dysentery.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1299,
+       "end_year": 1299
+      }
+     ]
+    },
+    {
+     "name": "County of Holland",
+     "aliases": [
+      "Holland"
+     ],
+     "type": "LOCATION",
+     "description": "County which with Seeland and Friesland became vacant fief that Albrecht claimed for himself.",
+     "dates": []
+    },
+    {
+     "name": "Seeland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory vacant together with Holland and claimed by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Friesland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory vacant together with Holland and claimed by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht the Degenerate",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Landgrave of Thuringia who sold the landgraviate to Adolf of Nassau.",
+     "dates": []
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Territory bought by Adolf from Albrecht the Degenerate and claimed by Albrecht I.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Wettin territory claimed by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "Wettiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty whose lands Albrecht demanded for himself.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Trier",
+     "aliases": [
+      "archbishop of Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose new archbishop was brother of Adolf of Nassau and hostile to Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Philip IV of France",
+     "aliases": [
+      "Philipp the Fair",
+      "king Philipp the Fair of France",
+      "Philip the Fair of France",
+      "Philipp"
+     ],
+     "type": "PERSON",
+     "description": "King of France who allied with Albrecht and had Boniface VIII arrested at Anagni.",
+     "dates": []
+    },
+    {
+     "name": "Edward I of England",
+     "aliases": [
+      "king Edward of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England allied with Adolf of Nassau against France.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf III of Habsburg",
+     "aliases": [
+      "Rudolf III"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht I, to marry Blanche, daughter of Philip IV.",
+     "dates": []
+    },
+    {
+     "name": "Blanche of France",
+     "aliases": [
+      "Blanche"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Philip IV, to marry Rudolf III with Alsace and Fribourg as apanage.",
+     "dates": []
+    },
+    {
+     "name": "Marriage of Rudolf III and Blanche",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Planned marriage sealing the alliance between Albrecht and Philip IV.",
+     "dates": []
+    },
+    {
+     "name": "Franco-German alliance treaty (Albrecht and Philip IV)",
+     "aliases": [
+      "the treaty"
+     ],
+     "type": "EVENT",
+     "description": "Treaty agreeing alliance, marriage, cession of the county of Burgundy and a new border along the Maas.",
+     "dates": []
+    },
+    {
+     "name": "Upper Alsace",
+     "aliases": [
+      "Landgraviate of upper Alsace"
+     ],
+     "type": "LOCATION",
+     "description": "Landgraviate to be given to Blanche as apanage.",
+     "dates": []
+    },
+    {
+     "name": "County of Fribourg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County in modern Switzerland to be given to Blanche as apanage.",
+     "dates": []
+    },
+    {
+     "name": "County of Burgundy",
+     "aliases": [
+      "Franche Comte"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial county to be ceded to France.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Philip IV that received imperial territory.",
+     "dates": []
+    },
+    {
+     "name": "Maas",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River followed by the new border between France and the Empire.",
+     "dates": []
+    },
+    {
+     "name": "Guillaume de Nogent",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Close advisor of Philip IV who commanded 2,000 mercenaries sent to Italy.",
+     "dates": []
+    },
+    {
+     "name": "Sciarra Colonna",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mercenary commander who in some accounts slapped the pope.",
+     "dates": []
+    },
+    {
+     "name": "Arrest of Boniface VIII at Anagni",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "French troops stormed the papal palace and arrested the pope.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town on the Rhone to which the papacy moved.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose Arpad dynasty went extinct, prompting a civil war.",
+     "dates": []
+    },
+    {
+     "name": "Arpad dynasty",
+     "aliases": [
+      "Arpad"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that led the Hungarians into the Pannonian basin and had gone extinct.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King of Bohemia with interests in the empire, Hungary and Poland.",
+     "dates": []
+    },
+    {
+     "name": "House of Anjou of Sicily",
+     "aliases": [
+      "Anjou of Sicily",
+      "Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Contender in Hungarian civil war, sided with by Albrecht.",
+     "dates": []
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land fragmented into Piast duchies under formal overlordship of the ruler of Krakow.",
+     "dates": []
+    },
+    {
+     "name": "Piast dynasty",
+     "aliases": [
+      "Piast"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Polish dynasty fragmented into a dozen duchies.",
+     "dates": []
+    },
+    {
+     "name": "Ladislaus IV of Hungary",
+     "aliases": [
+      "Ladislaus IV"
+     ],
+     "type": "PERSON",
+     "description": "One of the last two Arpad kings of Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Andrew III of Hungary",
+     "aliases": [
+      "Andrew III"
+     ],
+     "type": "PERSON",
+     "description": "Last Arpad king of Hungary.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austrians"
+     ],
+     "type": "LOCATION",
+     "description": "Habsburg territory whose forces followed Albrecht.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "pursuit of King Adolf that ended in his victory at Göllheim"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Adolf von Nassau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "deposed king Adolf of Nassau, who had died in a battle against Albrecht"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "elected Albrecht king in",
+     "category": "rule_and_office",
+     "target": "Second election of Albrecht I (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 28,
+     "evidence": "A second election took place on July 27th , 1298 now in the presence of all electors"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was elected king at",
+     "category": "rule_and_office",
+     "target": "Second election of Albrecht I (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 28,
+     "evidence": "Albrecht was unanimously chosen"
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "issued",
+     "category": "church",
+     "target": "Unam Sanctam",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "In his bull Unam Sanctam he stated"
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "established his court at",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "flee from the eternal city and established his court in the small but gorgeous town of Anagni"
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "demanded as price for recognition",
+     "category": "alliance_and_politics",
+     "target": "Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "And the answer was simple, the whole of Tuscany."
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "The two kings met on the border between their realms and agreed an alliance"
+    },
+    {
+     "source": "Floris V of Holland",
+     "predicate": "was murdered by nobles in",
+     "category": "conflict",
+     "target": "County of Holland",
+     "start_year": 1296,
+     "end_year": 1296,
+     "paragraph": 35,
+     "evidence": "In 1296 Count Floris V of Holland, the son of one of the previous Kings of the Romans"
+    },
+    {
+     "source": "William of Holland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Floris V of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Count Floris V of Holland, the son of one of the previous Kings of the Romans, William of Holland"
+    },
+    {
+     "source": "Floris V of Holland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John I of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His son, John died just 3 years later, aged just 15"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "claimed for himself",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Albrecht decided to take them all for himself."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "claimed for himself",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Albrecht had not much of a legal claim in that game, but still went for it"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "sold",
+     "category": "other",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "had bought the Landgraviate of Thuringia from a guy aptly named Albrecht the Degenerate"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "bought",
+     "category": "other",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "had bought the Landgraviate of Thuringia"
+    },
+    {
+     "source": "Adolf von Nassau",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Edward I of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "king Adolf of Nassau had allied with king Edward of England to attack the French"
+    },
+    {
+     "source": "Rudolf III of Habsburg",
+     "predicate": "was to marry",
+     "category": "family",
+     "target": "Blanche of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Rudolf III to distinguish him from his uncle and grandfather, was to marry Blanche"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf III of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Albrecht’s son Rudolf who we will call Rudolf III"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Blanche of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "Blanche, the daughter of king Philipp"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "agreed to cede to France",
+     "category": "alliance_and_politics",
+     "target": "County of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the county of Burgundy, the Franche Comte was to become French"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "left in protest the negotiations of",
+     "category": "conflict",
+     "target": "Franco-German alliance treaty (Albrecht and Philip IV)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "They left the conference in protest, claiming Albrecht was throwing away imperial lands"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "ratified",
+     "category": "alliance_and_politics",
+     "target": "Franco-German alliance treaty (Albrecht and Philip IV)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Albrecht still went ahead and ratified the treaty with or without electors."
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "sent mercenaries under",
+     "category": "conflict",
+     "target": "Guillaume de Nogent",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "He sent 2,000 mercenaries under the command of his close advisor Guillaume de Nogent"
+    },
+    {
+     "source": "Philip IV of France",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Arrest of Boniface VIII at Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "His troops stormed the papal palace at Anagni and arrested the pope."
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "was arrested in",
+     "category": "participation",
+     "target": "Arrest of Boniface VIII at Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the pope was made a prisoner"
+    },
+    {
+     "source": "Arrest of Boniface VIII at Anagni",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "His troops stormed the papal palace at Anagni and arrested the pope."
+    },
+    {
+     "source": "Sciarra Colonna",
+     "predicate": "was rumoured to have slapped",
+     "category": "conflict",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "In some accounts the mercenary commander Sciarra Colonna slapped the pope, though this is not confirmed."
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "confirmed the election of",
+     "category": "church",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "He confirmed Albrecht’s election and coronation as valid"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "House of Anjou of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "So he sided with the Anjou"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "contended for the throne of",
+     "category": "conflict",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Albrecht was initially a contender alongside the Anjou of Sicily and our old friend, Wenceslaus II"
+    },
+    {
+     "source": "Arpad dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "The dynasty that had started with Arpad who led the Hungarians into the Pannonian basin"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "took interest in",
+     "category": "alliance_and_politics",
+     "target": "Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Wenceslaus like his father Ottokar took a strong interest in Polish affairs."
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "aliases": [
+      "Wenceslaus II",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid king of Bohemia who became king of Poland in 1300 and died in June 1305.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1305,
+       "end_year": 1305
+      },
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus III of Bohemia",
+     "aliases": [
+      "Wenceslaus III",
+      "King Wenceslaus III of Bohemia and Poland"
+     ],
+     "type": "PERSON",
+     "description": "Son of Wenceslaus II, king of Bohemia and Poland, stabbed by an unknown assassin at Olomouc in 1306.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1306,
+       "end_year": 1306
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1305,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Albrecht I von Habsburg",
+     "aliases": [
+      "Albrecht",
+      "Albrecht I"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg King of the Romans who expanded Habsburg lands and was murdered by his nephew Johann in 1308.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Pope who declared for the house of Anjou as kings of Hungary and died shortly after 1303.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1303,
+       "end_year": 1303
+      }
+     ]
+    },
+    {
+     "name": "House of Anjou",
+     "aliases": [
+      "Anjou"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty backed by the papacy as kings of Hungary against the Bohemian ruler.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of which Wenceslaus III was crowned king though he controlled only part.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm where Wenceslaus II built a dominant position and was crowned king in 1300.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Krakow",
+     "aliases": [
+      "Krakow"
+     ],
+     "type": "LOCATION",
+     "description": "Polish duchy included in the dominant position built by Wenceslaus II.",
+     "dates": []
+    },
+    {
+     "name": "Przemysl II of Poland",
+     "aliases": [
+      "Premysl II"
+     ],
+     "type": "PERSON",
+     "description": "Previous Polish king whose daughter married Wenceslaus II.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Immensely rich kingdom ruled by the Premyslid dynasty for over 400 years and contested by Habsburgs.",
+     "dates": []
+    },
+    {
+     "name": "Moravia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where Albrecht attacked Wenceslaus II unsuccessfully.",
+     "dates": []
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Bohemian silver-mining town whose miners allegedly poisoned the water during Albrecht's campaign.",
+     "dates": []
+    },
+    {
+     "name": "Eger",
+     "aliases": [
+      "Cheb"
+     ],
+     "type": "LOCATION",
+     "description": "Region returned to Albrecht in the peace negotiations with Wenceslaus II.",
+     "dates": []
+    },
+    {
+     "name": "Pleissenland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region returned to Albrecht in the peace settlement with Wenceslaus II.",
+     "dates": []
+    },
+    {
+     "name": "Wladyslaw the Elbow-High",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Piast duke who opposed Wenceslaus III in Poland and later reunited Poland with his son Casimir III.",
+     "dates": []
+    },
+    {
+     "name": "Casimir III of Poland",
+     "aliases": [
+      "Casimir III"
+     ],
+     "type": "PERSON",
+     "description": "Son of Wladyslaw who with his father would reunite Poland.",
+     "dates": []
+    },
+    {
+     "name": "Henry of Carinthia",
+     "aliases": [
+      "Henry duke of Carinthia",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Carinthia, younger son of the counts of Tyrol, brother-in-law of Albrecht, governor of Bohemia and briefly elected king of Bohemia.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1286,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Counts of Tyrol",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Noble family controlling the Brenner Pass from castles at Innsbruck and Meran; Henry's family.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that fell under Rudolf von Habsburg's control and was given to Henry in 1286.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf von Habsburg",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg king and father of Albrecht; won at Dürnkrut and gave Carinthia to Henry.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Göllheim (1298)",
+     "aliases": [
+      "Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle where Henry of Carinthia fought alongside Albrecht.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Battle of Dürnkrut",
+     "aliases": [
+      "Dürnkrut"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Rudolf von Habsburg that brought Carinthia under his control.",
+     "dates": []
+    },
+    {
+     "name": "Anne of Bohemia",
+     "aliases": [
+      "Anne"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Wenceslaus II who married Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Wenceslaus III (1306)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Stabbing of Wenceslaus III by an unknown assassin at Olomouc, ending the Premyslid dynasty.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1306,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Olomouc",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where Wenceslaus III was stabbed.",
+     "dates": []
+    },
+    {
+     "name": "Premyslid dynasty",
+     "aliases": [
+      "Premyslid"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled Bohemia for more than 400 years until 1306.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1306,
+       "end_year": 1306
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "Premyslid king of Bohemia, a major force in imperial politics and grandfather of Johann Parricida through his daughter.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf III of Bohemia",
+     "aliases": [
+      "Rudolf III",
+      "Rudolph III",
+      "king Porridge"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht, forced on Bohemia as king, married Wenceslaus III's widow and died at a siege due to his stomach.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1306,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Habsburg dynasty",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty expanding its lands and attempting to take the Bohemian crown.",
+     "dates": []
+    },
+    {
+     "name": "Wettin dynasty",
+     "aliases": [
+      "Wettins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Thuringian dynasty that inflicted a severe defeat on Albrecht's forces.",
+     "dates": []
+    },
+    {
+     "name": "Thuringia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the Wettins defeated Albrecht's forces.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Habsburg (d. 1290)",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Albrecht's brother, father's preferred son, joint duke of Austria and Styria, died in 1290.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that became Albrecht's sole possession in 1283.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Styria",
+     "aliases": [
+      "Styria",
+      "Syria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that became Albrecht's sole possession in 1283.",
+     "dates": []
+    },
+    {
+     "name": "Johann Parricida",
+     "aliases": [
+      "Johann"
+     ],
+     "type": "PERSON",
+     "description": "Albrecht's 18-year-old nephew who murdered him in 1308 after being denied title and land.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Winterthur",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place in the Habsburg lands where Albrecht held a banquet on April 30, 1308.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Albrecht I (1308)",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Killing of King Albrecht I by Johann and his friends near Windisch on May 1, 1308.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1308,
+       "end_year": 1308
+      }
+     ]
+    },
+    {
+     "name": "Windisch",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place near the river Reuss where Albrecht was murdered.",
+     "dates": []
+    },
+    {
+     "name": "Reuss",
+     "aliases": [
+      "river Reuss"
+     ],
+     "type": "LOCATION",
+     "description": "River crossed by Albrecht before he was attacked.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "the electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body that denied succession to the son of the incumbent and chose another impecunious count.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": 1300,
+     "end_year": 1300,
+     "paragraph": 54,
+     "evidence": "which allowed him to get crowned king of Poland in 1300"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "built a dominant position in",
+     "category": "rule_and_office",
+     "target": "Duchy of Krakow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Wenceslaus had managed to build a dominant position inside Poland, which included the duchy of Krakow"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "married the daughter of",
+     "category": "family",
+     "target": "Przemysl II of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "He also married the daughter of the previous Polish king Premysl II"
+    },
+    {
+     "source": "Wenceslaus III of Bohemia",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "coronation of his son, the future Wenceslaus III as king of Hungary"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "His crowns went to his son, Wenceslaus III."
+    },
+    {
+     "source": "Pope Boniface VIII",
+     "predicate": "declared for as kings of Hungary",
+     "category": "alliance_and_politics",
+     "target": "House of Anjou",
+     "start_year": 1303,
+     "end_year": 1303,
+     "paragraph": 56,
+     "evidence": "Boniface declared for the house of Anjou as kings of Hungary."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "attacked Wenceslaus II in",
+     "category": "conflict",
+     "target": "Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Albrecht then attacked Wenceslaus in Moravia with Hungarian support."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought unsuccessfully against",
+     "category": "conflict",
+     "target": "Wenceslaus II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "This campaign was unsuccessful"
+    },
+    {
+     "source": "Kutna Hora",
+     "predicate": "was rumoured to have had miners poison the water of Albrecht's army",
+     "category": "other",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "allegedly because the miners of Kutna Hora poisoned the water with silver dust"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "regained through negotiation",
+     "category": "alliance_and_politics",
+     "target": "Eger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "ended with the return of the region around Eger, Cheb in Czech and the Pleissenland"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "regained through negotiation",
+     "category": "alliance_and_politics",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the return of the region around Eger, Cheb in Czech and the Pleissenland"
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "died in",
+     "category": "other",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1305,
+     "end_year": 1305,
+     "paragraph": 58,
+     "evidence": "He died after a prolonged illness in June 1305."
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "There he faced opposition of Wladyslaw the Elbow-High"
+    },
+    {
+     "source": "Wladyslaw the Elbow-High",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Casimir III of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "together with his son Casimir III would reunite Poland"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was left management of the kingdom by",
+     "category": "rule_and_office",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "leaving the management of the kingdom to his brother-in-law, the duke Henry of Carinthia"
+    },
+    {
+     "source": "Murder of Wenceslaus III (1306)",
+     "predicate": "was the killing of",
+     "category": "conflict",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 61,
+     "evidence": "King Wenceslaus III of Bohemia and Poland was stabbed by an unknown assassin at Olomouc."
+    },
+    {
+     "source": "Murder of Wenceslaus III (1306)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Olomouc",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 61,
+     "evidence": "was stabbed by an unknown assassin at Olomouc"
+    },
+    {
+     "source": "Murder of Wenceslaus III (1306)",
+     "predicate": "ended",
+     "category": "other",
+     "target": "Premyslid dynasty",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 61,
+     "evidence": "the Premyslid dynasty that had ruled Bohemia for more than 400 years was no more"
+    },
+    {
+     "source": "Premyslid dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": 1306,
+     "paragraph": 61,
+     "evidence": "the Premyslid dynasty that had ruled Bohemia for more than 400 years"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was younger son of",
+     "category": "family",
+     "target": "Counts of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "He was born the younger son of the counts of Tyrol"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "married the sister of",
+     "category": "family",
+     "target": "Henry of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Henry’s sister was married to, yes, to Albrecht I of Habsburg."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Dürnkrut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Carinthia had come under the control of Rudolf von Habsburg after his victory at Dürnkrut"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "gave Carinthia to",
+     "category": "rule_and_office",
+     "target": "Henry of Carinthia",
+     "start_year": 1286,
+     "end_year": 1286,
+     "paragraph": 64,
+     "evidence": "So he gave it to this young guy Henry on the proviso"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "became duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1286,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "in 1286 the decision about the duchy of Carinthia came up"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 64,
+     "evidence": "He fought with Albrecht at Göllheim"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "fought at",
+     "category": "participation",
+     "target": "Battle of Göllheim (1298)",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 64,
+     "evidence": "He fought with Albrecht at Göllheim"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "married",
+     "category": "family",
+     "target": "Anne of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "He got to marry Anne, the daughter of king Wenceslaus II of Bohemia."
+    },
+    {
+     "source": "Wenceslaus II of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Anne of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Anne, the daughter of king Wenceslaus II of Bohemia"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "became governor of Bohemia on behalf of",
+     "category": "rule_and_office",
+     "target": "Wenceslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the governorship of Bohemia on behalf of the dissolute Wenceslaus III"
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was elected king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": 1306,
+     "end_year": 1306,
+     "paragraph": 66,
+     "evidence": "So the Bohemian nobles elect him to be the new king."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "invaded and drove out Henry from",
+     "category": "conflict",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Albrecht of Habsburg invades Bohemia, besieges Henry and he and his wife flee back to Carinthia."
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "Albrecht now forces the Bohemians to elect his son Rudolf III to be king of Bohemia."
+    },
+    {
+     "source": "Rudolf III of Bohemia",
+     "predicate": "was forced upon as king",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "forces the Bohemians to elect his son Rudolf III to be king of Bohemia"
+    },
+    {
+     "source": "Rudolf III of Bohemia",
+     "predicate": "was denied access to the silver mines of",
+     "category": "conflict",
+     "target": "Kutna Hora",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "They denied him access to the silver mines of Kutna Hora and forced him into a siege."
+    },
+    {
+     "source": "Henry of Carinthia",
+     "predicate": "was recalled to rule",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Henry of Carinthia was recalled and this time was better prepared to repel the subsequent attack"
+    },
+    {
+     "source": "Wettin dynasty",
+     "predicate": "defeated forces of",
+     "category": "conflict",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "inflicted a severe defeat on Albrecht’s forces"
+    },
+    {
+     "source": "Wettin dynasty",
+     "predicate": "were based in",
+     "category": "place",
+     "target": "Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "the Wettins back up in Thuringia had regained their fighting spirit"
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Rudolf of Habsburg (d. 1290)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "You remember that Albrecht had a brother called Rudolf. Rudolf was their father’s preferred son."
+    },
+    {
+     "source": "Rudolf von Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I von Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Rudolf was their father’s preferred son. It was Rudolf who initially was to become King of the Romans, not Albrecht."
+    },
+    {
+     "source": "Rudolf of Habsburg (d. 1290)",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann Parricida",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Now this Rudolf had a son, called Johann."
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Johann Parricida",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "His mother had been the daughter of king Ottokar II of Bohemia"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became sole possessor of",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": 1283,
+     "end_year": 1283,
+     "paragraph": 74,
+     "evidence": "in 1283 the two duchies became Albrecht’s sole possessions"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "became sole possessor of",
+     "category": "rule_and_office",
+     "target": "Duchy of Styria",
+     "start_year": 1283,
+     "end_year": 1283,
+     "paragraph": 74,
+     "evidence": "in 1283 the two duchies became Albrecht’s sole possessions"
+    },
+    {
+     "source": "Albrecht I von Habsburg",
+     "predicate": "offered a floral wreath at a banquet at",
+     "category": "participation",
+     "target": "Winterthur",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 77,
+     "evidence": "On April 30th , 1308 Albrecht came to Winterthur in the Habsburg lands."
+    },
+    {
+     "source": "Johann Parricida",
+     "predicate": "murdered",
+     "category": "conflict",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 78,
+     "evidence": "Johann rode up to the king and split his head without saying a word."
+    },
+    {
+     "source": "Johann Parricida",
+     "predicate": "committed",
+     "category": "participation",
+     "target": "Murder of Albrecht I (1308)",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 78,
+     "evidence": "There Johann and his friends attacked."
+    },
+    {
+     "source": "Murder of Albrecht I (1308)",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Windisch",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 78,
+     "evidence": "he crossed the river Reuss near Windisch."
+    },
+    {
+     "source": "Murder of Albrecht I (1308)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Reuss",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 78,
+     "evidence": "he crossed the river Reuss near Windisch."
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "denied the succession to the son of",
+     "category": "alliance_and_politics",
+     "target": "Albrecht I von Habsburg",
+     "start_year": 1308,
+     "end_year": 1308,
+     "paragraph": 79,
+     "evidence": "deny the succession to the son of the latest incumbent"
+    }
+   ]
+  }
+ ]
+}
