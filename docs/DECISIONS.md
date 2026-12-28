@@ -25,6 +25,7 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 21. **Season 6 was made like season 9.** The model service again refused calls for lack of credit, so Perplexity Computer read all 19 episodes. Points 18 and 19 apply, with the notes in `seasons/06/notes/`.
 22. **Very long paragraphs are split.** Episode 113 has a paragraph of 3,343 words that also thanks supporters, so point 12 would have removed most of the episode. `corpus.py` cuts paragraphs over 500 words at sentence ends before it filters. Seasons 8 and 9 have no paragraph that long.
 23. **Season 7 was made like seasons 6 and 9.** The model service refused a test call for lack of credit, so Perplexity Computer read all 10 episodes. Points 18 to 20 apply, with the notes in `seasons/07/notes/`.
+24. **Season 10 was made like seasons 6, 7 and 9.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 18 episodes. Points 18 to 20 apply, with the notes in `seasons/10/notes/`.
 
 ## Judgements in season 6
 
@@ -103,6 +104,43 @@ Assumed to be the same: "John Lakfi" (184) and Istvan Lackfi (169), "Baron Rosen
 
 Some names are not in the transcripts and were supplied from general knowledge: Ladislaus the Posthumous, Elisabeth of Pomerania, Decree of Kutná Hora, Frederick III of Hohenzollern, Battle of Sudomer, Defence of Rheden Castle and Battle of Nekmer. "War of the Seven Saints" is shown as War of the Eight Saints.
 
+## Judgements in season 10
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 186 | Siegfried II of Eppstein died in 1249 | Siegfried III |
+| 189 | Pope John XXII, deposed at Constance | John XXIII |
+| 191 | Cecilia of Sweden, daughter of Eric XIV | his sister; the same episode calls John III her brother |
+| 192 | Ludwig II as husband of Mechthild | Ludwig I of Württemberg |
+| 197 | Ludwig IV for Ludwig the Rich | Ludwig the Rich, who was Ludwig IX |
+| 201 | Conradus Clavus | Claudius Clavus |
+
+Kept as told, although history books differ:
+
+| Episode | In the graph | Usually given as |
+|---|---|---|
+| 189, 190 | King Ruprecht founded the University of Heidelberg in 1386 | the elector Ruprecht I |
+| 195 | contract for the Fugger Chapel in 1506 | 1509 |
+| 201 | the Catalan Atlas was a present for Charles VI (no year given to this relation) | Charles V |
+| 202 | Kolman Helmschmied charged for an armour in 1550 | he died in 1532; his son Desiderius was then active |
+| 202 | Leo X paid for the ceiling of the Sistine Chapel | Julius II |
+
+Conflicts and open points:
+
+- The sons of Hans Fugger are first called Jakob and Anton, later Andreas and Jakob (194). The graph has Andreas and Jakob.
+- The deaths "1506 and 1510" of Ulrich and Georg Fugger (195) are recorded as Georg 1506 and Ulrich 1510.
+- The Wittelsbachs gained Holland in 1347 (196) or 1345 (198). Both relations are kept.
+- The "Bavarian War" (185) may be the same as the "Princes' War in Southern Germany" (197). The podcast does not say, so they are separate entries.
+- The Burggraf who attacked Rothenburg in 1407 is not named (193). He is recorded as Frederick I of Brandenburg, who was then Burgrave Frederick VI.
+- The siege behind the Hussite Cherry Festival in Naumburg is placed in the Saxon Brothers' War as "most likely" (200).
+- Kaspar Hauser as a prince of Baden (191) is marked as a rumour. Doubtful claims about Gutenberg's birth year (187) and Martin Behaim's voyages (201) are not recorded.
+
+Many years are calculated from ages or lengths of time in the podcast, for example the births of Jacqueline of Bavaria (1401), Eberhard im Barte (1445), and Ernst and Albrecht of Saxony (1441 and 1443), and the start of the Saxon Brothers' War (1447).
+
+Some names are not in the transcripts and were supplied from general knowledge: Barbara Gonzaga (192), the brothers of Karl I of Baden (191), Elisabeth of Bavaria-Landshut (197), Anne of Austria (200), and descriptive names for events, such as War of the Thuringian Succession (186), Princes' War in Southern Germany (197), War over Holland, Treaty of Delft and Eighty Years' War (199). The year 1519 for the election of Charles V (194) was supplied too.
+
 ## Quality checks for season 8
 
 | Check | Result |
@@ -144,3 +182,13 @@ As for season 9, this is Perplexity Computer checking its own work, and no histo
 | Entities and relations missed | not measured, no test set |
 
 Perplexity Computer read the 60 relations, which are its own work, so this is not an independent check. No historian has reviewed the results.
+
+## Quality checks for season 10
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| 60 random relations read against the transcripts | all supported, a few loosely worded |
+| Entities and relations missed | not measured, no test set |
+
+As for season 9, this is Perplexity Computer checking its own work, and no historian has reviewed the results.

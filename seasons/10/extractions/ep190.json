@@ -952,6 +952,33 @@
      ]
     },
     {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "German lands"
+     ],
+     "type": "LOCATION",
+     "description": "German lands that long had no universities.",
+     "dates": []
+    },
+    {
+     "name": "Basel",
+     "aliases": [
+      "Basel"
+     ],
+     "type": "LOCATION",
+     "description": "City with a university founded in 1460.",
+     "dates": []
+    },
+    {
+     "name": "Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "LOCATION",
+     "description": "City with a university founded in 1473.",
+     "dates": []
+    },
+    {
      "name": "Nazi purge of the universities",
      "aliases": [
       "1,600 scholars, about 32% of the total of 5,000 university teachers were dismissed"
@@ -1687,6 +1714,46 @@
      "end_year": null,
      "paragraph": 87,
      "evidence": "had already fled to the United States"
+    },
+    {
+     "source": "University of Basel",
+     "predicate": "was founded in",
+     "category": "place",
+     "target": "Basel",
+     "start_year": 1460,
+     "end_year": 1460,
+     "paragraph": 16,
+     "evidence": "Basel in 1460, Ingolstadt/Munich 1472"
+    },
+    {
+     "source": "University of Trier",
+     "predicate": "was founded in",
+     "category": "place",
+     "target": "Trier",
+     "start_year": 1473,
+     "end_year": 1473,
+     "paragraph": 16,
+     "evidence": "Trier in 1473, Tübingen 1477"
+    },
+    {
+     "source": "Albertus Magnus",
+     "predicate": "worked in",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the monasteries and episcopal schools attracted eminent scholars, including Albertus Magnus and Thomas Aquinas"
+    },
+    {
+     "source": "Thomas Aquinas",
+     "predicate": "worked in",
+     "category": "place",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the monasteries and episcopal schools attracted eminent scholars, including Albertus Magnus and Thomas Aquinas"
     }
    ]
   }
