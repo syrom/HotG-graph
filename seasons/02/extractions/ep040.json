@@ -1,0 +1,1576 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 40,
+ "title": "Episode 40 - Henry V Has a Cunning Plan",
+ "url": "https://historyofthegermans.com/2021/11/cunningplan/",
+ "published": "2021-11-28",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Emperor Henry V",
+      "young King Henry V",
+      "King Henry V",
+      "king Henry V",
+      "young Henry V",
+      "young Henry",
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "King who took the pope prisoner to win back investiture.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1086,
+       "end_year": 1086
+      },
+      {
+       "kind": "activity",
+       "start_year": 1099,
+       "end_year": 1114
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1105,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "old emperor Henry IV",
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Father whose last battle is seen from his son's side.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1106,
+       "end_year": 1106
+      },
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Pope Paschal II",
+     "aliases": [
+      "Pope Paschalis II",
+      "Pope Paschalis",
+      "Pope Paschal II",
+      "Paschalis II",
+      "Paschalis"
+     ],
+     "type": "PERSON",
+     "description": "Pope who offered to give back all church lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1112
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1099,
+       "end_year": 1118
+      }
+     ]
+    },
+    {
+     "name": "Conrad, son of Henry IV",
+     "aliases": [
+      "his son Konrad",
+      "his elder brother Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Elder brother who had also rebelled.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "countess Matilda",
+      "Countess Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Childless countess who named the emperor her heir.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1110,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Henry V",
+     "aliases": [
+      "his rebellion"
+     ],
+     "type": "EVENT",
+     "description": "Rising that is defended here as a duty to the realm.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1104,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "First to separate the realm from the person of the ruler.",
+     "dates": []
+    },
+    {
+     "name": "Böckelheim Castle",
+     "aliases": [
+      "prison of Böckelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Prison of the old emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1105,
+       "end_year": 1105
+      }
+     ]
+    },
+    {
+     "name": "Sieghard of Burghausen",
+     "aliases": [
+      "count Sieghard"
+     ],
+     "type": "PERSON",
+     "description": "Count whose murder made peace with the pope impossible.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Pope Urban II",
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who began the alliance with France.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to a compromise candidate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "the Billungs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal family that died out.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Magnus of Saxony",
+     "aliases": [
+      "Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Last of the Billung dukes.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg"
+     ],
+     "type": "PERSON",
+     "description": "Compromise candidate for Saxony, a name to remember.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom moving south and out of the empire's influence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1110
+      }
+     ]
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom joined to Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Coloman of Hungary",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of Hungary and Croatia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1102,
+       "end_year": 1102
+      }
+     ]
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Country looking to the east.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy bound more closely to the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "Vladislaus I of Bohemia",
+     "aliases": [
+      "then duke of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Duke who became arch-cupbearer.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1114,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Conflict that seemed solved in 1111.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "Imperial Church system",
+      "imperial church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Owner of perhaps a third of the land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Anselm of Canterbury",
+     "aliases": [
+      "Anselm, archbishop of Canterbury"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop in conflict with two kings.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1093,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "William II of England",
+     "aliases": [
+      "William Rufus"
+     ],
+     "type": "PERSON",
+     "description": "King in conflict with Anselm.",
+     "dates": []
+    },
+    {
+     "name": "Henry I of England",
+     "aliases": [
+      "King Henry I of England",
+      "Henry I"
+     ],
+     "type": "PERSON",
+     "description": "King who agreed a concordat and paid a large dowry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1107,
+       "end_year": 1110
+      }
+     ]
+    },
+    {
+     "name": "Ivo of Chartres",
+     "aliases": [
+      "Ivo of Chartres"
+     ],
+     "type": "PERSON",
+     "description": "Jurist who separated lands from the spiritual role.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1100,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Westminster",
+     "aliases": [
+      "Concordat of Westminster"
+     ],
+     "type": "EVENT",
+     "description": "Agreement on investiture between the king of England and the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1107,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that solved the question first by treaty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1093,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "First country to reach a solution.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1100,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Mass of Saint-Denis",
+     "aliases": [
+      "solemn mass with king Philip I"
+     ],
+     "type": "EVENT",
+     "description": "Ceremony that sealed the alliance of the pope and France.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1107,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Philip I of France",
+     "aliases": [
+      "king Philip I"
+     ],
+     "type": "PERSON",
+     "description": "King of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1107,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Louis VI of France",
+     "aliases": [
+      "Louis VI"
+     ],
+     "type": "PERSON",
+     "description": "Son of Philip.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1107,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Saint-Denis Abbey Church",
+     "aliases": [
+      "church of Saint Denis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church where Pippin had been crowned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 754,
+       "end_year": 1107
+      }
+     ]
+    },
+    {
+     "name": "Pope Stephen II",
+     "aliases": [
+      "Pope Stephen II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who crowned Pippin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 754,
+       "end_year": 754
+      }
+     ]
+    },
+    {
+     "name": "Pippin the Short",
+     "aliases": [
+      "Pippin the Short"
+     ],
+     "type": "PERSON",
+     "description": "King crowned at Saint-Denis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 754,
+       "end_year": 754
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "future emperor Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Son crowned with his father.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 754,
+       "end_year": 754
+      }
+     ]
+    },
+    {
+     "name": "Albigensian Crusade",
+     "aliases": [
+      "Albigensian Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that helped the French kings.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1209,
+       "end_year": 1229
+      }
+     ]
+    },
+    {
+     "name": "Avignon",
+     "aliases": [
+      "Avignon"
+     ],
+     "type": "LOCATION",
+     "description": "Later seat of the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Empress Matilda",
+     "aliases": [
+      "Empress Matilda",
+      "little Matilda",
+      "Matilda, daughter of King Henry I of England",
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Bride of eight, crowned queen in Mainz, later mother of the Plantagenets.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1109,
+       "end_year": 1114
+      }
+     ]
+    },
+    {
+     "name": "King Stephen of England",
+     "aliases": [
+      "King Stephen"
+     ],
+     "type": "PERSON",
+     "description": "Later adversary of Matilda.",
+     "dates": []
+    },
+    {
+     "name": "Henry II of England",
+     "aliases": [
+      "King Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Matilda, first of the Plantagenets.",
+     "dates": []
+    },
+    {
+     "name": "The Anarchy",
+     "aliases": [
+      "the Anarchy"
+     ],
+     "type": "EVENT",
+     "description": "English civil war.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Matilda as queen",
+     "aliases": [
+      "little Matilda is crowned queen"
+     ],
+     "type": "EVENT",
+     "description": "Coronation instead of a marriage.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1110,
+       "end_year": 1110
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "City of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1110,
+       "end_year": 1110
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Eternal City",
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of the failed coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "the Normans",
+      "Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Allies of the pope without a leader in 1111.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Roger Borsa",
+     "aliases": [
+      "Roger of Apulia"
+     ],
+     "type": "PERSON",
+     "description": "Norman leader who died at the wrong time.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Bohemond of Taranto",
+     "aliases": [
+      "Bohemond of Antioch"
+     ],
+     "type": "PERSON",
+     "description": "Norman leader who died at the wrong time.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Roger II of Sicily",
+     "aliases": [
+      "Count Roger II of Sicily"
+     ],
+     "type": "PERSON",
+     "description": "Future leader, still a child.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Paschal's plan of 1111",
+     "aliases": [
+      "plan so cunning"
+     ],
+     "type": "EVENT",
+     "description": "Offer of all church lands in return for free elections.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Failed coronation of Henry V",
+     "aliases": [
+      "coronation had to be suspended"
+     ],
+     "type": "EVENT",
+     "description": "Riot at the reading of the papal charter.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "old church of St. Peter"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the ceremony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Capture of Pope Paschal II",
+     "aliases": [
+      "took the pope and his cardinals along into his army camp"
+     ],
+     "type": "EVENT",
+     "description": "Two months in the camp of the king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Ponte Mammolo",
+     "aliases": [
+      "Ponte Mammolo"
+     ],
+     "type": "LOCATION",
+     "description": "Camp outside the walls.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Privilege of Ponte Mammolo",
+     "aliases": [
+      "a privilege to Henry V"
+     ],
+     "type": "ARTIFACT",
+     "description": "Forced grant of investiture with ring and staff, later called the depraved privilege.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1111,
+       "end_year": 1111
+      },
+      {
+       "kind": "ended",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "his cathedral in Speyer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial place of Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Henry V",
+     "aliases": [
+      "coronation of the Emperor Henry V"
+     ],
+     "type": "EVENT",
+     "description": "Coronation after the pope had given in.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Matildine lands",
+     "aliases": [
+      "Matilda’s lands",
+      "inheritance of Matilda"
+     ],
+     "type": "LOCATION",
+     "description": "Inheritance claimed by pope and emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Lateran Synod of 1112",
+     "aliases": [
+      "a synod in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Synod that declared the privilege void.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution later moved under French control.",
+     "dates": []
+    },
+    {
+     "name": "Sicily",
+     "aliases": [
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Island ruled by a child.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "his youngest son, King Henry V rose up against him"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Conrad, son of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "like his elder brother Konrad had done"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Henry V",
+     "start_year": 1104,
+     "end_year": 1106,
+     "paragraph": 25,
+     "evidence": "Henry V had managed to gain papal support for his rebellion"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "rebelled against",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1104,
+     "end_year": 1106,
+     "paragraph": 4,
+     "evidence": "his youngest son, King Henry V rose up against him"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 17,
+     "evidence": "the way he lured his father into the prison of Böckelheim"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "recognised as pope",
+     "category": "church",
+     "target": "Pope Paschal II",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 19,
+     "evidence": "The empire recognises Pope Paschalis II, Urban II’s successor"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Urban II",
+     "start_year": 1099,
+     "end_year": 1099,
+     "paragraph": 19,
+     "evidence": "The empire recognises Pope Paschalis II, Urban II’s successor"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "released from his oath",
+     "category": "church",
+     "target": "Emperor Henry V",
+     "start_year": 1105,
+     "end_year": 1105,
+     "paragraph": 25,
+     "evidence": "Henry V asked to be absolved from the oath to his father"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 936,
+     "end_year": 1106,
+     "paragraph": 20,
+     "evidence": "had ruled (in inverted commas) the duchy since the time of Otto the Great"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The last of the Billung dukes, Magnus, had died in 1106"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": 1106,
+     "paragraph": 20,
+     "evidence": "The last of the Billung dukes, Magnus, had died in 1106"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "gave Saxony to",
+     "category": "rule_and_office",
+     "target": "Emperor Lothar III",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 21,
+     "evidence": "Henry chose a compromise candidate, Lothar of Supplinburg"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Magnus of Saxony",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 21,
+     "evidence": "Henry chose a compromise candidate, Lothar of Supplinburg"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 21,
+     "evidence": "Henry chose a compromise candidate, Lothar of Supplinburg"
+    },
+    {
+     "source": "Coloman of Hungary",
+     "predicate": "became king of",
+     "category": "rule_and_office",
+     "target": "Croatia",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 22,
+     "evidence": "Its king became king of Croatia as well in 1102"
+    },
+    {
+     "source": "Coloman of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1102,
+     "end_year": 1102,
+     "paragraph": 22,
+     "evidence": "Its king became king of Croatia as well in 1102"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "supported a pretender in",
+     "category": "conflict",
+     "target": "Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "supporting a pretender to the crown of Hungary"
+    },
+    {
+     "source": "Vladislaus I of Bohemia",
+     "predicate": "was arch-cupbearer of",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 23,
+     "evidence": "He became the Arch Cupbearer to the emperor"
+    },
+    {
+     "source": "Vladislaus I of Bohemia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Bohemia",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 23,
+     "evidence": "In 1114 the then duke of Bohemia confirmed his vassal status"
+    },
+    {
+     "source": "Anselm of Canterbury",
+     "predicate": "was in conflict with",
+     "category": "church",
+     "target": "William II of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "the fight between Anselm, archbishop of Canterbury and the kings William Rufus"
+    },
+    {
+     "source": "Anselm of Canterbury",
+     "predicate": "was in conflict with",
+     "category": "church",
+     "target": "Henry I of England",
+     "start_year": null,
+     "end_year": 1107,
+     "paragraph": 30,
+     "evidence": "the fight between Anselm, archbishop of Canterbury and the kings William Rufus and Henry I"
+    },
+    {
+     "source": "Ivo of Chartres",
+     "predicate": "found a solution to",
+     "category": "church",
+     "target": "Investiture Controversy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "The great canonical jurist Ivo of Chartres came up with the concept"
+    },
+    {
+     "source": "Henry I of England",
+     "predicate": "agreed",
+     "category": "participation",
+     "target": "Concordat of Westminster",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 32,
+     "evidence": "in 1107 the King of England and the pope agreed the Concordat of Westminster"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "agreed",
+     "category": "participation",
+     "target": "Concordat of Westminster",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 32,
+     "evidence": "in 1107 the King of England and the pope agreed the Concordat of Westminster"
+    },
+    {
+     "source": "Concordat of Westminster",
+     "predicate": "settled investiture in",
+     "category": "church",
+     "target": "England",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 32,
+     "evidence": "the spiritual investiture was a purely church affair"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "celebrated",
+     "category": "participation",
+     "target": "Mass of Saint-Denis",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 35,
+     "evidence": "celebrates a solemn mass with king Philip I and his son Louis VI"
+    },
+    {
+     "source": "Philip I of France",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Mass of Saint-Denis",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 35,
+     "evidence": "celebrates a solemn mass with king Philip I and his son Louis VI"
+    },
+    {
+     "source": "Louis VI of France",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Mass of Saint-Denis",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 35,
+     "evidence": "celebrates a solemn mass with king Philip I and his son Louis VI"
+    },
+    {
+     "source": "Louis VI of France",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Philip I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "king Philip I and his son Louis VI in the church of Saint Denis"
+    },
+    {
+     "source": "Mass of Saint-Denis",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Saint-Denis Abbey Church",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 35,
+     "evidence": "king Philip I and his son Louis VI in the church of Saint Denis"
+    },
+    {
+     "source": "Pope Stephen II",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Pippin the Short",
+     "start_year": 754,
+     "end_year": 754,
+     "paragraph": 35,
+     "evidence": "the same church where Pope Stephen II had crowned Pippin the Short"
+    },
+    {
+     "source": "Pippin the Short",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Saint-Denis Abbey Church",
+     "start_year": 754,
+     "end_year": 754,
+     "paragraph": 35,
+     "evidence": "the same church where Pope Stephen II had crowned Pippin the Short"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Pippin the Short",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "crowned Pippin the Short and his son, the future emperor Charlemagne"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was daughter of",
+     "category": "family",
+     "target": "Henry I of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "He gets engaged to Matilda, daughter of King Henry I of England"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was engaged to",
+     "category": "family",
+     "target": "Empress Matilda",
+     "start_year": 1109,
+     "end_year": 1110,
+     "paragraph": 39,
+     "evidence": "He gets engaged to Matilda, daughter of King Henry I of England"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Matilda",
+     "start_year": 1114,
+     "end_year": 1114,
+     "paragraph": 40,
+     "evidence": "until Henry marries her when she turned 11"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Henry II of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "mother of King Henry II, the first of the Plantagenet kings of England"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was rival of",
+     "category": "conflict",
+     "target": "King Stephen of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "adversary of King Stephen in the Anarchy"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "The Anarchy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "adversary of King Stephen in the Anarchy"
+    },
+    {
+     "source": "King Stephen of England",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "The Anarchy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "adversary of King Stephen in the Anarchy"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Henry I of England",
+     "start_year": 1110,
+     "end_year": 1110,
+     "paragraph": 40,
+     "evidence": "Henry was looking for a counterweight, and who could be better than the King of England"
+    },
+    {
+     "source": "Empress Matilda",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Matilda as queen",
+     "start_year": 1110,
+     "end_year": 1110,
+     "paragraph": 40,
+     "evidence": "little Matilda is crowned queen in Mainz"
+    },
+    {
+     "source": "Coronation of Matilda as queen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1110,
+     "end_year": 1110,
+     "paragraph": 40,
+     "evidence": "little Matilda is crowned queen in Mainz"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "made a truce with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1110,
+     "end_year": 1111,
+     "paragraph": 41,
+     "evidence": "He signs a standstill agreement with the Countess Matilda"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "proposed",
+     "category": "participation",
+     "target": "Paschal's plan of 1111",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 46,
+     "evidence": "he makes exactly that proposal"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "accepted",
+     "category": "participation",
+     "target": "Paschal's plan of 1111",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 48,
+     "evidence": "Henry V takes the offer. An agreement is signed"
+    },
+    {
+     "source": "Paschal's plan of 1111",
+     "predicate": "would have taken the lands of the",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 49,
+     "evidence": "orders the bishops and abbots to hand back all the lands they own"
+    },
+    {
+     "source": "Paschal's plan of 1111",
+     "predicate": "caused the riot at",
+     "category": "other",
+     "target": "Failed coronation of Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 50,
+     "evidence": "the result of this plan that was to please everyone was total mayhem"
+    },
+    {
+     "source": "Failed coronation of Henry V",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "St. Peter's Basilica",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 48,
+     "evidence": "guides him into the forecourt of the old church of St. Peter"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "renounced investiture at",
+     "category": "participation",
+     "target": "Failed coronation of Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 49,
+     "evidence": "Henry V formally renounces the right to invest the bishops"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Capture of Pope Paschal II",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 52,
+     "evidence": "King Henry V took the pope and his cardinals along into his army camp"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "was held prisoner in",
+     "category": "participation",
+     "target": "Capture of Pope Paschal II",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "For 2 months the pope and his cardinals refused to agree"
+    },
+    {
+     "source": "Capture of Pope Paschal II",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Ponte Mammolo",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "set up camp at Ponte Mammolo just outside the walls"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Privilege of Ponte Mammolo",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "The pope and his cardinals issued a privilege to Henry V"
+    },
+    {
+     "source": "Privilege of Ponte Mammolo",
+     "predicate": "gave investiture to",
+     "category": "church",
+     "target": "Emperor Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "allowed him to invest his bishops with both ring and staff"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "lifted the ban on",
+     "category": "church",
+     "target": "Emperor Henry IV",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "Paschalis II released the old emperor Henry IV from his excommunication"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 53,
+     "evidence": "he could finally be buried in his cathedral in Speyer"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 54,
+     "evidence": "the coronation of the Emperor Henry V which finally took place on April 13th"
+    },
+    {
+     "source": "Pope Paschal II",
+     "predicate": "crowned the emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 54,
+     "evidence": "the coronation of the Emperor Henry V which finally took place on April 13th"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "named as heir",
+     "category": "rule_and_office",
+     "target": "Emperor Henry V",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 54,
+     "evidence": "He convinced the childless countess Matilda to name the emperor himself as the heir"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "left behind",
+     "category": "rule_and_office",
+     "target": "Matildine lands",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the inheritance of Matilda, the competing claims of pope and emperor"
+    },
+    {
+     "source": "Lateran Synod of 1112",
+     "predicate": "declared void",
+     "category": "church",
+     "target": "Privilege of Ponte Mammolo",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 57,
+     "evidence": "That happened as early as 1112 at a synod in Rome"
+    },
+    {
+     "source": "Lateran Synod of 1112",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 57,
+     "evidence": "That happened as early as 1112 at a synod in Rome"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "was later moved to",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the installation of the papacy in Avignon under the watchful eye of a French garrison"
+    },
+    {
+     "source": "Roger II of Sicily",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Sicily",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 42,
+     "evidence": "Their future leader, Count Roger II of Sicily was a child"
+    }
+   ]
+  }
+ ]
+}

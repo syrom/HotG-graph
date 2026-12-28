@@ -178,7 +178,10 @@ def draw(G, path, title, top=80):
             break
         else:
             print("no room for the label of", G.nodes[n]["label"])
-    ax.legend(loc="upper left", frameon=False, fontsize=14)
+    for corner in ("upper left", "upper right", "lower left", "lower right", "upper left"):  # the first free corner
+        key = ax.legend(loc=corner, frameon=False, fontsize=14).get_window_extent(r)
+        if not any(key.overlaps(b) for b in boxes.values()):
+            break
     ax.set_title(title, fontsize=22, loc="left", color="#1d2126", pad=14)
     fig.savefig(path, dpi=130, bbox_inches="tight", facecolor=fig.get_facecolor())
     plt.close(fig)

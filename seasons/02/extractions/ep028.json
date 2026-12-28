@@ -1,0 +1,2223 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 28,
+ "title": "Episode 28 - Three Popes with One Stone",
+ "url": "https://historyofthegermans.com/2026/01/episode-28-three-popes-with-one-stone/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Gregorian Reform",
+     "aliases": [
+      "the Gregorian Reform",
+      "Gregorian reforms",
+      "Gregorian reform"
+     ],
+     "type": "EVENT",
+     "description": "Church revolution of the 11th century that began well before Gregory VII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Norman Cantor",
+     "aliases": [
+      "Norman Cantor"
+     ],
+     "type": "PERSON",
+     "description": "Historian who calls the reform the first of three world revolutions.",
+     "dates": []
+    },
+    {
+     "name": "Tom Holland",
+     "aliases": [
+      "Tom Holland"
+     ],
+     "type": "PERSON",
+     "description": "Writer who compares Canossa to the storming of the Bastille.",
+     "dates": []
+    },
+    {
+     "name": "Louis XVI of France",
+     "aliases": [
+      "Louis XVI"
+     ],
+     "type": "PERSON",
+     "description": "King whose diary noted nothing on 14 July 1789.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1789,
+       "end_year": 1789
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "pope Gregory VII",
+      "Gregory VII",
+      "Hildebrand"
+     ],
+     "type": "PERSON",
+     "description": "Reformer named Hildebrand who saw the use of the Normans and became the most powerful pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "emperor Henry III",
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who deposed three popes and named four.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Italian expedition of Henry III",
+     "aliases": [
+      "standard imperial expedition to Rome"
+     ],
+     "type": "EVENT",
+     "description": "Journey for the imperial crown that changed the papacy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Synod of Pavia (1046)",
+     "aliases": [
+      "Pavia where he holds a synod"
+     ],
+     "type": "EVENT",
+     "description": "First synod of the journey.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Lombards.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VI",
+     "aliases": [
+      "Gregory VI",
+      "John Gratian"
+     ],
+     "type": "PERSON",
+     "description": "Pope who admitted that he had bought his office.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1045,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Piacenza",
+     "aliases": [
+      "Piacenza"
+     ],
+     "type": "LOCATION",
+     "description": "City where king and pope met.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who dreamt of an empire ruled from Rome.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory V",
+     "aliases": [
+      "Gregory V"
+     ],
+     "type": "PERSON",
+     "description": "Relative of Otto III made pope by him.",
+     "dates": []
+    },
+    {
+     "name": "Pope Sylvester II",
+     "aliases": [
+      "Gerbert of Aurillac",
+      "Sylvester II"
+     ],
+     "type": "PERSON",
+     "description": "Tutor of Otto III who tried to clean up the papacy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1003,
+       "end_year": 1003
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy",
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Long the plaything of Roman aristocrats, renewed under Leo IX.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "John Crescentius",
+     "aliases": [
+      "John Crescentius"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Rome who appointed tame popes.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1012,
+       "end_year": 1012
+      },
+      {
+       "kind": "activity",
+       "start_year": 1001,
+       "end_year": 1012
+      }
+     ]
+    },
+    {
+     "name": "Crescentius II",
+     "aliases": [
+      "Crescentius II"
+     ],
+     "type": "PERSON",
+     "description": "Roman ruler executed by Otto III.",
+     "dates": []
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castel Sant’Angelo"
+     ],
+     "type": "ARTIFACT",
+     "description": "Fortress on whose roof Crescentius II was executed.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "city of Rome",
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City ruled in turn by its great families.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1001,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "House of Crescentii",
+     "aliases": [
+      "The Crescenti",
+      "Crescenti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that ruled Rome until 1012.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1001,
+       "end_year": 1012
+      }
+     ]
+    },
+    {
+     "name": "Pope John XVII",
+     "aliases": [
+      "John XVII"
+     ],
+     "type": "PERSON",
+     "description": "Tame pope of the Crescentii.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XVIII",
+     "aliases": [
+      "John XVIII"
+     ],
+     "type": "PERSON",
+     "description": "Tame pope of the Crescentii.",
+     "dates": []
+    },
+    {
+     "name": "Pope Sergius IV",
+     "aliases": [
+      "Sergius V"
+     ],
+     "type": "PERSON",
+     "description": "Tame pope of the Crescentii.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Tusculum",
+     "aliases": [
+      "the Theophylacts",
+      "Theophylacts",
+      "counts of Tusculum"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that provided three popes in a row.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1012,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "Marozia",
+     "aliases": [
+      "Senatrix Mariucca"
+     ],
+     "type": "PERSON",
+     "description": "Earlier ruler of Rome from the family.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XII",
+     "aliases": [
+      "Pope John XII"
+     ],
+     "type": "PERSON",
+     "description": "Debauched pope from the same family.",
+     "dates": []
+    },
+    {
+     "name": "Pope Benedict VIII",
+     "aliases": [
+      "Pope Benedict VIII",
+      "Benedict VIII",
+      "count Gregory of Tusculum"
+     ],
+     "type": "PERSON",
+     "description": "Competent administrator and soldier, ordained and elevated on one day.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1012,
+       "end_year": 1020
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Henry II",
+      "King Henry"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who tried to reform Reichenau.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1006,
+       "end_year": 1020
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Henry II",
+     "aliases": [
+      "crowned Henry II in 1014"
+     ],
+     "type": "EVENT",
+     "description": "Coronation by Benedict VIII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1014,
+       "end_year": 1014
+      }
+     ]
+    },
+    {
+     "name": "Bamberg Cathedral",
+     "aliases": [
+      "magnificent new cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral consecrated by the pope.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XIX",
+     "aliases": [
+      "John XIX"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Benedict VIII who crowned Conrad II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1032
+      }
+     ]
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor crowned by John XIX.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1027,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Conrad II",
+     "aliases": [
+      "most splendid and best-attended coronations"
+     ],
+     "type": "EVENT",
+     "description": "Coronation by John XIX.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1027,
+       "end_year": 1027
+      }
+     ]
+    },
+    {
+     "name": "Pope Benedict IX",
+     "aliases": [
+      "Pope Benedict IX",
+      "Benedict IX"
+     ],
+     "type": "PERSON",
+     "description": "Very young pope who was thrown out, came back and sold his office.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1032,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Sylvester III",
+     "aliases": [
+      "antipope Sylvester III",
+      "Sylvester III"
+     ],
+     "type": "PERSON",
+     "description": "Pope of the new Roman aristocracy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1044,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Council of Sutri"
+     ],
+     "type": "EVENT",
+     "description": "Council that deposed all three popes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "Adalbert archbishop of Bremen/Hamburg"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who refused to become pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Clement II",
+     "aliases": [
+      "Bishop Suitger of Bamberg",
+      "Pope Clement II",
+      "Clement II"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Bamberg made pope, who crowned Henry III and died within ten months.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1047
+      },
+      {
+       "kind": "death",
+       "start_year": 1047,
+       "end_year": 1047
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Henry III",
+     "aliases": [
+      "Clement II crowns Henry III"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in Rome by Clement II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Damasus II",
+     "aliases": [
+      "Poppo, bishop of Brixen",
+      "Damasus II"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Brixen who was pope for 30 days.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1048,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "Pope Leo IX",
+      "Leo IX",
+      "Bruno, bishop of Toul"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of the emperor who made the papacy an international power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1048,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "German Imperial church",
+      "imperial church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church from which the new popes came.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "College of Cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Honorary title turned into an administrative body by Leo IX.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1048,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Robert I of Normandy",
+     "aliases": [
+      "Robert, duke of Normandy"
+     ],
+     "type": "PERSON",
+     "description": "Duke who died on pilgrimage to Jerusalem.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1034,
+       "end_year": 1034
+      }
+     ]
+    },
+    {
+     "name": "William the Conqueror",
+     "aliases": [
+      "William the Conqueror"
+     ],
+     "type": "PERSON",
+     "description": "Bastard son of Robert, left the duchy at eight.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1034,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Pope Urban"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called for the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1096,
+       "end_year": 1096
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [
+      "call for a crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that ordinary people followed on foot.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1096,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Jerusalem",
+     "aliases": [
+      "Jerusalem"
+     ],
+     "type": "LOCATION",
+     "description": "Goal of the pilgrims.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1034,
+       "end_year": 1096
+      }
+     ]
+    },
+    {
+     "name": "Cluny Abbey",
+     "aliases": [
+      "Abbey of Cluny",
+      "Cluny"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Leader of the first wave of church reform.",
+     "dates": []
+    },
+    {
+     "name": "Rule of Saint Benedict",
+     "aliases": [
+      "rules of Saint Benedict",
+      "Benedictine rule"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rule against which monasteries were reviewed.",
+     "dates": []
+    },
+    {
+     "name": "Hermann of Reichenau",
+     "aliases": [
+      "Hermann of Reichenau"
+     ],
+     "type": "PERSON",
+     "description": "Monk and chronicler who described the reform of his abbey.",
+     "dates": []
+    },
+    {
+     "name": "Reichenau Abbey",
+     "aliases": [
+      "Reichenau"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery that lost men, books and treasures in the reform.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1006,
+       "end_year": 1008
+      }
+     ]
+    },
+    {
+     "name": "Henry, abbot elect of Reichenau",
+     "aliases": [
+      "the monk Henry"
+     ],
+     "type": "PERSON",
+     "description": "Monk elected by the brethren and set aside by the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1006,
+       "end_year": 1006
+      }
+     ]
+    },
+    {
+     "name": "Immo of Gorze",
+     "aliases": [
+      "a certain Immo",
+      "Immo"
+     ],
+     "type": "PERSON",
+     "description": "Harsh abbot forced on Reichenau for two years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1006,
+       "end_year": 1008
+      }
+     ]
+    },
+    {
+     "name": "Berno of Reichenau",
+     "aliases": [
+      "Bern, a learned and pious man"
+     ],
+     "type": "PERSON",
+     "description": "Abbot who gathered the brethren again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1008,
+       "end_year": 1008
+      }
+     ]
+    },
+    {
+     "name": "Saint Nilus",
+     "aliases": [
+      "St. Nilus"
+     ],
+     "type": "PERSON",
+     "description": "Hermit who accused Otto III of overreach.",
+     "dates": []
+    },
+    {
+     "name": "Antipope John XVI",
+     "aliases": [
+      "pope John XVI"
+     ],
+     "type": "PERSON",
+     "description": "Antipope mutilated under Otto III.",
+     "dates": []
+    },
+    {
+     "name": "Saint Romuald",
+     "aliases": [
+      "St. Romuald"
+     ],
+     "type": "PERSON",
+     "description": "Hermit and founder of an ascetic order.",
+     "dates": []
+    },
+    {
+     "name": "Vallombrosa Abbey",
+     "aliases": [
+      "community of Vallombrosa"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community near Florence between hermitage and preaching.",
+     "dates": []
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "St. Peter Damian",
+      "Pietro Damiano"
+     ],
+     "type": "PERSON",
+     "description": "Ascetic, preacher and thinker of the reform.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1043,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Fonte Avellano",
+     "aliases": [
+      "hermitage of Fonte Avellano"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hermitage led by Peter Damian.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1043,
+       "end_year": 1043
+      }
+     ]
+    },
+    {
+     "name": "Parma",
+     "aliases": [
+      "Parma"
+     ],
+     "type": "LOCATION",
+     "description": "City where Peter Damian studied and taught.",
+     "dates": []
+    },
+    {
+     "name": "Simon the Sorcerer",
+     "aliases": [
+      "Simon the Sorcerer",
+      "Simon"
+     ],
+     "type": "PERSON",
+     "description": "Figure of the Acts of the Apostles after whom simony is named.",
+     "dates": []
+    },
+    {
+     "name": "Saint Peter",
+     "aliases": [
+      "Peter was not happy"
+     ],
+     "type": "PERSON",
+     "description": "Apostle who refused the money of Simon.",
+     "dates": []
+    },
+    {
+     "name": "Humbert of Silva Candida",
+     "aliases": [
+      "usually called da Silva Candida",
+      "Humbert, usually called da Silva Candida"
+     ],
+     "type": "PERSON",
+     "description": "Radical reformer who held the sacraments of simonistic priests to be invalid.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1040,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "The Normans",
+      "Normans",
+      "Sicilian Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Knights who came to Italy as mercenaries and stayed as lords.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Normandy",
+     "aliases": [
+      "Normandy"
+     ],
+     "type": "LOCATION",
+     "description": "Tightly run state whose younger sons left for Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1048,
+       "end_year": 1048
+      }
+     ]
+    },
+    {
+     "name": "Southern Italy",
+     "aliases": [
+      "Southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Land fought over by Lombards, Byzantines and Arabs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "County of Aversa",
+     "aliases": [
+      "county of Aversa"
+     ],
+     "type": "LOCATION",
+     "description": "First Norman fief.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Rainulf of Aversa",
+     "aliases": [
+      "Ranulf of Aversa"
+     ],
+     "type": "PERSON",
+     "description": "Norman lord who also took Capua.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Capua",
+     "aliases": [
+      "Capua"
+     ],
+     "type": "LOCATION",
+     "description": "Lombard principality taken by the Normans.",
+     "dates": []
+    },
+    {
+     "name": "House of Hauteville",
+     "aliases": [
+      "Hauteville family",
+      "Hauteville brothers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most powerful Norman family in Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1042,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Hauteville",
+     "aliases": [
+      "Tancred of Hauteville"
+     ],
+     "type": "PERSON",
+     "description": "Norman nobleman and father of the brothers.",
+     "dates": []
+    },
+    {
+     "name": "William Iron Arm",
+     "aliases": [
+      "William, called Iron hand"
+     ],
+     "type": "PERSON",
+     "description": "Eldest Hauteville and count of Apulia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1042,
+       "end_year": 1046
+      },
+      {
+       "kind": "death",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Drogo of Hauteville",
+     "aliases": [
+      "his brother Drogo",
+      "Drogo"
+     ],
+     "type": "PERSON",
+     "description": "Successor of William, murdered by a mercenary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Humphrey of Hauteville",
+     "aliases": [
+      "Humbert of Hauteville",
+      "Humphrey"
+     ],
+     "type": "PERSON",
+     "description": "Count of Apulia who led the Normans at Civitate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Robert Guiscard",
+     "aliases": [
+      "Robert Guiscard"
+     ],
+     "type": "PERSON",
+     "description": "Hauteville called the Cunning, later ally of Gregory VII.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Apulia",
+     "aliases": [
+      "Puglia",
+      "Apulia"
+     ],
+     "type": "LOCATION",
+     "description": "Region taken from the Byzantines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1042,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Calabria",
+     "aliases": [
+      "Calabria"
+     ],
+     "type": "LOCATION",
+     "description": "Region attacked by William and Drogo.",
+     "dates": []
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "the Byzantines",
+      "Byzantines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that lost southern Italy to the Normans.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Civitate",
+     "aliases": [
+      "town of Civitate"
+     ],
+     "type": "EVENT",
+     "description": "Unexpected Norman victory over the papal army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Benevento",
+     "aliases": [
+      "Benevento"
+     ],
+     "type": "LOCATION",
+     "description": "City where the captured pope was held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Basilica of St. Paul outside the Walls",
+     "aliases": [
+      "Basilica of St. Paul outside the Walls"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of Hildebrand in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Place of exile of Gregory VI.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Norman Cantor",
+     "predicate": "described as a world revolution",
+     "category": "creation",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Norman Cantor described as the first of the three world revolutions"
+    },
+    {
+     "source": "Tom Holland",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "that moment Tom Holland compares to the crossing of the Rubicon"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "gave his name to",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "History would call this the Gregorian Reform"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Italian expedition of Henry III",
+     "start_year": 1046,
+     "end_year": 1047,
+     "paragraph": 4,
+     "evidence": "Henry III’s intention was in all likelihood to cruise down to Rome"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Synod of Pavia (1046)",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 5,
+     "evidence": "In October 1046 Henry III arrives in the capital of the Lombards, Pavia where he holds a synod"
+    },
+    {
+     "source": "Synod of Pavia (1046)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pavia",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 5,
+     "evidence": "In October 1046 Henry III arrives in the capital of the Lombards, Pavia where he holds a synod"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "met",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VI",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 6,
+     "evidence": "In November he meets the current pope, Gregory VI in Piacenza"
+    },
+    {
+     "source": "Pope Gregory VI",
+     "predicate": "stayed in",
+     "category": "place",
+     "target": "Piacenza",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 6,
+     "evidence": "In November he meets the current pope, Gregory VI in Piacenza"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Gregory V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Otto III had appointed 2 popes, first Gregory V, one of his close relatives"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Sylvester II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "his tutor and spiritual counsellor Gerbert of Aurillac, who took the name of Sylvester II"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "was tutor of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "his tutor and spiritual counsellor Gerbert of Aurillac"
+    },
+    {
+     "source": "Pope Gregory V",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "first Gregory V, one of his close relatives"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "tried to reform",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Gregory V and Sylvester II had tried to clean up the papacy"
+    },
+    {
+     "source": "John Crescentius",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": 1001,
+     "end_year": 1012,
+     "paragraph": 12,
+     "evidence": "John Crescentius took control of the holy city"
+    },
+    {
+     "source": "Crescentius II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John Crescentius",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "John Crescentius was the son of Crescentius II"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "had executed",
+     "category": "conflict",
+     "target": "Crescentius II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Crescentius II, the man Otto III had executed on the roof of the Castel Sant’Angelo"
+    },
+    {
+     "source": "Crescentius II",
+     "predicate": "was executed at",
+     "category": "place",
+     "target": "Castel Sant'Angelo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Crescentius II, the man Otto III had executed on the roof of the Castel Sant’Angelo"
+    },
+    {
+     "source": "John Crescentius",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Crescentii",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "With his death the Crescenti rule of Rome ended"
+    },
+    {
+     "source": "John Crescentius",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope John XVII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he appointed a string of tame popes, John XVII, John XVIII and Sergius V"
+    },
+    {
+     "source": "John Crescentius",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope John XVIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he appointed a string of tame popes, John XVII, John XVIII and Sergius V"
+    },
+    {
+     "source": "John Crescentius",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Sergius IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "he appointed a string of tame popes, John XVII, John XVIII and Sergius V"
+    },
+    {
+     "source": "Counts of Tusculum",
+     "predicate": "replaced as rulers of Rome",
+     "category": "rule_and_office",
+     "target": "House of Crescentii",
+     "start_year": 1012,
+     "end_year": 1012,
+     "paragraph": 14,
+     "evidence": "They were replaced by the other leading family of Rome, the Theophylacts"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Tusculum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "such impeccable spiritual leaders as the Senatrix Mariucca"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Tusculum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the debauched child Pope John XII"
+    },
+    {
+     "source": "Pope Benedict VIII",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Tusculum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "count Gregory of Tusculum decides to do the job himself"
+    },
+    {
+     "source": "Pope Benedict VIII",
+     "predicate": "crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry II",
+     "start_year": 1014,
+     "end_year": 1014,
+     "paragraph": 16,
+     "evidence": "He mended the relationship with the empire and crowned Henry II in 1014"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry II",
+     "start_year": 1014,
+     "end_year": 1014,
+     "paragraph": 16,
+     "evidence": "He mended the relationship with the empire and crowned Henry II in 1014"
+    },
+    {
+     "source": "Pope Benedict VIII",
+     "predicate": "consecrated",
+     "category": "church",
+     "target": "Bamberg Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "He even travelled to Bamberg to consecrate Henry II’s magnificent new cathedral"
+    },
+    {
+     "source": "Pope Benedict VIII",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Pope John XIX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "When Benedict VIII died his brother had to pick up the job"
+    },
+    {
+     "source": "Pope John XIX",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Tusculum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "This Tusculum count took the name of John XIX"
+    },
+    {
+     "source": "Pope John XIX",
+     "predicate": "crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Conrad II",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 17,
+     "evidence": "John XIX crowns Konrad II in one of the most splendid and best-attended coronations"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Conrad II",
+     "start_year": 1027,
+     "end_year": 1027,
+     "paragraph": 17,
+     "evidence": "John XIX crowns Konrad II in one of the most splendid and best-attended coronations"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Pope John XIX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Benedict IX, a nephew of John XIX and Benedict VIII"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Pope Benedict VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Benedict IX, a nephew of John XIX and Benedict VIII"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Tusculum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the next count of Tusculum ascends the throne, Benedict IX"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "joined on campaign",
+     "category": "alliance_and_politics",
+     "target": "Emperor Conrad II",
+     "start_year": 1038,
+     "end_year": 1038,
+     "paragraph": 18,
+     "evidence": "He even joined Konrad II during his campaign in Southern Italy in 1038"
+    },
+    {
+     "source": "Pope Sylvester III",
+     "predicate": "replaced",
+     "category": "church",
+     "target": "Pope Benedict IX",
+     "start_year": 1044,
+     "end_year": 1044,
+     "paragraph": 19,
+     "evidence": "The upstarts throw Benedict IX out and bring in a new pope, Sylvester III"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "sold the papacy to",
+     "category": "church",
+     "target": "Pope Gregory VI",
+     "start_year": 1045,
+     "end_year": 1045,
+     "paragraph": 19,
+     "evidence": "he sells it to a gentleman called John Gratian"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "convened",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 22,
+     "evidence": "That task force was the Council of Sutri in December 1046"
+    },
+    {
+     "source": "Pope Gregory VI",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 23,
+     "evidence": "Henry III in one fell swoop deposed all three popes"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 23,
+     "evidence": "Henry III in one fell swoop deposed all three popes"
+    },
+    {
+     "source": "Pope Sylvester III",
+     "predicate": "was deposed at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 23,
+     "evidence": "The assembled bishops easily dismissed antipope Sylvester III as uncanonical"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "declined to lead",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 24,
+     "evidence": "He first asked Adalbert archbishop of Bremen/Hamburg and eternal scorn of the Saxons but he refused"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Clement II",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 24,
+     "evidence": "Bishop Suitger of Bamberg was more amenable and is made Pope Clement II on the spot"
+    },
+    {
+     "source": "Pope Clement II",
+     "predicate": "crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry III",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 25,
+     "evidence": "Clement II crowns Henry III and sends him back on his way home"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry III",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 25,
+     "evidence": "Clement II crowns Henry III and sends him back on his way home"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Damasus II",
+     "start_year": 1048,
+     "end_year": 1048,
+     "paragraph": 25,
+     "evidence": "The next volunteer was Poppo, bishop of Brixen"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Leo IX",
+     "start_year": 1048,
+     "end_year": 1048,
+     "paragraph": 25,
+     "evidence": "In 1048 Henry appoints his cousin, Bruno, bishop of Toul to become pope as Leo IX"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "In 1048 Henry appoints his cousin, Bruno, bishop of Toul to become pope as Leo IX"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "led",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1048,
+     "end_year": 1054,
+     "paragraph": 26,
+     "evidence": "Leo IX lasts almost 5 years"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "turned into an administrative body",
+     "category": "church",
+     "target": "College of Cardinals",
+     "start_year": 1048,
+     "end_year": 1054,
+     "paragraph": 29,
+     "evidence": "That includes introducing the College of Cardinals as an administrative body"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Pope Leo IX, cousin of emperor Henry III, member of the imperial church"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "took up",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": 1048,
+     "end_year": 1054,
+     "paragraph": 61,
+     "evidence": "jumps right on to that bandwagon"
+    },
+    {
+     "source": "Robert I of Normandy",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William the Conqueror",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "leaves his worldly possessions to his 8-year-old bastard son"
+    },
+    {
+     "source": "Robert I of Normandy",
+     "predicate": "died on pilgrimage to",
+     "category": "place",
+     "target": "Jerusalem",
+     "start_year": 1034,
+     "end_year": 1034,
+     "paragraph": 33,
+     "evidence": "goes on pilgrimage to Jerusalem where he dies"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "called",
+     "category": "church",
+     "target": "First Crusade",
+     "start_year": 1096,
+     "end_year": 1096,
+     "paragraph": 33,
+     "evidence": "In 1096 ordinary people follow Pope Urban’s call for a crusade"
+    },
+    {
+     "source": "Hermann of Reichenau",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Reichenau Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "The chronicler Hermann of Reichenau, himself a monk at that famous monastery"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "rejected as abbot",
+     "category": "church",
+     "target": "Henry, abbot elect of Reichenau",
+     "start_year": 1006,
+     "end_year": 1006,
+     "paragraph": 39,
+     "evidence": "loathed his arrogance – although he had received money from him"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "appointed",
+     "category": "church",
+     "target": "Immo of Gorze",
+     "start_year": 1006,
+     "end_year": 1006,
+     "paragraph": 39,
+     "evidence": "Against their will he appointed to rule them a certain Immo"
+    },
+    {
+     "source": "Immo of Gorze",
+     "predicate": "was abbot of",
+     "category": "church",
+     "target": "Reichenau Abbey",
+     "start_year": 1006,
+     "end_year": 1008,
+     "paragraph": 39,
+     "evidence": "Against their will he appointed to rule them a certain Immo"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "appointed",
+     "category": "church",
+     "target": "Berno of Reichenau",
+     "start_year": 1008,
+     "end_year": 1008,
+     "paragraph": 40,
+     "evidence": "removed him and appointed Bern, a learned and pious man"
+    },
+    {
+     "source": "Berno of Reichenau",
+     "predicate": "was abbot of",
+     "category": "church",
+     "target": "Reichenau Abbey",
+     "start_year": 1008,
+     "end_year": 1008,
+     "paragraph": 40,
+     "evidence": "removed him and appointed Bern, a learned and pious man"
+    },
+    {
+     "source": "Saint Nilus",
+     "predicate": "accused",
+     "category": "conflict",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "St. Nilus who accused the emperor of overreach"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "had mutilated",
+     "category": "conflict",
+     "target": "Antipope John XVI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "pope John XVI mutilated and humiliated"
+    },
+    {
+     "source": "Saint Romuald",
+     "predicate": "influenced",
+     "category": "church",
+     "target": "Vallombrosa Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "From this purely eremitic tradition the community of Vallombrosa near Florence emerged"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "shaped",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "two of the four most important Gregorian reformers come"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "was prior of",
+     "category": "church",
+     "target": "Fonte Avellano",
+     "start_year": 1043,
+     "end_year": 1043,
+     "paragraph": 49,
+     "evidence": "He joins the hermitage of Fonte Avellano where he becomes prior in 1043"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "taught in",
+     "category": "place",
+     "target": "Parma",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "In Parma he becomes a lecturer at the age of 25"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "praised",
+     "category": "church",
+     "target": "Pope Gregory VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the debauched Pope Benedict IX and the simonistic Gregory VI"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "praised",
+     "category": "church",
+     "target": "Pope Benedict IX",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "the debauched Pope Benedict IX and the simonistic Gregory VI"
+    },
+    {
+     "source": "Saint Peter",
+     "predicate": "rebuked",
+     "category": "church",
+     "target": "Simon the Sorcerer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "May your money perish with you"
+    },
+    {
+     "source": "Humbert of Silva Candida",
+     "predicate": "shaped",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": 1040,
+     "end_year": 1053,
+     "paragraph": 59,
+     "evidence": "The other thought leader of the Gregorian reforms who appears in the 1040s is Humbert"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Gregorian Reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the emperor himself is massively in favour of the early reform"
+    },
+    {
+     "source": "Normans",
+     "predicate": "came to",
+     "category": "place",
+     "target": "Southern Italy",
+     "start_year": 999,
+     "end_year": 999,
+     "paragraph": 68,
+     "evidence": "show up from 999 onwards and everyone wants them in their army"
+    },
+    {
+     "source": "Normans",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Duchy of Normandy",
+     "start_year": 999,
+     "end_year": 999,
+     "paragraph": 67,
+     "evidence": "the second, third, fourth and fifth sons of the Norman knightly class"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "invested",
+     "category": "rule_and_office",
+     "target": "Rainulf of Aversa",
+     "start_year": 1030,
+     "end_year": 1039,
+     "paragraph": 68,
+     "evidence": "Konrad II for the first time enfeoffs a Norman lord with the county of Aversa"
+    },
+    {
+     "source": "Rainulf of Aversa",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Aversa",
+     "start_year": 1030,
+     "end_year": 1039,
+     "paragraph": 68,
+     "evidence": "Konrad II for the first time enfeoffs a Norman lord with the county of Aversa"
+    },
+    {
+     "source": "Rainulf of Aversa",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Capua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Ranulf of Aversa takes over the much bigger Capua"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William Iron Arm",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "They were the sons of a Norman nobleman, Tancred of Hauteville"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Drogo of Hauteville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "They were the sons of a Norman nobleman, Tancred of Hauteville"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Humphrey of Hauteville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "They were the sons of a Norman nobleman, Tancred of Hauteville"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Robert Guiscard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "They were the sons of a Norman nobleman, Tancred of Hauteville"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hauteville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "They were the sons of a Norman nobleman, Tancred of Hauteville"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hauteville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "another Hauteville brother Robert Guiscard"
+    },
+    {
+     "source": "William Iron Arm",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Apulia",
+     "start_year": 1042,
+     "end_year": 1046,
+     "paragraph": 69,
+     "evidence": "He becomes count of Puglia in 1042 after taking it from the Byzantines"
+    },
+    {
+     "source": "William Iron Arm",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Byzantine Empire",
+     "start_year": 1042,
+     "end_year": 1042,
+     "paragraph": 69,
+     "evidence": "He becomes count of Puglia in 1042 after taking it from the Byzantines"
+    },
+    {
+     "source": "William Iron Arm",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Calabria",
+     "start_year": 1042,
+     "end_year": 1046,
+     "paragraph": 69,
+     "evidence": "William and his brother Drogo then attacked Calabria"
+    },
+    {
+     "source": "Drogo of Hauteville",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "William Iron Arm",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 69,
+     "evidence": "William died in 1046 and was succeeded by Drogo"
+    },
+    {
+     "source": "Drogo of Hauteville",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Apulia",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 69,
+     "evidence": "William died in 1046 and was succeeded by Drogo"
+    },
+    {
+     "source": "Humphrey of Hauteville",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Drogo of Hauteville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "The next count of Apulia was Humbert"
+    },
+    {
+     "source": "Humphrey of Hauteville",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Apulia",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 69,
+     "evidence": "The next count of Apulia was Humbert"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Civitate",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 71,
+     "evidence": "the papal army meets the Norman forces led by Humbert of Hauteville"
+    },
+    {
+     "source": "Humphrey of Hauteville",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Civitate",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 71,
+     "evidence": "the papal army meets the Norman forces led by Humbert of Hauteville"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Civitate",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 71,
+     "evidence": "another Hauteville brother Robert Guiscard"
+    },
+    {
+     "source": "Battle of Civitate",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Apulia",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 71,
+     "evidence": "Near the town of Civitate in Puglia"
+    },
+    {
+     "source": "Normans",
+     "predicate": "held prisoner",
+     "category": "conflict",
+     "target": "Pope Leo IX",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 72,
+     "evidence": "Leo IX was held for nearly a year and treated with all the honours of his office"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "was held in",
+     "category": "place",
+     "target": "Benevento",
+     "start_year": 1053,
+     "end_year": 1054,
+     "paragraph": 71,
+     "evidence": "Pope Leo IX was captured and brought to Benevento, which the Normans quickly annexed"
+    },
+    {
+     "source": "Normans",
+     "predicate": "annexed",
+     "category": "conflict",
+     "target": "Benevento",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 71,
+     "evidence": "Pope Leo IX was captured and brought to Benevento, which the Normans quickly annexed"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "made an agreement with",
+     "category": "alliance_and_politics",
+     "target": "Robert Guiscard",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 72,
+     "evidence": "He finally made an agreement with Humphrey and Robert Guiscard"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "made an agreement with",
+     "category": "alliance_and_politics",
+     "target": "Humphrey of Hauteville",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 72,
+     "evidence": "He finally made an agreement with Humphrey and Robert Guiscard"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "accompanied",
+     "category": "church",
+     "target": "Pope Leo IX",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 73,
+     "evidence": "One man in Leo IX’s company directly observed these developments"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was cardinal priest of",
+     "category": "church",
+     "target": "Basilica of St. Paul outside the Walls",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "cardinal priest of the Basilica of St. Paul outside the Walls"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "made an alliance with",
+     "category": "alliance_and_politics",
+     "target": "Robert Guiscard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "he forged an alliance with Robert Guiscard"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "began his career under",
+     "category": "church",
+     "target": "Pope Gregory VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "started his career in the chancery of pope Gregory VI"
+    },
+    {
+     "source": "Pope Gregory VI",
+     "predicate": "was exiled to",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 74,
+     "evidence": "Hildebrand followed Gregory VI into exile in Cologne"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "went into exile in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 74,
+     "evidence": "Hildebrand followed Gregory VI into exile in Cologne"
+    }
+   ]
+  }
+ ]
+}

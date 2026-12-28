@@ -1,0 +1,2583 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 30,
+ "title": "Episode 30 – The Three Roads to Canossa",
+ "url": "https://historyofthegermans.com/2021/09/threeroadstocanossa/",
+ "published": "2021-09-16",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "king Henry IV",
+      "young Henry IV",
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Six-year-old king who was abducted at Kaiserswerth and never forgot it.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1050,
+       "end_year": 1050
+      },
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Emperor Henry III",
+      "emperor Henry III",
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose death left a mess to a child.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1056,
+       "end_year": 1056
+      },
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Poitou",
+     "aliases": [
+      "Agnes of Poitou",
+      "empress Agnes",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Regent who failed to act and then caused a schism.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Earlier regent of absolute brilliance.",
+     "dates": []
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Earlier regent of absolute brilliance.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey the Bearded",
+     "aliases": [
+      "Godfrey the Bearded",
+      "Godfrey"
+     ],
+     "type": "PERSON",
+     "description": "Lord of northern Italy, protector and maker of popes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who built up central power.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who built up central power.",
+     "dates": []
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "Imperial Church System",
+      "Imperial Church system"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Main instrument of the emperors.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenberger"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great family of the realm.",
+     "dates": []
+    },
+    {
+     "name": "House of Ezzonen",
+     "aliases": [
+      "the Ezzonen",
+      "Ezzonen",
+      "Hezeliner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great family that lost its power to the archbishop of Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "the Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Great family of the realm.",
+     "dates": []
+    },
+    {
+     "name": "Church reform movement",
+     "aliases": [
+      "church reform movement",
+      "reform movement"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Popular movement for sinless priests.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy",
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution rising to universal leadership.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "pope Leo IX",
+      "Leo IX"
+     ],
+     "type": "PERSON",
+     "description": "Reform pope who saw himself as the emperor's partner.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Pope Victor II",
+     "aliases": [
+      "pope Victor II",
+      "Pope Victor II",
+      "Victor II"
+     ],
+     "type": "PERSON",
+     "description": "Last pope named by Henry III, wise adviser of the regency.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1057,
+       "end_year": 1057
+      },
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "College of Cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body that sent legates across the world and elected the popes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Humiliation at Canossa",
+     "aliases": [
+      "at Canossa all three lines"
+     ],
+     "type": "EVENT",
+     "description": "Turning point at which the three strands meet.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1077,
+       "end_year": 1077
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Council of Sutri"
+     ],
+     "type": "EVENT",
+     "description": "Crowning glory of Henry III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Peter Orseolo",
+     "aliases": [
+      "former king Peter of Hungary",
+      "King Peter"
+     ],
+     "type": "PERSON",
+     "description": "Feckless king who caused an endless war.",
+     "dates": []
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom in which Andrew and Béla fought for the throne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1063
+      }
+     ]
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "Ministeriales",
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Unfree knights who surrounded Henry III and later Henry IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "Saxon nobles",
+      "Saxon dukes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nobles who thought of murdering the young king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Saxon plot against Henry IV",
+     "aliases": [
+      "considered murdering the 7-year-old king"
+     ],
+     "type": "EVENT",
+     "description": "Plan of the Saxon dukes to kill the child king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy pacified by Victor II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Baldwin V of Flanders",
+     "aliases": [
+      "counts of Flanders"
+     ],
+     "type": "PERSON",
+     "description": "Count who expanded into the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Beatrice of Tuscany",
+     "aliases": [
+      "Beatrix"
+     ],
+     "type": "PERSON",
+     "description": "Widow of the margrave of Tuscany and wife of Godfrey, released by the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "March of Tuscany",
+     "aliases": [
+      "Tuscany"
+     ],
+     "type": "LOCATION",
+     "description": "Land that gave Godfrey control of the road to Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Mathilda, margrave of Tuscany",
+      "Mathilda of Tuscany",
+      "stepdaughter Mathilda"
+     ],
+     "type": "PERSON",
+     "description": "Stepdaughter of Godfrey and later shield of the papacy.",
+     "dates": []
+    },
+    {
+     "name": "Bodfeld",
+     "aliases": [
+      "Bodfeld"
+     ],
+     "type": "LOCATION",
+     "description": "Palace in the Harz where Henry III died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Enthronement of Henry IV at Aachen",
+     "aliases": [
+      "elevating him onto the throne of Charlemagne"
+     ],
+     "type": "EVENT",
+     "description": "Rare ceremony performed by a pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the enthronement.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Throne of Charlemagne",
+     "aliases": [
+      "throne of Charlemagne"
+     ],
+     "type": "ARTIFACT",
+     "description": "Throne in Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duke of Bavaria",
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the empress, given to Otto of Northeim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Conrad, son of Henry III",
+     "aliases": [
+      "his younger brother Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Brother of the king who died as a child.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1055,
+       "end_year": 1055
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to an Ezzonian and then to Zähringen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Conrad III of Carinthia",
+     "aliases": [
+      "aforementioned Ezzonian duke"
+     ],
+     "type": "PERSON",
+     "description": "Ezzonian duke of Carinthia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to Rudolf of Rheinfelden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Rheinfelden",
+     "aliases": [
+      "Rudolf of Rheinfelden",
+      "Rheinfelden"
+     ],
+     "type": "PERSON",
+     "description": "Powerful duke of Swabia and brother-in-law of the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom administered by Rudolf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Matilda, daughter of Henry III",
+     "aliases": [
+      "Henry IV’s sister Mathilda"
+     ],
+     "type": "PERSON",
+     "description": "Sister of the king, perhaps abducted, who died soon after her marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1060
+      }
+     ]
+    },
+    {
+     "name": "House of Zähringen",
+     "aliases": [
+      "counts of Zähringen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family with a power base on the upper Rhine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Berthold I of Zähringen",
+     "aliases": [
+      "Berthold of Zähringen",
+      "Zähringen"
+     ],
+     "type": "PERSON",
+     "description": "Count who claimed Swabia and received Carinthia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Andrew I of Hungary",
+     "aliases": [
+      "King Andreas",
+      "king Andreas"
+     ],
+     "type": "PERSON",
+     "description": "King reconciled with the empire and toppled by his brother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1060
+      }
+     ]
+    },
+    {
+     "name": "Solomon of Hungary",
+     "aliases": [
+      "Andreas’s son"
+     ],
+     "type": "PERSON",
+     "description": "Brother-in-law of Henry IV, put on the throne by an imperial army.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1063
+      }
+     ]
+    },
+    {
+     "name": "Béla I of Hungary",
+     "aliases": [
+      "King Bela of Hungary",
+      "his brother Bela",
+      "Bela"
+     ],
+     "type": "PERSON",
+     "description": "Brother who toppled Andrew.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1060,
+       "end_year": 1063
+      }
+     ]
+    },
+    {
+     "name": "Judith, daughter of Henry III",
+     "aliases": [
+      "another sister of Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Sister of the king married to Solomon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1058
+      }
+     ]
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto of Northeim",
+      "Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble made duke of Bavaria for the Hungarian war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1063
+      }
+     ]
+    },
+    {
+     "name": "Anno of Cologne",
+     "aliases": [
+      "Archbishop Anno of Cologne",
+      "Anno, Archbishop of Cologne",
+      "Anno of Cologne",
+      "Anno"
+     ],
+     "type": "PERSON",
+     "description": "Rapacious archbishop who abducted the king and formed a new government.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishopric of Cologne",
+      "church of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See that took over the power of the Ezzonen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1060,
+       "end_year": 1060
+      }
+     ]
+    },
+    {
+     "name": "Henry I, Count Palatine of Lothringia",
+     "aliases": [
+      "Count Palatine Henry",
+      "Count Henry"
+     ],
+     "type": "PERSON",
+     "description": "Count palatine who went mad in his castle and killed his wife.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Siege of Cochem",
+     "aliases": [
+      "locked him into his castle at Cochem"
+     ],
+     "type": "EVENT",
+     "description": "Siege of the count palatine by Anno.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1060,
+       "end_year": 1060
+      }
+     ]
+    },
+    {
+     "name": "Cochem Castle",
+     "aliases": [
+      "castle at Cochem"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the count palatine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1060,
+       "end_year": 1060
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "city of Cologne",
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by the count palatine and seat of the new government.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Hamburg-Bremen",
+     "aliases": [
+      "Adalbert of Hamburg-Bremen",
+      "Archbishop Adalbert of Hamburg",
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Ally of Henry III who had a rough time under the regency.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1056,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Gandersheim Abbey",
+     "aliases": [
+      "abbess of Gandersheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey whose Salian abbess was humiliated in court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Humbert of Silva Candida",
+     "aliases": [
+      "Humbert of Silva Candida",
+      "Humbert"
+     ],
+     "type": "PERSON",
+     "description": "Most radical of the reformers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Three Books against the Simoniacs",
+     "aliases": [
+      "three books against the Simoniacs"
+     ],
+     "type": "ARTIFACT",
+     "description": "Treatise that calls any lay part in church elections simony.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Council of Nicaea",
+     "aliases": [
+      "Council of Nicaea"
+     ],
+     "type": "EVENT",
+     "description": "Council that had already banned simony.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 325,
+       "end_year": 325
+      }
+     ]
+    },
+    {
+     "name": "Lateran Synod of 1059",
+     "aliases": [
+      "Lateran synod in 1059",
+      "great synod takes place in the palace of the Lateran"
+     ],
+     "type": "EVENT",
+     "description": "Synod that condemned simony and gave the election of popes to the cardinals.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Pope Nicholas II",
+     "aliases": [
+      "pope Nicolas II",
+      "Nicolas II"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Florence made pope with the help of Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1061
+      },
+      {
+       "kind": "death",
+       "start_year": 1061,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Papal election decree of 1059",
+     "aliases": [
+      "Nicolas II decreed that the pope"
+     ],
+     "type": "ARTIFACT",
+     "description": "Decree that gave the election to the cardinal bishops.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Lateran Palace",
+     "aliases": [
+      "Lateran Palace",
+      "palace of the Lateran"
+     ],
+     "type": "ARTIFACT",
+     "description": "Papal palace in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1025,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Largest city in Western Europe, shaken by street violence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Pataria",
+     "aliases": [
+      "the Pataria",
+      "The Pataria",
+      "Pataria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rag collectors who rose for a saintlier clergy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Guido of Milan",
+     "aliases": [
+      "quite obviously simonistic archbishop"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop expelled by the Pataria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Guelphs",
+     "aliases": [
+      "Guelphs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Later name of the papal party.",
+     "dates": []
+    },
+    {
+     "name": "Ghibellines",
+     "aliases": [
+      "Ghibellines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Later name of the imperial party.",
+     "dates": []
+    },
+    {
+     "name": "Pope Stephen IX",
+     "aliases": [
+      "Stephen IX",
+      "Frederick, abbot of the great monastery of Monte Cassino"
+     ],
+     "type": "PERSON",
+     "description": "Abbot of Monte Cassino and brother of Godfrey, pope for eight months.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1055,
+       "end_year": 1058
+      },
+      {
+       "kind": "death",
+       "start_year": 1058,
+       "end_year": 1058
+      }
+     ]
+    },
+    {
+     "name": "Monte Cassino Abbey",
+     "aliases": [
+      "monastery of Monte Cassino",
+      "Monte Cassino",
+      "Montecassino"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery that sheltered the later pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1055,
+       "end_year": 1057
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Cardinal deacon Hildebrand",
+      "Hildebrand"
+     ],
+     "type": "PERSON",
+     "description": "Dominant cardinal, who grew up in Rome and built the alliance with the Normans.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1020,
+       "end_year": 1025
+      },
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "St. Peter Damian",
+      "Pietro Damiano",
+      "Peter Damian"
+     ],
+     "type": "PERSON",
+     "description": "One of the three dominant cardinals.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Basilica of St. Paul outside the Walls",
+     "aliases": [
+      "St. Paul outside the Walls"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of Hildebrand.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VI",
+     "aliases": [
+      "pope Gregory VI",
+      "Gregory VI"
+     ],
+     "type": "PERSON",
+     "description": "Pope whom Hildebrand served and followed into exile.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Pope Benedict IX",
+     "aliases": [
+      "Benedict IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope who sold his office.",
+     "dates": []
+    },
+    {
+     "name": "Antipope Benedict X",
+     "aliases": [
+      "Benedict X"
+     ],
+     "type": "PERSON",
+     "description": "Old-school pope of the Roman aristocrats.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Counts of Tusculum",
+     "aliases": [
+      "counts of Tusculum or Theophylacts"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that had ruled Rome for centuries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1058
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "city of Rome",
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City fought over by reformers and aristocrats.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1061
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Godfrey.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1058,
+       "end_year": 1058
+      }
+     ]
+    },
+    {
+     "name": "Louis the Pious",
+     "aliases": [
+      "Louis the Pious"
+     ],
+     "type": "PERSON",
+     "description": "Emperor under whom the right to name popes began.",
+     "dates": []
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "The Normans",
+      "the Normans",
+      "Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Lords of southern Italy made soldiers of St. Peter.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Battle of Civitate",
+     "aliases": [
+      "battle of Civitate"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which the Normans captured the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1053,
+       "end_year": 1053
+      }
+     ]
+    },
+    {
+     "name": "Richard of Aversa",
+     "aliases": [
+      "Richard of Aversa"
+     ],
+     "type": "PERSON",
+     "description": "Norman leader given a title by the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Robert Guiscard",
+     "aliases": [
+      "Robert Guiscard"
+     ],
+     "type": "PERSON",
+     "description": "Norman leader given a title by the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Southern Italy",
+     "aliases": [
+      "southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Land granted to the Normans by the papacy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1053,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander II",
+     "aliases": [
+      "bishop Anselm of Lucca",
+      "Alexander II",
+      "Anselm"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Lucca elected pope without the consent of the empress.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Antipope Honorius II",
+     "aliases": [
+      "bishop Cadalus of Parma",
+      "pope Honorius III",
+      "Cadalus"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Parma named pope by Agnes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Schism of Cadalus",
+     "aliases": [
+      "papal schism",
+      "schism of Cadalus"
+     ],
+     "type": "EVENT",
+     "description": "Schism that ruined the reputation of the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1061,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Cluny Abbey",
+     "aliases": [
+      "abbey of Cluny"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey founded by the family of Agnes.",
+     "dates": []
+    },
+    {
+     "name": "Coup of Kaiserswerth",
+     "aliases": [
+      "Henry IV realised he was being abducted"
+     ],
+     "type": "EVENT",
+     "description": "Abduction of the king on a boat on the Rhine.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1062,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Kaiserswerth",
+     "aliases": [
+      "Kaiserswerth"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial palace on the Rhine, today in Düsseldorf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Ekbert I of Brunswick",
+     "aliases": [
+      "count Ekbert"
+     ],
+     "type": "PERSON",
+     "description": "Count who dragged the king out of the river.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor who could swim.",
+     "dates": []
+    },
+    {
+     "name": "Knighting of Henry IV",
+     "aliases": [
+      "Schwertleite"
+     ],
+     "type": "EVENT",
+     "description": "Ceremony at Worms that made the king an adult.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1065,
+       "end_year": 1065
+      }
+     ]
+    },
+    {
+     "name": "Worms Cathedral",
+     "aliases": [
+      "cathedral of Worms"
+     ],
+     "type": "ARTIFACT",
+     "description": "Place of the knighting.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1065,
+       "end_year": 1065
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "governed as regent for",
+     "category": "rule_and_office",
+     "target": "Emperor Henry IV",
+     "start_year": 1056,
+     "end_year": 1062,
+     "paragraph": 1,
+     "evidence": "Agnes of Poitou who rules on behalf of the six-year-old king Henry IV"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the six-year-old Henry IV and the boy’s mother, Agnes of Poitou"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "he left this giant mess to his son, the six-year-old Henry IV"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": 1056,
+     "paragraph": 1,
+     "evidence": "his widow, Agnes of Poitou"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "used",
+     "category": "rule_and_office",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "created institutions, mainly by using the Imperial Church System"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "used",
+     "category": "rule_and_office",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "created institutions, mainly by using the Imperial Church System"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "used",
+     "category": "rule_and_office",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "created institutions, mainly by using the Imperial Church System"
+    },
+    {
+     "source": "Pope Leo IX",
+     "predicate": "reformed",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1049,
+     "end_year": 1054,
+     "paragraph": 12,
+     "evidence": "The new German popes, in particular Leo IX and Victor II saw their role in reforming the church"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "reformed",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1054,
+     "end_year": 1057,
+     "paragraph": 12,
+     "evidence": "The new German popes, in particular Leo IX and Victor II saw their role in reforming the church"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed three popes at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 15,
+     "evidence": "the Council of Sutri, where Henry III removed three popes"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "surrounded himself with",
+     "category": "rule_and_office",
+     "target": "Ministeriales",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the people that surrounded Henry III towards the end of his reign were mostly ministeriales"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "planned",
+     "category": "participation",
+     "target": "Saxon plot against Henry IV",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 19,
+     "evidence": "In 1057 the Saxon dukes even considered murdering the 7-year-old king"
+    },
+    {
+     "source": "Saxon plot against Henry IV",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 19,
+     "evidence": "In 1057 the Saxon dukes even considered murdering the 7-year-old king"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Beatrice of Tuscany",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 21,
+     "evidence": "even Godfrey landed on his feet when he married Beatrix"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "March of Tuscany",
+     "start_year": 1054,
+     "end_year": 1061,
+     "paragraph": 21,
+     "evidence": "That gave him de facto control over a vast territory"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was reconciled with",
+     "category": "alliance_and_politics",
+     "target": "Godfrey the Bearded",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 23,
+     "evidence": "Just before his death, he reconciled with Godfrey the Bearded"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "released",
+     "category": "alliance_and_politics",
+     "target": "Beatrice of Tuscany",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 23,
+     "evidence": "He released Godfrey’s wife and stepdaughter whom he had imprisoned"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "was stepfather of",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "This role would pass on to his stepdaughter, the mighty Mathilda"
+    },
+    {
+     "source": "Beatrice of Tuscany",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He released Godfrey’s wife and stepdaughter whom he had imprisoned"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Bodfeld",
+     "start_year": 1056,
+     "end_year": 1056,
+     "paragraph": 25,
+     "evidence": "When Henry III succumbed on October 5th , 1056, at Bodfeld"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Agnes of Poitou",
+     "start_year": 1056,
+     "end_year": 1057,
+     "paragraph": 27,
+     "evidence": "can rely on the wise counsel of pope Victor II"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Pope Victor II",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 27,
+     "evidence": "pope Victor II, the last pope installed by Henry III"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "pacified",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Lothringia",
+     "start_year": 1056,
+     "end_year": 1057,
+     "paragraph": 28,
+     "evidence": "He managed the complex process of the pacification of Lothringia"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Baldwin V of Flanders",
+     "start_year": 1056,
+     "end_year": 1057,
+     "paragraph": 28,
+     "evidence": "including the peace agreement with Flanders"
+    },
+    {
+     "source": "Pope Victor II",
+     "predicate": "enthroned the king at",
+     "category": "participation",
+     "target": "Enthronement of Henry IV at Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "by elevating him onto the throne of Charlemagne in Aachen"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was enthroned at",
+     "category": "participation",
+     "target": "Enthronement of Henry IV at Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "by elevating him onto the throne of Charlemagne in Aachen"
+    },
+    {
+     "source": "Enthronement of Henry IV at Aachen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "by elevating him onto the throne of Charlemagne in Aachen"
+    },
+    {
+     "source": "Throne of Charlemagne",
+     "predicate": "was used at",
+     "category": "participation",
+     "target": "Enthronement of Henry IV at Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "by elevating him onto the throne of Charlemagne in Aachen"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "ruled as duchess",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1056,
+     "end_year": 1061,
+     "paragraph": 28,
+     "evidence": "In exchange the Bavarians recognised the empress as duke of Bavaria"
+    },
+    {
+     "source": "Conrad, son of Henry III",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "his younger brother Konrad had died in 1055"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "gave Carinthia to",
+     "category": "rule_and_office",
+     "target": "Conrad III of Carinthia",
+     "start_year": 1056,
+     "end_year": 1057,
+     "paragraph": 33,
+     "evidence": "she gave it to a member of the powerful Ezzonen clan"
+    },
+    {
+     "source": "Conrad III of Carinthia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ezzonen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "she gave it to a member of the powerful Ezzonen clan"
+    },
+    {
+     "source": "Conrad III of Carinthia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "she gave it to a member of the powerful Ezzonen clan"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "gave Swabia to",
+     "category": "rule_and_office",
+     "target": "Rudolf of Rheinfelden",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 33,
+     "evidence": "The duchy went to Rudolf of Rheinfelden"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1057,
+     "end_year": 1061,
+     "paragraph": 33,
+     "evidence": "The duchy went to Rudolf of Rheinfelden"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "administered",
+     "category": "rule_and_office",
+     "target": "Burgundy",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 33,
+     "evidence": "would not just get Swabia but also the administration of Burgundy"
+    },
+    {
+     "source": "Rudolf of Rheinfelden",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda, daughter of Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Rudolf of Rheinfelden even married Henry IV’s sister Mathilda"
+    },
+    {
+     "source": "Matilda, daughter of Henry III",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Rudolf of Rheinfelden even married Henry IV’s sister Mathilda"
+    },
+    {
+     "source": "Berthold I of Zähringen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Zähringen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the increasingly powerful counts of Zähringen who had built a power base"
+    },
+    {
+     "source": "Berthold I of Zähringen",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 34,
+     "evidence": "Berthold of Zähringen claimed that he had been promised the duchy"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "gave Carinthia to",
+     "category": "rule_and_office",
+     "target": "Berthold I of Zähringen",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 34,
+     "evidence": "so she gave him the duchy of Carinthia"
+    },
+    {
+     "source": "Berthold I of Zähringen",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 34,
+     "evidence": "so she gave him the duchy of Carinthia"
+    },
+    {
+     "source": "Andrew I of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Solomon of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Andreas’s son was married to another sister of Henry IV"
+    },
+    {
+     "source": "Solomon of Hungary",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Judith, daughter of Henry III",
+     "start_year": 1058,
+     "end_year": 1063,
+     "paragraph": 35,
+     "evidence": "Andreas’s son was married to another sister of Henry IV"
+    },
+    {
+     "source": "Judith, daughter of Henry III",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Andreas’s son was married to another sister of Henry IV"
+    },
+    {
+     "source": "Béla I of Hungary",
+     "predicate": "overthrew",
+     "category": "conflict",
+     "target": "Andrew I of Hungary",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 35,
+     "evidence": "king Andreas was toppled by his brother Bela"
+    },
+    {
+     "source": "Béla I of Hungary",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Andrew I of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "king Andreas was toppled by his brother Bela"
+    },
+    {
+     "source": "Béla I of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1060,
+     "end_year": 1063,
+     "paragraph": 35,
+     "evidence": "King Bela of Hungary capitulated"
+    },
+    {
+     "source": "Solomon of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1063,
+     "end_year": 1063,
+     "paragraph": 35,
+     "evidence": "the imperial candidate was installed as the new king"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "gave Bavaria to",
+     "category": "rule_and_office",
+     "target": "Otto of Northeim",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 35,
+     "evidence": "Agnes had to appoint a new duke of Bavaria, Otto of Northeim"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1061,
+     "end_year": 1063,
+     "paragraph": 35,
+     "evidence": "Agnes had to appoint a new duke of Bavaria, Otto of Northeim"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Béla I of Hungary",
+     "start_year": 1063,
+     "end_year": 1063,
+     "paragraph": 35,
+     "evidence": "King Bela of Hungary capitulated"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 1056,
+     "end_year": 1065,
+     "paragraph": 37,
+     "evidence": "Archbishop Anno of Cologne was one of the most rapacious"
+    },
+    {
+     "source": "Henry I, Count Palatine of Lothringia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ezzonen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "The Ezzonen as they were called were one of the great magnate families"
+    },
+    {
+     "source": "Henry I, Count Palatine of Lothringia",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Cologne",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 37,
+     "evidence": "plundered the episcopal lands and besieged Cologne itself"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Cochem",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 37,
+     "evidence": "Anno followed him and locked him into his castle at Cochem"
+    },
+    {
+     "source": "Henry I, Count Palatine of Lothringia",
+     "predicate": "was besieged at",
+     "category": "participation",
+     "target": "Siege of Cochem",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 37,
+     "evidence": "Anno followed him and locked him into his castle at Cochem"
+    },
+    {
+     "source": "Siege of Cochem",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Cochem Castle",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 37,
+     "evidence": "Anno followed him and locked him into his castle at Cochem"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "took over the power of",
+     "category": "rule_and_office",
+     "target": "House of Ezzonen",
+     "start_year": 1060,
+     "end_year": 1060,
+     "paragraph": 37,
+     "evidence": "With that the archbishop of Cologne took over from one of the richest and most powerful magnates"
+    },
+    {
+     "source": "Adalbert of Hamburg-Bremen",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": 1056,
+     "paragraph": 38,
+     "evidence": "Adalbert was the ally of Henry III who tried to keep the Saxons down"
+    },
+    {
+     "source": "Humbert of Silva Candida",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Three Books against the Simoniacs",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 43,
+     "evidence": "published his three books against the Simoniacs"
+    },
+    {
+     "source": "Pope Nicholas II",
+     "predicate": "presided over",
+     "category": "church",
+     "target": "Lateran Synod of 1059",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 45,
+     "evidence": "At the Lateran synod in 1059 pope Nicolas II decided to take a staged approach"
+    },
+    {
+     "source": "Humbert of Silva Candida",
+     "predicate": "led",
+     "category": "church",
+     "target": "Lateran Synod of 1059",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 68,
+     "evidence": "Humbert of Silva Candida, Pietro Damiano and Hildebrand"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "led",
+     "category": "church",
+     "target": "Lateran Synod of 1059",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 68,
+     "evidence": "Humbert of Silva Candida, Pietro Damiano and Hildebrand"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "led",
+     "category": "church",
+     "target": "Lateran Synod of 1059",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 68,
+     "evidence": "Humbert of Silva Candida, Pietro Damiano and Hildebrand"
+    },
+    {
+     "source": "Lateran Synod of 1059",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lateran Palace",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 68,
+     "evidence": "a great synod takes place in the palace of the Lateran"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "rose in",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1057,
+     "end_year": 1061,
+     "paragraph": 50,
+     "evidence": "This time it is the lowest classes, the Pataria, or rag collectors"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "expelled",
+     "category": "conflict",
+     "target": "Guido of Milan",
+     "start_year": 1057,
+     "end_year": 1061,
+     "paragraph": 51,
+     "evidence": "The Pataria expel their quite obviously simonistic archbishop"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Papacy",
+     "start_year": 1057,
+     "end_year": 1061,
+     "paragraph": 51,
+     "evidence": "The Pataria and the reform wing of the papacy remained allies"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "was the forerunner of",
+     "category": "other",
+     "target": "Guelphs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "This is the beginning of the split in the Italian communes"
+    },
+    {
+     "source": "Pope Stephen IX",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Victor II",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 54,
+     "evidence": "The person they elected was Frederick, abbot of the great monastery of Monte Cassino"
+    },
+    {
+     "source": "Pope Stephen IX",
+     "predicate": "was abbot of",
+     "category": "church",
+     "target": "Monte Cassino Abbey",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 54,
+     "evidence": "The person they elected was Frederick, abbot of the great monastery of Monte Cassino"
+    },
+    {
+     "source": "Pope Stephen IX",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Godfrey the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "he was also the brother of Godfrey the Bearded"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "is alleged to have tried to kill",
+     "category": "conflict",
+     "target": "Pope Stephen IX",
+     "start_year": 1055,
+     "end_year": 1055,
+     "paragraph": 56,
+     "evidence": "Henry III had allegedly tried to have Frederick killed when he last came to Rome"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "sought consent of",
+     "category": "church",
+     "target": "Agnes of Poitou",
+     "start_year": 1057,
+     "end_year": 1057,
+     "paragraph": 56,
+     "evidence": "including the Cardinal deacon Hildebrand travelled to the imperial court"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the College of Cardinals had become not only very powerful"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the College of Cardinals had become not only very powerful"
+    },
+    {
+     "source": "Humbert of Silva Candida",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "College of Cardinals",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the College of Cardinals had become not only very powerful"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was cardinal priest of",
+     "category": "church",
+     "target": "Basilica of St. Paul outside the Walls",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Hildebrand, cardinal priest of St. Paul outside the Walls"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was chaplain of",
+     "category": "church",
+     "target": "Pope Gregory VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "He first becomes noticed when he acts as chaplain to pope Gregory VI"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "went into exile in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 63,
+     "evidence": "Hildebrand follows Gregory VI into exile in Cologne"
+    },
+    {
+     "source": "Pope Benedict IX",
+     "predicate": "sold the papacy to",
+     "category": "church",
+     "target": "Pope Gregory VI",
+     "start_year": 1045,
+     "end_year": 1045,
+     "paragraph": 63,
+     "evidence": "the pope who famously bought the papacy from Benedict IX"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "served",
+     "category": "church",
+     "target": "Pope Leo IX",
+     "start_year": 1049,
+     "end_year": 1054,
+     "paragraph": 63,
+     "evidence": "In 1049 Hildebrand returns to Rome as a member of pope Leo IX’s entourage"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was chancellor of",
+     "category": "church",
+     "target": "Pope Victor II",
+     "start_year": 1054,
+     "end_year": 1057,
+     "paragraph": 64,
+     "evidence": "Victor II makes Hildebrand his chancellor"
+    },
+    {
+     "source": "Antipope Benedict X",
+     "predicate": "was supported by",
+     "category": "alliance_and_politics",
+     "target": "Counts of Tusculum",
+     "start_year": 1058,
+     "end_year": 1059,
+     "paragraph": 65,
+     "evidence": "Benedict X was a creature of the counts of Tusculum or Theophylacts"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Nicholas II",
+     "start_year": 1058,
+     "end_year": 1059,
+     "paragraph": 67,
+     "evidence": "The cardinals elevated the local bishop of Florence as pope Nicolas II"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Antipope Benedict X",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 67,
+     "evidence": "Godfrey the Bearded provided the muscle that pushed Benedict X out"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Nicholas II",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 67,
+     "evidence": "brought Nicolas II into the city of Rome in January 1059"
+    },
+    {
+     "source": "Pope Nicholas II",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "The cardinals elevated the local bishop of Florence as pope Nicolas II"
+    },
+    {
+     "source": "Pope Nicholas II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Papal election decree of 1059",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 69,
+     "evidence": "Nicolas II decreed that the pope is no longer appointed by the emperor"
+    },
+    {
+     "source": "Papal election decree of 1059",
+     "predicate": "gave the election of popes to",
+     "category": "church",
+     "target": "College of Cardinals",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 69,
+     "evidence": "should be elected by the cardinals, specifically the cardinal bishops"
+    },
+    {
+     "source": "Normans",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Pope Leo IX",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 74,
+     "evidence": "where they had beaten and captured pope Leo IX"
+    },
+    {
+     "source": "Normans",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Civitate",
+     "start_year": 1053,
+     "end_year": 1053,
+     "paragraph": 74,
+     "evidence": "after the battle of Civitate, where they had beaten and captured pope Leo IX"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "made an alliance with",
+     "category": "alliance_and_politics",
+     "target": "Robert Guiscard",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 74,
+     "evidence": "He offered the two leaders of the Normans, Richard of Aversa and Robert Guiscard"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "made an alliance with",
+     "category": "alliance_and_politics",
+     "target": "Richard of Aversa",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 74,
+     "evidence": "He offered the two leaders of the Normans, Richard of Aversa and Robert Guiscard"
+    },
+    {
+     "source": "Richard of Aversa",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Normans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "He offered the two leaders of the Normans, Richard of Aversa and Robert Guiscard"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Normans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "He offered the two leaders of the Normans, Richard of Aversa and Robert Guiscard"
+    },
+    {
+     "source": "Normans",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Southern Italy",
+     "start_year": 1053,
+     "end_year": 1059,
+     "paragraph": 74,
+     "evidence": "The Normans had kept expanding their territory in southern Italy"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Alexander II",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 77,
+     "evidence": "They elevated the bishop Anselm of Lucca to be Pope, who took the name of Alexander II"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Antipope Honorius II",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 79,
+     "evidence": "Agnes agreed and appointed him as pope Honorius III"
+    },
+    {
+     "source": "Antipope Honorius II",
+     "predicate": "claimed the papacy in",
+     "category": "participation",
+     "target": "Schism of Cadalus",
+     "start_year": 1061,
+     "end_year": 1062,
+     "paragraph": 80,
+     "evidence": "We now have a papal schism, and a bad one at that"
+    },
+    {
+     "source": "Pope Alexander II",
+     "predicate": "was opposed in",
+     "category": "participation",
+     "target": "Schism of Cadalus",
+     "start_year": 1061,
+     "end_year": 1062,
+     "paragraph": 80,
+     "evidence": "We now have a papal schism, and a bad one at that"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "was blamed for",
+     "category": "church",
+     "target": "Schism of Cadalus",
+     "start_year": 1061,
+     "end_year": 1062,
+     "paragraph": 81,
+     "evidence": "the schism was blamed on Agnes, with some justification"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "came from the founding family of",
+     "category": "family",
+     "target": "Cluny Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "Her grandfather had founded the abbey of Cluny after all"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Coup of Kaiserswerth",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 86,
+     "evidence": "Archbishop Anno of Cologne gave the order to raise the anchor"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was abducted in",
+     "category": "participation",
+     "target": "Coup of Kaiserswerth",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 86,
+     "evidence": "Henry IV realised he was being abducted and jumped overboard"
+    },
+    {
+     "source": "Coup of Kaiserswerth",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kaiserswerth",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 86,
+     "evidence": "In April 1062 the court stayed at the imperial palace of Kaiserswerth"
+    },
+    {
+     "source": "Ekbert I of Brunswick",
+     "predicate": "rescued",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 86,
+     "evidence": "had not count Ekbert jumped after him and dragged him out"
+    },
+    {
+     "source": "Coup of Kaiserswerth",
+     "predicate": "ended the regency of",
+     "category": "rule_and_office",
+     "target": "Agnes of Poitou",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 85,
+     "evidence": "she needed to be neutralised before any more damage could be done"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "governed after",
+     "category": "rule_and_office",
+     "target": "Coup of Kaiserswerth",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 87,
+     "evidence": "Anno and his co-conspirators made it to Cologne and formed a new imperial government"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Schism of Cadalus",
+     "start_year": 1062,
+     "end_year": 1062,
+     "paragraph": 87,
+     "evidence": "Anno of Cologne may have chaired the initial synod that ended the schism"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "relied on",
+     "category": "rule_and_office",
+     "target": "Ministeriales",
+     "start_year": 1065,
+     "end_year": 1065,
+     "paragraph": 88,
+     "evidence": "Henry IV would rely on a small group of often lower status ministeriales"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "became an adult at",
+     "category": "participation",
+     "target": "Knighting of Henry IV",
+     "start_year": 1065,
+     "end_year": 1065,
+     "paragraph": 89,
+     "evidence": "March 29, 1065 Henry IV celebrated his Schwertleite at the cathedral of Worms"
+    },
+    {
+     "source": "Knighting of Henry IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms Cathedral",
+     "start_year": 1065,
+     "end_year": 1065,
+     "paragraph": 89,
+     "evidence": "March 29, 1065 Henry IV celebrated his Schwertleite at the cathedral of Worms"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "drew his sword against",
+     "category": "conflict",
+     "target": "Anno of Cologne",
+     "start_year": 1065,
+     "end_year": 1065,
+     "paragraph": 89,
+     "evidence": "he pulled it to go after Anno of Cologne"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "saved the life of",
+     "category": "alliance_and_politics",
+     "target": "Anno of Cologne",
+     "start_year": 1065,
+     "end_year": 1065,
+     "paragraph": 89,
+     "evidence": "Only his mother’s quick intervention saved the archbishop’s life"
+    }
+   ]
+  }
+ ]
+}

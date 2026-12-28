@@ -1,0 +1,1915 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 32,
+ "title": "Episode 32 – Not Pope but False Monk",
+ "url": "https://historyofthegermans.com/2021/10/episode32/",
+ "published": "2021-10-03",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Pope Gregory VII",
+      "pope Gregory VII",
+      "Gregory VII",
+      "Hildebrand",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Archdeacon raised to pope by the people, who claimed the power to depose emperors.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1076
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1073,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Emperor Henry IV",
+      "Henry IV",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "King who answered the pope's threat by calling him a false monk.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy",
+      "Holy See",
+      "papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution grown from bishop of Rome to universal power in thirty years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Dictatus Papae",
+     "aliases": [
+      "Dictatus Papae"
+     ],
+     "type": "ARTIFACT",
+     "description": "List of maxims on the power of the pope, one of the most remarkable documents of the Middle Ages.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander II",
+     "aliases": [
+      "Pope Alexander II",
+      "pope Alexander II",
+      "Alexander II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who gave William his banner and excommunicated the king's advisers.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1073,
+       "end_year": 1073
+      },
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Investiture Controversy",
+     "aliases": [
+      "the Investiture Controversy"
+     ],
+     "type": "EVENT",
+     "description": "Struggle over who invests the bishops.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1122
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo IX",
+     "aliases": [
+      "pope Leo IX",
+      "Pope Leo IX",
+      "Leo IX"
+     ],
+     "type": "PERSON",
+     "description": "Pope who crossed the Alps six times.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1049,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Pope Victor II",
+     "aliases": [
+      "Victor II"
+     ],
+     "type": "PERSON",
+     "description": "Partner of the emperor in reform.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey the Bearded",
+     "aliases": [
+      "Godfrey the Bearded",
+      "Godfrey was called upon again"
+     ],
+     "type": "PERSON",
+     "description": "Protector of the reform papacy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1069,
+       "end_year": 1069
+      },
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1069
+      }
+     ]
+    },
+    {
+     "name": "Antipope Honorius II",
+     "aliases": [
+      "bishop Cadalus as antipope Honorius III",
+      "Cadalus"
+     ],
+     "type": "PERSON",
+     "description": "Antipope of the empress.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1061,
+       "end_year": 1064
+      }
+     ]
+    },
+    {
+     "name": "Agnes of Poitou",
+     "aliases": [
+      "empress Agnes",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Empress whose antipope cost the empire its reputation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1062
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Mathilda of Tuscany",
+      "Mathilda"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Godfrey's Italian lands and most committed ally of the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1069,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Schism of Cadalus",
+     "aliases": [
+      "schism of Cadalus"
+     ],
+     "type": "EVENT",
+     "description": "Schism in which the papacy built its own army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1061,
+       "end_year": 1064
+      }
+     ]
+    },
+    {
+     "name": "March of Tuscany",
+     "aliases": [
+      "Tuscany"
+     ],
+     "type": "LOCATION",
+     "description": "Land whose power the papacy could call upon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1069,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "the Normans",
+      "Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Vassals of the pope, busy conquering southern Italy and Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Robert Guiscard",
+     "aliases": [
+      "Robert Guiscard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Apulia who took Palermo and was excommunicated for attacking papal land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Roger I of Sicily",
+     "aliases": [
+      "count and later king Roger of Sicily",
+      "Roger"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Robert and tolerant ruler of the island.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1072,
+       "end_year": 1072
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Hauteville",
+     "aliases": [
+      "Tancred of Hauteville"
+     ],
+     "type": "PERSON",
+     "description": "Father of the Norman brothers.",
+     "dates": []
+    },
+    {
+     "name": "Conquest of Palermo",
+     "aliases": [
+      "entered Palermo"
+     ],
+     "type": "EVENT",
+     "description": "Norman entry into one of the richest cities of Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1072,
+       "end_year": 1072
+      }
+     ]
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo"
+     ],
+     "type": "LOCATION",
+     "description": "City of 50,000 that had a golden age.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1072,
+       "end_year": 1072
+      }
+     ]
+    },
+    {
+     "name": "Sicily",
+     "aliases": [
+      "island of Sicily",
+      "Sicily"
+     ],
+     "type": "LOCATION",
+     "description": "Island where four faiths lived in relative harmony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Lateran Synod of 1059",
+     "aliases": [
+      "1059 Lateran Synod"
+     ],
+     "type": "EVENT",
+     "description": "Synod that gave the election to the cardinals.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Synod of Mantua",
+     "aliases": [
+      "synod in Mantua"
+     ],
+     "type": "EVENT",
+     "description": "Synod that ended the schism.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1064,
+       "end_year": 1064
+      }
+     ]
+    },
+    {
+     "name": "Mantua",
+     "aliases": [
+      "Mantua"
+     ],
+     "type": "LOCATION",
+     "description": "City of the synod.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1064,
+       "end_year": 1064
+      }
+     ]
+    },
+    {
+     "name": "Anno of Cologne",
+     "aliases": [
+      "archbishop Anno of Cologne",
+      "Anno of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Imperial representative sent to the back benches.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1064
+      }
+     ]
+    },
+    {
+     "name": "Cluny Abbey",
+     "aliases": [
+      "Cluny"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Early centre of the reform.",
+     "dates": []
+    },
+    {
+     "name": "Gorze Abbey",
+     "aliases": [
+      "Gorze"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Early centre of the reform.",
+     "dates": []
+    },
+    {
+     "name": "Rule of Saint Benedict",
+     "aliases": [
+      "rule of St. Benedict"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rule by which the reformers wanted to live.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who took reform to the great abbeys.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1002,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Undisputed leader of the reform in 1046.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Council of Sutri",
+     "aliases": [
+      "Council of Sutri"
+     ],
+     "type": "EVENT",
+     "description": "Council that deposed three popes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1046,
+       "end_year": 1046
+      }
+     ]
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "St. Peter Damian",
+      "Pietro Damiano",
+      "Peter Damian"
+     ],
+     "type": "PERSON",
+     "description": "Legate who joked about Hildebrand as the pope's lord.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1072
+      }
+     ]
+    },
+    {
+     "name": "Humbert of Silva Candida",
+     "aliases": [
+      "Humbert of Silva Candida"
+     ],
+     "type": "PERSON",
+     "description": "First to ask for a ban on lay investiture.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "College of Cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New centre that set the dogma.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "King Canute",
+     "aliases": [
+      "king Canute"
+     ],
+     "type": "PERSON",
+     "description": "King who came to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Pope Nicholas II",
+     "aliases": [
+      "Pope Nicolas II",
+      "Nicolas II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who enfeoffed the Normans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Apulia",
+     "aliases": [
+      "Apulia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Robert Guiscard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Richard of Aversa",
+     "aliases": [
+      "Richard of Aversa"
+     ],
+     "type": "PERSON",
+     "description": "Norman made duke of Capua.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Capua",
+     "aliases": [
+      "Capua"
+     ],
+     "type": "LOCATION",
+     "description": "Principality of Richard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1059
+      }
+     ]
+    },
+    {
+     "name": "Donation of Constantine",
+     "aliases": [
+      "Constantine Donation",
+      "Constantine donation"
+     ],
+     "type": "ARTIFACT",
+     "description": "Fake on which the papacy based claims to land.",
+     "dates": []
+    },
+    {
+     "name": "Great Schism of 1054",
+     "aliases": [
+      "break between the Eastern and the Western church"
+     ],
+     "type": "EVENT",
+     "description": "Permanent break between the churches.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    },
+    {
+     "name": "Sancho Ramírez of Aragon",
+     "aliases": [
+      "king of Aragon"
+     ],
+     "type": "PERSON",
+     "description": "King who took his kingdom as a fief from the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1068,
+       "end_year": 1068
+      }
+     ]
+    },
+    {
+     "name": "Aragon",
+     "aliases": [
+      "Aragon"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom held from the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1068,
+       "end_year": 1068
+      }
+     ]
+    },
+    {
+     "name": "Papal banner",
+     "aliases": [
+      "papal banners",
+      "papal banner"
+     ],
+     "type": "ARTIFACT",
+     "description": "Flag showing that the apostles fought on the bearer's side.",
+     "dates": []
+    },
+    {
+     "name": "William the Conqueror",
+     "aliases": [
+      "William the Conqueror",
+      "William"
+     ],
+     "type": "PERSON",
+     "description": "Pretender who won a papal banner for his weak claim.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Norman conquest of England",
+     "aliases": [
+      "claim to the English throne"
+     ],
+     "type": "EVENT",
+     "description": "Conquest blessed by the pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1066,
+       "end_year": 1066
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Last universal ruler of Christian western Europe.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "emperor Otto II",
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor two thirds of whose army came from the church.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor of the renewal of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Géza I of Hungary",
+     "aliases": [
+      "king of Hungary"
+     ],
+     "type": "PERSON",
+     "description": "King told that he would be only a little king under the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom courted by the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Papal election of 1073",
+     "aliases": [
+      "the people call for Hildebrand to be made pope"
+     ],
+     "type": "EVENT",
+     "description": "Acclamation in Rome against the new election rules.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "San Pietro in Vincoli",
+     "aliases": [
+      "San Pietro in Vincoli"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church where Hildebrand was enthroned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1073
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "city of Rome",
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of the popes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1059,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VI",
+     "aliases": [
+      "Gregory VI"
+     ],
+     "type": "PERSON",
+     "description": "Pope after whom Gregory VII may have been named.",
+     "dates": []
+    },
+    {
+     "name": "Pseudo-Isidorian Decretals",
+     "aliases": [
+      "Pseudo Isidore"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church law forged in the 9th century.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 800,
+       "end_year": 900
+      }
+     ]
+    },
+    {
+     "name": "Lenten Synod of 1074",
+     "aliases": [
+      "synod of 1074"
+     ],
+     "type": "EVENT",
+     "description": "Synod with the rules for the reformed church.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1074,
+       "end_year": 1074
+      }
+     ]
+    },
+    {
+     "name": "Otto of Constance",
+     "aliases": [
+      "bishop Otto of Constance"
+     ],
+     "type": "PERSON",
+     "description": "Bishop summoned to Rome for his disobedience.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1074,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "Imperial Church system",
+      "Imperial Church System",
+      "imperial church"
+     ],
+     "type": "ORGANIZATION",
+     "description": "System threatened with death by the ban on lay investiture.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Largest city in Europe, where the conflict came to a head.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Pataria",
+     "aliases": [
+      "the Pataria",
+      "Pataria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Organised rebels with papal support.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Erlembald",
+     "aliases": [
+      "Erlembald"
+     ],
+     "type": "PERSON",
+     "description": "Nobleman who led the Pataria and fell in the fighting.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1075,
+       "end_year": 1075
+      },
+      {
+       "kind": "activity",
+       "start_year": 1062,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Guido of Milan",
+     "aliases": [
+      "Wido"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who was exiled and resigned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1057,
+       "end_year": 1070
+      }
+     ]
+    },
+    {
+     "name": "Godfrey of Milan",
+     "aliases": [
+      "his deputy, Godfrey"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop invested by the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Atto of Milan",
+     "aliases": [
+      "Atto"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop raised by the Pataria and recognised by the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Tedald of Milan",
+     "aliases": [
+      "Tedald"
+     ],
+     "type": "PERSON",
+     "description": "Member of the chancery made archbishop by the king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Milanese investiture dispute",
+     "aliases": [
+      "investiture of the archbishop of Milan"
+     ],
+     "type": "EVENT",
+     "description": "Civil war over the archbishopric that led to the clash of king and pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1070,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Letter of Gregory VII to Henry IV (1075)",
+     "aliases": [
+      "In December 1075 he writes a letter to Henry IV"
+     ],
+     "type": "ARTIFACT",
+     "description": "Thinly veiled threat of excommunication.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Synod of Worms (1076)",
+     "aliases": [
+      "synod of the German bishops in Worms"
+     ],
+     "type": "EVENT",
+     "description": "Synod that called on the pope to step down.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "City of the synod.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Hugo the White",
+     "aliases": [
+      "cardinal Hugo the White",
+      "Hugo"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal who had fallen out with Gregory and accused him.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Cencius",
+     "aliases": [
+      "prefect Censius"
+     ],
+     "type": "PERSON",
+     "description": "Roman nobleman who seized the pope at Christmas.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Letter of Henry IV to Gregory VII",
+     "aliases": [
+      "at present not pope, but false monk"
+     ],
+     "type": "ARTIFACT",
+     "description": "Letter calling on the pope to descend.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Philip I of France",
+     "aliases": [
+      "King Henry I of France"
+     ],
+     "type": "PERSON",
+     "description": "King threatened with excommunication over simony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Register of Gregory VII",
+     "aliases": [
+      "papal registry"
+     ],
+     "type": "ARTIFACT",
+     "description": "Collection of 387 letters.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1073,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "George Litchfield",
+     "aliases": [
+      "George Litchfield"
+     ],
+     "type": "PERSON",
+     "description": "Made a visualisation of the pope's letters.",
+     "dates": []
+    },
+    {
+     "name": "Saxon War of Henry IV",
+     "aliases": [
+      "great victory against the Saxons"
+     ],
+     "type": "EVENT",
+     "description": "War that kept the king busy until 1075.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Country with the most obstinate bishops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1049,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "The emperor in Constantinople"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Former ruler of southern Italy, without standing in Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1054,
+       "end_year": 1054
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Dictatus Papae",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 2,
+     "evidence": "he laid it out in one of the most remarkable documents of the Middle Ages, the Dictatus Papae"
+    },
+    {
+     "source": "Dictatus Papae",
+     "predicate": "claimed supremacy for",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 2,
+     "evidence": "His view of the role of the papacy goes even further than his predecessors’"
+    },
+    {
+     "source": "Pope Alexander II",
+     "predicate": "was protected by",
+     "category": "alliance_and_politics",
+     "target": "Godfrey the Bearded",
+     "start_year": 1062,
+     "end_year": 1063,
+     "paragraph": 17,
+     "evidence": "Godfrey was called upon again in 1062/63 to help pope Alexander II gain access"
+    },
+    {
+     "source": "Agnes of Poitou",
+     "predicate": "appointed as pope",
+     "category": "church",
+     "target": "Antipope Honorius II",
+     "start_year": 1061,
+     "end_year": 1061,
+     "paragraph": 17,
+     "evidence": "the antipope installed by empress Agnes"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "succeeded in Italy",
+     "category": "rule_and_office",
+     "target": "Godfrey the Bearded",
+     "start_year": 1069,
+     "end_year": 1069,
+     "paragraph": 18,
+     "evidence": "was succeeded in his Italian possessions by his stepdaughter Mathilda of Tuscany"
+    },
+    {
+     "source": "Godfrey the Bearded",
+     "predicate": "was stepfather of",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "was succeeded in his Italian possessions by his stepdaughter Mathilda of Tuscany"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "March of Tuscany",
+     "start_year": 1069,
+     "end_year": 1076,
+     "paragraph": 19,
+     "evidence": "unlimited recourse to the power of Tuscany"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": 1069,
+     "end_year": 1076,
+     "paragraph": 18,
+     "evidence": "Why she was so committed to the papacy in general and Hildebrand in particular"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "created a papal army in",
+     "category": "participation",
+     "target": "Schism of Cadalus",
+     "start_year": 1062,
+     "end_year": 1063,
+     "paragraph": 19,
+     "evidence": "The units Hildebrand created in 1062/63 were papal armies"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Conquest of Palermo",
+     "start_year": 1072,
+     "end_year": 1072,
+     "paragraph": 20,
+     "evidence": "In 1072 when Robert Guiscard and his next brother, Roger"
+    },
+    {
+     "source": "Roger I of Sicily",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Conquest of Palermo",
+     "start_year": 1072,
+     "end_year": 1072,
+     "paragraph": 20,
+     "evidence": "In 1072 when Robert Guiscard and his next brother, Roger"
+    },
+    {
+     "source": "Conquest of Palermo",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Palermo",
+     "start_year": 1072,
+     "end_year": 1072,
+     "paragraph": 20,
+     "evidence": "entered Palermo, a city of 50,000 inhabitants"
+    },
+    {
+     "source": "Roger I of Sicily",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Robert Guiscard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Robert Guiscard and his next brother, Roger"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Roger I of Sicily",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "another fruit of the inexhaustible loins of Tancred of Hauteville"
+    },
+    {
+     "source": "Roger I of Sicily",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "Sicily",
+     "start_year": 1072,
+     "end_year": 1072,
+     "paragraph": 20,
+     "evidence": "Under count and later king Roger of Sicily the island and its capital Palermo"
+    },
+    {
+     "source": "Normans",
+     "predicate": "were vassals of",
+     "category": "rule_and_office",
+     "target": "Papacy",
+     "start_year": 1059,
+     "end_year": 1073,
+     "paragraph": 20,
+     "evidence": "As of 1073 they had been loyal vassals of the pope"
+    },
+    {
+     "source": "Synod of Mantua",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Schism of Cadalus",
+     "start_year": 1064,
+     "end_year": 1064,
+     "paragraph": 23,
+     "evidence": "When the bishops meet at a synod in Mantua to bring the schism to an end"
+    },
+    {
+     "source": "Anno of Cologne",
+     "predicate": "presided at first over",
+     "category": "participation",
+     "target": "Synod of Mantua",
+     "start_year": 1064,
+     "end_year": 1064,
+     "paragraph": 23,
+     "evidence": "archbishop Anno of Cologne initially presided over proceedings"
+    },
+    {
+     "source": "Synod of Mantua",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mantua",
+     "start_year": 1064,
+     "end_year": 1064,
+     "paragraph": 23,
+     "evidence": "When the bishops meet at a synod in Mantua"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed three popes at",
+     "category": "participation",
+     "target": "Council of Sutri",
+     "start_year": 1046,
+     "end_year": 1046,
+     "paragraph": 29,
+     "evidence": "By 1046 when Henry III deposed three popes at the Council of Sutri"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "served as legate of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "usually prominent cardinals like Pietro Damiano"
+    },
+    {
+     "source": "Pope Nicholas II",
+     "predicate": "enfeoffed",
+     "category": "rule_and_office",
+     "target": "Robert Guiscard",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 40,
+     "evidence": "Pope Nicolas II enfeoffing the Normans Robert Guiscard as duke of Apulia"
+    },
+    {
+     "source": "Pope Nicholas II",
+     "predicate": "enfeoffed",
+     "category": "rule_and_office",
+     "target": "Richard of Aversa",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 40,
+     "evidence": "Richard of Aversa as duke of Capua"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Apulia",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 40,
+     "evidence": "Robert Guiscard as duke of Apulia and Richard of Aversa as duke of Capua"
+    },
+    {
+     "source": "Richard of Aversa",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Capua",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 40,
+     "evidence": "Robert Guiscard as duke of Apulia and Richard of Aversa as duke of Capua"
+    },
+    {
+     "source": "Sancho Ramírez of Aragon",
+     "predicate": "became a vassal of",
+     "category": "rule_and_office",
+     "target": "Papacy",
+     "start_year": 1068,
+     "end_year": 1068,
+     "paragraph": 41,
+     "evidence": "gave his kingdom in the hands of the pope to receive it back as a fief"
+    },
+    {
+     "source": "Sancho Ramírez of Aragon",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Aragon",
+     "start_year": 1068,
+     "end_year": 1068,
+     "paragraph": 41,
+     "evidence": "In 1068 the king of Aragon in Spain came on pilgrimage to Rome"
+    },
+    {
+     "source": "Pope Alexander II",
+     "predicate": "gave a papal banner to",
+     "category": "church",
+     "target": "William the Conqueror",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 42,
+     "evidence": "Pope Alexander II, upon insistence of Hildebrand gave William the banner"
+    },
+    {
+     "source": "Papal banner",
+     "predicate": "was carried in",
+     "category": "participation",
+     "target": "Norman conquest of England",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 42,
+     "evidence": "gave William the banner and his endorsement"
+    },
+    {
+     "source": "William the Conqueror",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Norman conquest of England",
+     "start_year": 1066,
+     "end_year": 1066,
+     "paragraph": 42,
+     "evidence": "William the Conqueror, whose claim to the English throne was"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote to",
+     "category": "church",
+     "target": "Géza I of Hungary",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 47,
+     "evidence": "pope Gregory VII will write to the king of Hungary"
+    },
+    {
+     "source": "Géza I of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 47,
+     "evidence": "pope Gregory VII will write to the king of Hungary"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Alexander II",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 48,
+     "evidence": "the people call for Hildebrand to be made pope"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "was raised to pope at",
+     "category": "participation",
+     "target": "Papal election of 1073",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 48,
+     "evidence": "the masses sweep the archdeacon into the church and enthrone him there and then"
+    },
+    {
+     "source": "Papal election of 1073",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "San Pietro in Vincoli",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 48,
+     "evidence": "when they reach the church of San Pietro in Vincoli"
+    },
+    {
+     "source": "Peter Damian",
+     "predicate": "joked about",
+     "category": "other",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Peter Damian used to joke that some people came to Rome to meet the Lord Pope"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "perhaps used for his maxims",
+     "category": "other",
+     "target": "Donation of Constantine",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 82,
+     "evidence": "known fakes like the Constantine donation and the papal decretals"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "perhaps used for his maxims",
+     "category": "other",
+     "target": "Pseudo-Isidorian Decretals",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 82,
+     "evidence": "imperial laws made up by the so-called Pseudo Isidore in the 9th century"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Lenten Synod of 1074",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 90,
+     "evidence": "He sets out his stall in the synod of 1074"
+    },
+    {
+     "source": "Lenten Synod of 1074",
+     "predicate": "banned lay investiture in",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": 1074,
+     "end_year": 1074,
+     "paragraph": 93,
+     "evidence": "No one of the clergy shall receive the investiture with a bishopric or abbey"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "summoned",
+     "category": "church",
+     "target": "Otto of Constance",
+     "start_year": 1074,
+     "end_year": 1075,
+     "paragraph": 95,
+     "evidence": "Like this letter to bishop Otto of Constance quote"
+    },
+    {
+     "source": "George Litchfield",
+     "predicate": "visualised",
+     "category": "creation",
+     "target": "Register of Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "Thanks to a great visualisation by George Litchfield, we can see where they went"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Register of Gregory VII",
+     "start_year": 1073,
+     "end_year": 1084,
+     "paragraph": 99,
+     "evidence": "387 of which are held in the papal registry alone"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "sent most of his letters to",
+     "category": "church",
+     "target": "France",
+     "start_year": 1073,
+     "end_year": 1075,
+     "paragraph": 99,
+     "evidence": "Most went to France in these first years"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote about the king to",
+     "category": "alliance_and_politics",
+     "target": "Matilda of Tuscany",
+     "start_year": 1073,
+     "end_year": 1073,
+     "paragraph": 101,
+     "evidence": "Already in 1073 he writes to his best mate, Mathilda of Tuscany"
+    },
+    {
+     "source": "Humbert of Silva Candida",
+     "predicate": "first asked for a ban on lay investiture in the",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": 1059,
+     "end_year": 1059,
+     "paragraph": 109,
+     "evidence": "Humbert of Silva Candida had suggested it as far back as 1059"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "rose in",
+     "category": "conflict",
+     "target": "Milan",
+     "start_year": 1057,
+     "end_year": 1075,
+     "paragraph": 111,
+     "evidence": "the rebels calling themselves the Pataria began to organise"
+    },
+    {
+     "source": "Erlembald",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Pataria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 111,
+     "evidence": "under the leadership of a member of the city nobility called Erlembald"
+    },
+    {
+     "source": "Erlembald",
+     "predicate": "received",
+     "category": "church",
+     "target": "Papal banner",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 111,
+     "evidence": "even received a papal banner in his fight with the archbishop"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Guido of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 111,
+     "evidence": "was even at some point captured by the Pataria"
+    },
+    {
+     "source": "Guido of Milan",
+     "predicate": "handed his office to",
+     "category": "church",
+     "target": "Godfrey of Milan",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 111,
+     "evidence": "resigned in 1070, handing over the reins of the archbishopric to his deputy, Godfrey"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "invested",
+     "category": "church",
+     "target": "Godfrey of Milan",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 111,
+     "evidence": "Whilst Godfrey received ring and staff from Henry IV"
+    },
+    {
+     "source": "Pataria",
+     "predicate": "raised as archbishop",
+     "category": "church",
+     "target": "Atto of Milan",
+     "start_year": 1070,
+     "end_year": 1070,
+     "paragraph": 111,
+     "evidence": "the Pataria raised one of their own, Atto to be archbishop"
+    },
+    {
+     "source": "Atto of Milan",
+     "predicate": "was recognised by",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 111,
+     "evidence": "Atto received recognition from the pope"
+    },
+    {
+     "source": "Godfrey of Milan",
+     "predicate": "was a claimant in",
+     "category": "participation",
+     "target": "Milanese investiture dispute",
+     "start_year": 1070,
+     "end_year": 1075,
+     "paragraph": 111,
+     "evidence": "between the supporters of Atto and the papacy on one hand and Godfrey and the emperor"
+    },
+    {
+     "source": "Atto of Milan",
+     "predicate": "was a claimant in",
+     "category": "participation",
+     "target": "Milanese investiture dispute",
+     "start_year": 1070,
+     "end_year": 1075,
+     "paragraph": 111,
+     "evidence": "between the supporters of Atto and the papacy on one hand and Godfrey and the emperor"
+    },
+    {
+     "source": "Milanese investiture dispute",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1070,
+     "end_year": 1075,
+     "paragraph": 110,
+     "evidence": "Things came to a head over the investiture of the archbishop of Milan"
+    },
+    {
+     "source": "Erlembald",
+     "predicate": "died in",
+     "category": "participation",
+     "target": "Milanese investiture dispute",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 112,
+     "evidence": "The Pataria suffered the loss of its leader, Erlembald in the fighting"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "appointed as archbishop of Milan",
+     "category": "church",
+     "target": "Tedald of Milan",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 112,
+     "evidence": "appointed Tedald, one of the members of his chancery to be archbishop of Milan"
+    },
+    {
+     "source": "Milanese investiture dispute",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Investiture Controversy",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 110,
+     "evidence": "Things came to a head over the investiture of the archbishop of Milan"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Letter of Gregory VII to Henry IV (1075)",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 113,
+     "evidence": "In December 1075 he writes a letter to Henry IV admonishing him"
+    },
+    {
+     "source": "Letter of Gregory VII to Henry IV (1075)",
+     "predicate": "was sent to",
+     "category": "church",
+     "target": "Emperor Henry IV",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 113,
+     "evidence": "In December 1075 he writes a letter to Henry IV admonishing him"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "threatened to excommunicate",
+     "category": "church",
+     "target": "Philip I of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 116,
+     "evidence": "He had threatened to excommunicate King Henry I of France"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Robert Guiscard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 116,
+     "evidence": "had actually excommunicated the Norman leader Robert Guiscard"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Synod of Worms (1076)",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 118,
+     "evidence": "He called a synod of the German bishops in Worms for the 24th of January"
+    },
+    {
+     "source": "Synod of Worms (1076)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 118,
+     "evidence": "He called a synod of the German bishops in Worms for the 24th of January"
+    },
+    {
+     "source": "Hugo the White",
+     "predicate": "accused the pope at",
+     "category": "participation",
+     "target": "Synod of Worms (1076)",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 118,
+     "evidence": "including the cardinal Hugo the White, who had fallen out with Gregory"
+    },
+    {
+     "source": "Hugo the White",
+     "predicate": "fell out with",
+     "category": "conflict",
+     "target": "Pope Gregory VII",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 118,
+     "evidence": "including the cardinal Hugo the White, who had fallen out with Gregory"
+    },
+    {
+     "source": "Cencius",
+     "predicate": "abducted",
+     "category": "conflict",
+     "target": "Pope Gregory VII",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 118,
+     "evidence": "at Christmas the prefect Censius, member of the Roman aristocracy had the pope apprehended"
+    },
+    {
+     "source": "Synod of Worms (1076)",
+     "predicate": "called for the resignation of",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 127,
+     "evidence": "descend and renounce the apostolic chair which you have usurped"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Letter of Henry IV to Gregory VII",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 120,
+     "evidence": "Henry IV in agreement with his bishops writes back to Gregory on January 24th , 1076"
+    },
+    {
+     "source": "Letter of Henry IV to Gregory VII",
+     "predicate": "was sent to",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 121,
+     "evidence": "to Hildebrand, at present not pope, but false monk"
+    },
+    {
+     "source": "Great Schism of 1054",
+     "predicate": "ended the standing in Rome of the",
+     "category": "church",
+     "target": "Byzantine Empire",
+     "start_year": 1054,
+     "end_year": 1054,
+     "paragraph": 40,
+     "evidence": "the break between the Eastern and the Western church had become permanent in 1054"
+    }
+   ]
+  }
+ ]
+}

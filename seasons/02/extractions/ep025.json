@@ -1,0 +1,1642 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 25,
+ "title": "Speyer",
+ "url": "https://historyofthegermans.com/2026/01/episode-25-konrad-ii-the-construction-of-an-empire/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad II",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who seized Carinthia, failed before Milan and began the cathedral of Speyer.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1039,
+       "end_year": 1039
+      },
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that beat Conrad's army and occupied Vienna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "duchy of Carinthia",
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern border duchy, traditionally held by the Salian family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "March of Verona",
+     "aliases": [
+      "March of Verona"
+     ],
+     "type": "LOCATION",
+     "description": "March in northern Italy that often went with Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "House of Salian",
+     "aliases": [
+      "Salian family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Conrad's family, once dukes of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenberger counts of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Austria, almost independent of the duke of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Patriarchate of Aquileia",
+     "aliases": [
+      "patriarch of Aquileia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church power that kept and then released Aribert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1037,
+       "end_year": 1037
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "emperor Henry II",
+      "Henry II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave Carinthia to Adalbero and built Bamberg.",
+     "dates": []
+    },
+    {
+     "name": "Adalbero of Carinthia",
+     "aliases": [
+      "Adalbero of Carinthia",
+      "Adalbero"
+     ],
+     "type": "PERSON",
+     "description": "Duke convicted at Bamberg in 1035 and sent into exile.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1039,
+       "end_year": 1039
+      },
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "Saint Stephen",
+      "Stephen"
+     ],
+     "type": "PERSON",
+     "description": "First king of Hungary, crowned with a crown sent by the pope.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 997,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Saint Adalbert of Prague",
+     "aliases": [
+      "Saint Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Saint who probably baptised Stephen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 997,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Stephen I of Hungary",
+     "aliases": [
+      "crowned king with a crown sent to him by Pope Sylvester II"
+     ],
+     "type": "EVENT",
+     "description": "Coronation whose meaning for the emperor's overlordship is disputed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Pope Sylvester II",
+     "aliases": [
+      "Pope Sylvester II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who sent a crown to Hungary, tutor of Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "emperor Otto III",
+      "Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who seems to have permitted the Hungarian coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Emeric of Hungary",
+     "aliases": [
+      "Emmerich"
+     ],
+     "type": "PERSON",
+     "description": "Son of Stephen with a claim to Bavaria, whose death caused a crisis of succession.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Royal election of 1024",
+     "aliases": [
+      "election in Kamba"
+     ],
+     "type": "EVENT",
+     "description": "Royal election at which Emeric was not a candidate.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1024,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duchy of Bavaria",
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy to which Emeric had a claim.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "young Henry III",
+      "Henry III",
+      "Heinrich",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Son of Conrad who signed the peace with Hungary and stood up to his father in 1035.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1028,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Hungarian war of Conrad II",
+     "aliases": [
+      "raised a large army to subdue the Hungarians"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that ended in a fiasco.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1030,
+       "end_year": 1030
+      }
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "LOCATION",
+     "description": "City occupied by the Hungarians in 1030.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1030,
+       "end_year": 1030
+      }
+     ]
+    },
+    {
+     "name": "Egilbert of Freising",
+     "aliases": [
+      "bishop of Freising"
+     ],
+     "type": "PERSON",
+     "description": "Tutor of Henry III and regent of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1031,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Peace with Hungary (1031)",
+     "aliases": [
+      "signed a peace agreement with Stephen"
+     ],
+     "type": "EVENT",
+     "description": "Peace that gave a stretch of land to Hungary.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1031,
+       "end_year": 1031
+      }
+     ]
+    },
+    {
+     "name": "Court of Bamberg (1035)",
+     "aliases": [
+      "called a court in Bamberg"
+     ],
+     "type": "EVENT",
+     "description": "Trial of Adalbero, at which the emperor fell on his knees before his son.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Bamberg",
+     "aliases": [
+      "Bamberg"
+     ],
+     "type": "LOCATION",
+     "description": "City of the trial and of Henry II's great church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Conrad the Younger",
+     "aliases": [
+      "Konrad the Younger"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of the emperor who received Carinthia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1036,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Burgundy",
+     "aliases": [
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom acquired with the help of Italian troops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1034,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Boniface of Canossa",
+     "aliases": [
+      "Boniface of Canossa",
+      "margrave of Canossa"
+     ],
+     "type": "PERSON",
+     "description": "Lord of a belt of land from Florence to Mantua.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1026,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Aribert of Milan",
+     "aliases": [
+      "bishop Aribert of Milan",
+      "Bishop Aribert",
+      "Aribert"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who refused the emperor's jurisdiction, was arrested and returned in triumph.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Capitani",
+     "aliases": [
+      "the Capitani",
+      "Capitani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Higher vassals of the bishops, whose position was hereditary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Valvassores",
+     "aliases": [
+      "Valvassores",
+      "Valvassore"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Lower vassals without secure inheritance who rose in 1035.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Arnulf of Milan",
+     "aliases": [
+      "Arnulf"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who complained of Aribert's rule.",
+     "dates": []
+    },
+    {
+     "name": "Rebellion of the Valvassores",
+     "aliases": [
+      "the cauldron boiled over"
+     ],
+     "type": "EVENT",
+     "description": "Rising against the bishop and the Capitani that spread over northern Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1035,
+       "end_year": 1036
+      }
+     ]
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Largest and richest city in Italy, besieged in vain.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Battle of Campo Malo",
+     "aliases": [
+      "Campo Malo",
+      "Field of Evil"
+     ],
+     "type": "EVENT",
+     "description": "Great slaughter between Aribert's army and the Valvassores.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1035,
+       "end_year": 1036
+      }
+     ]
+    },
+    {
+     "name": "Bishop of Asti",
+     "aliases": [
+      "bishop of Asti"
+     ],
+     "type": "PERSON",
+     "description": "Mighty warrior who fell at Campo Malo.",
+     "dates": []
+    },
+    {
+     "name": "Second Italian expedition of Conrad II",
+     "aliases": [
+      "last unsuccessful Italian expedition"
+     ],
+     "type": "EVENT",
+     "description": "Dismal campaign from Milan to southern Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1036,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "City to which Conrad withdrew.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1036,
+       "end_year": 1037
+      }
+     ]
+    },
+    {
+     "name": "Siege of Milan (1037)",
+     "aliases": [
+      "besiege Milan"
+     ],
+     "type": "EVENT",
+     "description": "Siege without success against a well-fortified city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1037,
+       "end_year": 1037
+      }
+     ]
+    },
+    {
+     "name": "Constitutio de Feudis",
+     "aliases": [
+      "Constitutio de Feudis"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law that made fiefs hereditary, including those of the church.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1037,
+       "end_year": 1037
+      }
+     ]
+    },
+    {
+     "name": "Stefan Weinfurter",
+     "aliases": [
+      "Stefan Weinfurter"
+     ],
+     "type": "PERSON",
+     "description": "Historian who sees the law as a sensible move.",
+     "dates": []
+    },
+    {
+     "name": "Southern Italy",
+     "aliases": [
+      "Southern Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Region that Conrad reorganised with little effect.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "The Normans",
+      "Normans",
+      "Norman mercenaries"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pilgrims and mercenaries who would conquer southern Italy and Sicily.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Rainulf of Aversa",
+     "aliases": [
+      "leader of a band of Norman mercenaries"
+     ],
+     "type": "PERSON",
+     "description": "Norman leader invested with the county of Aversa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1038,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "County of Aversa",
+     "aliases": [
+      "county of Aversa"
+     ],
+     "type": "LOCATION",
+     "description": "First Norman county in Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1038,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "Tancred of Hauteville",
+     "aliases": [
+      "Tancred of Hauteville"
+     ],
+     "type": "PERSON",
+     "description": "Father of the Normans in Sicily.",
+     "dates": []
+    },
+    {
+     "name": "Gunhilda of Denmark",
+     "aliases": [
+      "Gunhilda"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Henry III who died of disease on the way home from Italy.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1038,
+       "end_year": 1038
+      }
+     ]
+    },
+    {
+     "name": "King Canute",
+     "aliases": [
+      "King Canute"
+     ],
+     "type": "PERSON",
+     "description": "Father of Gunhilda.",
+     "dates": []
+    },
+    {
+     "name": "Utrecht",
+     "aliases": [
+      "Utrecht"
+     ],
+     "type": "LOCATION",
+     "description": "City where Conrad died at Pentecost.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1039,
+       "end_year": 1039
+      }
+     ]
+    },
+    {
+     "name": "Limburg Abbey",
+     "aliases": [
+      "abbot of Limburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey whose abbot had to list the duties of his peasants.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1035,
+       "end_year": 1035
+      }
+     ]
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "the ministeriales",
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Serfs who could rise to be lords.",
+     "dates": []
+    },
+    {
+     "name": "Speyer",
+     "aliases": [
+      "city of Speyer",
+      "Speyer"
+     ],
+     "type": "LOCATION",
+     "description": "Modest city near Worms that received a charter and the great cathedral.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1024,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "Speyer Cathedral",
+     "aliases": [
+      "Speyer Cathedral",
+      "cathedral of Speyer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crowning glory of Salian building, with a crypt for the emperor's tomb.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1024,
+       "end_year": 1024
+      },
+      {
+       "kind": "event",
+       "start_year": 1101,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Speyer",
+     "aliases": [
+      "a poor bishopric"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Poor see that had existed since 346.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 346,
+       "end_year": 346
+      }
+     ]
+    },
+    {
+     "name": "Meinwerk of Paderborn",
+     "aliases": [
+      "Meinwerk"
+     ],
+     "type": "PERSON",
+     "description": "Friend of Henry II who rebuilt Paderborn.",
+     "dates": []
+    },
+    {
+     "name": "Paderborn",
+     "aliases": [
+      "Paderborn"
+     ],
+     "type": "LOCATION",
+     "description": "City with a copy of the Church of the Holy Sepulchre.",
+     "dates": []
+    },
+    {
+     "name": "Church of the Holy Sepulchre",
+     "aliases": [
+      "Church of the Holy Sepulchre"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church in Jerusalem measured for a copy in Paderborn.",
+     "dates": []
+    },
+    {
+     "name": "Benno II of Osnabrück",
+     "aliases": [
+      "Bishop Benno of Osnabrück"
+     ],
+     "type": "PERSON",
+     "description": "Bishop known for beating his peasants.",
+     "dates": []
+    },
+    {
+     "name": "Bamberg Cathedral",
+     "aliases": [
+      "Henry II’s Dom in Bamberg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church entered from the sides.",
+     "dates": []
+    },
+    {
+     "name": "Aachen Cathedral",
+     "aliases": [
+      "imperial chapel in Aachen"
+     ],
+     "type": "ARTIFACT",
+     "description": "Eight-sided chapel of Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Builder of the chapel in Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Abbey church of Cluny",
+     "aliases": [
+      "abbey church of Cluny"
+     ],
+     "type": "ARTIFACT",
+     "description": "With Speyer the largest building in Europe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1101,
+       "end_year": 1101
+      }
+     ]
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "County of the Babenberger, almost independent.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "House of Salian",
+     "predicate": "held from time to time",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "his family had traditionally held the duchy of Carinthia"
+    },
+    {
+     "source": "Duchy of Carinthia",
+     "predicate": "often included",
+     "category": "place",
+     "target": "March of Verona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the duchy of Carinthia which often included the March of Verona"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "gave Carinthia to",
+     "category": "rule_and_office",
+     "target": "Adalbero of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "when Henry II took it off them and gave it to a certain Adalbero"
+    },
+    {
+     "source": "Adalbero of Carinthia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": 1035,
+     "paragraph": 3,
+     "evidence": "gave it to a certain Adalbero, member of another aristocratic clan"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 997,
+     "end_year": 1038,
+     "paragraph": 5,
+     "evidence": "By 1030 the king of Hungary was still Saint Stephen who had taken power in 997"
+    },
+    {
+     "source": "Saint Adalbert of Prague",
+     "predicate": "probably baptised",
+     "category": "church",
+     "target": "Stephen I of Hungary",
+     "start_year": 997,
+     "end_year": 1000,
+     "paragraph": 5,
+     "evidence": "had been baptised probably by Saint Adalbert sometime between 997 and 1000"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Stephen I of Hungary",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 5,
+     "evidence": "In 1000 he was crowned king with a crown sent to him by Pope Sylvester II"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "sent a crown for",
+     "category": "church",
+     "target": "Coronation of Stephen I of Hungary",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 5,
+     "evidence": "In 1000 he was crowned king with a crown sent to him by Pope Sylvester II"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "seems to have permitted",
+     "category": "rule_and_office",
+     "target": "Coronation of Stephen I of Hungary",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 5,
+     "evidence": "Stephen seems to have received permission from emperor Otto III"
+    },
+    {
+     "source": "Pope Sylvester II",
+     "predicate": "was tutor of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the great friend and tutor of Otto III"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Stephen had married the sister of emperor Henry II"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emeric of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "which made his son, Emmerich, a theoretical contender for the throne"
+    },
+    {
+     "source": "Emeric of Hungary",
+     "predicate": "had a claim to",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Emmerich had a justifiable claim to the duchy of Bavaria"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Hungarian war of Conrad II",
+     "start_year": 1030,
+     "end_year": 1030,
+     "paragraph": 7,
+     "evidence": "Konrad raised a large army to subdue the Hungarians"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Hungarian war of Conrad II",
+     "start_year": 1030,
+     "end_year": 1030,
+     "paragraph": 7,
+     "evidence": "Stephen prevailed and even occupied Vienna in 1030"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Vienna",
+     "start_year": 1030,
+     "end_year": 1030,
+     "paragraph": 7,
+     "evidence": "Stephen prevailed and even occupied Vienna in 1030"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Peace with Hungary (1031)",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 7,
+     "evidence": "13-year-old Heinrich, or more accurately his tutor and regent for Bavaria, the bishop of Freising"
+    },
+    {
+     "source": "Egilbert of Freising",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Peace with Hungary (1031)",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 7,
+     "evidence": "13-year-old Heinrich, or more accurately his tutor and regent for Bavaria, the bishop of Freising"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "gained land in",
+     "category": "alliance_and_politics",
+     "target": "Peace with Hungary (1031)",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 7,
+     "evidence": "signed a peace agreement with Stephen giving away a stretch of land to Hungary"
+    },
+    {
+     "source": "Egilbert of Freising",
+     "predicate": "was tutor of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "his tutor and regent for Bavaria, the bishop of Freising"
+    },
+    {
+     "source": "Egilbert of Freising",
+     "predicate": "governed as regent",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1031,
+     "end_year": 1031,
+     "paragraph": 7,
+     "evidence": "his tutor and regent for Bavaria, the bishop of Freising"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "accused",
+     "category": "conflict",
+     "target": "Adalbero of Carinthia",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 9,
+     "evidence": "he made a not further detailed accusation against Adalbero"
+    },
+    {
+     "source": "Adalbero of Carinthia",
+     "predicate": "was convicted at",
+     "category": "participation",
+     "target": "Court of Bamberg (1035)",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 17,
+     "evidence": "Henry relented and the nobles convicted Adalbero"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "fell on his knees at",
+     "category": "participation",
+     "target": "Court of Bamberg (1035)",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 16,
+     "evidence": "fall on his knees in front of the whole court and beg him in tears to reconsider"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "opposed his father at",
+     "category": "participation",
+     "target": "Court of Bamberg (1035)",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 11,
+     "evidence": "Henry stood up against his father and said that he could not recommend a conviction"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "was bound by oath to",
+     "category": "alliance_and_politics",
+     "target": "Adalbero of Carinthia",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 11,
+     "evidence": "since he was bound by oath to support him"
+    },
+    {
+     "source": "Court of Bamberg (1035)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Bamberg",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 9,
+     "evidence": "Konrad called a court in Bamberg in 1035"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "gave Carinthia to",
+     "category": "rule_and_office",
+     "target": "Conrad the Younger",
+     "start_year": 1036,
+     "end_year": 1036,
+     "paragraph": 18,
+     "evidence": "The duchy of Carinthia remained vacant for a year before Konrad gave it to his cousin"
+    },
+    {
+     "source": "Conrad the Younger",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 1036,
+     "end_year": 1039,
+     "paragraph": 18,
+     "evidence": "The duchy of Carinthia remained vacant for a year before Konrad gave it to his cousin"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Conrad the Younger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Konrad gave it to his cousin, Konrad the Younger"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "When Konrad the Younger died the duchy went to Henry III"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "making him duke of all of Southern Germany and King of Burgundy"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "sponsored",
+     "category": "alliance_and_politics",
+     "target": "Boniface of Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "from Florence to Mantua controlled by Boniface of Canossa"
+    },
+    {
+     "source": "Arnulf of Milan",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Aribert of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "As the chronicler Arnulf reported, “ Bishop Aribert came to lord it over all"
+    },
+    {
+     "source": "Valvassores",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of the Valvassores",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 26,
+     "evidence": "another one of the Valvassores had his benefices removed without much justification"
+    },
+    {
+     "source": "Rebellion of the Valvassores",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Aribert of Milan",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 26,
+     "evidence": "attacked the Capitani and the bishop in his palace"
+    },
+    {
+     "source": "Rebellion of the Valvassores",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Capitani",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 26,
+     "evidence": "attacked the Capitani and the bishop in his palace"
+    },
+    {
+     "source": "Rebellion of the Valvassores",
+     "predicate": "broke out in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 26,
+     "evidence": "The Valvassores in Milan also received help from their comrades"
+    },
+    {
+     "source": "Aribert of Milan",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Campo Malo",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 27,
+     "evidence": "the decimation of his army left the battlefield"
+    },
+    {
+     "source": "Valvassores",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Campo Malo",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 27,
+     "evidence": "The two sides met at a place later called Campo Malo"
+    },
+    {
+     "source": "Bishop of Asti",
+     "predicate": "died in",
+     "category": "participation",
+     "target": "Battle of Campo Malo",
+     "start_year": 1035,
+     "end_year": 1036,
+     "paragraph": 27,
+     "evidence": "ended when the bishop of Asti, a mighty warrior fell"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Valvassores",
+     "start_year": 1036,
+     "end_year": 1037,
+     "paragraph": 29,
+     "evidence": "the group he cared about most were the Valvassores"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Italian expedition of Conrad II",
+     "start_year": 1036,
+     "end_year": 1038,
+     "paragraph": 29,
+     "evidence": "Konrad with his customary swiftness collected an army and appeared before Milan in 1036"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "retreated to",
+     "category": "place",
+     "target": "Pavia",
+     "start_year": 1036,
+     "end_year": 1037,
+     "paragraph": 29,
+     "evidence": "Konrad had to retreat to Pavia"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "arrested and deposed",
+     "category": "conflict",
+     "target": "Aribert of Milan",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 30,
+     "evidence": "Konrad had him arrested and handed him over to the patriarch of Aquileia"
+    },
+    {
+     "source": "Patriarchate of Aquileia",
+     "predicate": "released",
+     "category": "alliance_and_politics",
+     "target": "Aribert of Milan",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 34,
+     "evidence": "for the patriarch of Aquileia to release Aribert who returned to Milan in triumph"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "besieged",
+     "category": "participation",
+     "target": "Siege of Milan (1037)",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 34,
+     "evidence": "Konrad brought his army before the walls of Milan"
+    },
+    {
+     "source": "Aribert of Milan",
+     "predicate": "defended the city in",
+     "category": "participation",
+     "target": "Siege of Milan (1037)",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 34,
+     "evidence": "returned to Milan in triumph and began preparing for a siege"
+    },
+    {
+     "source": "Siege of Milan (1037)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Milan",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 32,
+     "evidence": "Konrad now had to besiege Milan, the largest and richest city in Italy"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Constitutio de Feudis",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 35,
+     "evidence": "he issued his famous “Constitutio de Feudis”"
+    },
+    {
+     "source": "Constitutio de Feudis",
+     "predicate": "protected",
+     "category": "rule_and_office",
+     "target": "Valvassores",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 35,
+     "evidence": "This law declares that no vassal can lose his fief except through a decision by a court of his peers"
+    },
+    {
+     "source": "Constitutio de Feudis",
+     "predicate": "was issued during",
+     "category": "other",
+     "target": "Siege of Milan (1037)",
+     "start_year": 1037,
+     "end_year": 1037,
+     "paragraph": 35,
+     "evidence": "In an attempt to break the unified front of defenders"
+    },
+    {
+     "source": "Stefan Weinfurter",
+     "predicate": "judged favourably",
+     "category": "other",
+     "target": "Constitutio de Feudis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "including Stefan Weinfurter make this out as a sensible move"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "reorganised",
+     "category": "rule_and_office",
+     "target": "Southern Italy",
+     "start_year": 1038,
+     "end_year": 1038,
+     "paragraph": 38,
+     "evidence": "he took his forces down to Southern Italy in order to reorganise the Lombard duchies"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "invested",
+     "category": "rule_and_office",
+     "target": "Rainulf of Aversa",
+     "start_year": 1038,
+     "end_year": 1038,
+     "paragraph": 38,
+     "evidence": "Konrad invested the leader of a band of Norman mercenaries with the county of Aversa"
+    },
+    {
+     "source": "Rainulf of Aversa",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Aversa",
+     "start_year": 1038,
+     "end_year": 1038,
+     "paragraph": 38,
+     "evidence": "Konrad invested the leader of a band of Norman mercenaries with the county of Aversa"
+    },
+    {
+     "source": "Rainulf of Aversa",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Normans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the leader of a band of Norman mercenaries"
+    },
+    {
+     "source": "Normans",
+     "predicate": "came to",
+     "category": "place",
+     "target": "Southern Italy",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 39,
+     "evidence": "The Normans had come to southern Italy from around the year 1000"
+    },
+    {
+     "source": "Tancred of Hauteville",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Normans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the Normans in Sicily and the six sons of Tancred of Hauteville"
+    },
+    {
+     "source": "Gunhilda of Denmark",
+     "predicate": "died on",
+     "category": "participation",
+     "target": "Second Italian expedition of Conrad II",
+     "start_year": 1038,
+     "end_year": 1038,
+     "paragraph": 40,
+     "evidence": "Disease struck that killed many, amongst them Gunhilda"
+    },
+    {
+     "source": "King Canute",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gunhilda of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Gunhilda, the daughter of King Canute who had married the heir to the throne, Henry"
+    },
+    {
+     "source": "Gunhilda of Denmark",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": 1036,
+     "end_year": 1038,
+     "paragraph": 40,
+     "evidence": "Gunhilda, the daughter of King Canute who had married the heir to the throne, Henry"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Utrecht",
+     "start_year": 1039,
+     "end_year": 1039,
+     "paragraph": 41,
+     "evidence": "He celebrates Pentecost 1039 in Utrecht"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Konrad had left a well-ordered kingdom to his son and heir, Henry III"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "issued a charter for",
+     "category": "rule_and_office",
+     "target": "Limburg Abbey",
+     "start_year": 1035,
+     "end_year": 1035,
+     "paragraph": 43,
+     "evidence": "In 1035 Konrad issued a charter where the abbot of Limburg had to list"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "issued a charter for",
+     "category": "rule_and_office",
+     "target": "Speyer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Konrad issued a charter for the city of Speyer"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "began",
+     "category": "creation",
+     "target": "Speyer Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "right from the get-go Konrad grants Speyer privileges and supports"
+    },
+    {
+     "source": "Speyer Cathedral",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Speyer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the crowning glory of Salian construction frenzy is undoubtedly the cathedral of Speyer"
+    },
+    {
+     "source": "Speyer Cathedral",
+     "predicate": "was the church of",
+     "category": "church",
+     "target": "Bishopric of Speyer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "it was a poor bishopric, its church old and decrepit"
+    },
+    {
+     "source": "Emperor Conrad II",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Speyer Cathedral",
+     "start_year": 1039,
+     "end_year": 1039,
+     "paragraph": 52,
+     "evidence": "that is where the funeral monument of Konrad was to go"
+    },
+    {
+     "source": "Meinwerk of Paderborn",
+     "predicate": "rebuilt",
+     "category": "creation",
+     "target": "Paderborn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Meinwerk’s privately funded building programme for Paderborn"
+    },
+    {
+     "source": "Meinwerk of Paderborn",
+     "predicate": "had measured",
+     "category": "creation",
+     "target": "Church of the Holy Sepulchre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "to take exact measurements of the Church of the Holy Sepulchre to rebuild it in rainy Paderborn"
+    },
+    {
+     "source": "Meinwerk of Paderborn",
+     "predicate": "was a friend of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "or his friend Meinwerk’s privately funded building programme"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Bamberg Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Henry II’s Dom in Bamberg"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Aachen Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Charlemagne’s imperial chapel in Aachen"
+    },
+    {
+     "source": "Speyer Cathedral",
+     "predicate": "rivalled in size",
+     "category": "other",
+     "target": "Abbey church of Cluny",
+     "start_year": 1101,
+     "end_year": 1101,
+     "paragraph": 53,
+     "evidence": "together with the abbey church of Cluny, the largest building in Europe"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the Babenberger counts of Austria"
+    }
+   ]
+  }
+ ]
+}

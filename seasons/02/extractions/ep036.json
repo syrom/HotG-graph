@@ -1,0 +1,1807 @@
+{
+ "season": 2,
+ "season_title": "The Salians and the Investiture Controversy (1024-1125)",
+ "episode": 36,
+ "title": "Episode 36 - Henry IV is Coming Home",
+ "url": "https://historyofthegermans.com/2021/11/henrycominghome/",
+ "published": "2021-11-02",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who changed his policies and largely pacified Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Pope Gregory VII",
+      "Pope Gregory",
+      "Gregory VII",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Pope freed by the Normans who died in exile, a genius of public relations.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1085,
+       "end_year": 1085
+      },
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Robert Guiscard",
+     "aliases": [
+      "Robert Guiscard, Duke of Apulia",
+      "Robert Guiscard",
+      "Guiscard",
+      "Robert"
+     ],
+     "type": "PERSON",
+     "description": "Greatest of the Norman warlords, whose army sacked Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Henry IV",
+     "aliases": [
+      "coronation on April 1st",
+      "celebrating his coronation in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Four days of ceremonies in five churches.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "I. S. Robinson",
+     "aliases": [
+      "Ian Robinson",
+      "Ian Richardson"
+     ],
+     "type": "PERSON",
+     "description": "Historian quoted on the coronation and the peace with the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor crowned on Christmas Day 800.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 800,
+       "end_year": 800
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo III",
+     "aliases": [
+      "pope Leo"
+     ],
+     "type": "PERSON",
+     "description": "Pope who crowned Charlemagne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 800,
+       "end_year": 800
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "empire’s greatest treasures",
+      "imperial diadem"
+     ],
+     "type": "ARTIFACT",
+     "description": "Treasures carried in the coronation procession.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Holy Lance",
+     "aliases": [
+      "holy lance"
+     ],
+     "type": "ARTIFACT",
+     "description": "Lance of St. Maurice with a nail of the holy cross.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peter’s"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Father who had enforced peace by edict.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1040,
+       "end_year": 1056
+      }
+     ]
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castello di Sant’Angelo"
+     ],
+     "type": "ARTIFACT",
+     "description": "Fortress from which Gregory shouted his bans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "aliases": [
+      "Basileus in Constantinople"
+     ],
+     "type": "PERSON",
+     "description": "Emperor to whom Henry had promised an attack on the Normans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City of at best 50,000 people that could not be held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Aurelian Walls",
+     "aliases": [
+      "Aurelian Walls"
+     ],
+     "type": "ARTIFACT",
+     "description": "Walls too long for the shrunken city.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 200,
+       "end_year": 300
+      },
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Antipope Clement III",
+     "aliases": [
+      "Pope Clement III",
+      "Clement III",
+      "Pope Victor III"
+     ],
+     "type": "PERSON",
+     "description": "Pope of the emperor who retired to Tivoli.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Last emperor who had tried to hold Rome.",
+     "dates": []
+    },
+    {
+     "name": "Corsi family",
+     "aliases": [
+      "Corsi family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that held the Capitol for Gregory.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Capitol",
+     "aliases": [
+      "the Capitol"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress in the hands of Gregory's supporters.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Tivoli",
+     "aliases": [
+      "Tivoli"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of Clement III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Sack of Rome (1084)",
+     "aliases": [
+      "This Sack of Rome",
+      "Sack of Rome"
+     ],
+     "type": "EVENT",
+     "description": "Plundering of the city by the pope's own relief army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Sack of Rome by the Goths",
+     "aliases": [
+      "Sack of Rome by the Goths"
+     ],
+     "type": "EVENT",
+     "description": "More famous sack of late antiquity.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 410,
+       "end_year": 410
+      }
+     ]
+    },
+    {
+     "name": "Sacco di Roma",
+     "aliases": [
+      "Sacco di Roma"
+     ],
+     "type": "EVENT",
+     "description": "Sack by the troops of Charles V.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "emperor Charles V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose troops sacked Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1527,
+       "end_year": 1527
+      }
+     ]
+    },
+    {
+     "name": "Hildebert of Tours",
+     "aliases": [
+      "chronicler Hildebrand of Tours"
+     ],
+     "type": "PERSON",
+     "description": "Writer who saw a desert strewn with ruins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "House of Crescentii",
+     "aliases": [
+      "Crescenti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old Roman clan that lost its power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Counts of Tusculum",
+     "aliases": [
+      "Theophylacts"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old Roman clan that lost its power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Frangipani",
+     "aliases": [
+      "Frangipani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New Roman family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Pierleoni",
+     "aliases": [
+      "Pierleoni"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New Roman family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Colonna",
+     "aliases": [
+      "Colonna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Later leading family of Rome.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [
+      "Orsini"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Later leading family of Rome.",
+     "dates": []
+    },
+    {
+     "name": "Salerno",
+     "aliases": [
+      "Salerno"
+     ],
+     "type": "LOCATION",
+     "description": "Town where Gregory died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Peter Damian",
+     "aliases": [
+      "Peter Damian"
+     ],
+     "type": "PERSON",
+     "description": "Deeper thinker of the reform.",
+     "dates": []
+    },
+    {
+     "name": "Humbert of Silva Candida",
+     "aliases": [
+      "Humbert of Silva Candida"
+     ],
+     "type": "PERSON",
+     "description": "Deeper thinker of the reform.",
+     "dates": []
+    },
+    {
+     "name": "Bruno the Saxon",
+     "aliases": [
+      "Bruno"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler on Gregory's side.",
+     "dates": []
+    },
+    {
+     "name": "Lampert of Hersfeld",
+     "aliases": [
+      "Lambert of Hersfeld"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler on Gregory's side.",
+     "dates": []
+    },
+    {
+     "name": "Book of the Saxon War",
+     "aliases": [
+      "Bruno’s History of the Saxon Wars"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle that counts 15 invasions.",
+     "dates": []
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Odo Cardinal Bishop of Ostia",
+      "Pope Urban II",
+      "Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Papal legate, then a dynamic pope who called the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1095
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1088,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [
+      "First Crusade",
+      "the Crusades"
+     ],
+     "type": "EVENT",
+     "description": "Campaign called ten years after Gregory's death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1095,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "Conrad, son of Henry IV",
+     "aliases": [
+      "his 11-year-old son Konrad",
+      "his own son, Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Son left in Italy as the focus of imperial power.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that was invaded 15 times and then left to itself.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1073,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy partly held by the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Main base of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Swabia",
+     "aliases": [
+      "Frederick of Hohenstaufen"
+     ],
+     "type": "PERSON",
+     "description": "Supporter of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "Imperial Church system"
+     ],
+     "type": "ORGANIZATION",
+     "description": "System in which the emperor now respected elections.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Ministeriales",
+     "aliases": [
+      "ministeriales"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Servants of the king who became aristocrats.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Rheinfelden",
+     "aliases": [
+      "Rudolf von Rheinfelden"
+     ],
+     "type": "PERSON",
+     "description": "Dead leader of the rebellion.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto von Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Dead leader whose loss left a vacuum.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1083,
+       "end_year": 1083
+      }
+     ]
+    },
+    {
+     "name": "Hermann of Salm",
+     "aliases": [
+      "Hermann von Salm"
+     ],
+     "type": "PERSON",
+     "description": "Anti-king without a power base.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Saxon Wars of 1073-1089",
+     "aliases": [
+      "17 years the war lasted"
+     ],
+     "type": "EVENT",
+     "description": "Civil war with a total of 15 invasions.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1073,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Hartwig of Magdeburg",
+     "aliases": [
+      "Hartwig, archbishop of Magdeburg"
+     ],
+     "type": "PERSON",
+     "description": "Rebel leader who became an adviser of the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "Archbishop of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of Hartwig.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Peace with the Saxons (1089)",
+     "aliases": [
+      "a compromise acceptable to all"
+     ],
+     "type": "EVENT",
+     "description": "Compromise that let the Saxons rule themselves.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1089,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "the Saxons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People who professed allegiance in return for self-rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Welf IV of Bavaria",
+     "aliases": [
+      "Welf IV"
+     ],
+     "type": "PERSON",
+     "description": "Former duke in his fortresses.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Berthold II of Zähringen",
+     "aliases": [
+      "Berthold von Zähringen"
+     ],
+     "type": "PERSON",
+     "description": "Lord of fortresses on the upper Rhine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Gebhard of Salzburg",
+     "aliases": [
+      "Gebhard von Salzburg"
+     ],
+     "type": "PERSON",
+     "description": "Revered bishop who lost his diocese.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Altmann of Passau",
+     "aliases": [
+      "Altmann von Passau"
+     ],
+     "type": "PERSON",
+     "description": "Revered bishop who lost his diocese.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Adalbero of Würzburg",
+     "aliases": [
+      "Adalbert of Würzburg"
+     ],
+     "type": "PERSON",
+     "description": "Revered bishop who lost his diocese.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Pope Victor III",
+     "aliases": [
+      "Victor III"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Gregory.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1086,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Peace of God of Henry IV",
+     "aliases": [
+      "Henry IV himself declared a Peace of God"
+     ],
+     "type": "EVENT",
+     "description": "Peace with spiritual instead of secular sanctions.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1085,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Vratislaus II of Bohemia",
+     "aliases": [
+      "Vratislav II, duke of Bohemia",
+      "Vratislav"
+     ],
+     "type": "PERSON",
+     "description": "Most reliable ally, raised to king in person.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that received a personal royal title.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Said to have been made an archbishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1085,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom lost to the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1085
+      }
+     ]
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Country that came gradually back into the fold.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1070,
+       "end_year": 1089
+      }
+     ]
+    },
+    {
+     "name": "Godfrey the Bearded",
+     "aliases": [
+      "Godfrey the Bearded"
+     ],
+     "type": "PERSON",
+     "description": "Old enemy in the west.",
+     "dates": []
+    },
+    {
+     "name": "Agnes of Poitou",
+     "aliases": [
+      "Empress Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Empress who made peace with Flanders and Holland.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey the Hunchback",
+     "aliases": [
+      "Godfrey the Hunchback"
+     ],
+     "type": "PERSON",
+     "description": "Supporter of the king killed by a spear.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1076,
+       "end_year": 1076
+      }
+     ]
+    },
+    {
+     "name": "Lower Lothringia",
+     "aliases": [
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy fought over for 11 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Countess Matilda of Tuscany",
+      "Matilda of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Countess who won back her lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1088
+      }
+     ]
+    },
+    {
+     "name": "Godfrey of Bouillon",
+     "aliases": [
+      "Godfrey of Bouillon"
+     ],
+     "type": "PERSON",
+     "description": "Nephew who won the duchy and will lead the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1076,
+       "end_year": 1099
+      }
+     ]
+    },
+    {
+     "name": "War for Lower Lothringia",
+     "aliases": [
+      "After 11 years of war"
+     ],
+     "type": "EVENT",
+     "description": "War over the inheritance of Godfrey the Hunchback.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1076,
+       "end_year": 1087
+      }
+     ]
+    },
+    {
+     "name": "Battle of Sorbara",
+     "aliases": [
+      "winning a battle against the Northern Italian bishops"
+     ],
+     "type": "EVENT",
+     "description": "Victory that gave Matilda her lands back.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Normans",
+     "aliases": [
+      "the Normans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that brought the new pope into Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1088
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Pope Leo III",
+     "predicate": "crowned",
+     "category": "church",
+     "target": "Emperor Charlemagne",
+     "start_year": 800,
+     "end_year": 800,
+     "paragraph": 7,
+     "evidence": "pope Leo had surprised Charlemagne by putting a crown on his head"
+    },
+    {
+     "source": "I. S. Robinson",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Ian Richardson describes the festivities as follows"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 7,
+     "evidence": "the consecration on March 31st and the coronation on April 1st"
+    },
+    {
+     "source": "Antipope Clement III",
+     "predicate": "crowned the emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 7,
+     "evidence": "followed by the emperor accompanied by the pope and the archbishop of Milan"
+    },
+    {
+     "source": "Imperial coronation of Henry IV",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "St. Peter's Basilica",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 7,
+     "evidence": "He went in procession to St. Peter’s"
+    },
+    {
+     "source": "Holy Lance",
+     "predicate": "was carried at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 7,
+     "evidence": "the double relic of the holy lance of the leader of the Theban legion"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were carried at",
+     "category": "participation",
+     "target": "Imperial coronation of Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 7,
+     "evidence": "He was preceded by the empire’s greatest treasures"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Emperor Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 9,
+     "evidence": "shouted bans of excommunication down on the procession"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "freed",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 11,
+     "evidence": "Robert Guiscard entered Rome and freed Pope Gregory from his refuge"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "took refuge in",
+     "category": "place",
+     "target": "Castel Sant'Angelo",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 11,
+     "evidence": "freed Pope Gregory from his refuge on the Castello di Sant’Angelo"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "promised an attack on the Normans to",
+     "category": "alliance_and_politics",
+     "target": "Alexios I Komnenos",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 10,
+     "evidence": "invading his territory as Henry had promised the Basileus in Constantinople"
+    },
+    {
+     "source": "Corsi family",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Capitol",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 14,
+     "evidence": "the Capitol held by the Corsi family"
+    },
+    {
+     "source": "Corsi family",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 14,
+     "evidence": "the Capitol held by the Corsi family"
+    },
+    {
+     "source": "Antipope Clement III",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "Tivoli",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 16,
+     "evidence": "Pope Clement III retires to Tivoli and Henry leaves for Northern Italy"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "led the army of",
+     "category": "conflict",
+     "target": "Sack of Rome (1084)",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 17,
+     "evidence": "Guiscard’s soldiers began to go from door to door"
+    },
+    {
+     "source": "Normans",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Sack of Rome (1084)",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 17,
+     "evidence": "They flattened a considerable part of the city"
+    },
+    {
+     "source": "Sack of Rome (1084)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 17,
+     "evidence": "They flattened a considerable part of the city"
+    },
+    {
+     "source": "Sack of Rome by the Goths",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 410,
+     "end_year": 410,
+     "paragraph": 17,
+     "evidence": "the more famous Sack of Rome by the Goths"
+    },
+    {
+     "source": "Sacco di Roma",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 17,
+     "evidence": "the Sacco di Roma by the troops of emperor Charles V in 1527"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "commanded the troops of",
+     "category": "conflict",
+     "target": "Sacco di Roma",
+     "start_year": 1527,
+     "end_year": 1527,
+     "paragraph": 17,
+     "evidence": "the Sacco di Roma by the troops of emperor Charles V in 1527"
+    },
+    {
+     "source": "Hildebert of Tours",
+     "predicate": "described the ruins after",
+     "category": "creation",
+     "target": "Sack of Rome (1084)",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 17,
+     "evidence": "described Rome 20 years later as a “desert, strewn with ruins"
+    },
+    {
+     "source": "Sack of Rome (1084)",
+     "predicate": "ended the power of",
+     "category": "other",
+     "target": "House of Crescentii",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 18,
+     "evidence": "the demise of the previously all-powerful clans of the Crescenti and the Theophylacts"
+    },
+    {
+     "source": "Sack of Rome (1084)",
+     "predicate": "ended the power of",
+     "category": "other",
+     "target": "Counts of Tusculum",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 18,
+     "evidence": "the demise of the previously all-powerful clans of the Crescenti and the Theophylacts"
+    },
+    {
+     "source": "Frangipani",
+     "predicate": "replaced in Rome",
+     "category": "rule_and_office",
+     "target": "House of Crescentii",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 18,
+     "evidence": "These new families, the Frangipani and Pierleoni"
+    },
+    {
+     "source": "Pierleoni",
+     "predicate": "replaced in Rome",
+     "category": "rule_and_office",
+     "target": "Counts of Tusculum",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 18,
+     "evidence": "These new families, the Frangipani and Pierleoni"
+    },
+    {
+     "source": "Robert Guiscard",
+     "predicate": "brought to Salerno",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 20,
+     "evidence": "Robert installed him in the town of Salerno"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Salerno",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 20,
+     "evidence": "in 1085 Gregory VII died in Salerno"
+    },
+    {
+     "source": "Bruno the Saxon",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "this was simply a function of their role, like Bruno and Lambert of Hersfeld"
+    },
+    {
+     "source": "Lampert of Hersfeld",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "this was simply a function of their role, like Bruno and Lambert of Hersfeld"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "called",
+     "category": "participation",
+     "target": "First Crusade",
+     "start_year": 1095,
+     "end_year": 1095,
+     "paragraph": 23,
+     "evidence": "will call Christendom to its most ambitious and most ill-fated endeavour"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "left in Italy",
+     "category": "rule_and_office",
+     "target": "Conrad, son of Henry IV",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 24,
+     "evidence": "He placed his 11-year-old son Konrad into the care of the Italian bishops"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Conrad, son of Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "He placed his 11-year-old son Konrad into the care of the Italian bishops"
+    },
+    {
+     "source": "Frederick I of Swabia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1084,
+     "end_year": 1089,
+     "paragraph": 25,
+     "evidence": "and the lands of Frederick of Hohenstaufen"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "had his main base in",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1084,
+     "end_year": 1089,
+     "paragraph": 25,
+     "evidence": "Henry’s main support base is Bavaria, the Rhineland"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "chose bishops with more care for the",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": 1085,
+     "end_year": 1089,
+     "paragraph": 27,
+     "evidence": "he would be very careful with the appointment of bishops"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "relied on",
+     "category": "rule_and_office",
+     "target": "Ministeriales",
+     "start_year": 1085,
+     "end_year": 1089,
+     "paragraph": 29,
+     "evidence": "Henry still relied on his ministeriales"
+    },
+    {
+     "source": "Hermann of Salm",
+     "predicate": "was anti-king against",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1084,
+     "end_year": 1088,
+     "paragraph": 30,
+     "evidence": "The new anti-king, Hermann von Salm never really managed to get a foothold"
+    },
+    {
+     "source": "Bruno the Saxon",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Book of the Saxon War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Bruno’s History of the Saxon Wars counts a total of 15 invasions"
+    },
+    {
+     "source": "Book of the Saxon War",
+     "predicate": "is about",
+     "category": "creation",
+     "target": "Saxon Wars of 1073-1089",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Bruno’s History of the Saxon Wars counts a total of 15 invasions"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "invaded",
+     "category": "conflict",
+     "target": "Duchy of Saxony",
+     "start_year": 1084,
+     "end_year": 1089,
+     "paragraph": 32,
+     "evidence": "invaded Saxony on multiple occasions"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Peace with the Saxons (1089)",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 33,
+     "evidence": "He promised not to go back to Saxony, neither in peace nor in war"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Peace with the Saxons (1089)",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 33,
+     "evidence": "allowed the Saxons to rule themselves as they liked"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 33,
+     "evidence": "as a member of his court and his inner circle of advisers"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 1089,
+     "end_year": 1089,
+     "paragraph": 33,
+     "evidence": "He embraced Hartwig, archbishop of Magdeburg"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Saxon Wars of 1073-1089",
+     "start_year": null,
+     "end_year": 1089,
+     "paragraph": 33,
+     "evidence": "one of the leaders of the Saxon rebellion since the very beginning"
+    },
+    {
+     "source": "Welf IV of Bavaria",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1084,
+     "end_year": 1089,
+     "paragraph": 34,
+     "evidence": "the other main opposition group around Welf IV"
+    },
+    {
+     "source": "Berthold II of Zähringen",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": 1084,
+     "end_year": 1089,
+     "paragraph": 34,
+     "evidence": "the other main opposition group around Welf IV"
+    },
+    {
+     "source": "Gebhard of Salzburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Welf IV of Bavaria",
+     "start_year": 1085,
+     "end_year": 1088,
+     "paragraph": 34,
+     "evidence": "including Gebhard von Salzburg, Altmann von Passau and Adalbert of Würzburg"
+    },
+    {
+     "source": "Altmann of Passau",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Welf IV of Bavaria",
+     "start_year": 1085,
+     "end_year": 1089,
+     "paragraph": 34,
+     "evidence": "including Gebhard von Salzburg, Altmann von Passau and Adalbert of Würzburg"
+    },
+    {
+     "source": "Adalbero of Würzburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Welf IV of Bavaria",
+     "start_year": 1085,
+     "end_year": 1089,
+     "paragraph": 34,
+     "evidence": "including Gebhard von Salzburg, Altmann von Passau and Adalbert of Würzburg"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "served as legate of",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": 1084,
+     "end_year": 1085,
+     "paragraph": 34,
+     "evidence": "the Gregorian papal legate, Odo Cardinal Bishop of Ostia"
+    },
+    {
+     "source": "Pope Victor III",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": 1086,
+     "end_year": 1086,
+     "paragraph": 35,
+     "evidence": "recognise Gregory’s successor, Victor III as the true pope"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Peace of God of Henry IV",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 39,
+     "evidence": "Henry IV himself declared a Peace of God, together with his bishops"
+    },
+    {
+     "source": "Vratislaus II of Bohemia",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": 1075,
+     "end_year": 1085,
+     "paragraph": 40,
+     "evidence": "had been one of the most reliable of Henry’s allies all the way since 1075"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "raised to king",
+     "category": "rule_and_office",
+     "target": "Vratislaus II of Bohemia",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 40,
+     "evidence": "he raised him to be King of Bohemia"
+    },
+    {
+     "source": "Vratislaus II of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Bohemia",
+     "start_year": 1075,
+     "end_year": 1085,
+     "paragraph": 40,
+     "evidence": "Vratislav II, duke of Bohemia had been one of the most reliable"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "is said to have made an archbishopric of",
+     "category": "church",
+     "target": "Prague",
+     "start_year": 1085,
+     "end_year": 1085,
+     "paragraph": 40,
+     "evidence": "he had Prague raised to be an archbishopric directly reporting to Rome"
+    },
+    {
+     "source": "Godfrey the Hunchback",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Godfrey the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "When Godfrey the Bearded’s son, Godfrey the Hunchback, became duke"
+    },
+    {
+     "source": "Godfrey the Hunchback",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Lower Lothringia",
+     "start_year": 1069,
+     "end_year": 1076,
+     "paragraph": 42,
+     "evidence": "Godfrey the Hunchback, became duke of Lower Lothringia"
+    },
+    {
+     "source": "Godfrey the Hunchback",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": 1076,
+     "paragraph": 42,
+     "evidence": "Godfrey the Hunchback had been one of Henry’s great supporters"
+    },
+    {
+     "source": "Godfrey the Hunchback",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he had been married to none other than the great Countess Matilda of Tuscany"
+    },
+    {
+     "source": "Godfrey of Bouillon",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Godfrey the Hunchback",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Godfrey had appointed his nephew, also Godfrey to be his successor"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "appointed as duke of Lower Lothringia",
+     "category": "rule_and_office",
+     "target": "Conrad, son of Henry IV",
+     "start_year": 1076,
+     "end_year": 1076,
+     "paragraph": 42,
+     "evidence": "Henry IV disagreed and appointed his own son, Konrad to be duke"
+    },
+    {
+     "source": "Conrad, son of Henry IV",
+     "predicate": "was a claimant in",
+     "category": "participation",
+     "target": "War for Lower Lothringia",
+     "start_year": 1076,
+     "end_year": 1087,
+     "paragraph": 42,
+     "evidence": "appointed his own son, Konrad to be duke"
+    },
+    {
+     "source": "Godfrey of Bouillon",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "War for Lower Lothringia",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 42,
+     "evidence": "After 11 years of war Godfrey ultimately won the conflict"
+    },
+    {
+     "source": "Godfrey of Bouillon",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Lower Lothringia",
+     "start_year": 1087,
+     "end_year": 1087,
+     "paragraph": 42,
+     "evidence": "was appointed duke of Lower Lothringia"
+    },
+    {
+     "source": "Godfrey of Bouillon",
+     "predicate": "led",
+     "category": "participation",
+     "target": "First Crusade",
+     "start_year": 1096,
+     "end_year": 1099,
+     "paragraph": 42,
+     "evidence": "will rise to prominence as the leader of the First Crusade"
+    },
+    {
+     "source": "Matilda of Tuscany",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sorbara",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 43,
+     "evidence": "had regained her lands after winning a battle against the Northern Italian bishops"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "was opposed by",
+     "category": "church",
+     "target": "Antipope Clement III",
+     "start_year": 1088,
+     "end_year": 1089,
+     "paragraph": 43,
+     "evidence": "access to at least parts of the city of Rome with others held by Clement III"
+    },
+    {
+     "source": "Normans",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Urban II",
+     "start_year": 1088,
+     "end_year": 1088,
+     "paragraph": 43,
+     "evidence": "The Normans had provided the new pope with access to at least parts of the city"
+    }
+   ]
+  }
+ ]
+}
