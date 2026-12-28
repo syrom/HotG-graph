@@ -2,15 +2,22 @@
 
 A browsable knowledge graph of the [History of the Germans](https://historyofthegermans.com) podcast by Dirk Hoffmann-Becking. It turns episode transcripts into people, organizations, places, events and artifacts, and the relations between them. Every relation carries a short quote from the episode it came from.
 
-Each season is its own graph, because each covers a fairly closed period or subject. Season 8, "From the Interregnum to the Golden Bull (1250-1356)", is done: episodes 138 to 163, 960 entities and 2,125 relations.
+Each season is its own graph, because each covers a fairly closed period or subject. Two seasons are done:
+
+| Season | Episodes | Entities | Relations |
+|---|---|---|---|
+| 8, "From the Interregnum to the Golden Bull (1250-1356)" | 138 to 163 | 960 | 2,125 |
+| 9, "The Council of Constance and the Hussite Revolt (1356-1437)" | 164 to 184 | 859 | 1,613 |
+
+The two were extracted in different ways, so their counts are not directly comparable. See [Known limits](#known-limits).
 
 ## Results
 
-| File in `seasons/08/` | Content |
+| File in `seasons/08/` and `seasons/09/` | Content |
 |---|---|
-| `hotg-season-08.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
-| `hotg-season-08.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
-| `hotg-season-08.png` | Printable overview of the best-connected entities (matplotlib) |
+| `hotg-season-NN.html` | Interactive viewer in one file. Open it in any browser, no server needed. |
+| `hotg-season-NN.json` | The graph in [JSON Graph Format v2](https://jsongraphformat.info), described in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) |
+| `hotg-season-NN.png` | Printable overview of the best-connected entities (matplotlib) |
 
 In the viewer you can:
 
@@ -25,14 +32,24 @@ A season needs two links: its first and its last episode.
 
 ```bash
 python -m hotg_graph.new_season --first URL_OF_FIRST_EPISODE --last URL_OF_LAST_EPISODE
-python -m hotg_graph.pipeline --season 9 --no-profile
+python -m hotg_graph.pipeline --season 10 --no-profile
 ```
 
-The first command reads the season number and title from the website and writes `seasons/09/season.json`. Edit that file to change the source. The second builds the graph and needs model access (see below).
+The first command reads the season number and title from the website and writes, for season 10, `seasons/10/season.json`. Edit that file to change the source. The second builds the graph and needs model access (see below).
 
-Then check the merged names in `seasons/09/registry.json`, put corrections in `seasons/09/overrides.json`, and run the pipeline again with `--from resolve`.
+Then check the merged names in the folder's `registry.json`, put corrections in its `overrides.json`, and run the pipeline again with `--from resolve`.
 
-Season 8 is the only complete run. Reading the transcripts has also been tried with season 9, but no model step has.
+### Without model access
+
+Season 9 was built without the paid model steps, apart from one section of episode 164. Someone reads the transcripts and writes notes in `seasons/NN/notes/`, one line per fact. The format is described at the top of `src/hotg_graph/notes.py`. Set `"name_merging": "manual"` in `season.json`, then:
+
+```bash
+python -m hotg_graph.pipeline --season 9 --only corpus
+python -m hotg_graph.notes --season 9
+python -m hotg_graph.pipeline --season 9 --from resolve --no-profile
+```
+
+The notes step rejects an episode if a quote is not in its transcript. Different names for the same entity must then be joined in `overrides.json`.
 
 ### What a season folder holds
 
@@ -41,7 +58,8 @@ Season 8 is the only complete run. Reading the transcripts has also been tried w
 | `season.json` | Input: number, title, subject for the prompts, first and last link |
 | `overrides.json` | Hand corrections |
 | `gold.json` | Optional test set; without it the quality check is skipped |
-| `extractions/` | Model output per episode |
+| `notes/` | Optional reading notes, used instead of the model |
+| `extractions/` | Extracted facts per episode, from the model or the notes |
 | `registry.json` | Merged names with stable ids |
 | `hotg-season-NN.*` | Results |
 | `evaluation.json`, `stats.json` | Quality and counts |
@@ -71,13 +89,14 @@ The steps follow the [Claude Cookbook knowledge graph guide](https://github.com/
 |---|---|---|---|
 | corpus | `corpus.py` | Lists the season's episodes, reads the number from each page header, stores the text | no |
 | extract | `extract.py` | Extracts typed entities, relations, years and quotes per section | yes, for episodes without a stored result |
-| resolve | `resolve.py` | Merges name variants, then applies `overrides.json` | only for names not merged before |
+| notes | `notes.py` | Replaces extract: turns reading notes into the same records and checks every quote (run separately) | no |
+| resolve | `resolve.py` | Merges name variants, then applies `overrides.json` | only for names not merged before, never with `"name_merging": "manual"` |
 | build | `build.py` | Checks quotes, consolidates dates and episode lists, builds the networkx graph (runs as part of profile and export) | no |
 | profile | `profile.py` | Writes one summary per entity (optional, not yet run) | yes |
 | evaluate | `evaluate.py` | Compares sections with `gold.json` | no |
 | export | `export.py` | Writes the JSON, the PNG and the viewer | no |
 
-Model calls need `ANTHROPIC_API_KEY`. Season 8 can be rebuilt without it, because its extracted data is stored here:
+Model calls need `ANTHROPIC_API_KEY`. Seasons 8 and 9 can be rebuilt without it, because their extracted data is stored here:
 
 ```bash
 python -m hotg_graph.pipeline --season 8 --no-profile
@@ -85,12 +104,20 @@ python -m hotg_graph.pipeline --season 8 --no-profile
 
 ## Known limits
 
-These figures are for season 8.
+### Season 8
 
 - Some relations are missing. In the two test sections, the graph found 68% and 56% of the expected relations. Entities scored F1 0.85 and 0.91.
 - An AI assistant labelled that test set and hand-checked the merges. No historian has reviewed either.
 - Dates come only from the transcripts. 423 entries have no year, and only 7 people have both birth and death years.
 - 97 entries have no relation. The viewer hides them by default, but search finds them.
+
+### Season 9
+
+- Perplexity Computer read the transcripts and merged the names. There is no test set, so the number of missing relations is unknown. Season 8's scores do not apply.
+- No historian has reviewed it.
+- 340 entries have no year. 8 people have both birth and death years.
+- 30 entries have no relation.
+- Clear slips in the podcast, such as a wrong pope number, were corrected. [docs/DECISIONS.md](docs/DECISIONS.md) lists them.
 
 [docs/DECISIONS.md](docs/DECISIONS.md) explains the main choices.
 

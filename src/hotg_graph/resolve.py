@@ -2,7 +2,8 @@
 
 Each season has its own registry.json. It persists between runs, so ids stay stable
 and only new names cost a model call. Hand corrections live in the season's
-overrides.json and always win.
+overrides.json and always win. With "name_merging": "manual" in season.json no model
+is called: only identical names are joined, and overrides.json does the rest.
 """
 import re
 import unicodedata
@@ -105,7 +106,10 @@ def run(season):
     jobs = [(t, PROMPT.format(etype=t, subject=season.config.get("subject", "German history"), items="\n".join(
         f"{i}. {x['label']}{x['eps']}: {x['desc']}" for i, x in enumerate(xs))))
         for t, xs in items.items() if any(x["id"] is None for x in xs)]
-    res = llm.run_jobs("resolve", jobs, llm.SYNTHESIS_MODEL, ResolvedClusters, season.logs, max_tokens=32000)
+    if season.config.get("name_merging") == "manual":
+        res = {}
+    else:
+        res = llm.run_jobs("resolve", jobs, llm.SYNTHESIS_MODEL, ResolvedClusters, season.logs, max_tokens=32000)
 
     entities = []
     for t, xs in items.items():

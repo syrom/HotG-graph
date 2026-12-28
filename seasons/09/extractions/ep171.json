@@ -1,0 +1,1542 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 171,
+ "title": "Episode 171 – Cleaning House",
+ "url": "https://historyofthegermans.com/2024/11/constance/",
+ "published": "2024-11-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Pope John XXIII",
+     "aliases": [
+      "John XXIII",
+      "Baldassarre Cossa",
+      "Baldassare Cossa",
+      "Cossa"
+     ],
+     "type": "PERSON",
+     "description": "Pisan pope from Procida who called the Council of Constance, fled in 1415, was deposed, imprisoned at Mannheim and died in Florence in 1419.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1413,
+       "end_year": 1419
+      },
+      {
+       "kind": "death",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Klösterle",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hamlet on the Arlberg where the pope's carriage is said to have overturned.",
+     "dates": []
+    },
+    {
+     "name": "Arlberg",
+     "aliases": [
+      "Arlberg pass"
+     ],
+     "type": "LOCATION",
+     "description": "Alpine pass crossed by John XXIII in October 1414.",
+     "dates": []
+    },
+    {
+     "name": "Bludenz",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City seen by the pope on his way to Constance.",
+     "dates": []
+    },
+    {
+     "name": "Constance",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Free imperial city of 6,000 to 8,000 inhabitants that hosted the church council.",
+     "dates": []
+    },
+    {
+     "name": "Mannheim",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of the customs tower where the deposed pope was held for four years.",
+     "dates": []
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Baldassare Cossa died and is buried in the Baptistery.",
+     "dates": []
+    },
+    {
+     "name": "Tomb of John XXIII",
+     "aliases": [
+      "magnificent monument in the Baptistery of Florence"
+     ],
+     "type": "ARTIFACT",
+     "description": "Monument in the Baptistery of Florence by Donatello and Michelozzo, paid for by Florentine bankers.",
+     "dates": []
+    },
+    {
+     "name": "House of Medici",
+     "aliases": [
+      "Medici family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Florentine banking family that helped to pay for the tomb of John XXIII.",
+     "dates": []
+    },
+    {
+     "name": "Procida",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island near Naples where Baldassare Cossa was born.",
+     "dates": []
+    },
+    {
+     "name": "Council of Pisa",
+     "aliases": [
+      "in Pisa in 1409"
+     ],
+     "type": "EVENT",
+     "description": "Council of 1409 that deposed two popes, elected Alexander V and demanded a further council on reform.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory XII",
+     "aliases": [
+      "Gregory XII"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope who had a council called in his own name at Constance and then resigned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Pope Benedict XIII",
+     "aliases": [
+      "Benedict XIII"
+     ],
+     "type": "PERSON",
+     "description": "Stubborn Avignon pope living in Aragon, who refused Sigismund at Perpignan and ended his days at Peniscola.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander V",
+     "aliases": [
+      "Alexander V"
+     ],
+     "type": "PERSON",
+     "description": "Pisan pope who swore to call another council and died days after a lunch at Cossa's house.",
+     "dates": []
+    },
+    {
+     "name": "Ladislaus of Naples",
+     "aliases": [
+      "King Ladislaus of Naples",
+      "Ladislaus"
+     ],
+     "type": "PERSON",
+     "description": "King who kept sacking Rome and had the brothers of John XXIII hanged as pirates.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Neighbour of the papal lands.",
+     "dates": []
+    },
+    {
+     "name": "Charles III of Naples",
+     "aliases": [
+      "Charles the Short"
+     ],
+     "type": "PERSON",
+     "description": "Father of Ladislaus.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "eternal city"
+     ],
+     "type": "LOCATION",
+     "description": "City the pope could hold only for brief periods.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans and of Hungary, who brought the council to Constance and pursued the fleeing pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Royal election of Sigismund",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Double election of Sigismund and Jobst, repeated for Sigismund after Jobst died in 1411.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "Hated half-brother of Sigismund, who lived to see his election.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "house of Luxemburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Still the richest of the families eligible for the throne.",
+     "dates": []
+    },
+    {
+     "name": "Jobst of Moravia",
+     "aliases": [
+      "Jobst"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Moravia and rival candidate for the crown, who died in 1411.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Moravia",
+     "aliases": [
+      "Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate of Jobst.",
+     "dates": []
+    },
+    {
+     "name": "County Palatine of the Rhine",
+     "aliases": [
+      "Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Principality that kept its allegiance to Gregory XII.",
+     "dates": []
+    },
+    {
+     "name": "Baden",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Principality that kept its allegiance to Gregory XII.",
+     "dates": []
+    },
+    {
+     "name": "Meeting at Lodi",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Talks between Sigismund and John XXIII in December 1413 that settled on Constance as the venue.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1413,
+       "end_year": 1413
+      }
+     ]
+    },
+    {
+     "name": "Lodi",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in northern Italy where king and pope met.",
+     "dates": []
+    },
+    {
+     "name": "Ulrich Richental",
+     "aliases": [
+      "Richental"
+     ],
+     "type": "PERSON",
+     "description": "Citizen of Constance and chronicler of the council, who wrote in German.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Chronicle of the Council of Constance",
+     "aliases": [
+      "very detailed account of the council"
+     ],
+     "type": "ARTIFACT",
+     "description": "Main source for the council, written by Ulrich Richental in his native dialect.",
+     "dates": []
+    },
+    {
+     "name": "Duke of Teck",
+     "aliases": [
+      "duke of Teck"
+     ],
+     "type": "PERSON",
+     "description": "Member of Sigismund's entourage in Richental's story of the choice of Constance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1413,
+       "end_year": 1413
+      }
+     ]
+    },
+    {
+     "name": "Count of Nellenburg",
+     "aliases": [
+      "count of Nellenburg"
+     ],
+     "type": "PERSON",
+     "description": "Count who suggested Constance in Richental's story.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1413,
+       "end_year": 1413
+      }
+     ]
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "General church council that began in 1414 and removed three popes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Leonardo Bruni",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Humanist in the papal delegation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Poggio Bracciolini",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Humanist in the papal delegation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Sigismund at Aachen",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation as king of the Romans on 8 November 1414.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Coronation city.",
+     "dates": []
+    },
+    {
+     "name": "Constance Cathedral",
+     "aliases": [
+      "Münster"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral where the pope waited with Midnight Mass for Sigismund and the grand debates took place.",
+     "dates": []
+    },
+    {
+     "name": "Midnight Mass of Constance 1414",
+     "aliases": [
+      "Midnight Mass"
+     ],
+     "type": "EVENT",
+     "description": "Christmas mass at which Sigismund read the gospel wearing his crown.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Überlingen",
+     "aliases": [
+      "Űberlingen"
+     ],
+     "type": "LOCATION",
+     "description": "Town on the lake from which Sigismund crossed to Constance.",
+     "dates": []
+    },
+    {
+     "name": "Guillaume Fillastre",
+     "aliases": [
+      "cardinal Fillastre",
+      "Fillastre"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal whose treatise of January 1415 called on all three popes to resign.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1414,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Nations of the Council of Constance",
+     "aliases": [
+      "conciliar nations",
+      "nations"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Five voting groups of the council, Italian, French, German, English and Iberian.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "college of cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body reduced to a single vote at the council.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "aliases": [
+      "Aragon"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that wanted its own nation and long supported Benedict XIII.",
+     "dates": []
+    },
+    {
+     "name": "Resignation of John XXIII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Declaration of February 1415, soon revoked.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Flight of John XXIII",
+     "aliases": [
+      "spectacular flight of the pope"
+     ],
+     "type": "EVENT",
+     "description": "Escape of the pope from Constance disguised as a groom.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Frederick IV of Austria",
+     "aliases": [
+      "Frederick of Habsburg",
+      "duke Frederick of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Austria who sheltered the fleeing pope and was put under the imperial ban.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of Duke Frederick.",
+     "dates": []
+    },
+    {
+     "name": "Schaffhausen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Habsburg town to which the pope fled.",
+     "dates": []
+    },
+    {
+     "name": "Laufenburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town on the Rhine where the pope issued a bull dissolving the council.",
+     "dates": []
+    },
+    {
+     "name": "Haec Sancta",
+     "aliases": [
+      "decree Haec Sancta"
+     ],
+     "type": "ARTIFACT",
+     "description": "Decree stating that everyone, even the pope, must obey the council.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Radolfzell",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place near which the pope was caught.",
+     "dates": []
+    },
+    {
+     "name": "Trial of John XXIII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Proceedings that stripped the pope of all church offices.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Pope Martin V",
+     "aliases": [
+      "Martin V"
+     ],
+     "type": "PERSON",
+     "description": "New pope who made Cossa a bishop and cardinal again in 1419.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "Donatello",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Renaissance master who worked on the tomb.",
+     "dates": []
+    },
+    {
+     "name": "Michelozzo",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Renaissance master who worked on the tomb.",
+     "dates": []
+    },
+    {
+     "name": "Recanati",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in the Marche with the memorial of Gregory XII.",
+     "dates": []
+    },
+    {
+     "name": "Alfonso V of Aragon",
+     "aliases": [
+      "king Alfonso V",
+      "King Alfonso V of Aragon"
+     ],
+     "type": "PERSON",
+     "description": "Last ally of Benedict XIII, who submitted to the council in December 1416.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1416
+      }
+     ]
+    },
+    {
+     "name": "Meeting of Perpignan",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Failed talks between Sigismund and Benedict XIII.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Perpignan",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place where Sigismund met Benedict XIII.",
+     "dates": []
+    },
+    {
+     "name": "Peniscola",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle by the sea where Benedict XIII spent his last eight years.",
+     "dates": []
+    },
+    {
+     "name": "Clement VIII (antipope)",
+     "aliases": [
+      "Clement VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope elected by the followers of Benedict XIII, who resigned in 1429.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1429,
+       "end_year": 1429
+      }
+     ]
+    },
+    {
+     "name": "Pope Calixtus III",
+     "aliases": [
+      "Alfonso de Borgia",
+      "Calixtus III"
+     ],
+     "type": "PERSON",
+     "description": "Aragonese bishop who ended the last remnant of the schism and later became pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1429,
+       "end_year": 1429
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander VI",
+     "aliases": [
+      "Roderigo Borgia",
+      "Alexander VI"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Calixtus III and the most notorious Renaissance pope.",
+     "dates": []
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "Schism",
+      "the schism"
+     ],
+     "type": "EVENT",
+     "description": "Split of the church ended by the removal of three popes.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Pope John XXIII",
+     "predicate": "travelled with",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 7,
+     "evidence": "the pope John XXIII is travelling across the Alps to go to a general church council in Constance"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "called",
+     "category": "church",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 9,
+     "evidence": "So the reason he did still call a church council had to do with one of the provisions"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "crossed",
+     "category": "place",
+     "target": "Arlberg",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 1,
+     "evidence": "a most unusual procession appeared near the village of Klösterle on the Arlberg pass"
+    },
+    {
+     "source": "Klösterle",
+     "predicate": "lay on",
+     "category": "place",
+     "target": "Arlberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "a most unusual procession appeared near the village of Klösterle on the Arlberg pass"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "was born on",
+     "category": "place",
+     "target": "Procida",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "born on the sundrenched island of Procida near Naples"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Mannheim",
+     "start_year": 1415,
+     "end_year": 1419,
+     "paragraph": 62,
+     "evidence": "The next four years he spent as a prisoner of the count Palatinate in a customs tower at Mannheim"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Florence",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 62,
+     "evidence": "He died shortly afterwards in Florence"
+    },
+    {
+     "source": "Tomb of John XXIII",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Florence",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "a magnificent monument in the Baptistery of Florence"
+    },
+    {
+     "source": "House of Medici",
+     "predicate": "paid for",
+     "category": "creation",
+     "target": "Tomb of John XXIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Florentine bankers including the Medici family"
+    },
+    {
+     "source": "Donatello",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Tomb of John XXIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "created by the renaissance masters Donatello and Michelozzo"
+    },
+    {
+     "source": "Michelozzo",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Tomb of John XXIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "created by the renaissance masters Donatello and Michelozzo"
+    },
+    {
+     "source": "Tomb of John XXIII",
+     "predicate": "commemorates",
+     "category": "other",
+     "target": "Pope John XXIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "His memorial in the great Baptistery is a spectacular piece"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Pope Gregory XII",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 8,
+     "evidence": "come together in Pisa in 1409 and had deposed the two competing contenders, Gregory XII and Benedict XIII"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 8,
+     "evidence": "come together in Pisa in 1409 and had deposed the two competing contenders, Gregory XII and Benedict XIII"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Alexander V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "canonically elected as the successor of Alexander V"
+    },
+    {
+     "source": "Ladislaus of Naples",
+     "predicate": "repeatedly sacked",
+     "category": "conflict",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "kept conquering papal lands and sacking Rome on regular intervals"
+    },
+    {
+     "source": "Ladislaus of Naples",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "His neighbour, King Ladislaus of Naples"
+    },
+    {
+     "source": "Charles III of Naples",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ladislaus of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "a claim on the crown of Hungary from his father Charles the Short"
+    },
+    {
+     "source": "Ladislaus of Naples",
+     "predicate": "had two brothers hanged of",
+     "category": "conflict",
+     "target": "Pope John XXIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "ever since Ladislaus had his two brothers hanged as pirates"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Royal election of Sigismund",
+     "start_year": 1411,
+     "end_year": 1411,
+     "paragraph": 16,
+     "evidence": "Sigismund had the election repeated and was confirmed by all"
+    },
+    {
+     "source": "Jobst of Moravia",
+     "predicate": "was the rival candidate at",
+     "category": "participation",
+     "target": "Royal election of Sigismund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two Luxemburgs put their hat in the ring, Sigismund, king of Hungary and Jobst, margrave of Moravia"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Sigismund, king of Hungary and Jobst, margrave of Moravia"
+    },
+    {
+     "source": "Jobst of Moravia",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Moravia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Sigismund, king of Hungary and Jobst, margrave of Moravia"
+    },
+    {
+     "source": "Jobst of Moravia",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two Luxemburgs put their hat in the ring"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "his hated half-brother Wenceslaus was still around to see it happening"
+    },
+    {
+     "source": "County Palatine of the Rhine",
+     "predicate": "remained loyal to",
+     "category": "church",
+     "target": "Pope Gregory XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the Palatinate and Baden for instance kept their allegiance to the deposed pope Gregory XII"
+    },
+    {
+     "source": "Baden",
+     "predicate": "remained loyal to",
+     "category": "church",
+     "target": "Pope Gregory XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the Palatinate and Baden for instance kept their allegiance to the deposed pope Gregory XII"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting at Lodi",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 18,
+     "evidence": "Sigismund pops up in Lodi in Northern Italy in December 1413"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting at Lodi",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 18,
+     "evidence": "to discuss the long overdue church council with the pope"
+    },
+    {
+     "source": "Meeting at Lodi",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lodi",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 18,
+     "evidence": "Sigismund pops up in Lodi in Northern Italy in December 1413"
+    },
+    {
+     "source": "Meeting at Lodi",
+     "predicate": "led to",
+     "category": "church",
+     "target": "Council of Constance",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 28,
+     "evidence": "That is how that went down – Richental told us so"
+    },
+    {
+     "source": "Duke of Teck",
+     "predicate": "advised Sigismund at",
+     "category": "participation",
+     "target": "Meeting at Lodi",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 25,
+     "evidence": "Sigismund then turns to one of his entourage, the duke of Teck"
+    },
+    {
+     "source": "Count of Nellenburg",
+     "predicate": "proposed the venue at",
+     "category": "participation",
+     "target": "Meeting at Lodi",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 25,
+     "evidence": "At which point a count of Nellenburg intervenes"
+    },
+    {
+     "source": "Ulrich Richental",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Chronicle of the Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "he wrote a very detailed account of the council"
+    },
+    {
+     "source": "Ulrich Richental",
+     "predicate": "was a citizen of",
+     "category": "place",
+     "target": "Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "He was a citizen of Constance"
+    },
+    {
+     "source": "Chronicle of the Council of Constance",
+     "predicate": "describes",
+     "category": "other",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "a very detailed account of the council that – despite some biases – is still the #1 source"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Constance",
+     "start_year": 1414,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "John XXIII and his entourage of 600 entered the city of Constance under a golden baldachin"
+    },
+    {
+     "source": "Leonardo Bruni",
+     "predicate": "came with the papal delegation to",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 31,
+     "evidence": "which included humanists like Leonardo Bruni and Poggio Bracciolini"
+    },
+    {
+     "source": "Poggio Bracciolini",
+     "predicate": "came with the papal delegation to",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 31,
+     "evidence": "which included humanists like Leonardo Bruni and Poggio Bracciolini"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Sigismund at Aachen",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 35,
+     "evidence": "on November 8, 1414 he was crowned in Aachen"
+    },
+    {
+     "source": "Coronation of Sigismund at Aachen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 35,
+     "evidence": "on November 8, 1414 he was crowned in Aachen"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "crossed the lake from",
+     "category": "place",
+     "target": "Überlingen",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 35,
+     "evidence": "he arrived in Űberlingen at midnight on the 24th of December"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "read the gospel at",
+     "category": "participation",
+     "target": "Midnight Mass of Constance 1414",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 36,
+     "evidence": "he let him read the gospel according to Luke"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "held back the service at",
+     "category": "participation",
+     "target": "Midnight Mass of Constance 1414",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 36,
+     "evidence": "John XXIII had halted Midnight Mass for the emperor"
+    },
+    {
+     "source": "Midnight Mass of Constance 1414",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Constance Cathedral",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 36,
+     "evidence": "they dashed across the square to the cathedral"
+    },
+    {
+     "source": "Constance Cathedral",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "The grand debates take place in the Münster, the cathedral"
+    },
+    {
+     "source": "Nations of the Council of Constance",
+     "predicate": "voted at",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Each of the five nation was to have one vote, as would the college of cardinals"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "was given one vote at",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Each of the five nation was to have one vote, as would the college of cardinals"
+    },
+    {
+     "source": "Kingdom of Aragon",
+     "predicate": "asked for a separate vote among",
+     "category": "conflict",
+     "target": "Nations of the Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Aragon wanted to be its own nation"
+    },
+    {
+     "source": "Guillaume Fillastre",
+     "predicate": "demanded the resignation of",
+     "category": "conflict",
+     "target": "Pope John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 45,
+     "evidence": "He issued a treatise stating that all three popes should resign"
+    },
+    {
+     "source": "Guillaume Fillastre",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 45,
+     "evidence": "in January 1415, two months into the debates he had had enough"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "introduced voting by",
+     "category": "rule_and_office",
+     "target": "Nations of the Council of Constance",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 50,
+     "evidence": "introduce a change in the voting process"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Resignation of John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 52,
+     "evidence": "Pope John XXIII declared his resignation"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Flight of John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 54,
+     "evidence": "The pope escaped. Disguised as a groom and sitting on"
+    },
+    {
+     "source": "Frederick IV of Austria",
+     "predicate": "helped with",
+     "category": "participation",
+     "target": "Flight of John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 55,
+     "evidence": "Frederick promised to help and protect him should the worst happen"
+    },
+    {
+     "source": "Frederick IV of Austria",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "With Frederick of Habsburg, the duke of Austria"
+    },
+    {
+     "source": "Flight of John XXIII",
+     "predicate": "led first to",
+     "category": "place",
+     "target": "Schaffhausen",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 55,
+     "evidence": "it was to neighbouring Schaffhausen, one of the duke’s possessions"
+    },
+    {
+     "source": "Frederick IV of Austria",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Schaffhausen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "it was to neighbouring Schaffhausen, one of the duke’s possessions"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "put under the imperial ban",
+     "category": "conflict",
+     "target": "Frederick IV of Austria",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 56,
+     "evidence": "They put duke Frederick of Austria in the imperial ban"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "dissolved the council in a bull issued at",
+     "category": "place",
+     "target": "Laufenburg",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 57,
+     "evidence": "before he left Laufenburg, he issued a papal bull revoking his resignation and dissolving the council"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Haec Sancta",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 59,
+     "evidence": "The council agreed the decree Haec Sancta"
+    },
+    {
+     "source": "Haec Sancta",
+     "predicate": "was directed against",
+     "category": "church",
+     "target": "Pope John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 61,
+     "evidence": "It banned the pope from dissolving the council"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "was caught near",
+     "category": "conflict",
+     "target": "Radolfzell",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 62,
+     "evidence": "He was caught near Radolfzell and brought back to Constance to stand trial"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "was convicted at",
+     "category": "participation",
+     "target": "Trial of John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 62,
+     "evidence": "He was convicted and declared unworthy, useless and dangerous"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Trial of John XXIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 62,
+     "evidence": "brought back to Constance to stand trial"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "submitted to",
+     "category": "church",
+     "target": "Pope Martin V",
+     "start_year": 1419,
+     "end_year": 1419,
+     "paragraph": 62,
+     "evidence": "he submitted to the new pope Martin V who made him a bishop and cardinal again"
+    },
+    {
+     "source": "Pope Gregory XII",
+     "predicate": "resigned at",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 64,
+     "evidence": "they read a letter from Gregory resigning as pope"
+    },
+    {
+     "source": "Pope Gregory XII",
+     "predicate": "is commemorated in",
+     "category": "place",
+     "target": "Recanati",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "His much more modest memorial is in the small town of Recanati in the Marche"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Pope Benedict XIII",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 66,
+     "evidence": "enjoying the support of his last remaining ally, king Alfonso V"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Aragon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "King Alfonso V of Aragon abandoned his pope"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "negotiated at",
+     "category": "participation",
+     "target": "Meeting of Perpignan",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 67,
+     "evidence": "Sigismund who had come to Perpignan to speak to him directly"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "refused to resign at",
+     "category": "participation",
+     "target": "Meeting of Perpignan",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 67,
+     "evidence": "Benedict XIII promised to resign but only under one condition"
+    },
+    {
+     "source": "Meeting of Perpignan",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Perpignan",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 67,
+     "evidence": "Sigismund who had come to Perpignan to speak to him directly"
+    },
+    {
+     "source": "Alfonso V of Aragon",
+     "predicate": "submitted to",
+     "category": "church",
+     "target": "Council of Constance",
+     "start_year": 1416,
+     "end_year": 1416,
+     "paragraph": 68,
+     "evidence": "abandoned his pope and submitted to the council of Constance"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "Peniscola",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "Benedict went to Peniscola a town and castle overlooking the sea"
+    },
+    {
+     "source": "Clement VIII (antipope)",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "his ragtag band of cardinals elected a new pope they called Clement VIII"
+    },
+    {
+     "source": "Pope Calixtus III",
+     "predicate": "negotiated the resignation of",
+     "category": "church",
+     "target": "Clement VIII (antipope)",
+     "start_year": 1429,
+     "end_year": 1429,
+     "paragraph": 69,
+     "evidence": "The last negotiator who brought this sorry tale to an end was an Aragonese bishop"
+    },
+    {
+     "source": "Pope Calixtus III",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Pope Alexander VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "paved the way for his nephew Roderigo Borgia, Alexander VI"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "ended",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "The Schism is over. Three popes are gone"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "passed on the way to Constance",
+     "category": "place",
+     "target": "Bludenz",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 3,
+     "evidence": "he could see the city of Bludenz down in the valley"
+    }
+   ]
+  }
+ ]
+}

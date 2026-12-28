@@ -1,0 +1,624 @@
+{
+ "mention": [
+  {
+   "episode": 178,
+   "name": "Usti",
+   "as": "Usti near Tabor",
+   "type": "LOCATION"
+  },
+  {
+   "episode": 182,
+   "name": "Usti",
+   "as": "Aussig (Usti)",
+   "type": "LOCATION"
+  },
+  {
+   "episode": 176,
+   "name": "Baron Rosenberg",
+   "as": "Ulrich of Rosenberg",
+   "type": "PERSON"
+  }
+ ],
+ "retype": {
+  "Charles Bridge": "ARTIFACT"
+ },
+ "merge": [
+  {
+   "into": "Istvan Lackfi",
+   "names": [
+    "John Lakfi"
+   ]
+  },
+  {
+   "into": "Janos Horvati",
+   "names": [
+    "John Horvati"
+   ]
+  },
+  {
+   "into": "Joan of Arc",
+   "names": [
+    "Jeanne d'Arc"
+   ]
+  },
+  {
+   "into": "Peter H. Wilson",
+   "names": [
+    "Peter Wilson"
+   ]
+  },
+  {
+   "into": "Garai family",
+   "names": [
+    "House of Garai"
+   ]
+  },
+  {
+   "into": "Margraviate of Moravia",
+   "names": [
+    "Moravia"
+   ]
+  },
+  {
+   "into": "Margraviate of Meissen",
+   "names": [
+    "Meissen"
+   ]
+  },
+  {
+   "into": "Karlstein Castle",
+   "names": [
+    "Karlštejn"
+   ]
+  },
+  {
+   "into": "Duchy of Luxemburg",
+   "names": [
+    "County of Luxemburg"
+   ]
+  },
+  {
+   "into": "Electorate of Saxony",
+   "names": [
+    "Duchy of Sachsen-Wittenberg"
+   ]
+  },
+  {
+   "into": "Landgraviate of Thuringia",
+   "names": [
+    "Thuringia"
+   ]
+  },
+  {
+   "into": "Republic of Venice",
+   "names": [
+    "Venice"
+   ]
+  },
+  {
+   "into": "Golden Bull of 1356",
+   "names": [
+    "Golden Bull"
+   ]
+  },
+  {
+   "into": "Capture of Sigismund by the Hungarian magnates",
+   "names": [
+    "Capture of Sigismund by the magnates"
+   ]
+  }
+ ],
+ "rename": {
+  "Garai family": "House of Garai",
+  "Baden": "Margraviate of Baden",
+  "Baden near Zurich": "Baden near Zurich (spa town)",
+  "War of the Seven Saints": "War of the Eight Saints",
+  "Capture of Usti": "Capture of Usti near Tabor",
+  "Frederick II": "Emperor Frederick II",
+  "Frederick III": "Emperor Frederick III",
+  "Henry II": "Emperor Henry II",
+  "Henry VI": "Emperor Henry VI",
+  "Visconti": "House of Visconti",
+  "Colonna": "House of Colonna",
+  "Orsini": "House of Orsini",
+  "Boleslaw III the Wrymouth": "Boleslaw III Wrymouth",
+  "Edward, the Black Prince": "Edward the Black Prince",
+  "Otto I the Great": "Otto the Great",
+  "Margaret of Brabant": "Margarete of Brabant",
+  "Bishopric of Liege": "Bishopric of Liège",
+  "Battle of Lechfeld (955)": "Battle of the Lechfeld (955)",
+  "Landgraviate of Thuringia": "Thuringia",
+  "Miklos Garai": "Miklos Garai, paladin of Queen Elisabeth",
+  "Anne of Bohemia": "Anne of Bohemia, daughter of Karl IV"
+ },
+ "same_relation": [
+  {
+   "source": "Hussites",
+   "predicate": "agreed on",
+   "target": "Four Articles of Prague",
+   "also": [
+    "based their demands on"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "was imprisoned in",
+   "target": "Capture of Sigismund by the Hungarian magnates",
+   "also": [
+    "led to the imprisonment of"
+   ]
+  },
+  {
+   "source": "Council of Constance",
+   "predicate": "ended",
+   "target": "Great Western Schism",
+   "also": [
+    "resolved"
+   ]
+  },
+  {
+   "source": "Council of Constance",
+   "predicate": "convicted",
+   "target": "Jan Hus",
+   "also": [
+    "condemned"
+   ]
+  },
+  {
+   "source": "First Defenestration of Prague",
+   "predicate": "started",
+   "target": "Hussite Revolt",
+   "also": [
+    "was the starting signal of"
+   ]
+  },
+  {
+   "source": "Second Crusade against the Hussites",
+   "predicate": "gathered in",
+   "target": "Eger",
+   "also": [
+    "set off from"
+   ]
+  },
+  {
+   "source": "Kingdom of Poland",
+   "predicate": "was in conflict with",
+   "target": "Teutonic Knights",
+   "also": [
+    "were in conflict with",
+    "were at war with"
+   ]
+  },
+  {
+   "source": "College of Cardinals",
+   "predicate": "declared invalid",
+   "target": "Papal election of Urban VI",
+   "also": [
+    "declared void"
+   ]
+  },
+  {
+   "source": "College of Cardinals",
+   "predicate": "was given one vote at",
+   "target": "Council of Constance",
+   "also": [
+    "had only one vote at"
+   ]
+  },
+  {
+   "source": "House of Wittelsbach",
+   "predicate": "held",
+   "target": "County Palatine of the Rhine",
+   "also": [
+    "ruled"
+   ]
+  },
+  {
+   "source": "Hussites",
+   "predicate": "repelled",
+   "target": "Second Crusade against the Hussites",
+   "also": [
+    "put to flight the army of"
+   ]
+  },
+  {
+   "source": "Nations of the Council of Constance",
+   "predicate": "voted at",
+   "target": "Council of Constance",
+   "also": [
+    "decided by vote at"
+   ]
+  },
+  {
+   "source": "Ottoman Empire",
+   "predicate": "expanded across",
+   "target": "Balkans",
+   "also": [
+    "expanded into"
+   ]
+  },
+  {
+   "source": "Papacy",
+   "predicate": "moved to",
+   "target": "Avignon",
+   "also": [
+    "had moved to",
+    "moved after the attack to"
+   ]
+  },
+  {
+   "source": "Prague University",
+   "predicate": "opened in",
+   "target": "Prague",
+   "also": [
+    "stood in"
+   ]
+  },
+  {
+   "source": "Prince-electors",
+   "predicate": "deposed",
+   "target": "Adolf von Nassau",
+   "also": [
+    "had earlier deposed"
+   ]
+  },
+  {
+   "source": "Taborites",
+   "predicate": "founded",
+   "target": "Tabor",
+   "also": [
+    "built"
+   ]
+  },
+  {
+   "source": "Teutonic Knights",
+   "predicate": "disputed the conversion of",
+   "target": "Jogaila",
+   "also": [
+    "accused of false conversion"
+   ]
+  },
+  {
+   "source": "Barbara of Cilli",
+   "predicate": "was married to",
+   "target": "Sigismund of Luxemburg",
+   "also": [
+    "was second wife of"
+   ]
+  },
+  {
+   "source": "Frederick I of Hohenzollern",
+   "predicate": "became margrave and elector of",
+   "target": "Margraviate of Brandenburg",
+   "also": [
+    "was margrave of",
+    "received",
+    "became elector of",
+    "was elector of",
+    "became margrave of"
+   ]
+  },
+  {
+   "source": "Frederick the Belligerent",
+   "predicate": "became elector of",
+   "target": "Electorate of Saxony",
+   "also": [
+    "was elector of"
+   ]
+  },
+  {
+   "source": "Jadwiga of Poland",
+   "predicate": "was ruler of",
+   "target": "Kingdom of Poland",
+   "also": [
+    "became ruler of"
+   ]
+  },
+  {
+   "source": "Jan Hus",
+   "predicate": "was professor at",
+   "target": "Prague University",
+   "also": [
+    "was master at"
+   ]
+  },
+  {
+   "source": "Jan Hus",
+   "predicate": "followed the ideas of",
+   "target": "John Wycliffe",
+   "also": [
+    "took up the ideas of"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "was a commander in",
+   "target": "Hussite Revolt",
+   "also": [
+    "became a leader of",
+    "became a commander in"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "fought against",
+   "target": "Teutonic Knights",
+   "also": [
+    "had fought against"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "developed",
+   "target": "Wagenburg",
+   "also": [
+    "invented"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "came into conflict with",
+   "target": "Wenceslas Koranda",
+   "also": [
+    "may have quarrelled with"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "commanded the Hussites in",
+   "target": "Battle of Kutna Hora",
+   "also": [
+    "won"
+   ]
+  },
+  {
+   "source": "Jan Zizka",
+   "predicate": "demanded the burning of",
+   "target": "Martin Houska",
+   "also": [
+    "had insisted on the burning of"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "pawned Brandenburg to",
+   "target": "Jobst of Moravia",
+   "also": [
+    "pawned parts of Brandenburg to"
+   ]
+  },
+  {
+   "source": "John of Bohemia",
+   "predicate": "was king of",
+   "target": "Kingdom of Bohemia",
+   "also": [
+    "became king of",
+    "was elected king of"
+   ]
+  },
+  {
+   "source": "John of Chlum",
+   "predicate": "supported",
+   "target": "Jan Hus",
+   "also": [
+    "supported at Constance"
+   ]
+  },
+  {
+   "source": "John Wycliffe",
+   "predicate": "built on the ideas of",
+   "target": "Marsilius of Padua",
+   "also": [
+    "developed further the ideas of"
+   ]
+  },
+  {
+   "source": "Leonardo Bruni",
+   "predicate": "attended",
+   "target": "Council of Constance",
+   "also": [
+    "came with the papal delegation to",
+    "stayed at"
+   ]
+  },
+  {
+   "source": "Poggio Bracciolini",
+   "predicate": "attended",
+   "target": "Council of Constance",
+   "also": [
+    "came with the papal delegation to",
+    "stayed at"
+   ]
+  },
+  {
+   "source": "Pope John XXIII",
+   "predicate": "attended",
+   "target": "Council of Constance",
+   "also": [
+    "travelled with"
+   ]
+  },
+  {
+   "source": "Martin Luther",
+   "predicate": "published",
+   "target": "95 Theses",
+   "also": [
+    "wrote"
+   ]
+  },
+  {
+   "source": "Martin Luther",
+   "predicate": "was professor at",
+   "target": "University of Wittenberg",
+   "also": [
+    "taught at"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "was engaged to",
+   "target": "Mary of Hungary",
+   "also": [
+    "was betrothed to"
+   ]
+  },
+  {
+   "source": "Nikolas of Hus",
+   "predicate": "led the attack in",
+   "target": "Battle of the Lesser Town",
+   "also": [
+    "commanded the Hussites in"
+   ]
+  },
+  {
+   "source": "Petr Mladenovics",
+   "predicate": "chronicled",
+   "target": "Trial of Jan Hus",
+   "also": [
+    "reported on"
+   ]
+  },
+  {
+   "source": "Pipo Spano",
+   "predicate": "commanded the royalists in",
+   "target": "Battle of Kutna Hora",
+   "also": [
+    "set the trap in"
+   ]
+  },
+  {
+   "source": "Pope Martin V",
+   "predicate": "authorised",
+   "target": "First Crusade against the Hussites",
+   "also": [
+    "allowed the diversion of"
+   ]
+  },
+  {
+   "source": "Ruprecht of the Palatinate",
+   "predicate": "succeeded as king",
+   "target": "Wenceslaus IV of Bohemia",
+   "also": [
+    "succeeded"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "was defeated at",
+   "target": "Battle of Nicopolis",
+   "also": [
+    "hosted and fought in"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "put under the imperial ban",
+   "target": "Frederick IV of Austria",
+   "also": [
+    "placed under the imperial ban"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "granted Brandenburg to",
+   "target": "Frederick I of Hohenzollern",
+   "also": [
+    "made margrave of Brandenburg"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "was king of",
+   "target": "Kingdom of Bohemia",
+   "also": [
+    "became king of",
+    "took possession of",
+    "became recognised king of"
+   ]
+  },
+  {
+   "source": "Sigismund of Luxemburg",
+   "predicate": "was defeated in",
+   "target": "Battle of Kutna Hora",
+   "also": [
+    "fought in"
+   ]
+  },
+  {
+   "source": "Wenceslas Koranda",
+   "predicate": "led the Hussites in",
+   "target": "Pilsen",
+   "also": [
+    "led the radicals in"
+   ]
+  },
+  {
+   "source": "Wenceslaus IV of Bohemia",
+   "predicate": "was king of",
+   "target": "Kingdom of Bohemia",
+   "also": [
+    "had been king of"
+   ]
+  },
+  {
+   "source": "Wenceslaus IV of Bohemia",
+   "predicate": "was duke of",
+   "target": "Duchy of Luxemburg",
+   "also": [
+    "had been duke of"
+   ]
+  },
+  {
+   "source": "Wenceslaus IV of Bohemia",
+   "predicate": "declared",
+   "target": "General Peace of Eger",
+   "also": [
+    "concluded"
+   ]
+  },
+  {
+   "source": "Wenceslaus IV of Bohemia",
+   "predicate": "had tortured and killed",
+   "target": "Johann Nepomuck",
+   "also": [
+    "had murdered"
+   ]
+  },
+  {
+   "source": "Wenceslaus IV of Bohemia",
+   "predicate": "took part in",
+   "target": "Meeting of Reims",
+   "also": [
+    "negotiated at"
+   ]
+  },
+  {
+   "source": "Ludwig IV the Bavarian",
+   "predicate": "was behind",
+   "target": "Declaration of Rhense",
+   "also": [
+    "passed",
+    "gathered the electors for"
+   ]
+  }
+ ],
+ "dates": {
+  "Hussite Revolt": {
+   "start": 1419,
+   "end": 1437
+  },
+  "Council of Constance": {
+   "start": 1414,
+   "end": 1418
+  },
+  "Johann Nepomuck": {
+   "death": 1393,
+   "start": 1393,
+   "end": 1393
+  },
+  "Hieronymus of Prague": {
+   "start": 1415,
+   "end": 1415
+  }
+ }
+}

@@ -36,6 +36,12 @@ def canonical_relation(src, pred, tgt):
     return src, p, tgt
 
 
+def same_relations(ov):
+    """Hand-listed wordings of one fact: (names of both ends, written predicate) -> (source, predicate, target)."""
+    return {(frozenset((m["source"], m["target"])), p.lower()): (m["source"], m["predicate"], m["target"])
+            for m in ov.get("same_relation", []) for p in m["also"]}
+
+
 def merge_dates(etype, dates, edge_years):
     births = Counter(d["start_year"] for d in dates if d["kind"] == "birth" and d["start_year"])
     deaths = Counter(d["start_year"] for d in dates if d["kind"] == "death" and d["start_year"])
@@ -139,6 +145,8 @@ def build(season):
 
     stats = Counter()
     edges = {}
+    label = {e["id"]: e["name"] for e in entities}
+    same, by_label = same_relations(ov), {v: k for k, v in label.items()}
     for ep in episodes(season):
         paras = [squash(x) for x in corpus[ep["episode"]]["paragraphs"]] if ep["episode"] in corpus else None
         for c in ep["chunks"]:
@@ -157,6 +165,10 @@ def build(season):
                         continue
                     r["paragraph"] = n
                 a, pred, b = canonical_relation(a, r["predicate"], b)
+                hit = same.get((frozenset((label[a], label[b])), pred.lower()))
+                if hit:
+                    a, pred, b = by_label[hit[0]], hit[1], by_label[hit[2]]
+                    stats["joined_by_hand"] += 1
                 e = edges.setdefault((a, b, pred.lower()), {
                     "predicate": pred, "category": Counter(), "years": [], "evidence": []})
                 e["category"][r["category"]] += 1
@@ -174,7 +186,6 @@ def build(season):
             info[forms[hit]]["eps"].setdefault(n, (d["season"], "text_match"))
 
     full = {n: "\n".join(d["paragraphs"]) for n, d in corpus.items()}
-    label = {e["id"]: e["name"] for e in entities}
     wrong = {(r["source"], r["predicate"].lower(), r["target"]) for r in ov.get("drop_relations", [])}
     for k in [k for k in edges if (label[k[0]], k[2], label[k[1]]) in wrong]:
         del edges[k]

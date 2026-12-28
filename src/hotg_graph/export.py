@@ -108,6 +108,8 @@ def draw(G, path, title, top=80):
     H = nx.Graph()
     H.add_nodes_from(sorted(keep))
     H.add_edges_from(sorted(S.subgraph(keep).edges))
+    # an entry whose links all fall outside the selection would drift off and waste half the page
+    H.remove_nodes_from(set(H) - max(nx.connected_components(H), key=lambda c: (len(c), min(c))))
     # own layout: the backbone alone reads better than a crop of the full map
     p = nx.spring_layout(H, k=3.4 / len(H) ** 0.5, seed=42, iterations=500, weight=None)
     mid = sum(p.values()) / len(p)
@@ -161,7 +163,7 @@ def draw(G, path, title, top=80):
         x, y = ax.transData.transform(p[n])
         h = area[n] ** 0.5 / 2 * pt
         boxes[n] = Bbox([[x - h, y - h], [x + h, y + h]])
-    for n in keep:
+    for n in filter(H.has_node, keep):
         off = area[n] ** 0.5 / 2 + 2
         for dx, dy, ha, va in ((0, -off, "center", "top"), (0, off, "center", "bottom"),
                                (off, 0, "left", "center"), (-off, 0, "right", "center")):

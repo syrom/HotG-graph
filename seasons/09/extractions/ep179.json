@@ -1,0 +1,1913 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 179,
+ "title": "Episode 179 – Meanwhile in the Empire",
+ "url": "https://historyofthegermans.com/2025/01/imperialreform/",
+ "published": "2025-01-30",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund",
+      "emperor Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King who lost Bohemia in 1420 and 1421 and under whom the reform of the empire began.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1423
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that rejected Sigismund and offered its crown to Jogaila.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom to which Sigismund withdrew.",
+     "dates": []
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire weakened by feuds and in need of reform.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Vitkov Hill",
+     "aliases": [
+      "battle of Vitkov Hill"
+     ],
+     "type": "EVENT",
+     "description": "Hussite defence of Prague's supply line on 14 July 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Vitkov Hill Memorial",
+     "aliases": [
+      "Vitkov Hill memorial"
+     ],
+     "type": "ARTIFACT",
+     "description": "Memorial with a 22 metre statue of Jan Zizka, begun 500 years after the battle.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "city of Prague",
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "City that kept its supply lines open.",
+     "dates": []
+    },
+    {
+     "name": "Hussites",
+     "aliases": [
+      "Hussites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement agreed on the Four Articles but split into factions.",
+     "dates": []
+    },
+    {
+     "name": "Moderate Hussites",
+     "aliases": [
+      "moderates",
+      "Moderates"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hussites for whom the Four Articles were maximum demands.",
+     "dates": []
+    },
+    {
+     "name": "Taborites",
+     "aliases": [
+      "Taborites",
+      "Taborite radicals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Radicals with a programme of 12 articles.",
+     "dates": []
+    },
+    {
+     "name": "Four Articles of Prague",
+     "aliases": [
+      "4 articles of Prague",
+      "four articles of Prague"
+     ],
+     "type": "ARTIFACT",
+     "description": "Common demands of all Hussites.",
+     "dates": []
+    },
+    {
+     "name": "Twelve Articles of the Taborites",
+     "aliases": [
+      "12 articles"
+     ],
+     "type": "ARTIFACT",
+     "description": "Programme for destroying monasteries and banning brothels and fancy clothing.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Sigismund as King of Bohemia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Coronation arranged by the Catholic barons in 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Crown of St. Wenceslaus",
+     "aliases": [
+      "crown of St. Wenceslaus",
+      "Crown of St. Wenceslaus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Bohemian crown kept in Prague cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Catholic barons of Bohemia",
+     "aliases": [
+      "catholic barons",
+      "Catholic barons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Royalist nobles who promised Sigismund the crown without bloodshed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Jan Zizka",
+     "aliases": [
+      "Jan Zizka",
+      "Zizka"
+     ],
+     "type": "PERSON",
+     "description": "Hussite commander who took southern and western Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Laurence of Brezova",
+     "aliases": [
+      "Lawrence of Brezova"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the battles.",
+     "dates": []
+    },
+    {
+     "name": "Tabor",
+     "aliases": [
+      "Tabor"
+     ],
+     "type": "LOCATION",
+     "description": "Base of Jan Zizka.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslas Koranda",
+     "aliases": [
+      "Wenceslaus Koranda"
+     ],
+     "type": "PERSON",
+     "description": "Preacher who led a mob to the monastery of Aula Regia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Monastery of Aula Regia",
+     "aliases": [
+      "monastery of Aula Regia"
+     ],
+     "type": "LOCATION",
+     "description": "Greatest Cistercian monastery in Bohemia, destroyed in 1420.",
+     "dates": []
+    },
+    {
+     "name": "Cistercians",
+     "aliases": [
+      "Cistercian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order of the monastery of Aula Regia.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "king Wenceslaus",
+      "King Wenceslaus",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King whose body was pulled from his grave.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Vyšehrad",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Defeat of Sigismund on 1 November 1420.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Siege of Vyšehrad",
+     "aliases": [
+      "siege of the Vyšehrad"
+     ],
+     "type": "EVENT",
+     "description": "Siege in autumn 1420 that ended with the surrender of the castle.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Vyšehrad",
+     "aliases": [
+      "Vyšehrad"
+     ],
+     "type": "LOCATION",
+     "description": "Royal castle in Prague, gradually dismantled after 1420.",
+     "dates": []
+    },
+    {
+     "name": "Krusina of Lichtenberg",
+     "aliases": [
+      "Krusina of Lichtenberg"
+     ],
+     "type": "PERSON",
+     "description": "Baron who commanded the Hussites at the Vyšehrad.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Moravian troops of Sigismund",
+     "aliases": [
+      "Moravians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Reinforcements of 2,000 who suffered the heaviest losses.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Nicholas of Jemniste",
+     "aliases": [
+      "Nicholas of Jemniste"
+     ],
+     "type": "PERSON",
+     "description": "Butcher of Kutna Hora blamed for the sudden retreat.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Kutna Hora",
+     "aliases": [
+      "Kutna Hora"
+     ],
+     "type": "LOCATION",
+     "description": "Base of Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Ulrich of Rosenberg",
+     "aliases": [
+      "baron Rosenberg"
+     ],
+     "type": "PERSON",
+     "description": "Richest Bohemian baron, defeated by the Taborites and forced to accept the Four Articles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1420,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Pilsener Landfrieden",
+     "aliases": [
+      "Pilsener Landfrieden"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance of royalist cities in western Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Tachov",
+     "aliases": [
+      "siege of Tachov"
+     ],
+     "type": "EVENT",
+     "description": "Siege by Zizka that brought an army of 12,000 to the town's relief.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Tachov",
+     "aliases": [
+      "Tachov"
+     ],
+     "type": "LOCATION",
+     "description": "German-speaking town near the border with Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Kladbury",
+     "aliases": [
+      "taking Kladbury"
+     ],
+     "type": "EVENT",
+     "description": "Failed siege of a fortress held by the Hussites.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Kladbury",
+     "aliases": [
+      "Kladbury"
+     ],
+     "type": "LOCATION",
+     "description": "Fortress held by one of Zizka's men.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "City that kept the imperial regalia from 1423.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that sent help to Tachov.",
+     "dates": []
+    },
+    {
+     "name": "Hradčany",
+     "aliases": [
+      "Prague castle"
+     ],
+     "type": "LOCATION",
+     "description": "Castle that surrendered to the Hussites in July 1421.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian estates",
+     "aliases": [
+      "Bohemian estates"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly that offered the crown to Jogaila.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Jogaila",
+     "aliases": [
+      "Wladyslaw Jogaila",
+      "Jogaila"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Poland-Lithuania who turned down the Bohemian crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Sigismund Korybut",
+     "aliases": [
+      "Zygmund Korybutowics",
+      "Polish Zygmunt"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Jogaila who went to Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1421,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Feud between Mainz and the Palatinate",
+     "aliases": [
+      "archbishop of Mainz and the Count Palatinate on the Rhine"
+     ],
+     "type": "EVENT",
+     "description": "Never-ending feud between two electors.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Electorate in the feud with the Palatinate.",
+     "dates": []
+    },
+    {
+     "name": "County Palatine of the Rhine",
+     "aliases": [
+      "Count Palatinate on the Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate held by the Wittelsbachs.",
+     "dates": []
+    },
+    {
+     "name": "Peter H. Wilson",
+     "aliases": [
+      "Peter H. Wilson"
+     ],
+     "type": "PERSON",
+     "description": "Historian who counted 1,200 devastated villages in the Rhineland.",
+     "dates": []
+    },
+    {
+     "name": "Ruprecht of the Palatinate",
+     "aliases": [
+      "Ruprecht of the Empty Pocket"
+     ],
+     "type": "PERSON",
+     "description": "King who made half-hearted efforts to rule.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "Council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council that took most of Sigismund's energy.",
+     "dates": []
+    },
+    {
+     "name": "Henry V of England",
+     "aliases": [
+      "Henry V of England"
+     ],
+     "type": "PERSON",
+     "description": "Victor of Agincourt.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Battle of Agincourt",
+     "aliases": [
+      "Agincourt"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Henry V.",
+     "dates": []
+    },
+    {
+     "name": "Joan of Arc",
+     "aliases": [
+      "Joan of Arc"
+     ],
+     "type": "PERSON",
+     "description": "Woman who sought an audience with the French king in 1428.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1428,
+       "end_year": 1428
+      }
+     ]
+    },
+    {
+     "name": "Declaration of imperial war of 1421",
+     "aliases": [
+      "declared an imperial war against the Hussites"
+     ],
+     "type": "EVENT",
+     "description": "Decision by princes and cities in May 1421 without the emperor.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Second Crusade against the Hussites",
+     "aliases": [
+      "crusaders"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of 1421 whose army panicked and ran home.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Eger",
+     "aliases": [
+      "Eger"
+     ],
+     "type": "LOCATION",
+     "description": "Meeting place of the imperial army.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Luxemburg",
+     "aliases": [
+      "Elisabeth",
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Only child of Sigismund, married to Albrecht of Austria.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "Albrecht V of Austria",
+     "aliases": [
+      "Albrecht, the Habsburg duke of Austria",
+      "Albrecht of Austria"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg duke who became heir of Hungary and Bohemia by marriage.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1421
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "House of Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that later gained the Bohemian vote.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Moravia",
+     "aliases": [
+      "Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Dowry of Elisabeth.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Kutna Hora",
+     "aliases": [
+      "very decisive defeat"
+     ],
+     "type": "EVENT",
+     "description": "Winter campaign in which Sigismund's army was destroyed at the Sazawa river.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Sazawa",
+     "aliases": [
+      "Sazawa river"
+     ],
+     "type": "LOCATION",
+     "description": "River where Hungarian and Bohemian knights died.",
+     "dates": []
+    },
+    {
+     "name": "Andreas of Regensburg",
+     "aliases": [
+      "Andreas Of Regensburg"
+     ],
+     "type": "PERSON",
+     "description": "Writer who condemned Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Reformation of Emperor Sigismund",
+     "aliases": [
+      "Reformation of emperor Sigismund"
+     ],
+     "type": "ARTIFACT",
+     "description": "Text describing the weakness of the emperor.",
+     "dates": []
+    },
+    {
+     "name": "Prince-electors",
+     "aliases": [
+      "electors",
+      "Electors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who discussed deposing Sigismund and called the diet of 1422.",
+     "dates": []
+    },
+    {
+     "name": "Imperial reform",
+     "aliases": [
+      "imperial reform"
+     ],
+     "type": "EVENT",
+     "description": "Process of about a hundred years that reshaped the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1421,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Imperial Diet of 1422",
+     "aliases": [
+      "in July 1422 the imperial diet"
+     ],
+     "type": "EVENT",
+     "description": "Diet called by the electors that decided the first imperial tax.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Common Penny",
+     "aliases": [
+      "common penny"
+     ],
+     "type": "ARTIFACT",
+     "description": "First imperial tax of 1 per cent of wealth.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Matricular system",
+     "aliases": [
+      "matricular system"
+     ],
+     "type": "ARTIFACT",
+     "description": "Fixed number of soldiers owed by each member of the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Tax on Jewish property",
+     "aliases": [
+      "3% tax on Jewish property"
+     ],
+     "type": "ARTIFACT",
+     "description": "Extra tax on Jews in the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Imperial Circles",
+     "aliases": [
+      "Kreise"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Regional entities for keeping the peace.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf I von Habsburg",
+     "aliases": [
+      "Rudolf of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King who created the Kreise.",
+     "dates": []
+    },
+    {
+     "name": "Golden Bull of 1356",
+     "aliases": [
+      "Golden Bull"
+     ],
+     "type": "ARTIFACT",
+     "description": "Law that prevented city leagues.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Father of Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia",
+      "regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crown, Holy Lance and coronation mantle, moved to Nürnberg in 1423.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1423,
+       "end_year": 1423
+      }
+     ]
+    },
+    {
+     "name": "Karlstein Castle",
+     "aliases": [
+      "Karlstein castle"
+     ],
+     "type": "LOCATION",
+     "description": "Earlier place of the imperial regalia.",
+     "dates": []
+    },
+    {
+     "name": "Hospital of the Holy Spirit in Nürnberg",
+     "aliases": [
+      "hospital of the Holy Spirit in Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "New home of the regalia.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "electorate of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate granted to Frederick of Hohenzollern in 1415.",
+     "dates": []
+    },
+    {
+     "name": "Frederick I of Hohenzollern",
+     "aliases": [
+      "Frederick of Hohenzollern"
+     ],
+     "type": "PERSON",
+     "description": "New elector of Brandenburg.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1415,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Electorate of Saxony",
+     "aliases": [
+      "electorate of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate that passed to the Wettins.",
+     "dates": []
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanian dukes of Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Line of Saxon dukes that died out in November 1422.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Baer"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of the Ascanian dukes.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Belligerent",
+     "aliases": [
+      "Frederick the Belligerent"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen who became elector of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1423
+      }
+     ]
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "house of Wettin"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that held the Saxon vote until the end of the empire.",
+     "dates": []
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "House of Wittelsbach"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the counts palatine.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Frederick the Belligerent.",
+     "dates": []
+    },
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolt",
+      "Hussite revolution"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that forced the princes to reform the empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1419,
+       "end_year": null
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hussites",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Vitkov Hill",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 9,
+     "evidence": "The defenders did win and 500 years later work began on the Vitkov Hill memorial"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Vitkov Hill",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 8,
+     "evidence": "an encounter between the crusading army of emperor Sigismund and the Hussite defenders"
+    },
+    {
+     "source": "Vitkov Hill Memorial",
+     "predicate": "commemorates",
+     "category": "creation",
+     "target": "Jan Zizka",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "boasting a 22m high statue of Jan Zizka weighing 16.5 tons"
+    },
+    {
+     "source": "Vitkov Hill Memorial",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "the Vitkov Hill memorial that towers above the city of Prague"
+    },
+    {
+     "source": "Catholic barons of Bohemia",
+     "predicate": "arranged",
+     "category": "rule_and_office",
+     "target": "Coronation of Sigismund as King of Bohemia",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 12,
+     "evidence": "so let’s just elect and crown you, they said"
+    },
+    {
+     "source": "Crown of St. Wenceslaus",
+     "predicate": "was used at",
+     "category": "participation",
+     "target": "Coronation of Sigismund as King of Bohemia",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 12,
+     "evidence": "the crown of St. Wenceslaus was taken out of the beautiful chapel"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "agreed on",
+     "category": "alliance_and_politics",
+     "target": "Four Articles of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "What they agreed on were the 4 articles of Prague"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "drew up",
+     "category": "creation",
+     "target": "Twelve Articles of the Taborites",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 15,
+     "evidence": "The Taborite radicals produced a more detailed programme, comprising 12 articles"
+    },
+    {
+     "source": "Wenceslas Koranda",
+     "predicate": "led the destruction of",
+     "category": "conflict",
+     "target": "Monastery of Aula Regia",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 17,
+     "evidence": "took a mob out to the monastery of Aula Regia"
+    },
+    {
+     "source": "Monastery of Aula Regia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Cistercians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the greatest of the many splendid Cistercian monasteries in Bohemia"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "was buried at",
+     "category": "place",
+     "target": "Monastery of Aula Regia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "place of burial of king Wenceslaus"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "besieged the castle in",
+     "category": "participation",
+     "target": "Siege of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 21,
+     "evidence": "During the course of the autumn the Prague forces intensified the siege of the Vyšehrad"
+    },
+    {
+     "source": "Siege of Vyšehrad",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 21,
+     "evidence": "During the course of the autumn the Prague forces intensified the siege of the Vyšehrad"
+    },
+    {
+     "source": "Krusina of Lichtenberg",
+     "predicate": "commanded the Hussites in",
+     "category": "participation",
+     "target": "Siege of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 22,
+     "evidence": "the baron Krusina of Lichtenberg did not fall for it and continued the siege"
+    },
+    {
+     "source": "Siege of Vyšehrad",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Battle of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 22,
+     "evidence": "Sigismund had to come to the aid of the Vyšehrad"
+    },
+    {
+     "source": "Battle of Vyšehrad",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 26,
+     "evidence": "to attack the Hussite siege positions that surrounded the castle"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 30,
+     "evidence": "was struck with terror and fled in tears"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 28,
+     "evidence": "the Hussite defenders held their positions firing their guns and crossbows"
+    },
+    {
+     "source": "Moravian troops of Sigismund",
+     "predicate": "suffered heavy losses in",
+     "category": "participation",
+     "target": "Battle of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 28,
+     "evidence": "The Moravians took the biggest losses"
+    },
+    {
+     "source": "Nicholas of Jemniste",
+     "predicate": "was blamed for the retreat in",
+     "category": "participation",
+     "target": "Battle of Vyšehrad",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 29,
+     "evidence": "who turned his horse around in the height of the battle"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "accused of cowardice",
+     "category": "conflict",
+     "target": "Moravian troops of Sigismund",
+     "start_year": 1420,
+     "end_year": 1420,
+     "paragraph": 26,
+     "evidence": "Sigismund accused them of cowardice and disloyalty"
+    },
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "chronicled",
+     "category": "creation",
+     "target": "Battle of Vyšehrad",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Lawrence of Brezova lists dozens of barons and knights"
+    },
+    {
+     "source": "Taborites",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ulrich of Rosenberg",
+     "start_year": 1420,
+     "end_year": 1421,
+     "paragraph": 32,
+     "evidence": "The Taborites under Jan Zizka defeated the baron Rosenberg"
+    },
+    {
+     "source": "Ulrich of Rosenberg",
+     "predicate": "had to recognise",
+     "category": "alliance_and_politics",
+     "target": "Four Articles of Prague",
+     "start_year": 1420,
+     "end_year": 1421,
+     "paragraph": 32,
+     "evidence": "Rosenberg had to recognise the four articles of Prague"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Taborites",
+     "start_year": 1420,
+     "end_year": 1421,
+     "paragraph": 32,
+     "evidence": "The Taborites under Jan Zizka defeated the baron Rosenberg"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Pilsener Landfrieden",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 33,
+     "evidence": "Then Jan Zizka turned against the Pilsener Landfrieden"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Tachov",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 33,
+     "evidence": "He took several fortresses and laid siege to the town of Tachov"
+    },
+    {
+     "source": "Siege of Tachov",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Tachov",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 33,
+     "evidence": "He took several fortresses and laid siege to the town of Tachov"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "relieved the town in",
+     "category": "participation",
+     "target": "Siege of Tachov",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 34,
+     "evidence": "at which point Jan Zizka raised the siege of Tachov"
+    },
+    {
+     "source": "Nürnberg",
+     "predicate": "was asked for help in",
+     "category": "alliance_and_politics",
+     "target": "Siege of Tachov",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 34,
+     "evidence": "sent for help to Sigismund and the duke of Bavaria and the city of Nürnberg"
+    },
+    {
+     "source": "Duchy of Bavaria",
+     "predicate": "was asked for help in",
+     "category": "alliance_and_politics",
+     "target": "Siege of Tachov",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 34,
+     "evidence": "sent for help to Sigismund and the duke of Bavaria and the city of Nürnberg"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "failed in",
+     "category": "participation",
+     "target": "Siege of Kladbury",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 35,
+     "evidence": "Sigismund made scant progress in taking Kladbury"
+    },
+    {
+     "source": "Siege of Kladbury",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Kladbury",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 35,
+     "evidence": "then laid siege to one of these fortresses, Kladbury"
+    },
+    {
+     "source": "Prague",
+     "predicate": "sent 7,000 men to",
+     "category": "alliance_and_politics",
+     "target": "Taborites",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 36,
+     "evidence": "7,000 men and 320 war wagons joined the Taborites"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "withdrew to",
+     "category": "place",
+     "target": "Kingdom of Hungary",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 37,
+     "evidence": "he left Bohemia altogether and returned to Hungary"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Hradčany",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 37,
+     "evidence": "Prague castle surrendered to the Hussites in July 1421"
+    },
+    {
+     "source": "Bohemian estates",
+     "predicate": "offered the Bohemian crown to",
+     "category": "alliance_and_politics",
+     "target": "Jogaila",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 38,
+     "evidence": "they decided to offer the Bohemian crown to Wladyslaw Jogaila"
+    },
+    {
+     "source": "Bohemian estates",
+     "predicate": "rejected as king",
+     "category": "conflict",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 38,
+     "evidence": "had comprehensively come off the idea that Sigismund could ever be their gracious king"
+    },
+    {
+     "source": "Sigismund Korybut",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Jogaila",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Jogaila turned the offer down but his nephew Zygmund Korybutowics was game"
+    },
+    {
+     "source": "Sigismund Korybut",
+     "predicate": "sought the crown of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Anyway Polish Zygmunt shows up in Bohemia"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Feud between Mainz and the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "One famous never ending feud was that between the archbishop of Mainz and the Count Palatinate"
+    },
+    {
+     "source": "County Palatine of the Rhine",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Feud between Mainz and the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "One famous never ending feud was that between the archbishop of Mainz and the Count Palatinate"
+    },
+    {
+     "source": "Peter H. Wilson",
+     "predicate": "researched the history of",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "according to the historian Peter H. Wilson 1200 villages in the Rhineland were devastated"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Ruprecht of the Empty Pocket made a few half-hearted efforts to assert his position"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Ruprecht of the Palatinate",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 42,
+     "evidence": "Sigismund who had taken over by 1410 stayed back in Hungary"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "spent his political capital on",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "spent most of his energy and political capital on the Council of Constance"
+    },
+    {
+     "source": "Henry V of England",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Agincourt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Henry V of England, the victor of Agincourt died in 1422"
+    },
+    {
+     "source": "Declaration of imperial war of 1421",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Second Crusade against the Hussites",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 52,
+     "evidence": "An army of the princes and estates was to meet in Eger"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "Declaration of imperial war of 1421",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 52,
+     "evidence": "the princes and cities of the empire got together without the emperor’s knowledge"
+    },
+    {
+     "source": "Declaration of imperial war of 1421",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Hussites",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 52,
+     "evidence": "declared an imperial war against the Hussites"
+    },
+    {
+     "source": "Second Crusade against the Hussites",
+     "predicate": "gathered in",
+     "category": "place",
+     "target": "Eger",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 52,
+     "evidence": "An army of the princes and estates was to meet in Eger on August 23rd"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "put to flight the army of",
+     "category": "conflict",
+     "target": "Second Crusade against the Hussites",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 54,
+     "evidence": "the crusaders panicked and ran back home"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Elisabeth of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "marry his only child, his daughter Elisabeth to Albrecht"
+    },
+    {
+     "source": "Elisabeth of Luxemburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Albrecht V of Austria",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 53,
+     "evidence": "marry his only child, his daughter Elisabeth to Albrecht, the Habsburg duke of Austria"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Albrecht, the Habsburg duke of Austria"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "became heir of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 53,
+     "evidence": "This made Albrecht in one fell swoop the heir of Hungary, Bohemia"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "received as dowry",
+     "category": "rule_and_office",
+     "target": "Margraviate of Moravia",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 53,
+     "evidence": "Elizabeth came with a decent dowry, the whole of Moravia"
+    },
+    {
+     "source": "Albrecht V of Austria",
+     "predicate": "financed the army of",
+     "category": "alliance_and_politics",
+     "target": "Sigismund of Luxemburg",
+     "start_year": 1421,
+     "end_year": 1421,
+     "paragraph": 53,
+     "evidence": "In exchange Sigismund gets about 400,000 florins"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Kutna Hora",
+     "start_year": 1421,
+     "end_year": 1422,
+     "paragraph": 55,
+     "evidence": "This was the huge and very decisive defeat we were all expecting"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Kutna Hora",
+     "start_year": 1421,
+     "end_year": 1422,
+     "paragraph": 55,
+     "evidence": "when Zizka and his terrifying army caught up with him, he had to take a stand"
+    },
+    {
+     "source": "Battle of Kutna Hora",
+     "predicate": "ended at the river",
+     "category": "place",
+     "target": "Sazawa",
+     "start_year": 1421,
+     "end_year": 1422,
+     "paragraph": 55,
+     "evidence": "lying dead in the ice-cold Sazawa river, squashed by Zizka’s war wagons"
+    },
+    {
+     "source": "Andreas of Regensburg",
+     "predicate": "condemned in writing",
+     "category": "creation",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "A certain Andreas Of Regensburg says about him around that time"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "considered deposing",
+     "category": "conflict",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "they did discuss deposing Sigismund, but they didn’t go through with it"
+    },
+    {
+     "source": "Reformation of Emperor Sigismund",
+     "predicate": "lamented the weakness of the ruler of",
+     "category": "creation",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "As the author of the Reformation of emperor Sigismund would write a few years after"
+    },
+    {
+     "source": "Hussite Revolt",
+     "predicate": "gave the impulse for",
+     "category": "conflict",
+     "target": "Imperial reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "It was the Hussite revolt and the fear that it could spread"
+    },
+    {
+     "source": "Imperial reform",
+     "predicate": "reshaped",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "a hundred year long process of imperial reform that will reshape the empire"
+    },
+    {
+     "source": "Prince-electors",
+     "predicate": "called",
+     "category": "rule_and_office",
+     "target": "Imperial Diet of 1422",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 63,
+     "evidence": "one called by the electors rather than by Sigismund"
+    },
+    {
+     "source": "Imperial Diet of 1422",
+     "predicate": "decided on",
+     "category": "creation",
+     "target": "Common Penny",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 63,
+     "evidence": "decided on the first imperial tax, the common penny"
+    },
+    {
+     "source": "Matricular system",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Common Penny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the common penny was replaced with the matricular system"
+    },
+    {
+     "source": "Common Penny",
+     "predicate": "was a step in",
+     "category": "rule_and_office",
+     "target": "Imperial reform",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 62,
+     "evidence": "The first item on the agenda was finance"
+    },
+    {
+     "source": "Matricular system",
+     "predicate": "was a step in",
+     "category": "rule_and_office",
+     "target": "Imperial reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the common penny was replaced with the matricular system"
+    },
+    {
+     "source": "Tax on Jewish property",
+     "predicate": "was a step in the finances of",
+     "category": "rule_and_office",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Another tax that was easier to get agreement on was a 3% tax on Jewish property"
+    },
+    {
+     "source": "Rudolf I von Habsburg",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Imperial Circles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "Rudolf of Habsburg had created regional entities, the Kreise"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "tried to revive",
+     "category": "rule_and_office",
+     "target": "Imperial Circles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "but Sigismund tried to revive it, admittedly with limited success"
+    },
+    {
+     "source": "Imperial Circles",
+     "predicate": "became a key element of",
+     "category": "rule_and_office",
+     "target": "Imperial reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "the Kreise would become a key element of imperial reform"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Golden Bull of 1356",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "a big step away from his father’s Golden Bull that prevented the formation of city leagues"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "a country barely recognisable from the days of his father Karl IV"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "moved to Nürnberg",
+     "category": "rule_and_office",
+     "target": "Imperial regalia",
+     "start_year": 1423,
+     "end_year": 1423,
+     "paragraph": 68,
+     "evidence": "In 1423 he had the imperial regalia"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "were kept in",
+     "category": "place",
+     "target": "Hospital of the Holy Spirit in Nürnberg",
+     "start_year": 1423,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "to the hospital of the Holy Spirit in Nürnberg"
+    },
+    {
+     "source": "Imperial regalia",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Karlstein Castle",
+     "start_year": 1423,
+     "end_year": 1423,
+     "paragraph": 68,
+     "evidence": "brought over from Karlstein castle to Nürnberg"
+    },
+    {
+     "source": "Hospital of the Holy Spirit in Nürnberg",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "to the hospital of the Holy Spirit in Nürnberg"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "granted Brandenburg to",
+     "category": "rule_and_office",
+     "target": "Frederick I of Hohenzollern",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 73,
+     "evidence": "in 1415 he granted the electorate of Brandenburg to Frederick of Hohenzollern"
+    },
+    {
+     "source": "Frederick I of Hohenzollern",
+     "predicate": "became elector of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 73,
+     "evidence": "in 1415 he granted the electorate of Brandenburg to Frederick of Hohenzollern"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "later held the electoral vote of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "the electoral vote of Bohemia would finally end up with the House of Habsburg"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "held until 1422",
+     "category": "rule_and_office",
+     "target": "Electorate of Saxony",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 75,
+     "evidence": "This title had been held by the Ascanian dukes of Wittenberg"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "descended from",
+     "category": "family",
+     "target": "Albrecht the Bear",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Ascanian dukes of Wittenberg, descendants of Albrecht the Baer"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "awarded Saxony to",
+     "category": "rule_and_office",
+     "target": "Frederick the Belligerent",
+     "start_year": 1422,
+     "end_year": 1423,
+     "paragraph": 75,
+     "evidence": "decided to award the title and electoral rights to Frederick the Belligerent"
+    },
+    {
+     "source": "Frederick the Belligerent",
+     "predicate": "became elector of",
+     "category": "rule_and_office",
+     "target": "Electorate of Saxony",
+     "start_year": 1422,
+     "end_year": 1423,
+     "paragraph": 75,
+     "evidence": "decided to award the title and electoral rights to Frederick the Belligerent"
+    },
+    {
+     "source": "Frederick the Belligerent",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Frederick the Belligerent, the margrave of Meissen"
+    },
+    {
+     "source": "Frederick the Belligerent",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "The house of Wettin that Frederick belonged to"
+    },
+    {
+     "source": "Frederick the Belligerent",
+     "predicate": "was a creditor of",
+     "category": "alliance_and_politics",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "Sigismund was deep in debt to Frederick"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County Palatine of the Rhine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "the House of Wittelsbach that had held the electorate as counts palatinate on the Rhine"
+    }
+   ]
+  }
+ ]
+}

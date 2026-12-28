@@ -4,6 +4,8 @@
 - Update README.md and `docs/` in the same change as the code. Track open work in GitHub Issues.
 - Do not commit transcripts. `seasons/*/corpus/` and `seasons/*/logs/` are ignored on purpose.
 - Do not edit generated files by hand: `registry.json`, `stats.json`, `evaluation.json` and `hotg-season-*` in a season folder. Change the code or the season's `overrides.json` and rebuild.
+- Where a season has `notes/`, change the notes and run `python -m hotg_graph.notes`, not the files in `extractions/`.
+- `"name_merging": "manual"` in `season.json` keeps `resolve` from calling the model. Season 9 uses it.
 - Do not delete a `registry.json`. It keeps entity ids stable and avoids paying for merges again.
 - `--redo` extracts stored episodes again and pays again.
 - `extract`, `profile`, `query ask` and new names in `resolve` call a paid model. Everything else is free.
@@ -12,6 +14,6 @@
 - The viewer title is "History of the Germans - Season N Graph" (`page_title` in `export.py`).
 - `shortest_path` in `query.py` and `route` in `viewer.js` follow the same rule. Change them together.
 - Entity types are fixed: PERSON, ORGANIZATION, LOCATION, EVENT, ARTIFACT.
-- After a change, run `python -m hotg_graph.pipeline --season 8 --from resolve --no-profile`, `python -m pytest` and `python tests/viewer_check.py 8 /tmp/shots`, and look at the screenshots.
+- After a change, run `python -m hotg_graph.pipeline --season N --from resolve --no-profile` and `python tests/viewer_check.py N /tmp/shots` for each finished season (8 and 9), then `python -m pytest`, and look at the screenshots.
 
-`HOTG_LLM_BACKEND` selects the model access: `anthropic` (default, needs `ANTHROPIC_API_KEY`) or `pplx` (Perplexity Computer sandbox only).
+`HOTG_LLM_BACKEND` selects the model access: `anthropic` (default, needs `ANTHROPIC_API_KEY`) or `pplx` (Perplexity Computer sandbox only). `HOTG_CONCURRENCY` sets how many calls run at once (default 8).

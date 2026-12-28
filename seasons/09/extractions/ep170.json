@@ -1,0 +1,1206 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 170,
+ "title": "Episode 170 – Jan Hus, Reformer and Rebel?",
+ "url": "https://historyofthegermans.com/2024/11/jan_hus/",
+ "published": "2024-11-14",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Master Jan Hus",
+      "Hus"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian preacher and reformer, rector of Prague University, excommunicated and exiled in 1412, summoned to Constance in 1414.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1372,
+       "end_year": 1372
+      },
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Laurence of Brezova",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of a 15th century chronicle of the Hussite uprising.",
+     "dates": []
+    },
+    {
+     "name": "Chronicle of the Hussite uprising",
+     "aliases": [
+      "15th century chronicle of the Hussite uprising"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chronicle by Laurence of Brezova that introduces Hus as a critic of the clergy.",
+     "dates": []
+    },
+    {
+     "name": "Bethlehem Chapel",
+     "aliases": [
+      "Bethlehem chapel",
+      "chapel of Bethlehem"
+     ],
+     "type": "LOCATION",
+     "description": "Private chapel in Prague for 3,000 worshippers, funded by two merchants, where Hus preached.",
+     "dates": []
+    },
+    {
+     "name": "Neville Chamberlain",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "British prime minister who spoke of a \"faraway country\" in 1938.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1938,
+       "end_year": 1938
+      }
+     ]
+    },
+    {
+     "name": "Husice",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Home village of Jan Hus, \"Goosetown\".",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Capital of Karl IV, which grew to nearly 40,000 inhabitants and became a holy city full of relics.",
+     "dates": []
+    },
+    {
+     "name": "New Town of Prague",
+     "aliases": [
+      "New Town"
+     ],
+     "type": "LOCATION",
+     "description": "Extension of Prague begun in 1347.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Prague University",
+     "aliases": [
+      "university of Prague",
+      "Prague university"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First university in central Europe, divided into four nations, which turned Bohemian in 1409.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [
+      "emperor Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who made Prague a second Rome and sponsored its university.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "Wenceslaus IV",
+      "King Wenceslaus IV",
+      "Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King who sided with the Czech reformers until the quarrel over indulgences in 1412.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King of the Romans who promised Hus safe conduct to Constance.",
+     "dates": []
+    },
+    {
+     "name": "Mircea the Elder",
+     "aliases": [
+      "Mircea the elder"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Vlad the Impaler, as the podcast corrects.",
+     "dates": []
+    },
+    {
+     "name": "Vlad the Impaler",
+     "aliases": [
+      "Vlad the impaler",
+      "Dracula"
+     ],
+     "type": "PERSON",
+     "description": "Illegitimate grandson of Mircea the Elder.",
+     "dates": []
+    },
+    {
+     "name": "Order of the Dragon",
+     "aliases": [
+      "order of the dragon"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order whose membership gave Vlad's father his nickname.",
+     "dates": []
+    },
+    {
+     "name": "Bohemian nation of Prague University",
+     "aliases": [
+      "Czech nation",
+      "Bohemians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Czech speaking group at the university, given three votes in 1409.",
+     "dates": []
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "king Ottokar II"
+     ],
+     "type": "PERSON",
+     "description": "King who invited German-speaking immigrants in the 1250s.",
+     "dates": []
+    },
+    {
+     "name": "John Milic",
+     "aliases": [
+      "Milic"
+     ],
+     "type": "PERSON",
+     "description": "Canon of St. Vitus who preached against the clergy and founded a community in a former brothel.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1374,
+       "end_year": 1374
+      }
+     ]
+    },
+    {
+     "name": "St. Vitus Cathedral",
+     "aliases": [
+      "St. Veits cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral of Prague where Milic was a canon.",
+     "dates": []
+    },
+    {
+     "name": "New Jerusalem",
+     "aliases": [
+      "new Jerusalem"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Community of preachers and rescued women founded by Milic, which did not survive his death.",
+     "dates": []
+    },
+    {
+     "name": "Matthew of Janov",
+     "aliases": [
+      "Matthew of Jenov",
+      "Matthew"
+     ],
+     "type": "PERSON",
+     "description": "Disciple of Milic, who studied in Paris and saw antichrist in the rich church since Innocent III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "university of Paris"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University where Matthew of Janov studied.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent III",
+     "aliases": [
+      "Innocent III"
+     ],
+     "type": "PERSON",
+     "description": "Most powerful medieval pope, in whose time Matthew of Janov saw the fall of the church.",
+     "dates": []
+    },
+    {
+     "name": "Fourth Lateran Council",
+     "aliases": [
+      "fourth Lateran council"
+     ],
+     "type": "EVENT",
+     "description": "Church council convened by Innocent III.",
+     "dates": []
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "Western schism",
+      "the schism"
+     ],
+     "type": "EVENT",
+     "description": "Split that destroyed the argument for papal supremacy.",
+     "dates": []
+    },
+    {
+     "name": "John Wycliffe",
+     "aliases": [
+      "John Wycliff",
+      "Wycliff"
+     ],
+     "type": "PERSON",
+     "description": "Oxford professor whose ideas on the true church fired the Bohemian reform movement.",
+     "dates": []
+    },
+    {
+     "name": "University of Oxford",
+     "aliases": [
+      "Oxford"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University of Wycliffe, visited by Bohemian scholars.",
+     "dates": []
+    },
+    {
+     "name": "Anne of Bohemia",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Sister of Wenceslaus and Sigismund, married to Richard II in 1382, whose entourage brought Wycliffe's ideas to Prague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1382,
+       "end_year": 1382
+      }
+     ]
+    },
+    {
+     "name": "Richard II of England",
+     "aliases": [
+      "King Richard II of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England married to Anne of Bohemia.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who claimed the power to depose emperors.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "Boniface VIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who stated that there is no salvation outside the Roman church.",
+     "dates": []
+    },
+    {
+     "name": "Council of Pisa",
+     "aliases": [
+      "in 1409 in Pisa"
+     ],
+     "type": "EVENT",
+     "description": "Church council that deposed the false popes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Bohemian reform movement",
+     "aliases": [
+      "Bohemian reformers",
+      "Czech reformers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Movement against corrupt clergy that embraced Wycliffe.",
+     "dates": []
+    },
+    {
+     "name": "Sophia of Bavaria",
+     "aliases": [
+      "Sophia"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Wenceslaus IV, on the side of the Czech reformers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Decree of Kutná Hora",
+     "aliases": [
+      "a decree"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal decree of 1409 that gave the Czech nation as many votes as the other three together.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory XII",
+     "aliases": [
+      "Gregory XII"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope from whom the crown withdrew its allegiance.",
+     "dates": []
+    },
+    {
+     "name": "Pope Alexander V",
+     "aliases": [
+      "Alexander V"
+     ],
+     "type": "PERSON",
+     "description": "Pisan pope to whom the crown turned.",
+     "dates": []
+    },
+    {
+     "name": "University of Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Recent university that took in the Germans leaving Prague.",
+     "dates": []
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Recent university that took in the Germans leaving Prague.",
+     "dates": []
+    },
+    {
+     "name": "Exodus of the Germans from Prague University",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Walkout of the German-speaking doctors and students after the decree of 1409.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Prague",
+     "aliases": [
+      "the archbishop"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office whose holder fought the Wycliffite theses and was forced into submission by the king.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXIII",
+     "aliases": [
+      "John XXIII"
+     ],
+     "type": "PERSON",
+     "description": "Pisan pope who sold indulgences for a crusade against Naples and excommunicated Hus.",
+     "dates": []
+    },
+    {
+     "name": "Ladislaus of Naples",
+     "aliases": [
+      "king Ladislaus of Naples"
+     ],
+     "type": "PERSON",
+     "description": "King against whom John XXIII declared a crusade.",
+     "dates": []
+    },
+    {
+     "name": "Indulgence campaign of 1412",
+     "aliases": [
+      "indulgences of 1412"
+     ],
+     "type": "EVENT",
+     "description": "Sale of indulgences in Bohemia to fund a crusade against Naples, which turned Hus against pope and king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1412,
+       "end_year": 1412
+      }
+     ]
+    },
+    {
+     "name": "Execution of three followers of Hus",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Hanging of three young supporters who had protested against the pardoners.",
+     "dates": []
+    },
+    {
+     "name": "Interdict over Prague",
+     "aliases": [
+      "interdict over the city of Prague"
+     ],
+     "type": "EVENT",
+     "description": "Ban on church services for as long as Hus was allowed to preach.",
+     "dates": []
+    },
+    {
+     "name": "Exile of Jan Hus",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Two years outside Prague in which Hus wrote fifteen books.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1412,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "De ecclesia",
+     "aliases": [
+      "de ecclesia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Main work of Hus on the church, used against him at Constance.",
+     "dates": []
+    },
+    {
+     "name": "Dietrich von Niem",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "German chronicler who called the ideas of Hus as great a threat as the Qur'an.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council gathered from November 1414 to which Hus was summoned.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": null
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Laurence of Brezova",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Chronicle of the Hussite uprising",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "introduced the great reformer and Czech national hero Jan Hus in his 15th century chronicle of the Hussite uprising"
+    },
+    {
+     "source": "Chronicle of the Hussite uprising",
+     "predicate": "praises",
+     "category": "other",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "introduced the great reformer and Czech national hero Jan Hus in his 15th century chronicle of the Hussite uprising"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "preached at",
+     "category": "church",
+     "target": "Bethlehem Chapel",
+     "start_year": 1402,
+     "end_year": 1412,
+     "paragraph": 40,
+     "evidence": "he was appointed the main preacher at the Bethlehem chapel"
+    },
+    {
+     "source": "Mircea the Elder",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Vlad the Impaler",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Vlad the impaler, aka Dracula was Mircea the elder’s illegitimate grandson"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Husice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "he called himself after his home village of Husice"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "Prague University",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 9,
+     "evidence": "In 1390 he started his studies at the university of Prague"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "made his capital",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "his capital of Prague had grown from about 10-15,000 inhabitants"
+    },
+    {
+     "source": "New Town of Prague",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 11,
+     "evidence": "Building work on the New Town had begun in 1347"
+    },
+    {
+     "source": "Prague University",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "its university, the first to be founded in central Europe"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "sponsored",
+     "category": "creation",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Thanks to the sponsorship of Karl IV"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "sponsored",
+     "category": "creation",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "even more significantly, his son Wenceslaus IV"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Karl IV and then even more significantly, his son Wenceslaus IV"
+    },
+    {
+     "source": "Bohemian nation of Prague University",
+     "predicate": "was part of",
+     "category": "membership",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "In Prague there were four of them, Bohemians, Bavarians, Poles and Saxons"
+    },
+    {
+     "source": "Ottokar II of Bohemia",
+     "predicate": "invited German settlers to",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1250,
+     "end_year": 1259,
+     "paragraph": 17,
+     "evidence": "German-speaking immigrants had come on the invitation of king Ottokar II in the 1250s"
+    },
+    {
+     "source": "John Milic",
+     "predicate": "was canon of",
+     "category": "church",
+     "target": "St. Vitus Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "John Milic, a canon of St. Veits cathedral who had an epiphany"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "protected",
+     "category": "church",
+     "target": "John Milic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Karl overlooked that Milic had once called him the antichrist"
+    },
+    {
+     "source": "John Milic",
+     "predicate": "called the antichrist",
+     "category": "conflict",
+     "target": "Karl IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Karl overlooked that Milic had once called him the antichrist"
+    },
+    {
+     "source": "John Milic",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "New Jerusalem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He called this community his new Jerusalem"
+    },
+    {
+     "source": "New Jerusalem",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "This community moved into the brothel where Milic had started preaching"
+    },
+    {
+     "source": "Matthew of Janov",
+     "predicate": "was a disciple of",
+     "category": "creation",
+     "target": "John Milic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "One of his disciples, a certain Matthew of Janov pushed Milic’s ideas even further"
+    },
+    {
+     "source": "Matthew of Janov",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "even at the famed university of Paris"
+    },
+    {
+     "source": "Matthew of Janov",
+     "predicate": "condemned the pontificate of",
+     "category": "church",
+     "target": "Pope Innocent III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "What he meant was the pontificate of Innocent III"
+    },
+    {
+     "source": "Pope Innocent III",
+     "predicate": "convened",
+     "category": "participation",
+     "target": "Fourth Lateran Council",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "convener of the fourth Lateran council"
+    },
+    {
+     "source": "John Wycliffe",
+     "predicate": "was professor at",
+     "category": "membership",
+     "target": "University of Oxford",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Wycliff was an Englishman, a professor in Oxford"
+    },
+    {
+     "source": "Anne of Bohemia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Richard II of England",
+     "start_year": 1382,
+     "end_year": 1382,
+     "paragraph": 29,
+     "evidence": "who had married King Richard II of England in 1382"
+    },
+    {
+     "source": "Anne of Bohemia",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Anne of Bohemia, the sister of Wenceslaus and Sigismund"
+    },
+    {
+     "source": "Anne of Bohemia",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Anne of Bohemia, the sister of Wenceslaus and Sigismund"
+    },
+    {
+     "source": "Anne of Bohemia",
+     "predicate": "had an entourage that spread the ideas of",
+     "category": "creation",
+     "target": "John Wycliffe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "His thoughts travelled down to Prague through the entourage of Anne of Bohemia"
+    },
+    {
+     "source": "John Wycliffe",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "Bohemian reform movement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Wycliff’s ideas poured oil on the fire of the Bohemian reform movement"
+    },
+    {
+     "source": "Great Western Schism",
+     "predicate": "undermined the claims of",
+     "category": "church",
+     "target": "Pope Gregory VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "This stringent argument fell apart when the Western schism appeared"
+    },
+    {
+     "source": "John Milic",
+     "predicate": "started",
+     "category": "creation",
+     "target": "Bohemian reform movement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "It all began in a notorious brothel on a street called Venus street"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "was a leader of",
+     "category": "membership",
+     "target": "Bohemian reform movement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Jan Hus was one of these Bohemians who picked up and digested Wycliff’s theses"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "took up the ideas of",
+     "category": "creation",
+     "target": "John Wycliffe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Jan Hus was one of these Bohemians who picked up and digested Wycliff’s theses"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "helped translate works of",
+     "category": "creation",
+     "target": "John Wycliffe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "he had helped translate some of Wycliff’s works"
+    },
+    {
+     "source": "Bethlehem Chapel",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "it was a private chapel created and funded by two pious Prague merchants"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Decree of Kutná Hora",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "the crown passed a decree that from now on the Czech nation’s vote would count as much"
+    },
+    {
+     "source": "Decree of Kutná Hora",
+     "predicate": "favoured",
+     "category": "rule_and_office",
+     "target": "Bohemian nation of Prague University",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "the Czech nation’s vote would count as much as the vote of the other three nations combined"
+    },
+    {
+     "source": "Decree of Kutná Hora",
+     "predicate": "triggered",
+     "category": "other",
+     "target": "Exodus of the Germans from Prague University",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "That outraged the German-speaking nations and they simply walked out"
+    },
+    {
+     "source": "Exodus of the Germans from Prague University",
+     "predicate": "weakened",
+     "category": "other",
+     "target": "Prague University",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "whilst the university of Prague turned into a more provincial institution"
+    },
+    {
+     "source": "Exodus of the Germans from Prague University",
+     "predicate": "strengthened",
+     "category": "other",
+     "target": "University of Leipzig",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "left for the recently founded universities of Leipzig and Heidelberg"
+    },
+    {
+     "source": "Exodus of the Germans from Prague University",
+     "predicate": "strengthened",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "left for the recently founded universities of Leipzig and Heidelberg"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Sophia of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "his wife Sophia was very much on the side of the Czech reformers"
+    },
+    {
+     "source": "Sophia of Bavaria",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Bohemian reform movement",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "his wife Sophia was very much on the side of the Czech reformers"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "withdrew allegiance from",
+     "category": "church",
+     "target": "Pope Gregory XII",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "transfer their allegiance from the Roman pope Gregory XII to the Pisan pope Alexander V"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "wanted to recognise",
+     "category": "church",
+     "target": "Pope Alexander V",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 49,
+     "evidence": "transfer their allegiance from the Roman pope Gregory XII to the Pisan pope Alexander V"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "appointed as rector",
+     "category": "rule_and_office",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the king appointed Jan Hus as rector of the University"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "was rector of",
+     "category": "rule_and_office",
+     "target": "Prague University",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the king appointed Jan Hus as rector of the University"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "forced into submission",
+     "category": "conflict",
+     "target": "Archbishopric of Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "forced the archbishop into submission and diverted the church funds into his own pocket"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "declared a crusade against",
+     "category": "conflict",
+     "target": "Ladislaus of Naples",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "John XXIII had declared a crusade against king Ladislaus of Naples"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "launched",
+     "category": "participation",
+     "target": "Indulgence campaign of 1412",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "John was selling indulgences all across the lands of his obedience, including Bohemia"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "preached against",
+     "category": "conflict",
+     "target": "Indulgence campaign of 1412",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "The indulgences of 1412 were so egregious, they truly shocked Jan Hus"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "supported for a share of profits",
+     "category": "participation",
+     "target": "Indulgence campaign of 1412",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "Wenceslaus was supporting the indulgences because he had been promised a cut of the profits"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "equated with antichrist",
+     "category": "conflict",
+     "target": "Pope John XXIII",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "He began to equate John XXIII with antichrist"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "condemned",
+     "category": "conflict",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 52,
+     "evidence": "he condemned his king as well"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 53,
+     "evidence": "The pope immediately excommunicated Hus"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Execution of three followers of Hus",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 54,
+     "evidence": "The king had them arrested and the next day, he had them hanged"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Interdict over Prague",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 54,
+     "evidence": "the pope had declared an interdict over the city of Prague"
+    },
+    {
+     "source": "Interdict over Prague",
+     "predicate": "applied to",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 54,
+     "evidence": "the pope had declared an interdict over the city of Prague"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "went into",
+     "category": "participation",
+     "target": "Exile of Jan Hus",
+     "start_year": 1412,
+     "end_year": 1414,
+     "paragraph": 55,
+     "evidence": "To protect his friends and fellow citizens, he went into exile"
+    },
+    {
+     "source": "Interdict over Prague",
+     "predicate": "led to",
+     "category": "church",
+     "target": "Exile of Jan Hus",
+     "start_year": 1412,
+     "end_year": 1412,
+     "paragraph": 55,
+     "evidence": "That was too much for Jan Hus"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "De ecclesia",
+     "start_year": 1412,
+     "end_year": 1414,
+     "paragraph": 56,
+     "evidence": "The most important one was de ecclesia, about the church"
+    },
+    {
+     "source": "Dietrich von Niem",
+     "predicate": "attacked the ideas of",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "called Hus’ ideas as great a threat to Christendom and papal power as the Qur’an"
+    },
+    {
+     "source": "De ecclesia",
+     "predicate": "was used as evidence at",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "it was this book that the judges in Constance used most extensively to prove the heresy"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "was summoned to",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 60,
+     "evidence": "It is in late 1414 that Jan Hus is summoned to the council of Constance"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "promised safe conduct to",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 60,
+     "evidence": "presiding over the council promised Hus safe conduct"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "presided over",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 60,
+     "evidence": "Sigismund, by now elected king of the Romans and presiding over the council"
+    }
+   ]
+  }
+ ]
+}

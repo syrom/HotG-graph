@@ -17,8 +17,8 @@ The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same wh
 | `notes` | Every extracted note with its episode |
 | `aliases` | Other names used in the podcast |
 | `dates` | See below |
-| `appearances` | List of `season`, `episode` and `source`: `extracted` (found by the model) or `text_match` (an unambiguous name found in the transcript) |
-| `mentions` | Number of sections in which the model extracted the entity |
+| `appearances` | List of `season`, `episode` and `source`: `extracted` (found while reading the episode, by the model or in the notes) or `text_match` (an unambiguous name found in the transcript) |
+| `mentions` | Number of sections in which the entity was extracted. Season 9 was read by whole episode, except 164, so its numbers are lower |
 | `connections` | Number of distinct linked entities |
 | `x`, `y` | Layout position |
 
@@ -53,10 +53,12 @@ Mention corrections come first, then split, merge, rename and drop, in that orde
 
 | Key | Use |
 |---|---|
+| `retype` | Set the entity type of a name |
 | `mention` | One name means someone else in one episode |
 | `split` | Take names out of a wrong merge |
 | `merge` | Join entities that are the same |
 | `rename` | Change the display name |
 | `drop` | Remove an entity |
+| `same_relation` | Join different wordings of one fact: `source`, `predicate` and `target` to keep, and `also`, the list of other wordings between the same two entities, in either direction |
 | `drop_relations` | Remove a wrong relation |
 | `dates` | Set or clear dates |

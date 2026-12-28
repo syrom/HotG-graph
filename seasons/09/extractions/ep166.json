@@ -1,0 +1,2832 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 166,
+ "episode_to": 167,
+ "title": "Episode 166/167 – The Great Western Schism - Parts 1 and 2",
+ "url": "https://historyofthegermans.com/2024/10/166-2/",
+ "published": "2024-10-17",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "Western schism",
+      "the schism",
+      "Schism"
+     ],
+     "type": "EVENT",
+     "description": "Split of the Latin church from 1378 between Roman and Avignon popes, later joined by a third line from Pisa.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Slap of Anagni",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Attack on the pope after which the popes moved to Avignon.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1303,
+       "end_year": 1303
+      }
+     ]
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Provencal city where the popes resided for 70 years and where the schism popes Clement VII and Benedict XIII held court.",
+     "dates": []
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "papacy",
+      "the popes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institution whose claim to absolute power over the church was undermined by the schism.",
+     "dates": []
+    },
+    {
+     "name": "Palais des Papes",
+     "aliases": [
+      "Papal palace",
+      "papal palace in Avignon",
+      "palais de Papes"
+     ],
+     "type": "ARTIFACT",
+     "description": "Papal palace in Avignon of 15,000 square metres, fortress and residence, besieged in vain by the French.",
+     "dates": []
+    },
+    {
+     "name": "Pope Benedict XII",
+     "aliases": [
+      "Benedict XII"
+     ],
+     "type": "PERSON",
+     "description": "Austere Avignon pope who began the papal palace and built up a sophisticated tax administration.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VI",
+     "aliases": [
+      "Clement VI"
+     ],
+     "type": "PERSON",
+     "description": "Worldly Avignon pope who hugely expanded the papal palace and raised spending.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement V",
+     "aliases": [
+      "Clement V"
+     ],
+     "type": "PERSON",
+     "description": "First pope to reside in southern France, who put his predecessor on trial and dissolved the Templars.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface VIII",
+     "aliases": [
+      "his predecessor"
+     ],
+     "type": "PERSON",
+     "description": "Predecessor of Clement V, put on trial for heresy at the French king's demand.",
+     "dates": []
+    },
+    {
+     "name": "Templar order",
+     "aliases": [
+      "Templars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich chivalric order dissolved by Clement V and raided by the French king.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France",
+      "kingdom of France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that dominated the Avignon popes, backed Clement VII and withdrew obedience from Benedict XIII in 1398.",
+     "dates": []
+    },
+    {
+     "name": "Henry VII of Luxemburg",
+     "aliases": [
+      "Henry VII",
+      "emperor Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose election was partly a papal effort to escape French dominance.",
+     "dates": []
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "house of Luxemburg",
+      "Luxemburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that followed the Roman obedience.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Holy City"
+     ],
+     "type": "LOCATION",
+     "description": "City of the popes, which slipped from papal control and to which Gregory XI returned.",
+     "dates": []
+    },
+    {
+     "name": "Papal States",
+     "aliases": [
+      "Papal states",
+      "papal states",
+      "Patrimonium Petri",
+      "Patrimoni Petri"
+     ],
+     "type": "LOCATION",
+     "description": "Lands of the pope in Italy, reconquered by Cardinal Albornoz.",
+     "dates": []
+    },
+    {
+     "name": "Bologna",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Largest city of the papal states after Rome, starved into submission by mercenaries.",
+     "dates": []
+    },
+    {
+     "name": "Ferrara",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that slipped out of papal control.",
+     "dates": []
+    },
+    {
+     "name": "Perugia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that slipped out of papal control.",
+     "dates": []
+    },
+    {
+     "name": "Colonna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Great Roman family dominating the senate.",
+     "dates": []
+    },
+    {
+     "name": "Orsini",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Great Roman family dominating the senate.",
+     "dates": []
+    },
+    {
+     "name": "Cola di Rienzi",
+     "aliases": [
+      "Rienzo"
+     ],
+     "type": "PERSON",
+     "description": "Leader of a short popular uprising in Rome.",
+     "dates": []
+    },
+    {
+     "name": "Gil Álvarez Carrillo de Albornoz",
+     "aliases": [
+      "Albornoz"
+     ],
+     "type": "PERSON",
+     "description": "Spanish cardinal who restored papal control over the papal states from 1353 to 1367.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1353,
+       "end_year": 1367
+      },
+      {
+       "kind": "death",
+       "start_year": 1367,
+       "end_year": 1367
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban V",
+     "aliases": [
+      "Urban V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who went back to Rome in 1367, returned to Avignon by the end of 1370 and died there.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1367,
+       "end_year": 1370
+      },
+      {
+       "kind": "death",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory XI",
+     "aliases": [
+      "Gregory XI",
+      "Gregory"
+     ],
+     "type": "PERSON",
+     "description": "Pope who fought Florence, returned the papacy to Rome and died soon after.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Florence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City at war with the papacy in the War of the Seven Saints and later refuge of John XXIII.",
+     "dates": []
+    },
+    {
+     "name": "War of the Seven Saints",
+     "aliases": [
+      "war of the seven saints"
+     ],
+     "type": "EVENT",
+     "description": "War between Florence and Pope Gregory XI.",
+     "dates": []
+    },
+    {
+     "name": "Florentine League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "League of papal cities siding with Florence against the pope.",
+     "dates": []
+    },
+    {
+     "name": "Bretons",
+     "aliases": [
+      "Breton company"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Mercenary company hired by Gregory XI, whose brawl set off the massacre of Cesena.",
+     "dates": []
+    },
+    {
+     "name": "John Hawkwood",
+     "aliases": [
+      "Hawkwood"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the White Company, whose men carried out the massacre of Cesena.",
+     "dates": []
+    },
+    {
+     "name": "White Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Mercenary company of John Hawkwood hired by Gregory XI.",
+     "dates": []
+    },
+    {
+     "name": "Massacre of Cesena",
+     "aliases": [
+      "massacre at Cesena",
+      "massacre of Cesena"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the citizens of Cesena by papal mercenaries under Robert of Geneva.",
+     "dates": []
+    },
+    {
+     "name": "Cesena",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small town where papal mercenaries massacred the citizens.",
+     "dates": []
+    },
+    {
+     "name": "Pope Clement VII (Avignon)",
+     "aliases": [
+      "Robert of Geneva",
+      "Clement VII",
+      "Robert"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal legate and \"butcher of Cesena\", elected pope at Anagni in 1378, who settled in Avignon and died in 1394.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1378,
+       "end_year": 1394
+      },
+      {
+       "kind": "death",
+       "start_year": 1394,
+       "end_year": 1394
+      }
+     ]
+    },
+    {
+     "name": "Return of the papacy to Rome",
+     "aliases": [
+      "Gregory XI’s entry into Rome"
+     ],
+     "type": "EVENT",
+     "description": "Entry of Gregory XI into Rome with 2,000 armed men.",
+     "dates": []
+    },
+    {
+     "name": "Lateran Palace",
+     "aliases": [
+      "Lateran palace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Old home of the popes, too dilapidated for Gregory XI.",
+     "dates": []
+    },
+    {
+     "name": "Vatican",
+     "aliases": [
+      "Vatican City",
+      "Vatican palace"
+     ],
+     "type": "LOCATION",
+     "description": "Residence of the popes since Gregory XI's return and scene of the conclave of 1378.",
+     "dates": []
+    },
+    {
+     "name": "College of Cardinals",
+     "aliases": [
+      "college of cardinals",
+      "cardinals"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Body that elected Urban VI in April 1378 and then Clement VII four months later.",
+     "dates": []
+    },
+    {
+     "name": "Papal election of Urban VI",
+     "aliases": [
+      "the election of Urban VI"
+     ],
+     "type": "EVENT",
+     "description": "Conclave of 16 cardinals in April 1378 with a Roman crowd outside demanding a Roman pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Pope Benedict XIII",
+     "aliases": [
+      "Pedro de Luna",
+      "Peter de Luna",
+      "Benedict XIII"
+     ],
+     "type": "PERSON",
+     "description": "Stubborn Spanish cardinal elected Avignon pope in 1394, who refused to resign and was deposed at Pisa in 1409.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1394,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban VI",
+     "aliases": [
+      "Urban VI",
+      "Bartolomeo Prignani",
+      "Bartolomeo Prignano",
+      "Prignano",
+      "archbishop of Bari"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Bari elected pope in 1378, whose outbursts against his cardinals triggered the schism; he died in 1389.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1378,
+       "end_year": 1389
+      },
+      {
+       "kind": "death",
+       "start_year": 1389,
+       "end_year": 1389
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Bari",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Bartolomeo Prignani before he became Urban VI.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Naples",
+     "aliases": [
+      "kingdom of Naples",
+      "Naples"
+     ],
+     "type": "LOCATION",
+     "description": "Home of Urban VI, later in constant conflict with the Roman popes.",
+     "dates": []
+    },
+    {
+     "name": "Cardinal Tebaldeschi",
+     "aliases": [
+      "cardinal Tebaldeschi",
+      "Tebaldeschi"
+     ],
+     "type": "PERSON",
+     "description": "Ninety-year-old Roman cardinal dressed up as pope to calm the crowd.",
+     "dates": []
+    },
+    {
+     "name": "Castel Sant’Angelo",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Fortress in Rome where some cardinals fled from the crowd.",
+     "dates": []
+    },
+    {
+     "name": "Anagni",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town south of Rome where 13 cardinals gathered against Urban VI.",
+     "dates": []
+    },
+    {
+     "name": "Papal election of Clement VII",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Election of Robert of Geneva by 13 cardinals in Anagni after they had declared Urban VI's election void.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Pope Innocent II",
+     "aliases": [
+      "Innocent II"
+     ],
+     "type": "PERSON",
+     "description": "Pope in an earlier schism within the church.",
+     "dates": []
+    },
+    {
+     "name": "Pope Anaclet II",
+     "aliases": [
+      "Anaclet II"
+     ],
+     "type": "PERSON",
+     "description": "Rival of Innocent II in an earlier schism.",
+     "dates": []
+    },
+    {
+     "name": "Joanna I of Naples",
+     "aliases": [
+      "Queen Joanna of Naples",
+      "Joanna"
+     ],
+     "type": "PERSON",
+     "description": "Queen who leaned towards Clement VII against the will of her people.",
+     "dates": []
+    },
+    {
+     "name": "Charles V of France",
+     "aliases": [
+      "King Charles V of France",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "King who, on the advice of his clergy, supported his cousin Clement VII.",
+     "dates": []
+    },
+    {
+     "name": "Louis of Anjou",
+     "aliases": [
+      "duke Louis of Anjou"
+     ],
+     "type": "PERSON",
+     "description": "Duke who warned Gregory XI against going to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that sided with Urban VI.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Scotland",
+     "aliases": [
+      "Scotland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that sided with Clement VII and later Benedict XIII.",
+     "dates": []
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "house of Habsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty with sympathies for the Avignon pope.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that followed the Roman obedience.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that followed the Roman obedience.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "aliases": [
+      "Portugal"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that went for Rome.",
+     "dates": []
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "university of Paris"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Leading voice in the debate on how to end the schism.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "king Wenceslaus IV",
+      "king Wenceslaus",
+      "Wenceslaus the Lazy"
+     ],
+     "type": "PERSON",
+     "description": "King who failed to prevent a new Roman election and joined the French plan at Reims.",
+     "dates": []
+    },
+    {
+     "name": "Pope Boniface IX",
+     "aliases": [
+      "Boniface IX",
+      "Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope elected after Urban VI in 1389, in conflict with Naples until his death in 1404.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1389,
+       "end_year": 1404
+      },
+      {
+       "kind": "death",
+       "start_year": 1404,
+       "end_year": 1404
+      }
+     ]
+    },
+    {
+     "name": "Via cessionis",
+     "aliases": [
+      "via cessionis"
+     ],
+     "type": "EVENT",
+     "description": "French policy of making both popes resign at the same time.",
+     "dates": []
+    },
+    {
+     "name": "Richard II of England",
+     "aliases": [
+      "king Richard II"
+     ],
+     "type": "PERSON",
+     "description": "King of England won over to the plan to make both popes resign.",
+     "dates": []
+    },
+    {
+     "name": "Meeting of Reims",
+     "aliases": [
+      "that fatal meeting at Rheims"
+     ],
+     "type": "EVENT",
+     "description": "Meeting where Wenceslaus, drunk most of the time, joined the French plan.",
+     "dates": []
+    },
+    {
+     "name": "French subtraction of obedience",
+     "aliases": [
+      "subtraction",
+      "the subtraction"
+     ],
+     "type": "EVENT",
+     "description": "Decision of France in 1398 to recognise no pope, reversed in 1403.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1398,
+       "end_year": 1403
+      }
+     ]
+    },
+    {
+     "name": "Siege of the papal palace in Avignon",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "French siege of Benedict XIII that failed to take the palace and ended in house arrest.",
+     "dates": []
+    },
+    {
+     "name": "Provence",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region where the Avignon pope found protection in 1402.",
+     "dates": []
+    },
+    {
+     "name": "Pope Innocent VII",
+     "aliases": [
+      "Innocent VII"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope elected after Boniface IX, who died a year later.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1404,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Pope Gregory XII",
+     "aliases": [
+      "Gregory XII",
+      "Angelo Corrario"
+     ],
+     "type": "PERSON",
+     "description": "Roman pope elected to resign, who dodged every meeting and was deposed at Pisa.",
+     "dates": []
+    },
+    {
+     "name": "Savona",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place of a planned meeting of the two popes that Gregory XII missed.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich von Langenstein",
+     "aliases": [
+      "Langenstein",
+      "Heinrich"
+     ],
+     "type": "PERSON",
+     "description": "German theologian at Paris who proposed a church council to end the schism and later founded the University of Vienna.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1381,
+       "end_year": 1381
+      }
+     ]
+    },
+    {
+     "name": "Konrad von Gelnhausen",
+     "aliases": [
+      "Gelnhausen",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "German theologian at Paris who proposed a church council to end the schism and later founded the University of Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1381,
+       "end_year": 1381
+      }
+     ]
+    },
+    {
+     "name": "University of Vienna",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University founded by Heinrich von Langenstein according to the podcast.",
+     "dates": []
+    },
+    {
+     "name": "University of Heidelberg",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "University founded by Konrad von Gelnhausen according to the podcast.",
+     "dates": []
+    },
+    {
+     "name": "Council of Pisa",
+     "aliases": [
+      "council of Pisa"
+     ],
+     "type": "EVENT",
+     "description": "Church council of 1409 called by the cardinals, which deposed both popes and had a third one elected.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of the council of 1409.",
+     "dates": []
+    },
+    {
+     "name": "Fourth Lateran Council",
+     "aliases": [
+      "great Lateran Council of 1215"
+     ],
+     "type": "EVENT",
+     "description": "Earlier great church council.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1215,
+       "end_year": 1215
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander V",
+     "aliases": [
+      "Alexander V",
+      "Peter Philargi",
+      "Pope Alexander"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Milan elected pope by the Council of Pisa, who died shortly after entering Bologna.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1409,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Milan",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric held by Peter Philargi before his election.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXIII",
+     "aliases": [
+      "John XXIII",
+      "Baldassare Cossa",
+      "John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Former naval commander chosen as Pisan pope, driven out of Rome in 1413 and in Constance in 1414.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1411,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Gaeta",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town where the deposed Gregory XII took refuge.",
+     "dates": []
+    },
+    {
+     "name": "Constance",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of the next church council in 1414.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Church council that followed Pisa and at which the schism was finally resolved.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Donald Logan",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Historian who sees the 15th century church as unusually rich rather than in decline.",
+     "dates": []
+    },
+    {
+     "name": "Church in the Middle Ages",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Book by Donald Logan.",
+     "dates": []
+    },
+    {
+     "name": "Joelle Rollo-Koster",
+     "aliases": [
+      "Joelle Rollo-Koster"
+     ],
+     "type": "PERSON",
+     "description": "Scholar of the schism who argues that most lay people were not anxious about it.",
+     "dates": []
+    },
+    {
+     "name": "Walter Ullmann",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Medievalist who reduces the schism to a defect in church law.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who declared in 27 statements that the pope is all-powerful and can be judged by no one.",
+     "dates": []
+    },
+    {
+     "name": "Dictatus papae",
+     "aliases": [
+      "27 “ statements of facts ”",
+      "statements of facts",
+      "27 statements of fact"
+     ],
+     "type": "ARTIFACT",
+     "description": "Twenty-seven statements of Gregory VII on the absolute power of the pope.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor left waiting by Gregory VII outside Canossa for three days.",
+     "dates": []
+    },
+    {
+     "name": "Canossa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle outside whose gates Henry IV waited for three days.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "emperor Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who deposed three popes for simony 30 years before Gregory VII.",
+     "dates": []
+    },
+    {
+     "name": "Cadaver Synod",
+     "aliases": [
+      "cadaver synod"
+     ],
+     "type": "EVENT",
+     "description": "Church council of 897 that judged a pope.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 897,
+       "end_year": 897
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty smashed by the popes.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XXII",
+     "aliases": [
+      "popes John XXII"
+     ],
+     "type": "PERSON",
+     "description": "Avignon pope who tightened control over the local churches and built up church taxation.",
+     "dates": []
+    },
+    {
+     "name": "Ernst Kantorowicz",
+     "aliases": [
+      "Ernst Kantorowitz"
+     ],
+     "type": "PERSON",
+     "description": "Historian who described the king's two bodies.",
+     "dates": []
+    },
+    {
+     "name": "Geoffrey Chaucer",
+     "aliases": [
+      "Chaucer"
+     ],
+     "type": "PERSON",
+     "description": "Author of the Canterbury Tales, full of dissolute clergy.",
+     "dates": []
+    },
+    {
+     "name": "Canterbury Tales",
+     "aliases": [
+      "Canterbury tales"
+     ],
+     "type": "ARTIFACT",
+     "description": "Work of Chaucer from between 1387 and 1400 that mocks clergy and pardoners.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1387,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Giovanni Boccaccio",
+     "aliases": [
+      "Boccaccio"
+     ],
+     "type": "PERSON",
+     "description": "Author of the Decameron.",
+     "dates": []
+    },
+    {
+     "name": "Decameron",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Story collection by Boccaccio mocking the clergy.",
+     "dates": []
+    },
+    {
+     "name": "Antoine de la Sale",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of the Cent Nouvelles Nouvelles.",
+     "dates": []
+    },
+    {
+     "name": "Cent Nouvelles Nouvelles",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Story collection by Antoine de la Sale.",
+     "dates": []
+    },
+    {
+     "name": "Joachim of Fiore",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Abbot who predicted that antichrist would return as an evil pope and the organised church would be replaced.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1135,
+       "end_year": 1135
+      },
+      {
+       "kind": "death",
+       "start_year": 1202,
+       "end_year": 1202
+      }
+     ]
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [
+      "Ockham"
+     ],
+     "type": "PERSON",
+     "description": "Thinker who questioned the all-encompassing power of the pope and was excommunicated.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1287,
+       "end_year": 1287
+      },
+      {
+       "kind": "death",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [
+      "Marsilius"
+     ],
+     "type": "PERSON",
+     "description": "Thinker who confined the clergy to the spiritual world and argued that a council could judge a pope.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1275,
+       "end_year": 1275
+      },
+      {
+       "kind": "death",
+       "start_year": 1342,
+       "end_year": 1342
+      }
+     ]
+    },
+    {
+     "name": "Defensor Pacis",
+     "aliases": [
+      "Defender of the Peace"
+     ],
+     "type": "ARTIFACT",
+     "description": "Main work of Marsilius of Padua.",
+     "dates": []
+    },
+    {
+     "name": "John Wycliffe",
+     "aliases": [
+      "John Wycliff",
+      "Wycliff"
+     ],
+     "type": "PERSON",
+     "description": "English radical who denied the church's control over preaching and sacraments and demanded apostolic poverty.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1328,
+       "end_year": 1328
+      },
+      {
+       "kind": "death",
+       "start_year": 1384,
+       "end_year": 1384
+      }
+     ]
+    },
+    {
+     "name": "Thomas à Kempis",
+     "aliases": [
+      "Thomas a Kempis",
+      "Thomas"
+     ],
+     "type": "PERSON",
+     "description": "Preacher from Kempen, a brother of the Common Life and author of the Imitation of Christ.",
+     "dates": []
+    },
+    {
+     "name": "Kempen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Town in the Rhineland where Thomas à Kempis was born.",
+     "dates": []
+    },
+    {
+     "name": "Brethren of the Common Life",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Congregation of men and women living modest lives without monastic vows.",
+     "dates": []
+    },
+    {
+     "name": "Imitation of Christ",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Main work of Thomas à Kempis, a bestseller of early printing.",
+     "dates": []
+    },
+    {
+     "name": "Black Death",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Plague that killed a third of Europe's population and depressed church income.",
+     "dates": []
+    },
+    {
+     "name": "Holy Year of 1390",
+     "aliases": [
+      "holy year for 1390"
+     ],
+     "type": "EVENT",
+     "description": "Extraordinary holy year that brought almost 200,000 pilgrims to Rome.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "First Crusade",
+     "aliases": [
+      "first crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade of the 1090s financed on a large scale with indulgences.",
+     "dates": []
+    },
+    {
+     "name": "Otto I the Great",
+     "aliases": [
+      "Otto I"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who defeated the Magyars on the Lechfeld and thereby won the imperial crown.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Lechfeld (955)",
+     "aliases": [
+      "on the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Otto I defeated the Magyars.",
+     "dates": []
+    },
+    {
+     "name": "Magyars",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Invaders defeated by Otto I on the Lechfeld.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottoman empire",
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that crossed the Bosphorus in 1352, expanded across the Balkans and surrounded Constantinople.",
+     "dates": []
+    },
+    {
+     "name": "Balkans",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region across which the Ottomans expanded.",
+     "dates": []
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Byzantine capital surrounded by the Ottomans.",
+     "dates": []
+    },
+    {
+     "name": "Manuel II Palaeologus",
+     "aliases": [
+      "emperor Manuel II Palaeologus"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor who came to Europe in 1400 to ask for military help.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantines"
+     ],
+     "type": "LOCATION",
+     "description": "Empire whose last rulers begged the west for help.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of Hungary, son of Karl IV, half-brother of Wenceslaus and future convener of the Council of Constance.",
+     "dates": []
+    },
+    {
+     "name": "Karl IV",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor and father of Sigismund and Wenceslaus.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Papacy",
+     "predicate": "moved after the attack to",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1303,
+     "end_year": 1303,
+     "paragraph": 10,
+     "evidence": "the popes had moved to Avignon after the Slap of Anagni"
+    },
+    {
+     "source": "Slap of Anagni",
+     "predicate": "preceded the move of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 1303,
+     "end_year": 1303,
+     "paragraph": 10,
+     "evidence": "the popes had moved to Avignon after the Slap of Anagni"
+    },
+    {
+     "source": "Palais des Papes",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "The Palais des Papes, the papal palace in Avignon was begun by the rather austere pope Benedict XII"
+    },
+    {
+     "source": "Pope Benedict XII",
+     "predicate": "began building",
+     "category": "creation",
+     "target": "Palais des Papes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "The Palais des Papes, the papal palace in Avignon was begun by the rather austere pope Benedict XII"
+    },
+    {
+     "source": "Pope Clement VI",
+     "predicate": "hugely expanded",
+     "category": "creation",
+     "target": "Palais des Papes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "then hugely expanded by the much more worldly Clement VI and his successors"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "put on trial for heresy",
+     "category": "church",
+     "target": "Pope Boniface VIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "was made to put his predecessor on trial for heresy on the French King’s demand"
+    },
+    {
+     "source": "Pope Clement V",
+     "predicate": "dissolved",
+     "category": "church",
+     "target": "Templar order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "that same pope signed off on the dissolution of the Templars"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Templar order",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "resulted in a raid on this rich chivalric order by the French king"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "helped to bring about the election of",
+     "category": "alliance_and_politics",
+     "target": "Henry VII of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "One of these efforts led to the election of emperor Henry VII"
+    },
+    {
+     "source": "Henry VII of Luxemburg",
+     "predicate": "raised to the royal title",
+     "category": "family",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "who lifted the house of Luxemburg from mere counts to the royal and imperial title"
+    },
+    {
+     "source": "Bologna",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Papal States",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Many of the larger cities, like Bologna, Ferrara and Perugia had first turned into city communes"
+    },
+    {
+     "source": "Ferrara",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Papal States",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Many of the larger cities, like Bologna, Ferrara and Perugia had first turned into city communes"
+    },
+    {
+     "source": "Perugia",
+     "predicate": "belonged to",
+     "category": "place",
+     "target": "Papal States",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Many of the larger cities, like Bologna, Ferrara and Perugia had first turned into city communes"
+    },
+    {
+     "source": "Colonna",
+     "predicate": "dominated the senate of",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "dominated by the great Roman families, the Colonna, the Orsini and several others"
+    },
+    {
+     "source": "Orsini",
+     "predicate": "dominated the senate of",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "dominated by the great Roman families, the Colonna, the Orsini and several others"
+    },
+    {
+     "source": "Cola di Rienzi",
+     "predicate": "led an uprising in",
+     "category": "conflict",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "There had even been a popular uprising led by Cola di Rienzi or Rienzo"
+    },
+    {
+     "source": "Gil Álvarez Carrillo de Albornoz",
+     "predicate": "restored papal control over",
+     "category": "conflict",
+     "target": "Papal States",
+     "start_year": 1353,
+     "end_year": 1367,
+     "paragraph": 16,
+     "evidence": "from 1353 to 1367 to restore papal control over the Patrimoni Petri"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "travelled to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1367,
+     "end_year": 1367,
+     "paragraph": 18,
+     "evidence": "Urban V, left Avignon on April 30, 1367 and arrived in the Holy City on October 16th"
+    },
+    {
+     "source": "Pope Urban V",
+     "predicate": "returned to and died in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 19,
+     "evidence": "by the end of 1370 he was back in Avignon, where he then promptly died"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Seven Saints",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "a war between Florence and its oldest ally, the papacy"
+    },
+    {
+     "source": "Florence",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Seven Saints",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The Florentines called it the war of the seven saints"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "banned grain exports to",
+     "category": "conflict",
+     "target": "Florence",
+     "start_year": 1374,
+     "end_year": 1374,
+     "paragraph": 20,
+     "evidence": "in 1374 the pope prohibited the export of grain to Florence where famine had broken out"
+    },
+    {
+     "source": "Florence",
+     "predicate": "led",
+     "category": "membership",
+     "target": "Florentine League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "One papal city after another joined the Florentine League"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "hired",
+     "category": "conflict",
+     "target": "Bretons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Gregory hired two of the greatest mercenary companies of the time, the Bretons and John Hawkwood’s White Company"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "hired",
+     "category": "conflict",
+     "target": "White Company",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Gregory hired two of the greatest mercenary companies of the time, the Bretons and John Hawkwood’s White Company"
+    },
+    {
+     "source": "John Hawkwood",
+     "predicate": "led",
+     "category": "membership",
+     "target": "White Company",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "John Hawkwood’s White Company"
+    },
+    {
+     "source": "White Company",
+     "predicate": "starved into submission",
+     "category": "conflict",
+     "target": "Bologna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "burning down the countryside around Bologna and starving the city into submission"
+    },
+    {
+     "source": "Bretons",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Massacre of Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "one of the mercenary soldiers ended up in a brawl with some local butchers"
+    },
+    {
+     "source": "John Hawkwood",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Massacre of Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Hawkwood arrived a few days later with all of his 4,000 well trained mercenary men"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "had command at",
+     "category": "participation",
+     "target": "Massacre of Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the man who had overall command at Cesena, the cardinal legate Robert of Geneva"
+    },
+    {
+     "source": "Massacre of Cesena",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cesena",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the man who had overall command at Cesena, the cardinal legate Robert of Geneva"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "undertook",
+     "category": "participation",
+     "target": "Return of the papacy to Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Gregory XI arrived surrounded by 2,000 armed men"
+    },
+    {
+     "source": "Return of the papacy to Rome",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "There are multiple depictions of Gregory XI’s entry into Rome"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "gave up as a residence",
+     "category": "place",
+     "target": "Lateran Palace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "the Lateran palace, home of the popes for centuries was so dilapidated"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "took up residence in",
+     "category": "place",
+     "target": "Vatican",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "set off across the Tiber to the Vatican City"
+    },
+    {
+     "source": "Massacre of Cesena",
+     "predicate": "broke the spirit of",
+     "category": "conflict",
+     "target": "Florentine League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "it did break the spirit of the Florentine League"
+    },
+    {
+     "source": "Papal election of Urban VI",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Vatican",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 28,
+     "evidence": "They met in Saint Peters, all 16 of them"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 28,
+     "evidence": "the cardinals decided to hold a formal conclave"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "led a faction at",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 28,
+     "evidence": "the other French, led by Cardinal Robert of Geneva, the butcher of Cesena"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 28,
+     "evidence": "This faction also included the Spanish Cardinal, Peter de Luna"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Bari",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Who is this archbishop of Bari everyone was so keen on? His name was Bartolomeo Prignani"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Not a Roman, but a man from the kingdom of Naples"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was elected at",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 33,
+     "evidence": "the cardinals returned to a chapel inside the complex and moved to formally elect Prignano"
+    },
+    {
+     "source": "Cardinal Tebaldeschi",
+     "predicate": "was passed off as pope at",
+     "category": "participation",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 34,
+     "evidence": "they dressed the 90-year old cardinal Tebaldeschi, a Roman well known to the crowd, in papal robes"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "quarrelled with",
+     "category": "conflict",
+     "target": "College of Cardinals",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 39,
+     "evidence": "Urban’s response was to threaten his cardinals with excommunication"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "gathered against Urban VI at",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 40,
+     "evidence": "They gathered at Anagni"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "declared void",
+     "category": "church",
+     "target": "Papal election of Urban VI",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "the cardinals declared the election of Urban VI null and void"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "voted in",
+     "category": "participation",
+     "target": "Papal election of Clement VII",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "The 13 cardinals present in Anagni then elected one of their own, the cardinal Robert of Geneva"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "was elected at",
+     "category": "participation",
+     "target": "Papal election of Clement VII",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "The 13 cardinals present in Anagni then elected one of their own, the cardinal Robert of Geneva"
+    },
+    {
+     "source": "Papal election of Clement VII",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Anagni",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 43,
+     "evidence": "The 13 cardinals present in Anagni then elected one of their own, the cardinal Robert of Geneva"
+    },
+    {
+     "source": "Papal election of Clement VII",
+     "predicate": "started",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": 1378,
+     "end_year": 1378,
+     "paragraph": 46,
+     "evidence": "The only thing that mattered was that we now have two competing popes"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the Avignon obedience, that are the parts who believed Clement VII was the rightful pope"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the Roman obedience, i.e., lands that recognised Urban VI as the legitimate pope"
+    },
+    {
+     "source": "Pope Innocent II",
+     "predicate": "was in schism with",
+     "category": "conflict",
+     "target": "Pope Anaclet II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the conflict between Innocent II and Anaclet II"
+    },
+    {
+     "source": "Pope Clement VII (Avignon)",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "pope Clement VII left Italy after a few weeks and settled back into Avignon"
+    },
+    {
+     "source": "Joanna I of Naples",
+     "predicate": "leaned towards",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Queen Joanna of Naples was initially leaning towards Clement"
+    },
+    {
+     "source": "Joanna I of Naples",
+     "predicate": "was queen of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Queen Joanna of Naples was initially leaning towards Clement"
+    },
+    {
+     "source": "Kingdom of Naples",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Naples -minus Joanna – went into the Roman camp"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Robert of Geneva was a cousin of King Charles V of France"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "advised their king to support the pope in Avignon"
+    },
+    {
+     "source": "Charles V of France",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Robert of Geneva was a cousin of King Charles V of France"
+    },
+    {
+     "source": "Louis of Anjou",
+     "predicate": "warned against going to Rome",
+     "category": "alliance_and_politics",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The duke Louis of Anjou had warned Gregory XI against going to Rome"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "If France supported Clement, then England sided with Urban"
+    },
+    {
+     "source": "Kingdom of Scotland",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "If England sided with Urban, Scotland sided with Clement"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "sympathised with",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the house of Habsburg showing Clementine sympathies"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Luxemburgs following Roman obedience, as did Poland and Hungary"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Luxemburgs following Roman obedience, as did Poland and Hungary"
+    },
+    {
+     "source": "Kingdom of Hungary",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the Luxemburgs following Roman obedience, as did Poland and Hungary"
+    },
+    {
+     "source": "Kingdom of Portugal",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "which meant Portugal went for Rome"
+    },
+    {
+     "source": "University of Paris",
+     "predicate": "led the debate on ending",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "most senior amongst these, the university of Paris"
+    },
+    {
+     "source": "Pope Boniface IX",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Urban VI",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 59,
+     "evidence": "electing a successor to Urban VI, who took the name Boniface IX"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "failed to prevent the election of",
+     "category": "church",
+     "target": "Pope Boniface IX",
+     "start_year": 1389,
+     "end_year": 1389,
+     "paragraph": 59,
+     "evidence": "king Wenceslaus failed to prevent the cardinals from electing a successor to Urban VI"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Clement VII (Avignon)",
+     "start_year": 1394,
+     "end_year": 1394,
+     "paragraph": 60,
+     "evidence": "they elected Pedro de Luna, the one Spaniard at the conclave of 1378 as pope Benedict XIII"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "a solemn oath by the new pope that he would strive to resolve the schism"
+    },
+    {
+     "source": "Pope Boniface IX",
+     "predicate": "was a rival pope in",
+     "category": "participation",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "electing a successor to Urban VI, who took the name Boniface IX"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "pursued",
+     "category": "church",
+     "target": "Via cessionis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "pursued what they called the “via cessionis”"
+    },
+    {
+     "source": "Richard II of England",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Via cessionis",
+     "start_year": 1397,
+     "end_year": 1397,
+     "paragraph": 62,
+     "evidence": "A truce with England was concluded that brought king Richard II on board"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "joined",
+     "category": "alliance_and_politics",
+     "target": "Via cessionis",
+     "start_year": 1397,
+     "end_year": 1397,
+     "paragraph": 62,
+     "evidence": "He too joined the coalition after that fatal meeting at Rheims"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Meeting of Reims",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "He too joined the coalition after that fatal meeting at Rheims"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "declared",
+     "category": "church",
+     "target": "French subtraction of obedience",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 64,
+     "evidence": "In 1398 France declared what they called a subtraction"
+    },
+    {
+     "source": "French subtraction of obedience",
+     "predicate": "was directed against",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": 1398,
+     "end_year": 1398,
+     "paragraph": 64,
+     "evidence": "they decided they would no longer recognise Benedict XIII as the legitimate pope"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "besieged",
+     "category": "participation",
+     "target": "Siege of the papal palace in Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "resorted to military might and besieged the papal palace in Avignon"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "withstood",
+     "category": "participation",
+     "target": "Siege of the papal palace in Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "even with guns, the French failed to take it"
+    },
+    {
+     "source": "Siege of the papal palace in Avignon",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Palais des Papes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "besieged the papal palace in Avignon"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "escaped to",
+     "category": "place",
+     "target": "Provence",
+     "start_year": 1402,
+     "end_year": 1402,
+     "paragraph": 66,
+     "evidence": "That less than dignified situation lasted until 1402 when Boniface escaped to Provence where he found protection"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "recognised again",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": 1403,
+     "end_year": 1403,
+     "paragraph": 66,
+     "evidence": "in 1403 the kingdom of France recognised him as pope again"
+    },
+    {
+     "source": "Pope Boniface IX",
+     "predicate": "was in conflict with",
+     "category": "conflict",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Boniface IX had inherited Urban’s quarrel with the kingdom of Naples"
+    },
+    {
+     "source": "Pope Urban VI",
+     "predicate": "quarrelled with",
+     "category": "conflict",
+     "target": "Kingdom of Naples",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Boniface IX had inherited Urban’s quarrel with the kingdom of Naples"
+    },
+    {
+     "source": "Pope Innocent VII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Boniface IX",
+     "start_year": 1404,
+     "end_year": 1404,
+     "paragraph": 70,
+     "evidence": "So the Roman cardinals elected Innocent VII who died a year later"
+    },
+    {
+     "source": "Pope Gregory XII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Innocent VII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "the Roman cardinals elected Gregory XII whose sole purpose was to resign"
+    },
+    {
+     "source": "Pope Gregory XII",
+     "predicate": "avoided meeting",
+     "category": "conflict",
+     "target": "Pope Benedict XIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Benedict XIII travelled to Italy to meet said Gregory XII at Savona"
+    },
+    {
+     "source": "Pope Benedict XIII",
+     "predicate": "waited for Gregory XII in",
+     "category": "place",
+     "target": "Savona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "Benedict XIII travelled to Italy to meet said Gregory XII at Savona"
+    },
+    {
+     "source": "Heinrich von Langenstein",
+     "predicate": "proposed a church council to resolve",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": 1381,
+     "end_year": 1381,
+     "paragraph": 74,
+     "evidence": "way back in 1381 they had proposed to convene a church council to resolve the schism"
+    },
+    {
+     "source": "Konrad von Gelnhausen",
+     "predicate": "proposed a church council to resolve",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": 1381,
+     "end_year": 1381,
+     "paragraph": 74,
+     "evidence": "way back in 1381 they had proposed to convene a church council to resolve the schism"
+    },
+    {
+     "source": "Heinrich von Langenstein",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "These had been the leading lights of the university of Paris"
+    },
+    {
+     "source": "Konrad von Gelnhausen",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "These had been the leading lights of the university of Paris"
+    },
+    {
+     "source": "Heinrich von Langenstein",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "would later found the universities of Vienna and Heidelberg respectively"
+    },
+    {
+     "source": "Konrad von Gelnhausen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "would later found the universities of Vienna and Heidelberg respectively"
+    },
+    {
+     "source": "College of Cardinals",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Council of Pisa",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 75,
+     "evidence": "the cardinals called a church council for March 1409 in Pisa"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pisa",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 75,
+     "evidence": "the cardinals called a church council for March 1409 in Pisa"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 78,
+     "evidence": "This synod deprives, deposes and excommunicates Peter and Angelo"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "deposed",
+     "category": "church",
+     "target": "Pope Gregory XII",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 78,
+     "evidence": "This synod deprives, deposes and excommunicates Peter and Angelo"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "elected",
+     "category": "church",
+     "target": "Pope Alexander V",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 80,
+     "evidence": "elected Peter Philargi, the archbishop of Milan who took the name Alexander V"
+    },
+    {
+     "source": "Pope Alexander V",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "elected Peter Philargi, the archbishop of Milan who took the name Alexander V"
+    },
+    {
+     "source": "Pope Alexander V",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Bologna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 82,
+     "evidence": "he died shortly after entering Bologna"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "succeeded",
+     "category": "church",
+     "target": "Pope Alexander V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "The one they chose was however Baldassare Cossa"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "entered",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1411,
+     "end_year": 1411,
+     "paragraph": 84,
+     "evidence": "John XXIII as the new pope styled himself entered Rome in 1411"
+    },
+    {
+     "source": "Pope Gregory XII",
+     "predicate": "took refuge in",
+     "category": "place",
+     "target": "Gaeta",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "The deposed Gregory XII cowered in the town of Gaeta"
+    },
+    {
+     "source": "Kingdom of Scotland",
+     "predicate": "recognised",
+     "category": "church",
+     "target": "Pope Benedict XIII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "Benedict XIII could still rely on the Spanish kingdoms and Scotland"
+    },
+    {
+     "source": "Kingdom of Naples",
+     "predicate": "drove from Rome",
+     "category": "conflict",
+     "target": "Pope John XXIII",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 85,
+     "evidence": "In 1413 John XXII lost his hold on Rome when the Neapolitans marched in"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Florence",
+     "start_year": 1413,
+     "end_year": 1413,
+     "paragraph": 85,
+     "evidence": "The Pisan pope fled to Florence"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 85,
+     "evidence": "led him to Constance in 1414 where the next church council was to be held"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 85,
+     "evidence": "led him to Constance in 1414 where the next church council was to be held"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "resolved",
+     "category": "church",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 91,
+     "evidence": "When the Great Western Schism was finally resolved at Pisa and Constance, Christendom rejoiced"
+    },
+    {
+     "source": "Donald Logan",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Church in the Middle Ages",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 98,
+     "evidence": "Donald Logan concludes in his Church in the Middle Ages"
+    },
+    {
+     "source": "Joelle Rollo-Koster",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 98,
+     "evidence": "a scholar who has spent a large chunk of her career on the Western Schism"
+    },
+    {
+     "source": "Walter Ullmann",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Great Western Schism",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 100,
+     "evidence": "the medievalist Walter Ullmann who reduces it to a “ serious defect in the law of the church"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "humiliated",
+     "category": "conflict",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 109,
+     "evidence": "the one who had left emperor Henry IV to freeze outside the gates of Canossa for three days"
+    },
+    {
+     "source": "Emperor Henry IV",
+     "predicate": "waited outside",
+     "category": "place",
+     "target": "Canossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 109,
+     "evidence": "the one who had left emperor Henry IV to freeze outside the gates of Canossa for three days"
+    },
+    {
+     "source": "Pope Gregory VII",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Dictatus papae",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 109,
+     "evidence": "had put together 27 “ statements of facts ” about what a pope is and what he can do"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "deposed three heads of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 115,
+     "evidence": "30 years before Gregory the emperor Henry III had deposed 3 popes, not for heresy but for simony"
+    },
+    {
+     "source": "Cadaver Synod",
+     "predicate": "judged a head of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 897,
+     "end_year": 897,
+     "paragraph": 115,
+     "evidence": "church councils had judged popes, like they had done at the famous cadaver synod of 897"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 116,
+     "evidence": "political reality when they smashed the Hohenstaufen emperors"
+    },
+    {
+     "source": "Council of Pisa",
+     "predicate": "overturned principles of",
+     "category": "church",
+     "target": "Dictatus papae",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 135,
+     "evidence": "By doing so, the church had removed first statement #16 about the convocation of a council"
+    },
+    {
+     "source": "Geoffrey Chaucer",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Canterbury Tales",
+     "start_year": 1387,
+     "end_year": 1400,
+     "paragraph": 140,
+     "evidence": "Chaucer’s Canterbury Tales which date from between 1387 and 1400"
+    },
+    {
+     "source": "Giovanni Boccaccio",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Decameron",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 140,
+     "evidence": "So are the stories in Boccaccio’s Decameron"
+    },
+    {
+     "source": "Antoine de la Sale",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Cent Nouvelles Nouvelles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 140,
+     "evidence": "the Cent Nouvelles Nouvelles of Antoine de la Sale"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "William of Ockham",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 144,
+     "evidence": "was picked up by the next generation of non-conformist thinkers"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "inspired",
+     "category": "creation",
+     "target": "Marsilius of Padua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 144,
+     "evidence": "was picked up by the next generation of non-conformist thinkers"
+    },
+    {
+     "source": "Joachim of Fiore",
+     "predicate": "predicted the end of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 143,
+     "evidence": "predicted that antichrist would first return as an evil pope"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Defensor Pacis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 146,
+     "evidence": "He even stated explicitly in his main works the “Defensor Pacis” or Defender of the Peace"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "was comrade in arms of",
+     "category": "alliance_and_politics",
+     "target": "Marsilius of Padua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 147,
+     "evidence": "Marsilius’ comrade in arms, William of Ockham"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "criticised the temporal power of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 147,
+     "evidence": "William of Ockham summarised the criticism of temporal papal power most succinctly"
+    },
+    {
+     "source": "John Wycliffe",
+     "predicate": "built on the ideas of",
+     "category": "creation",
+     "target": "Marsilius of Padua",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 149,
+     "evidence": "One of those who picked up where they had left off was John Wycliff"
+    },
+    {
+     "source": "John Wycliffe",
+     "predicate": "preached in",
+     "category": "place",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 149,
+     "evidence": "Wycliff was popular with the leading men of England at the time"
+    },
+    {
+     "source": "Thomas à Kempis",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Kempen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 151,
+     "evidence": "a preacher born in Kempen in the Rhineland"
+    },
+    {
+     "source": "Thomas à Kempis",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Brethren of the Common Life",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 152,
+     "evidence": "He had been a Brethren of the Common Life"
+    },
+    {
+     "source": "Thomas à Kempis",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Imitation of Christ",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 153,
+     "evidence": "His main works, the Imitation of Christ"
+    },
+    {
+     "source": "Pope John XXII",
+     "predicate": "expanded the tax administration of",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 164,
+     "evidence": "specifically popes John XXII and Benedict XII made up for it was by creating a highly sophisticated administration"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "cut the income of",
+     "category": "other",
+     "target": "Papacy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 167,
+     "evidence": "Things got infinitely worse with the Black Death that wiped out a third of Europe’s population"
+    },
+    {
+     "source": "Holy Year of 1390",
+     "predicate": "brought pilgrims to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 173,
+     "evidence": "a holy year for 1390 that brought almost 200,000 pilgrims to Rome"
+    },
+    {
+     "source": "Papacy",
+     "predicate": "declared",
+     "category": "participation",
+     "target": "Holy Year of 1390",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 173,
+     "evidence": "One was to declare a holy year for 1390"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "supported again",
+     "category": "church",
+     "target": "Council of Pisa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 197,
+     "evidence": "They did it again to support the council of Pisa"
+    },
+    {
+     "source": "Otto I the Great",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Lechfeld (955)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 202,
+     "evidence": "That is what Otto I had done on the Lechfeld when he defeated the Magyars"
+    },
+    {
+     "source": "Otto I the Great",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Magyars",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 202,
+     "evidence": "That is what Otto I had done on the Lechfeld when he defeated the Magyars"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "expanded across",
+     "category": "conflict",
+     "target": "Balkans",
+     "start_year": 1352,
+     "end_year": null,
+     "paragraph": 203,
+     "evidence": "The Ottomans had crossed the Bosphorus in 1352 and had expanded rapidly across the Balkans"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "surrounded",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 203,
+     "evidence": "by the time of the schism had surrounded Constantinople"
+    },
+    {
+     "source": "Manuel II Palaeologus",
+     "predicate": "was emperor of",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": 1400,
+     "end_year": 1400,
+     "paragraph": 203,
+     "evidence": "In 1400 the emperor Manuel II Palaeologus came in person to Europe to ask for military assistance"
+    },
+    {
+     "source": "Constantinople",
+     "predicate": "was the capital of",
+     "category": "place",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 203,
+     "evidence": "by the time of the schism had surrounded Constantinople"
+    },
+    {
+     "source": "Karl IV",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 204,
+     "evidence": "Sigismund of Luxemburg the son of Karl IV, half-brother of Wenceslaus the Lazy"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 204,
+     "evidence": "Sigismund of Luxemburg the son of Karl IV, half-brother of Wenceslaus the Lazy"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 204,
+     "evidence": "the king of Hungary, Sigismund of Luxemburg the son of Karl IV"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "convened",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 204,
+     "evidence": "future convener of the council of Constance"
+    }
+   ]
+  }
+ ]
+}

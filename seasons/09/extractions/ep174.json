@@ -1,0 +1,1079 @@
+{
+ "season": 9,
+ "season_title": "The Council of Constance and the Hussite Revolt (1356-1437)",
+ "episode": 174,
+ "title": "Episode 174 – The Trial of Jan Hus",
+ "url": "https://historyofthegermans.com/2024/12/trial_of_jan_hus/",
+ "published": "2024-12-13",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Hus",
+      "Master John of Husinec"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian reformer tried for heresy at Constance and burned at the stake on 6 July 1415.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Trial of Jan Hus",
+     "aliases": [
+      "The Trial of Jan Hus",
+      "trial of Jan Hus"
+     ],
+     "type": "EVENT",
+     "description": "Inquisition process before the council with four public hearings, which found Hus guilty of heresy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Execution of Jan Hus",
+     "aliases": [
+      "The execution of Jan Hus"
+     ],
+     "type": "EVENT",
+     "description": "Burning of Hus on 6 July 1415, after which his ashes were thrown into the Rhine.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Monk in Wittenberg one hundred years later, foretold in the alleged last words of Hus.",
+     "dates": []
+    },
+    {
+     "name": "University of Wittenberg",
+     "aliases": [
+      "new university of Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University where Luther was assigned to teach.",
+     "dates": []
+    },
+    {
+     "name": "95 Theses",
+     "aliases": [
+      "95 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses Luther did, or probably did not, nail to the door of the Castle Church.",
+     "dates": []
+    },
+    {
+     "name": "Albigensian Crusade",
+     "aliases": [
+      "Albigensian crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade called to wipe out the Cathar heresy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1209,
+       "end_year": 1209
+      }
+     ]
+    },
+    {
+     "name": "Massacre of Beziers",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Killing of the whole population of Beziers by crusaders in 1209.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1209,
+       "end_year": 1209
+      }
+     ]
+    },
+    {
+     "name": "Beziers",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in Languedoc besieged by crusaders in 1209.",
+     "dates": []
+    },
+    {
+     "name": "Cathars",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Heretical movement in south west France.",
+     "dates": []
+    },
+    {
+     "name": "Arnaud Amalric",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Abbot of Citeaux and leader of the crusade, said to have ordered \"Kill them all\".",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1209,
+       "end_year": 1209
+      }
+     ]
+    },
+    {
+     "name": "Dominicans",
+     "aliases": [
+      "Dominican friars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Friars who proposed preaching and inquisition in place of indiscriminate killing.",
+     "dates": []
+    },
+    {
+     "name": "Inquisition",
+     "aliases": [
+      "inquisition"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Procedure to identify heretics and persuade them to recant.",
+     "dates": []
+    },
+    {
+     "name": "Emmanuel Le Roy Ladurie",
+     "aliases": [
+      "Emmanuel le Roy Ladurie"
+     ],
+     "type": "PERSON",
+     "description": "Author of Montaillou.",
+     "dates": []
+    },
+    {
+     "name": "Montaillou",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Book on a 14th century village based on inquisition files.",
+     "dates": []
+    },
+    {
+     "name": "Bernard Gui",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Inquisitor of the 14th century who convicted 650 people, 45 of whom were burned.",
+     "dates": []
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Council that tried and condemned Hus and all works of Wycliffe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Constance",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where Hus arrived on 3 November 1414 and was burned.",
+     "dates": []
+    },
+    {
+     "name": "John Wycliffe",
+     "aliases": [
+      "Wycliffe",
+      "Wycliff"
+     ],
+     "type": "PERSON",
+     "description": "English theologian whose works were banned in Prague in 1410 and declared heretical at Constance in 1415.",
+     "dates": []
+    },
+    {
+     "name": "Forty-five Articles",
+     "aliases": [
+      "45 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses ascribed to Wycliffe by opponents, some of them made up.",
+     "dates": []
+    },
+    {
+     "name": "Zbyněk Zajíc",
+     "aliases": [
+      "Zbynek",
+      "Zbyněk"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Prague who bought his office in 1402, had Wycliffe's works burned and excommunicated Hus.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1402,
+       "end_year": 1411
+      },
+      {
+       "kind": "death",
+       "start_year": 1411,
+       "end_year": 1411
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Prague",
+     "aliases": [
+      "archbishop of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric bought by Zbyněk Zajíc for 2,800 guilders.",
+     "dates": []
+    },
+    {
+     "name": "Burning of Wycliffe's books",
+     "aliases": [
+      "the burning of Wycliffe’s books"
+     ],
+     "type": "EVENT",
+     "description": "Burning of 200 volumes in Prague in July 1410, followed by street protests.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City of the book burning and the protests.",
+     "dates": []
+    },
+    {
+     "name": "Prague University",
+     "aliases": [
+      "Prague university",
+      "university of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University whose books were burned in 1410.",
+     "dates": []
+    },
+    {
+     "name": "Donatism",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Old heresy holding that unworthy priests cannot perform valid acts, banned in 314.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope behind the traditional teaching on papal supremacy.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Critic of the papacy who died in his bed.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Critic of the papacy who died in his bed.",
+     "dates": []
+    },
+    {
+     "name": "Wenceslaus IV of Bohemia",
+     "aliases": [
+      "king Wenceslaus IV",
+      "King Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King in whose retinue Zbyněk served.",
+     "dates": []
+    },
+    {
+     "name": "Johann Nepomuck",
+     "aliases": [
+      "Johann Nepomuk"
+     ],
+     "type": "PERSON",
+     "description": "Cleric murdered by order of Wenceslaus nine years before Zbyněk's appointment.",
+     "dates": []
+    },
+    {
+     "name": "Sigismund of Luxemburg",
+     "aliases": [
+      "Sigismund",
+      "Lord Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "King who promised Hus safe conduct, presided over the trial for a time and urged the council not to let him go.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1414,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Safe conduct for Jan Hus",
+     "aliases": [
+      "safe-conduct",
+      "safe conduct"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal promise of protection, set aside because Hus was excommunicated.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1414,
+       "end_year": 1414
+      }
+     ]
+    },
+    {
+     "name": "Dominican monastery of Constance",
+     "aliases": [
+      "Dominican monastery"
+     ],
+     "type": "LOCATION",
+     "description": "Monastery where Hus was locked in a cold cell.",
+     "dates": []
+    },
+    {
+     "name": "Jörg Hoensch",
+     "aliases": [
+      "Joerg Hoensch"
+     ],
+     "type": "PERSON",
+     "description": "Biographer of Sigismund.",
+     "dates": []
+    },
+    {
+     "name": "Štěpán z Pálče",
+     "aliases": [
+      "Štěpán Páleč",
+      "Pálče"
+     ],
+     "type": "PERSON",
+     "description": "Former friend of Hus and dean in Prague, who became his prosecutor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Michael de Causis",
+     "aliases": [
+      "Michael the Pleader",
+      "Michael"
+     ],
+     "type": "PERSON",
+     "description": "German-speaking Bohemian priest, special prosecutor of John XXIII and the driving force against Hus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Pope John XXIII",
+     "aliases": [
+      "John XXIII"
+     ],
+     "type": "PERSON",
+     "description": "Pope who made Michael de Causis his special prosecutor.",
+     "dates": []
+    },
+    {
+     "name": "Francesco Zabarella",
+     "aliases": [
+      "Zabarella"
+     ],
+     "type": "PERSON",
+     "description": "Cardinal and lawyer who saw some merit in the case of Hus.",
+     "dates": []
+    },
+    {
+     "name": "Dietrich von Niem",
+     "aliases": [
+      "Dietrich von Niehm"
+     ],
+     "type": "PERSON",
+     "description": "Writer convinced to attack Hus.",
+     "dates": []
+    },
+    {
+     "name": "Petr Mladenovics",
+     "aliases": [
+      "Mladenovics"
+     ],
+     "type": "PERSON",
+     "description": "Member of the delegation of Hus and closest chronicler of the trial.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "John of Chlum",
+     "aliases": [
+      "Lord John of Chlum"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian lord who shook the hand of the condemned Hus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Marshal von Pappenheim",
+     "aliases": [
+      "von Pappenheim"
+     ],
+     "type": "PERSON",
+     "description": "Imperial marshal who asked Hus a last time to recant.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Bohemian reform movement",
+     "aliases": [
+      "Bohemian reformers",
+      "Bohemian reform movements"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Circle of reformers around Hus and Pálče.",
+     "dates": []
+    },
+    {
+     "name": "Rhine",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River into which the ashes of Hus were thrown.",
+     "dates": []
+    },
+    {
+     "name": "Hussite Revolt",
+     "aliases": [
+      "Hussite revolt"
+     ],
+     "type": "EVENT",
+     "description": "Uprising triggered by the news of the execution.",
+     "dates": []
+    },
+    {
+     "name": "Jan Zizka",
+     "aliases": [
+      "Jan Ziska"
+     ],
+     "type": "PERSON",
+     "description": "Next Czech hero and military leader.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Jan Hus",
+     "predicate": "was burned at",
+     "category": "participation",
+     "target": "Execution of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 1,
+     "evidence": "who was burned at the stake on July 6, 1415"
+    },
+    {
+     "source": "Execution of Jan Hus",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Constance",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 100,
+     "evidence": "The news of what had happened in Constance raced to Prague"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "foretold according to legend",
+     "category": "other",
+     "target": "Martin Luther",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "after one hundred years they will hear a swan sing"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "was assigned to teach the book of Romans at the new university of Wittenberg"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "95 Theses",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "did (or probably did not) nail his 95 theses on the door of the Castle Church"
+    },
+    {
+     "source": "Massacre of Beziers",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Albigensian Crusade",
+     "start_year": 1209,
+     "end_year": 1209,
+     "paragraph": 10,
+     "evidence": "In 1209 the city of Beziers in Languedoc had come under siege from some crusaders"
+    },
+    {
+     "source": "Massacre of Beziers",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Beziers",
+     "start_year": 1209,
+     "end_year": 1209,
+     "paragraph": 10,
+     "evidence": "In 1209 the city of Beziers in Languedoc had come under siege from some crusaders"
+    },
+    {
+     "source": "Albigensian Crusade",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Cathars",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "had been called to eradicate the Cathar heresy"
+    },
+    {
+     "source": "Arnaud Amalric",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Albigensian Crusade",
+     "start_year": 1209,
+     "end_year": 1209,
+     "paragraph": 11,
+     "evidence": "Arnaud Amalric, the abbot of Citeaux and religious leader of the crusade"
+    },
+    {
+     "source": "Arnaud Amalric",
+     "predicate": "is said to have ordered",
+     "category": "participation",
+     "target": "Massacre of Beziers",
+     "start_year": 1209,
+     "end_year": 1209,
+     "paragraph": 11,
+     "evidence": "The saintly abbot allegedly said: “Kill the all, god will know his own”"
+    },
+    {
+     "source": "Dominicans",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Inquisition",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "They Dominicans proposed a new, two-pronged approach"
+    },
+    {
+     "source": "Emmanuel Le Roy Ladurie",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Montaillou",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Montaillou, the book by Emmanuel le Roy Ladurie"
+    },
+    {
+     "source": "Bernard Gui",
+     "predicate": "was judge of",
+     "category": "membership",
+     "target": "Inquisition",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Bernard Gui, one of the most famous inquisitors in the 14th century"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "was tried in",
+     "category": "participation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1414,
+     "end_year": 1415,
+     "paragraph": 7,
+     "evidence": "the trial of Jan Hus. This trial was in fact not a normal trial but an inquisition"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 79,
+     "evidence": "The judges in his trial were the delegates of the Council of Constance"
+    },
+    {
+     "source": "Trial of Jan Hus",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Execution of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 97,
+     "evidence": "they handed him over to the secular authority who led him to the place of execution"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "he had been excommunicated no less than four times, twice by his archbishop"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "once by a commission of cardinals and once by the pope himself"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "banned the writings of",
+     "category": "church",
+     "target": "John Wycliffe",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 32,
+     "evidence": "formally banned all of Wycliffe’s writings"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "ordered",
+     "category": "participation",
+     "target": "Burning of Wycliffe's books",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 32,
+     "evidence": "Zbyněk ordered that these works and others associated with it were to be burned"
+    },
+    {
+     "source": "Burning of Wycliffe's books",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 35,
+     "evidence": "The books still went up in flames in July 1410"
+    },
+    {
+     "source": "Burning of Wycliffe's books",
+     "predicate": "damaged",
+     "category": "conflict",
+     "target": "Prague University",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 34,
+     "evidence": "They protested violently against their university being stripped of its key research capabilities"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "protested against",
+     "category": "conflict",
+     "target": "Burning of Wycliffe's books",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 34,
+     "evidence": "Hus called it an act against the laws of god and incited his flock"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "defended parts of",
+     "category": "creation",
+     "target": "Forty-five Articles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "In a debate at Prague university he had defended some of the 45 theses"
+    },
+    {
+     "source": "Forty-five Articles",
+     "predicate": "were ascribed to",
+     "category": "creation",
+     "target": "John Wycliffe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "wrote down 45 theses they ascribed to Wycliffe, quite a few of them were made up"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "condemned as heretical the works of",
+     "category": "church",
+     "target": "John Wycliffe",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 38,
+     "evidence": "confirmed previous decisions that all of Wycliffe’s works were heretic"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Prague",
+     "start_year": 1402,
+     "end_year": 1411,
+     "paragraph": 54,
+     "evidence": "In 1402 he bought the appointment as archbishop for 2,800 guilders"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "served in the retinue of",
+     "category": "membership",
+     "target": "Wenceslaus IV of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "a military leader in the retinue of king Wenceslaus IV"
+    },
+    {
+     "source": "Wenceslaus IV of Bohemia",
+     "predicate": "had murdered",
+     "category": "conflict",
+     "target": "Johann Nepomuck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "King Wenceslaus had Johann Nepomuk murdered as part of his conflict with a previous archbishop"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Zbyněk Zajíc",
+     "start_year": 1402,
+     "end_year": 1408,
+     "paragraph": 55,
+     "evidence": "Hus acted as an advisor to his archbishop"
+    },
+    {
+     "source": "Zbyněk Zajíc",
+     "predicate": "turned against",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 55,
+     "evidence": "by around 1408 Zbynek started to turn on Hus"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "granted",
+     "category": "creation",
+     "target": "Safe conduct for Jan Hus",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 60,
+     "evidence": "The king was also willing to send him a special safe-conduct"
+    },
+    {
+     "source": "Safe conduct for Jan Hus",
+     "predicate": "was issued to",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 60,
+     "evidence": "The king was also willing to send him a special safe-conduct"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Dominican monastery of Constance",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 61,
+     "evidence": "he was arrested and locked up in a dank and cold cell in the Dominican monastery"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "failed to protect",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 62,
+     "evidence": "So he could have easily organised his return to Bohemia at any point. But he did not"
+    },
+    {
+     "source": "Sigismund of Luxemburg",
+     "predicate": "presided over",
+     "category": "participation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 79,
+     "evidence": "the delegates of the Council of Constance with Sigismund as its temporary president"
+    },
+    {
+     "source": "Jörg Hoensch",
+     "predicate": "wrote a biography of",
+     "category": "creation",
+     "target": "Sigismund of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Joerg Hoensch in his biography of Sigismund"
+    },
+    {
+     "source": "Štěpán z Pálče",
+     "predicate": "was dean at",
+     "category": "membership",
+     "target": "Prague University",
+     "start_year": 1399,
+     "end_year": 1399,
+     "paragraph": 68,
+     "evidence": "in 1399 became dean of the liberal arts faculty"
+    },
+    {
+     "source": "Štěpán z Pálče",
+     "predicate": "was a friend of",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "He and Jan Hus became close friends working towards church reform"
+    },
+    {
+     "source": "Štěpán z Pálče",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Bohemian reform movement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "He joined the circle of Bohemian reformers and immersed himself in the works of Wycliffe"
+    },
+    {
+     "source": "Štěpán z Pálče",
+     "predicate": "was prosecutor in",
+     "category": "participation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1414,
+     "end_year": 1415,
+     "paragraph": 70,
+     "evidence": "He turned from friend to foe and mounted the prosecution of Hus in Prague"
+    },
+    {
+     "source": "Michael de Causis",
+     "predicate": "was prosecutor in",
+     "category": "participation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1414,
+     "end_year": 1415,
+     "paragraph": 76,
+     "evidence": "once the trial gets properly going in Constance, Michael is everywhere"
+    },
+    {
+     "source": "Michael de Causis",
+     "predicate": "brought about the arrest of",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 70,
+     "evidence": "Michael de Causis he affected Hus’ arrest and incarceration"
+    },
+    {
+     "source": "Štěpán z Pálče",
+     "predicate": "brought about the arrest of",
+     "category": "conflict",
+     "target": "Jan Hus",
+     "start_year": 1414,
+     "end_year": 1414,
+     "paragraph": 70,
+     "evidence": "Michael de Causis he affected Hus’ arrest and incarceration"
+    },
+    {
+     "source": "Pope John XXIII",
+     "predicate": "made special prosecutor",
+     "category": "church",
+     "target": "Michael de Causis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 74,
+     "evidence": "John XXIII made Michael his special prosecutor in matters of the faith"
+    },
+    {
+     "source": "Michael de Causis",
+     "predicate": "incited against Hus",
+     "category": "conflict",
+     "target": "Dietrich von Niem",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "convinces otherwise sensible men like Dietrich von Niehm to write treatises"
+    },
+    {
+     "source": "Michael de Causis",
+     "predicate": "urged the excommunication of Hus on",
+     "category": "church",
+     "target": "Zbyněk Zajíc",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "He encourages Zbynek to excommunicate Hus"
+    },
+    {
+     "source": "Francesco Zabarella",
+     "predicate": "saw merit in the case of",
+     "category": "church",
+     "target": "Jan Hus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "accomplished lawyer Zabarella sees some merit to Hus’ case"
+    },
+    {
+     "source": "Petr Mladenovics",
+     "predicate": "chronicled",
+     "category": "creation",
+     "target": "Trial of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 83,
+     "evidence": "The closest chronicler of the trial, Petr Mladenovics"
+    },
+    {
+     "source": "Petr Mladenovics",
+     "predicate": "was an eyewitness of",
+     "category": "participation",
+     "target": "Execution of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 98,
+     "evidence": "according to our eyewitness Petr Mladenovics Hus began to sing"
+    },
+    {
+     "source": "John of Chlum",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 90,
+     "evidence": "Lord John of Chlum, who reached out and shook his hand"
+    },
+    {
+     "source": "Marshal von Pappenheim",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Execution of Jan Hus",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 97,
+     "evidence": "The imperial marshal von Pappenheim approached him and asked him one last time"
+    },
+    {
+     "source": "Execution of Jan Hus",
+     "predicate": "ended with ashes thrown into",
+     "category": "place",
+     "target": "Rhine",
+     "start_year": 1415,
+     "end_year": 1415,
+     "paragraph": 99,
+     "evidence": "they loaded all the ashes in a cart and threw it in the river Rhine"
+    },
+    {
+     "source": "Execution of Jan Hus",
+     "predicate": "triggered",
+     "category": "conflict",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 100,
+     "evidence": "It triggered an event that we call the Hussite revolt"
+    },
+    {
+     "source": "Jan Zizka",
+     "predicate": "became a leader of",
+     "category": "participation",
+     "target": "Hussite Revolt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 100,
+     "evidence": "the next great Czech hero steps onto the stage, Jan Ziska"
+    }
+   ]
+  }
+ ]
+}
