@@ -1,0 +1,1694 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 190,
+ "title": "Episode 190 – A (Very) Brief History of the German Universities",
+ "url": "https://historyofthegermans.com/2025/04/190/",
+ "published": "2025-04-17",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "University of Heidelberg",
+     "aliases": [
+      "Heidelberg University",
+      "University of Heidelberg",
+      "Heidelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1386 by the Elector Palatine, usually called the first German university.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1386,
+       "end_year": 1386
+      },
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1936
+      }
+     ]
+    },
+    {
+     "name": "Heidelberg",
+     "aliases": [
+      "city of Heidelberg",
+      "Heidelberg"
+     ],
+     "type": "LOCATION",
+     "description": "University town spared from shelling in March 1945.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "Ruprecht of the Palatinate",
+     "aliases": [
+      "Ruprecht"
+     ],
+     "type": "PERSON",
+     "description": "Elector Palatine and later King of the Romans, named as founder of the university of Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "Elector Palatine",
+      "Count Palatine"
+     ],
+     "type": "LOCATION",
+     "description": "Principality whose ruler founded the university of Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "University of Prague",
+     "aliases": [
+      "University of Prague"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1348 by Charles IV, from which many German scholars left in 1409.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1348,
+       "end_year": 1348
+      },
+      {
+       "kind": "activity",
+       "start_year": 1348,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charles IV",
+     "aliases": [
+      "Karl IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who created the university of Prague.",
+     "dates": []
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": [
+      "Jan Hus"
+     ],
+     "type": "PERSON",
+     "description": "Bohemian scholar who pushed for the reorganisation of the university of Prague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "Exodus of the Germans from Prague",
+     "aliases": [
+      "many of the leading lights of Karl IV’s great creation left"
+     ],
+     "type": "EVENT",
+     "description": "Departure of German scholars after the Bohemians broke their majority.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "University of Erfurt",
+     "aliases": [
+      "University of Erfurt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University chartered in 1379 that began teaching in 1392.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1379,
+       "end_year": 1379
+      },
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "University of Vienna",
+     "aliases": [
+      "Vienna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University of 1365.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1365,
+       "end_year": 1365
+      }
+     ]
+    },
+    {
+     "name": "University of Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1388 and funded by the city.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1388,
+       "end_year": 1388
+      }
+     ]
+    },
+    {
+     "name": "University of Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1409.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1409,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "University of Rostock",
+     "aliases": [
+      "Rostock"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1419.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1419,
+       "end_year": 1419
+      }
+     ]
+    },
+    {
+     "name": "University of Greifswald",
+     "aliases": [
+      "Greifswald"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1457.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1457,
+       "end_year": 1457
+      }
+     ]
+    },
+    {
+     "name": "University of Basel",
+     "aliases": [
+      "Basel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1460.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1460,
+       "end_year": 1460
+      }
+     ]
+    },
+    {
+     "name": "University of Ingolstadt",
+     "aliases": [
+      "Ingolstadt/Munich"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1472, later in Munich.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1472,
+       "end_year": 1472
+      }
+     ]
+    },
+    {
+     "name": "University of Trier",
+     "aliases": [
+      "Trier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1473.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1473,
+       "end_year": 1473
+      }
+     ]
+    },
+    {
+     "name": "University of Tübingen",
+     "aliases": [
+      "University of Tübingen",
+      "Tübingen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1477 by Eberhard im Barte at the urging of his mother.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "University of Freiburg",
+     "aliases": [
+      "Freiburg University",
+      "Freiburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded by Albrecht of Habsburg at the urging of his wife Mechthild.",
+     "dates": []
+    },
+    {
+     "name": "University of Wittenberg",
+     "aliases": [
+      "Wittenberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1502, where Luther and Melanchthon taught.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1502,
+       "end_year": 1502
+      },
+      {
+       "kind": "activity",
+       "start_year": 1502,
+       "end_year": 1560
+      }
+     ]
+    },
+    {
+     "name": "University of Frankfurt an der Oder",
+     "aliases": [
+      "Frankfurt an der Oder"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1506.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1506,
+       "end_year": 1506
+      }
+     ]
+    },
+    {
+     "name": "University of Bologna",
+     "aliases": [
+      "Bologna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Oldest university, a self-governing community funded by its students, chartered in 1158.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "University of Paris",
+     "aliases": [
+      "University of Paris",
+      "Paris"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University from which the first rector of Heidelberg came.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave the university of Bologna its charter.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1158,
+       "end_year": 1158
+      }
+     ]
+    },
+    {
+     "name": "Great Western Schism",
+     "aliases": [
+      "Great Western Schism"
+     ],
+     "type": "EVENT",
+     "description": "Split between Avignon and Rome that made scholars leave Paris.",
+     "dates": []
+    },
+    {
+     "name": "Mechthild of the Palatinate",
+     "aliases": [
+      "Mechthild of the Palatinate",
+      "Mechthild"
+     ],
+     "type": "PERSON",
+     "description": "Princess who moved her husband and her son to found the universities of Freiburg and Tübingen.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht VI of Austria",
+     "aliases": [
+      "Albrecht von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Husband of Mechthild and founder of the university of Freiburg.",
+     "dates": []
+    },
+    {
+     "name": "Eberhard im Barte",
+     "aliases": [
+      "Eberhard im Barte"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Württemberg who founded the university of Tübingen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Württemberg",
+     "aliases": [
+      "duke of Württemberg"
+     ],
+     "type": "LOCATION",
+     "description": "Territory of Eberhard im Barte.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Victorious",
+     "aliases": [
+      "Friedrich der Siegreiche"
+     ],
+     "type": "PERSON",
+     "description": "Elector who used law graduates as civil servants.",
+     "dates": []
+    },
+    {
+     "name": "Albertus Magnus",
+     "aliases": [
+      "Albertus Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Eminent scholar who worked in the German lands before there were universities.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Aquinas",
+     "aliases": [
+      "Thomas Aquinas"
+     ],
+     "type": "PERSON",
+     "description": "Scholastic authority who worked in the German lands before there were universities.",
+     "dates": []
+    },
+    {
+     "name": "William of Ockham",
+     "aliases": [
+      "William of Ockham"
+     ],
+     "type": "PERSON",
+     "description": "Franciscan intellectual who lived in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": [
+      "Marsilius of Padua"
+     ],
+     "type": "PERSON",
+     "description": "Intellectual who lived in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Michael of Cesena",
+     "aliases": [
+      "Michael of Cesena"
+     ],
+     "type": "PERSON",
+     "description": "Franciscan intellectual who lived in Munich.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [
+      "Munich"
+     ],
+     "type": "LOCATION",
+     "description": "City that attracted Franciscan intellectuals.",
+     "dates": []
+    },
+    {
+     "name": "Ulrich von Hutten",
+     "aliases": [
+      "Ulrich von Hutten"
+     ],
+     "type": "PERSON",
+     "description": "Poet and knight of the 16th century who studied at nine universities.",
+     "dates": []
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Martin Luther",
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer whose lectures drew students from all over Europe to Wittenberg.",
+     "dates": []
+    },
+    {
+     "name": "Philipp Melanchthon",
+     "aliases": [
+      "Philipp Melanchthon",
+      "Melanchthon",
+      "Praeceptor Germaniae"
+     ],
+     "type": "PERSON",
+     "description": "Scholar in Wittenberg who reformed schools and universities and was called Germany's teacher.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1560,
+       "end_year": 1560
+      }
+     ]
+    },
+    {
+     "name": "Reformation",
+     "aliases": [
+      "Reformation"
+     ],
+     "type": "EVENT",
+     "description": "Movement that first strengthened and then divided the German universities.",
+     "dates": []
+    },
+    {
+     "name": "Louis XIII of France",
+     "aliases": [
+      "king Louis XIII"
+     ],
+     "type": "PERSON",
+     "description": "King under whom the Académie Française was founded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1635,
+       "end_year": 1635
+      }
+     ]
+    },
+    {
+     "name": "Cardinal Richelieu",
+     "aliases": [
+      "cardinal Richelieu"
+     ],
+     "type": "PERSON",
+     "description": "Chief minister of Louis XIII.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1635,
+       "end_year": 1635
+      }
+     ]
+    },
+    {
+     "name": "Académie Française",
+     "aliases": [
+      "Académie Française"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Academy founded to protect the French language.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1635,
+       "end_year": 1635
+      }
+     ]
+    },
+    {
+     "name": "Royal Society",
+     "aliases": [
+      "Royal Society"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Private English society for the improvement of natural knowledge.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1660,
+       "end_year": 1660
+      }
+     ]
+    },
+    {
+     "name": "Isaac Newton",
+     "aliases": [
+      "Isaac Newton"
+     ],
+     "type": "PERSON",
+     "description": "Member of the Royal Society.",
+     "dates": []
+    },
+    {
+     "name": "Charles Darwin",
+     "aliases": [
+      "Charles Darwin"
+     ],
+     "type": "PERSON",
+     "description": "Member of the Royal Society whose voyage was paid for by his family.",
+     "dates": []
+    },
+    {
+     "name": "Prussian Academy of Sciences",
+     "aliases": [
+      "Preußische Akademie der Wissenschaften"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Academy founded in 1700 on the French model.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1700,
+       "end_year": 1700
+      }
+     ]
+    },
+    {
+     "name": "University of Halle",
+     "aliases": [
+      "University of Halle",
+      "Halle"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1694, the leading one in Prussia before Berlin.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1694,
+       "end_year": 1694
+      }
+     ]
+    },
+    {
+     "name": "University of Breslau",
+     "aliases": [
+      "Breslau"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University founded in 1702.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1702,
+       "end_year": 1702
+      }
+     ]
+    },
+    {
+     "name": "University of Göttingen",
+     "aliases": [
+      "University of Göttingen",
+      "Göttingen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "University of Hanover founded in 1737, home of the seminar and a new kind of research.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1737,
+       "end_year": 1737
+      }
+     ]
+    },
+    {
+     "name": "Gerlach Adolph von Münchhausen",
+     "aliases": [
+      "Gerlach Adolph von Münchhausen",
+      "Gerlach von Münchhausen",
+      "Münchhausen"
+     ],
+     "type": "PERSON",
+     "description": "Minister of Hanover who founded and led the university of Göttingen for 40 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1737,
+       "end_year": 1737
+      }
+     ]
+    },
+    {
+     "name": "George II of Great Britain",
+     "aliases": [
+      "King George II",
+      "Georg II"
+     ],
+     "type": "PERSON",
+     "description": "King of England and elector of Hanover.",
+     "dates": []
+    },
+    {
+     "name": "Electorate of Hanover",
+     "aliases": [
+      "elector of Hanover",
+      "Hanover"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate linked to England since 1714.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1714,
+       "end_year": 1737
+      }
+     ]
+    },
+    {
+     "name": "Napoleon Bonaparte",
+     "aliases": [
+      "Napoleon Bonaparte",
+      "Napoleon"
+     ],
+     "type": "PERSON",
+     "description": "French emperor whose victory shocked Germany into reform.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Jena-Auerstedt",
+     "aliases": [
+      "Jena-Auerstedt"
+     ],
+     "type": "EVENT",
+     "description": "Catastrophic Prussian defeat that opened the way for reforms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1806,
+       "end_year": 1806
+      }
+     ]
+    },
+    {
+     "name": "Wilhelm von Humboldt",
+     "aliases": [
+      "Wilhelm von Humboldt",
+      "Humboldt"
+     ],
+     "type": "PERSON",
+     "description": "Linguist who reformed the Prussian education system from 1809.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1809,
+       "end_year": 1809
+      }
+     ]
+    },
+    {
+     "name": "Alexander von Humboldt",
+     "aliases": [
+      "Alexander von Humboldt"
+     ],
+     "type": "PERSON",
+     "description": "Explorer and brother of Wilhelm.",
+     "dates": []
+    },
+    {
+     "name": "Prussian education reform",
+     "aliases": [
+      "fundamental reform of the Prussian education system"
+     ],
+     "type": "EVENT",
+     "description": "Reform that joined research with teaching and made the Gymnasium the way to university.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1809,
+       "end_year": 1809
+      }
+     ]
+    },
+    {
+     "name": "University of Berlin",
+     "aliases": [
+      "University of Berlin",
+      "Humboldt University"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Model of the modern research university, today named after the Humboldt brothers.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Wilhelm III of Prussia",
+     "aliases": [
+      "King Friedrich Wilhelm III"
+     ],
+     "type": "PERSON",
+     "description": "King who supported the reform of Humboldt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1809,
+       "end_year": 1809
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "aliases": [
+      "Prussia"
+     ],
+     "type": "LOCATION",
+     "description": "State that made schooling compulsory in 1763 and reformed its universities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1763,
+       "end_year": 1809
+      }
+     ]
+    },
+    {
+     "name": "Johann Gottlieb Fichte",
+     "aliases": [
+      "Fichte"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher who shaped the university of Berlin.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Schelling",
+     "aliases": [
+      "Schelling"
+     ],
+     "type": "PERSON",
+     "description": "Philosopher who shaped the university of Berlin.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Schleiermacher",
+     "aliases": [
+      "Schleiermacher"
+     ],
+     "type": "PERSON",
+     "description": "Theologian who shaped the university of Berlin.",
+     "dates": []
+    },
+    {
+     "name": "University of Bonn",
+     "aliases": [
+      "University of Bonn"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Huge Prussian university created from scratch.",
+     "dates": []
+    },
+    {
+     "name": "Philipp Lenard",
+     "aliases": [
+      "Philipp Lenard"
+     ],
+     "type": "PERSON",
+     "description": "Nobel Prize winner who proclaimed Aryan Physics in Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1936,
+       "end_year": 1936
+      }
+     ]
+    },
+    {
+     "name": "Albert Einstein",
+     "aliases": [
+      "Albert Einstein"
+     ],
+     "type": "PERSON",
+     "description": "Professor in Berlin who fled to the United States.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1921,
+       "end_year": 1936
+      }
+     ]
+    },
+    {
+     "name": "Kaiser Wilhelm Institute for Physics",
+     "aliases": [
+      "Kaiser Wilhelm Institute for Physics",
+      "Max Planck Institute"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Institute led by Einstein.",
+     "dates": []
+    },
+    {
+     "name": "William A. Beiderlinden",
+     "aliases": [
+      "William A. Beiderlinden",
+      "Beiderlinden"
+     ],
+     "type": "PERSON",
+     "description": "American artillery commander who spared Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "William F. Dean",
+     "aliases": [
+      "William F. Dean"
+     ],
+     "type": "PERSON",
+     "description": "American general who spared Heidelberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "Karl Neinhaus",
+     "aliases": [
+      "Karl Neinhaus"
+     ],
+     "type": "PERSON",
+     "description": "Mayor of Heidelberg who negotiated the withdrawal of German troops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "Nazi purge of the universities",
+     "aliases": [
+      "1,600 scholars, about 32% of the total of 5,000 university teachers were dismissed"
+     ],
+     "type": "EVENT",
+     "description": "Dismissal of about a third of all university teachers in the first two years of Nazi rule.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1933,
+       "end_year": 1935
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Heidelberg",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 10,
+     "evidence": "The first German university was founded in 1386 in Heidelberg by Ruprecht"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 10,
+     "evidence": "by Ruprecht, at the time Elector Palatine and later King of the Romans"
+    },
+    {
+     "source": "University of Heidelberg",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Heidelberg",
+     "start_year": 1386,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The first German university was founded in 1386 in Heidelberg"
+    },
+    {
+     "source": "Emperor Charles IV",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Prague",
+     "start_year": 1348,
+     "end_year": 1348,
+     "paragraph": 18,
+     "evidence": "many of the leading lights of Karl IV’s great creation left"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "pushed for a reorganisation of",
+     "category": "conflict",
+     "target": "University of Prague",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "when in 1409 the Bohemians, including our friend Jan Hus agitated for the reorganisation of the university"
+    },
+    {
+     "source": "Jan Hus",
+     "predicate": "helped to cause",
+     "category": "participation",
+     "target": "Exodus of the Germans from Prague",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "when in 1409 the Bohemians, including our friend Jan Hus agitated for the reorganisation of the university"
+    },
+    {
+     "source": "Exodus of the Germans from Prague",
+     "predicate": "weakened",
+     "category": "other",
+     "target": "University of Prague",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "many of the leading lights of Karl IV’s great creation left for Heidelberg, Leipzig, Erfurt or Cologne"
+    },
+    {
+     "source": "Exodus of the Germans from Prague",
+     "predicate": "brought scholars to",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "left for Heidelberg, Leipzig, Erfurt or Cologne"
+    },
+    {
+     "source": "Exodus of the Germans from Prague",
+     "predicate": "brought scholars to",
+     "category": "other",
+     "target": "University of Leipzig",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "left for Heidelberg, Leipzig, Erfurt or Cologne"
+    },
+    {
+     "source": "Exodus of the Germans from Prague",
+     "predicate": "brought scholars to",
+     "category": "other",
+     "target": "University of Erfurt",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "left for Heidelberg, Leipzig, Erfurt or Cologne"
+    },
+    {
+     "source": "Exodus of the Germans from Prague",
+     "predicate": "brought scholars to",
+     "category": "other",
+     "target": "University of Cologne",
+     "start_year": 1409,
+     "end_year": 1409,
+     "paragraph": 18,
+     "evidence": "left for Heidelberg, Leipzig, Erfurt or Cologne"
+    },
+    {
+     "source": "Great Western Schism",
+     "predicate": "helped the founding of",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "One important factor was the Great Western Schism"
+    },
+    {
+     "source": "University of Paris",
+     "predicate": "supplied the first rector of",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Heidelberg’s first rector came from the University of Paris"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "gave a charter to",
+     "category": "creation",
+     "target": "University of Bologna",
+     "start_year": 1158,
+     "end_year": 1158,
+     "paragraph": 20,
+     "evidence": "the one in Bologna, that received its charter from Frederick Barbarossa in 1158"
+    },
+    {
+     "source": "Albrecht VI of Austria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Mechthild of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "convinced her husband, Albrecht von Habsburg, to found the university in Freiburg"
+    },
+    {
+     "source": "Albrecht VI of Austria",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "convinced her husband, Albrecht von Habsburg, to found the university in Freiburg"
+    },
+    {
+     "source": "Mechthild of the Palatinate",
+     "predicate": "prompted the founding of",
+     "category": "creation",
+     "target": "University of Freiburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Mechthild is therefore arguably godmother to two of Southern Germany’s most eminent universities"
+    },
+    {
+     "source": "Mechthild of the Palatinate",
+     "predicate": "prompted the founding of",
+     "category": "creation",
+     "target": "University of Tübingen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Mechthild is therefore arguably godmother to two of Southern Germany’s most eminent universities"
+    },
+    {
+     "source": "Mechthild of the Palatinate",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Eberhard im Barte",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "she leant on her son, Eberhard im Barte"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Mechthild of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Mechthild of the Palatinate, granddaughter of the founder of Heidelberg University"
+    },
+    {
+     "source": "Eberhard im Barte",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Tübingen",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 22,
+     "evidence": "Eberhard im Barte, the duke of Württemberg, to found the University of Tübingen"
+    },
+    {
+     "source": "Eberhard im Barte",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Württemberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Eberhard im Barte, the duke of Württemberg"
+    },
+    {
+     "source": "Frederick the Victorious",
+     "predicate": "employed law graduates of",
+     "category": "other",
+     "target": "University of Heidelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "with Friedrich der Siegreiche, the graduates, the law graduates in particular were extremely useful as civil servants"
+    },
+    {
+     "source": "William of Ockham",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "William of Ockham, Marsilius of Padua and Michael of Cesena who lived and worked in Munich"
+    },
+    {
+     "source": "Marsilius of Padua",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "William of Ockham, Marsilius of Padua and Michael of Cesena who lived and worked in Munich"
+    },
+    {
+     "source": "Michael of Cesena",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "William of Ockham, Marsilius of Padua and Michael of Cesena who lived and worked in Munich"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Erfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Frankfurt an der Oder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Greifswald",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Rostock",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "moved between Cologne, Erfurt, Frankfurt an der Oder, Greifswald, Wittenberg, Rostock"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Vienna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Vienna, Pavia and Bologna as he was completing his studies"
+    },
+    {
+     "source": "Ulrich von Hutten",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Bologna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Vienna, Pavia and Bologna as he was completing his studies"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Wittenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Students from all over Europe flocked to Wittenberg to hear Martin Luther speak"
+    },
+    {
+     "source": "Philipp Melanchthon",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Wittenberg",
+     "start_year": null,
+     "end_year": 1560,
+     "paragraph": 31,
+     "evidence": "Melanchthon would teach in Wittenberg until his death in 1560"
+    },
+    {
+     "source": "Philipp Melanchthon",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Reformation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "He was an enthusiastic supporter of the Reformation"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "started",
+     "category": "church",
+     "target": "Reformation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "the movement to reform the church that Luther had kicked off"
+    },
+    {
+     "source": "Louis XIII of France",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Académie Française",
+     "start_year": 1635,
+     "end_year": 1635,
+     "paragraph": 35,
+     "evidence": "had established the Académie Française in 1635 to protect and preserve the French language"
+    },
+    {
+     "source": "Cardinal Richelieu",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Académie Française",
+     "start_year": 1635,
+     "end_year": 1635,
+     "paragraph": 35,
+     "evidence": "his chief minister, the cardinal Richelieu had established the Académie Française in 1635"
+    },
+    {
+     "source": "Cardinal Richelieu",
+     "predicate": "was chief minister of",
+     "category": "rule_and_office",
+     "target": "Louis XIII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "king Louis XIII and his chief minister, the cardinal Richelieu"
+    },
+    {
+     "source": "Isaac Newton",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Royal Society",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "It is here that people like Isaac Newton, Hans Sloane, Charles Babbage"
+    },
+    {
+     "source": "Charles Darwin",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Royal Society",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Michael Faraday, Charles Darwin, Lord Kelvin, Joseph Lister and so forth presented their ideas"
+    },
+    {
+     "source": "Prussian Academy of Sciences",
+     "predicate": "was modelled on",
+     "category": "creation",
+     "target": "Académie Française",
+     "start_year": 1700,
+     "end_year": 1700,
+     "paragraph": 37,
+     "evidence": "The German princely courts copied the academy model along French lines"
+    },
+    {
+     "source": "Gerlach Adolph von Münchhausen",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Göttingen",
+     "start_year": 1737,
+     "end_year": 1737,
+     "paragraph": 47,
+     "evidence": "He lobbied Georg II and the estates of Hanover to let him open a university"
+    },
+    {
+     "source": "Gerlach Adolph von Münchhausen",
+     "predicate": "studied at",
+     "category": "membership",
+     "target": "University of Halle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Münchhausen had studied in Halle and Utrecht"
+    },
+    {
+     "source": "Gerlach Adolph von Münchhausen",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Electorate of Hanover",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He would later rise to be prime minister of the electorate"
+    },
+    {
+     "source": "George II of Great Britain",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Electorate of Hanover",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "when King George II ascended both the English and the Hanover thrones"
+    },
+    {
+     "source": "Napoleon Bonaparte",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Jena-Auerstedt",
+     "start_year": 1806,
+     "end_year": 1806,
+     "paragraph": 55,
+     "evidence": "The catastrophic defeat at Jena-Auerstedt and the subsequent rearranging of the German lands"
+    },
+    {
+     "source": "Battle of Jena-Auerstedt",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Prussian education reform",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "it opened the way for reforms that had been otherwise unthinkable"
+    },
+    {
+     "source": "Kingdom of Prussia",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Jena-Auerstedt",
+     "start_year": 1806,
+     "end_year": 1806,
+     "paragraph": 57,
+     "evidence": "The defeat had shown that the existing system of knightly academies and military schools had failed"
+    },
+    {
+     "source": "Wilhelm von Humboldt",
+     "predicate": "carried out",
+     "category": "participation",
+     "target": "Prussian education reform",
+     "start_year": 1809,
+     "end_year": 1809,
+     "paragraph": 57,
+     "evidence": "Wilhelm von Humboldt was asked in 1809 to put together a fundamental reform"
+    },
+    {
+     "source": "Prussian education reform",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of Prussia",
+     "start_year": 1809,
+     "end_year": 1809,
+     "paragraph": 57,
+     "evidence": "a fundamental reform of the Prussian education system"
+    },
+    {
+     "source": "Alexander von Humboldt",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Wilhelm von Humboldt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "He was also the brother of the explorer Alexander von Humboldt"
+    },
+    {
+     "source": "Wilhelm von Humboldt",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Humboldt, with support from King Friedrich Wilhelm III, founded the University of Berlin"
+    },
+    {
+     "source": "Friedrich Wilhelm III of Prussia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Wilhelm von Humboldt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "Humboldt, with support from King Friedrich Wilhelm III, founded the University of Berlin"
+    },
+    {
+     "source": "Friedrich Wilhelm III of Prussia",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "King Friedrich Wilhelm III supported Humboldt and saw his project as a crucial stepping stone to rebuild Prussia"
+    },
+    {
+     "source": "University of Berlin",
+     "predicate": "took academics from",
+     "category": "other",
+     "target": "University of Halle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "He even plundered the state academies and Prussia’s leading university at the time"
+    },
+    {
+     "source": "University of Göttingen",
+     "predicate": "was a model for",
+     "category": "other",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "had grown up in the system of seminars, of rating new ideas over ancient authorities"
+    },
+    {
+     "source": "Johann Gottlieb Fichte",
+     "predicate": "shaped",
+     "category": "creation",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "These men, Fichte, Schelling, Schleiermacher and lots more"
+    },
+    {
+     "source": "Friedrich Schelling",
+     "predicate": "shaped",
+     "category": "creation",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "These men, Fichte, Schelling, Schleiermacher and lots more"
+    },
+    {
+     "source": "Friedrich Schleiermacher",
+     "predicate": "shaped",
+     "category": "creation",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "These men, Fichte, Schelling, Schleiermacher and lots more"
+    },
+    {
+     "source": "Kingdom of Prussia",
+     "predicate": "created",
+     "category": "creation",
+     "target": "University of Bonn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "created the huge University of Bonn from scratch"
+    },
+    {
+     "source": "Kingdom of Prussia",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "University of Breslau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "Prussia for example had Berlin, Halle and then built out Breslau"
+    },
+    {
+     "source": "Philipp Lenard",
+     "predicate": "proclaimed Aryan Physics at",
+     "category": "participation",
+     "target": "University of Heidelberg",
+     "start_year": 1936,
+     "end_year": 1936,
+     "paragraph": 86,
+     "evidence": "At the celebrations Philipp Lenard, Nobel Prize winner and party member since before 1933, unveiled Aryan Physics"
+    },
+    {
+     "source": "Philipp Lenard",
+     "predicate": "attacked the physics of",
+     "category": "conflict",
+     "target": "Albert Einstein",
+     "start_year": 1936,
+     "end_year": 1936,
+     "paragraph": 86,
+     "evidence": "relying on abstract mathematical constructions, like the theory of relativity"
+    },
+    {
+     "source": "Albert Einstein",
+     "predicate": "was director of",
+     "category": "membership",
+     "target": "Kaiser Wilhelm Institute for Physics",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "director of the Kaiser Wilhelm Institute for Physics"
+    },
+    {
+     "source": "Albert Einstein",
+     "predicate": "taught at",
+     "category": "membership",
+     "target": "University of Berlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "Albert Einstein who had been a professor in Berlin"
+    },
+    {
+     "source": "William A. Beiderlinden",
+     "predicate": "spared",
+     "category": "conflict",
+     "target": "Heidelberg",
+     "start_year": 1945,
+     "end_year": 1945,
+     "paragraph": 90,
+     "evidence": "took the decision to spare the city if they could"
+    },
+    {
+     "source": "William F. Dean",
+     "predicate": "spared",
+     "category": "conflict",
+     "target": "Heidelberg",
+     "start_year": 1945,
+     "end_year": 1945,
+     "paragraph": 90,
+     "evidence": "took the decision to spare the city if they could"
+    },
+    {
+     "source": "Karl Neinhaus",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Heidelberg",
+     "start_year": 1945,
+     "end_year": 1945,
+     "paragraph": 90,
+     "evidence": "They contacted the city mayor, Dr. Karl Neinhaus"
+    },
+    {
+     "source": "Albert Einstein",
+     "predicate": "fled Germany in",
+     "category": "conflict",
+     "target": "Nazi purge of the universities",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 87,
+     "evidence": "had already fled to the United States"
+    }
+   ]
+  }
+ ]
+}

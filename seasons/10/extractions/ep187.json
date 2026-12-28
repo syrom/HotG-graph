@@ -1,0 +1,1177 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 187,
+ "title": "Episode 187 – Johannes Gutenberg's Pressing Matters",
+ "url": "https://historyofthegermans.com/2025/03/gutenberg/",
+ "published": "2025-03-27",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Johannes Gutenberg",
+     "aliases": [
+      "Gutenberg",
+      "Johannes Gutenberg"
+     ],
+     "type": "PERSON",
+     "description": "Mainz patrician who developed printing with moveable metal type and published the Gutenberg Bible, then lost his workshops to his creditor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Home town of Gutenberg, with a mint and wine presses, in decline in the 15th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [
+      "Strasbourg"
+     ],
+     "type": "LOCATION",
+     "description": "Thriving city of 25,000 people where Gutenberg lived for ten years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1444
+      }
+     ]
+    },
+    {
+     "name": "Hof zum Gutenberg",
+     "aliases": [
+      "Hof zum Gutenberg",
+      "Judenberg"
+     ],
+     "type": "LOCATION",
+     "description": "Family home of Gutenberg, on the site of the destroyed Jewish quarter of Mainz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1349,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Jewish community of Mainz",
+     "aliases": [
+      "one of the largest Jewish communities in Europe"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the largest Jewish communities in Europe, destroyed in 1349.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1096,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Pogrom of Mainz (1349)",
+     "aliases": [
+      "great expulsion"
+     ],
+     "type": "EVENT",
+     "description": "Destruction of the Jewish community of Mainz during the Black Death, in which allegedly 6,000 people killed themselves.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "Black Death",
+      "plague"
+     ],
+     "type": "EVENT",
+     "description": "Plague that struck in 1349 and returned again and again.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1349,
+       "end_year": 1349
+      }
+     ]
+    },
+    {
+     "name": "Mint of Mainz",
+     "aliases": [
+      "archiepiscopal mint",
+      "mint in Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archiepiscopal mint that struck the Rhenish gulden and trained punch makers.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archdiocese of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archdiocese that sponsored a missal but could not get it accepted.",
+     "dates": []
+    },
+    {
+     "name": "Rhenish gulden",
+     "aliases": [
+      "Rhenisch Gulden"
+     ],
+     "type": "ARTIFACT",
+     "description": "Most common currency in the Holy Roman Empire.",
+     "dates": []
+    },
+    {
+     "name": "Printing press",
+     "aliases": [
+      "printing press",
+      "Gutenberg’s press"
+     ],
+     "type": "ARTIFACT",
+     "description": "Press derived from the wine press, used with moveable type.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Moveable type",
+     "aliases": [
+      "moveable type",
+      "moveable letters"
+     ],
+     "type": "ARTIFACT",
+     "description": "Single metal letters that can be assembled into pages and used again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Hand mould",
+     "aliases": [
+      "hand mould"
+     ],
+     "type": "ARTIFACT",
+     "description": "Tool for casting many copies of a letter from one punch.",
+     "dates": []
+    },
+    {
+     "name": "Printer's ink",
+     "aliases": [
+      "Printer’s ink"
+     ],
+     "type": "ARTIFACT",
+     "description": "Sticky ink based on oil paint.",
+     "dates": []
+    },
+    {
+     "name": "Woodcut",
+     "aliases": [
+      "woodcut",
+      "Woodcuts"
+     ],
+     "type": "ARTIFACT",
+     "description": "Older technique of printing images or pages from carved wood.",
+     "dates": []
+    },
+    {
+     "name": "Gutenberg Bible",
+     "aliases": [
+      "Gutenberg Bible"
+     ],
+     "type": "ARTIFACT",
+     "description": "Masterpiece of Gutenberg with 1,275 pages, printed in 180 copies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1452,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Donatus",
+     "aliases": [
+      "Donatus"
+     ],
+     "type": "ARTIFACT",
+     "description": "Latin school grammar of the 4th century and one of the first printed books.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1450,
+       "end_year": 1450
+      }
+     ]
+    },
+    {
+     "name": "Printed indulgences",
+     "aliases": [
+      "forms for indulgences"
+     ],
+     "type": "ARTIFACT",
+     "description": "Printed forms sold to fund a crusade against the Ottomans.",
+     "dates": []
+    },
+    {
+     "name": "Turk calendar",
+     "aliases": [
+      "Turk calendar"
+     ],
+     "type": "ARTIFACT",
+     "description": "Calendar with calls to fight the Turks.",
+     "dates": []
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who called printing God's ultimate and greatest gift.",
+     "dates": []
+    },
+    {
+     "name": "Hans Dunne",
+     "aliases": [
+      "Hans Dunne"
+     ],
+     "type": "PERSON",
+     "description": "Goldsmith hired by Gutenberg in Strasbourg and kept on in Mainz.",
+     "dates": []
+    },
+    {
+     "name": "Johann Fust",
+     "aliases": [
+      "Johann Fust",
+      "Fust"
+     ],
+     "type": "PERSON",
+     "description": "Wealthy citizen of Mainz who financed Gutenberg, then sued him and took over his workshops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1449,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Peter Schoeffer",
+     "aliases": [
+      "Peter Schoeffer"
+     ],
+     "type": "PERSON",
+     "description": "Former assistant of Gutenberg and son-in-law of Fust, who continued the workshop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Fust and Schoeffer printing house",
+     "aliases": [
+      "largest printing business in the Rhineland"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Largest printing business in the Rhineland, built on the workshops of Gutenberg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Lawsuit of Fust against Gutenberg",
+     "aliases": [
+      "He sued Gutenberg"
+     ],
+     "type": "EVENT",
+     "description": "Case over unpaid interest that cost Gutenberg both workshops and the nearly finished bibles.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen",
+      "Aachen Cathedral"
+     ],
+     "type": "LOCATION",
+     "description": "Goal of a great pilgrimage held every seven years.",
+     "dates": []
+    },
+    {
+     "name": "Aachen pilgrimage",
+     "aliases": [
+      "pilgrimage to Aachen"
+     ],
+     "type": "EVENT",
+     "description": "Showing of the sacred relics every seven years, which drew 10,000 pilgrims a day.",
+     "dates": []
+    },
+    {
+     "name": "Relics of Aachen",
+     "aliases": [
+      "sacred relics"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relics said to have touched Jesus, Mary and John the Baptist.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose bones lie in Aachen Cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Pilgrim mirrors",
+     "aliases": [
+      "hand mirror",
+      "magic mirrors"
+     ],
+     "type": "ARTIFACT",
+     "description": "Hand mirrors meant to catch the rays of the relics, of which Gutenberg planned to make 32,000.",
+     "dates": []
+    },
+    {
+     "name": "Pope Nicholas V",
+     "aliases": [
+      "Pope Nicholas V"
+     ],
+     "type": "PERSON",
+     "description": "Pope who called for a crusade and offered indulgences for money.",
+     "dates": []
+    },
+    {
+     "name": "Ottoman Empire",
+     "aliases": [
+      "Ottomans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that advanced in the Balkans and threatened Cyprus and Constantinople.",
+     "dates": []
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "City threatened by the Ottomans.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt fair",
+     "aliases": [
+      "Frankfurt fair"
+     ],
+     "type": "EVENT",
+     "description": "Greatest trade fair in the German lands, with a section for books.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Pope Pius II",
+     "aliases": [
+      "pope Pius II",
+      "Aeneas Silvio Piccolomini",
+      "Piccolomini"
+     ],
+     "type": "PERSON",
+     "description": "Writer and later pope who admired the Gutenberg Bible in Frankfurt and could not buy a copy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Juan de Carvajal",
+     "aliases": [
+      "cardinal de Carvajal"
+     ],
+     "type": "PERSON",
+     "description": "Spanish cardinal to whom Piccolomini wrote about the bible.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1455,
+       "end_year": 1455
+      }
+     ]
+    },
+    {
+     "name": "Holy Roman Empire",
+     "aliases": [
+      "Holy Roman Empire"
+     ],
+     "type": "LOCATION",
+     "description": "Empire in which the Rhenish gulden circulated.",
+     "dates": []
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nürnberg"
+     ],
+     "type": "LOCATION",
+     "description": "City where the first German paper mill opened in 1390.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Paper mill of Nürnberg",
+     "aliases": [
+      "first German paper mill"
+     ],
+     "type": "ORGANIZATION",
+     "description": "First German paper mill.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1390,
+       "end_year": 1390
+      }
+     ]
+    },
+    {
+     "name": "Korea",
+     "aliases": [
+      "Korea"
+     ],
+     "type": "LOCATION",
+     "description": "Country where moveable type was invented a few decades earlier.",
+     "dates": []
+    },
+    {
+     "name": "Jan van Eyck",
+     "aliases": [
+      "Jan van Eycks"
+     ],
+     "type": "PERSON",
+     "description": "Early Netherlandish painter who made oil paint popular.",
+     "dates": []
+    },
+    {
+     "name": "Rogier van der Weyden",
+     "aliases": [
+      "Rogier van der Weyden"
+     ],
+     "type": "PERSON",
+     "description": "Early Netherlandish painter who made oil paint popular.",
+     "dates": []
+    },
+    {
+     "name": "Robert Campin",
+     "aliases": [
+      "Robert Campin"
+     ],
+     "type": "PERSON",
+     "description": "Early Netherlandish painter who made oil paint popular.",
+     "dates": []
+    },
+    {
+     "name": "Eltville",
+     "aliases": [
+      "Eltville"
+     ],
+     "type": "LOCATION",
+     "description": "Place in the Rheingau where the Gutenberg family owned a farm.",
+     "dates": []
+    },
+    {
+     "name": "Rhine River",
+     "aliases": [
+      "Rhine River",
+      "Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Trading superhighway between north and south.",
+     "dates": []
+    },
+    {
+     "name": "John Man",
+     "aliases": [
+      "ohn Man"
+     ],
+     "type": "PERSON",
+     "description": "Author of The Gutenberg Revolution.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "was born in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Johannes Gutenberg was born sometime between 1393 and 1400 in Mainz"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "moved to",
+     "category": "place",
+     "target": "Strasbourg",
+     "start_year": 1434,
+     "end_year": 1434,
+     "paragraph": 10,
+     "evidence": "In 1434 he moved to Strasbourg"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "returned to",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1448,
+     "end_year": 1448,
+     "paragraph": 12,
+     "evidence": "he returned to Mainz in 1448"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Hof zum Gutenberg",
+     "start_year": 1448,
+     "end_year": 1448,
+     "paragraph": 12,
+     "evidence": "he buys out his siblings and moves into the old family home"
+    },
+    {
+     "source": "Hof zum Gutenberg",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the Hof zum Gutenberg in the city centre, next to St. Christopherus Church"
+    },
+    {
+     "source": "Jewish community of Mainz",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "the home of one of the largest Jewish communities in Europe"
+    },
+    {
+     "source": "Jewish community of Mainz",
+     "predicate": "was destroyed in",
+     "category": "conflict",
+     "target": "Pogrom of Mainz (1349)",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "the great expulsion had come in 1349 when the Black Death struck"
+    },
+    {
+     "source": "Pogrom of Mainz (1349)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "the great expulsion had come in 1349 when the Black Death struck"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "triggered",
+     "category": "other",
+     "target": "Pogrom of Mainz (1349)",
+     "start_year": 1349,
+     "end_year": 1349,
+     "paragraph": 8,
+     "evidence": "the great expulsion had come in 1349 when the Black Death struck"
+    },
+    {
+     "source": "Hof zum Gutenberg",
+     "predicate": "was built on the site of",
+     "category": "place",
+     "target": "Jewish community of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "a patrician family built a house on the site"
+    },
+    {
+     "source": "Mint of Mainz",
+     "predicate": "struck",
+     "category": "creation",
+     "target": "Rhenish gulden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the archiepiscopal mint that struck the Rhenisch Gulden"
+    },
+    {
+     "source": "Mint of Mainz",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "There was a mint in Mainz and with it the specialist skills"
+    },
+    {
+     "source": "Mint of Mainz",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "some sort of supervisory board of the archiepiscopal mint"
+    },
+    {
+     "source": "Rhenish gulden",
+     "predicate": "was the most common currency in",
+     "category": "other",
+     "target": "Holy Roman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the most common currency in the Holy Roman Empire"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Printing press",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "he immediately sets out to print things using his printing press"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Moveable type",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Gutenberg’s press used moveable type"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Hand mould",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "developing each one of these specific instruments, the hand mould, the forme, the ink"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "developed",
+     "category": "creation",
+     "target": "Printer's ink",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Gutenberg therefore had to develop a new kind of ink"
+    },
+    {
+     "source": "Hand mould",
+     "predicate": "was used to make",
+     "category": "creation",
+     "target": "Moveable type",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "So he needed a more efficient solution to make metal punches. And that solution was the hand mould"
+    },
+    {
+     "source": "Printing press",
+     "predicate": "replaced",
+     "category": "other",
+     "target": "Woodcut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Gutenberg’s technology deviated from this technique first by using metal rather than wood"
+    },
+    {
+     "source": "Moveable type",
+     "predicate": "was invented earlier in",
+     "category": "place",
+     "target": "Korea",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "it was invented a few decades earlier in Korea"
+    },
+    {
+     "source": "Jan van Eyck",
+     "predicate": "popularised oil paint, the basis of",
+     "category": "creation",
+     "target": "Printer's ink",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Printer’s ink was based on oil paint, a material only recently made popular by the early Netherlandish painters"
+    },
+    {
+     "source": "Rogier van der Weyden",
+     "predicate": "popularised oil paint, the basis of",
+     "category": "creation",
+     "target": "Printer's ink",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Printer’s ink was based on oil paint, a material only recently made popular by the early Netherlandish painters"
+    },
+    {
+     "source": "Robert Campin",
+     "predicate": "popularised oil paint, the basis of",
+     "category": "creation",
+     "target": "Printer's ink",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "Printer’s ink was based on oil paint, a material only recently made popular by the early Netherlandish painters"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "published",
+     "category": "creation",
+     "target": "Gutenberg Bible",
+     "start_year": 1452,
+     "end_year": 1455,
+     "paragraph": 12,
+     "evidence": "In 1454 he published his masterpiece, the Gutenberg Bible"
+    },
+    {
+     "source": "Gutenberg Bible",
+     "predicate": "was printed in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1452,
+     "end_year": 1455,
+     "paragraph": 54,
+     "evidence": "what moveable type printing did in the 1450s in Mainz was to catch on"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "printed",
+     "category": "creation",
+     "target": "Donatus",
+     "start_year": 1450,
+     "end_year": 1450,
+     "paragraph": 76,
+     "evidence": "The Donatus by Gutenberg probably came out in 1450"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "printed",
+     "category": "creation",
+     "target": "Printed indulgences",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "the second key output of the printing press were forms for indulgences"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "printed",
+     "category": "creation",
+     "target": "Turk calendar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 81,
+     "evidence": "One was the so-called Turk calendar"
+    },
+    {
+     "source": "Turk calendar",
+     "predicate": "called for a fight against",
+     "category": "conflict",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 81,
+     "evidence": "encouraging the reader to take up arms against the Turks"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "praised",
+     "category": "other",
+     "target": "Printing press",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "his magnificent innovation, according to Luther, “God’s ultimate and greatest gift”"
+    },
+    {
+     "source": "Hans Dunne",
+     "predicate": "worked for",
+     "category": "membership",
+     "target": "Johannes Gutenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "he hired a goldsmith, Hans Dunne in Strasbourg and kept him on when he moved to Mainz"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "planned to produce",
+     "category": "creation",
+     "target": "Pilgrim mirrors",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "these were the kinds of mirrors that Johannes Gutenberg intended to produce"
+    },
+    {
+     "source": "Pilgrim mirrors",
+     "predicate": "were made for",
+     "category": "other",
+     "target": "Aachen pilgrimage",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "a hand mirror that would capture the rays emanating from the sacred relics"
+    },
+    {
+     "source": "Aachen pilgrimage",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "one of the most significant ones was the pilgrimage to Aachen"
+    },
+    {
+     "source": "Relics of Aachen",
+     "predicate": "were shown at",
+     "category": "participation",
+     "target": "Aachen pilgrimage",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Every 7 years these saintly objects would be taken outside the cathedral and shown to the people"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Aachen Cathedral does not only hold the bones of Charlemagne"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "lent money to",
+     "category": "other",
+     "target": "Johannes Gutenberg",
+     "start_year": 1449,
+     "end_year": 1455,
+     "paragraph": 67,
+     "evidence": "He lent Gutenberg 800 gulden in 1449 to set up a printing workshop"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "was a citizen of",
+     "category": "membership",
+     "target": "Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "Fust was an important citizen of Mainz and a very wealthy man"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "sued",
+     "category": "conflict",
+     "target": "Johannes Gutenberg",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 98,
+     "evidence": "He sued Gutenberg, Gutenberg was forced to hand over both his workshops"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Lawsuit of Fust against Gutenberg",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 98,
+     "evidence": "He sued Gutenberg, Gutenberg was forced to hand over both his workshops"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Lawsuit of Fust against Gutenberg",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 98,
+     "evidence": "He sued Gutenberg, Gutenberg was forced to hand over both his workshops"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Peter Schoeffer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "Johann Fust and his son-in-law, Gutenberg’s former assistant, Peter Schoeffer"
+    },
+    {
+     "source": "Peter Schoeffer",
+     "predicate": "was the assistant of",
+     "category": "membership",
+     "target": "Johannes Gutenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "his son-in-law, Gutenberg’s former assistant, Peter Schoeffer"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "ran",
+     "category": "membership",
+     "target": "Fust and Schoeffer printing house",
+     "start_year": 1455,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "continued the workshop, and rapidly became the largest printing business in the Rhineland"
+    },
+    {
+     "source": "Peter Schoeffer",
+     "predicate": "ran",
+     "category": "membership",
+     "target": "Fust and Schoeffer printing house",
+     "start_year": 1455,
+     "end_year": null,
+     "paragraph": 99,
+     "evidence": "continued the workshop, and rapidly became the largest printing business in the Rhineland"
+    },
+    {
+     "source": "Fust and Schoeffer printing house",
+     "predicate": "sold",
+     "category": "other",
+     "target": "Gutenberg Bible",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 99,
+     "evidence": "sold the Bibles, made a fortune, continued the workshop"
+    },
+    {
+     "source": "Johann Fust",
+     "predicate": "presented at the Frankfurt fair",
+     "category": "other",
+     "target": "Gutenberg Bible",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 93,
+     "evidence": "In 1455 probably Fust, not Gutenberg, brought the Bible to the Frankfurt fair"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "visited",
+     "category": "participation",
+     "target": "Frankfurt fair",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 93,
+     "evidence": "who would come to poke around the latest issues but our friend"
+    },
+    {
+     "source": "Gutenberg Bible",
+     "predicate": "was shown at",
+     "category": "participation",
+     "target": "Frankfurt fair",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 93,
+     "evidence": "In 1455 probably Fust, not Gutenberg, brought the Bible to the Frankfurt fair"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "admired",
+     "category": "other",
+     "target": "Gutenberg Bible",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 95,
+     "evidence": "Piccolomini tried to buy a copy but was told that all copies had been pre-ordered"
+    },
+    {
+     "source": "Pope Pius II",
+     "predicate": "worked for",
+     "category": "church",
+     "target": "Juan de Carvajal",
+     "start_year": 1455,
+     "end_year": 1455,
+     "paragraph": 94,
+     "evidence": "he wrote back to his then boss, the Spanish cardinal de Carvajal"
+    },
+    {
+     "source": "Pope Nicholas V",
+     "predicate": "offered",
+     "category": "church",
+     "target": "Printed indulgences",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "Pope Nicholas V called for a crusade and to fund the endeavour offered full indulgences for pay"
+    },
+    {
+     "source": "Pope Nicholas V",
+     "predicate": "called for a crusade against",
+     "category": "conflict",
+     "target": "Ottoman Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "Pope Nicholas V called for a crusade"
+    },
+    {
+     "source": "Ottoman Empire",
+     "predicate": "threatened",
+     "category": "conflict",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "threatening Cyprus and Constantinople"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "sponsored a missal that would have been printed on",
+     "category": "other",
+     "target": "Printing press",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 89,
+     "evidence": "Both the archbishop and the Roman curia had sponsored the development of missals"
+    },
+    {
+     "source": "Paper mill of Nürnberg",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Nürnberg",
+     "start_year": 1390,
+     "end_year": 1390,
+     "paragraph": 36,
+     "evidence": "The first German paper mill opened in 1390 in Nürnberg"
+    },
+    {
+     "source": "Johannes Gutenberg",
+     "predicate": "had a family farm near",
+     "category": "place",
+     "target": "Eltville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The Gutenberg family owned a farm near Eltville"
+    },
+    {
+     "source": "Mainz",
+     "predicate": "lies on",
+     "category": "place",
+     "target": "Rhine River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Both cities lay on the Rhine River"
+    },
+    {
+     "source": "Strasbourg",
+     "predicate": "lies on",
+     "category": "place",
+     "target": "Rhine River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Both cities lay on the Rhine River"
+    },
+    {
+     "source": "John Man",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Johannes Gutenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "a good punch maker could create letters on a scale of 0.01 millimetres"
+    }
+   ]
+  }
+ ]
+}
