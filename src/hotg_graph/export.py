@@ -98,7 +98,7 @@ def from_jgf(path):
     return G
 
 
-def draw(G, pos, path, title, top=110, labels=80):
+def draw(G, path, title, top=80):
     """matplotlib overview of the best-connected entities."""
     S = simple(G)
     keep = sorted(S, key=lambda n: (-S.degree(n), n))[:top]
@@ -109,8 +109,33 @@ def draw(G, pos, path, title, top=110, labels=80):
     p = nx.spring_layout(H, k=3.4 / len(H) ** 0.5, seed=42, iterations=500, weight=None)
     mid = sum(p.values()) / len(p)
     far = max(np.linalg.norm(v - mid) for v in p.values())
-    p = {n: (v - mid) * (np.linalg.norm(v - mid) / far + 1e-9) ** -0.35 * [1.4, 1] for n, v in p.items()}
+    p = {n: (v - mid) * (np.linalg.norm(v - mid) / far + 1e-9) ** -0.35 for n, v in p.items()}
+    # positions in points on a 22 x 15 inch page, so symbols and text can be kept apart
+    names, xy = list(p), np.array(list(p.values()))
+    xy = (xy - xy.min(0)) / np.ptp(xy, axis=0) * [1400, 900]
     area = {n: 30 + 9 * S.degree(n) for n in H}
+    # each symbol reserves room for its name below it: half width, room above, room below
+    big = {n for n in H if S.degree(n) >= 40}
+    room = []
+    for n in names:
+        h, size = area[n] ** 0.5 / 2, 15 if n in big else 11
+        room.append((max(h, len(G.nodes[n]["label"]) * size * (0.36 if n in big else 0.29)) + 3, h + 3, h + size * 1.3 + 5))
+    for _ in range(600):
+        moved = False
+        for i in range(len(names)):
+            for j in range(i + 1, len(names)):
+                (wi, ui, di), (wj, uj, dj) = room[i], room[j]
+                ox = wi + wj - abs(xy[i, 0] - xy[j, 0])
+                oy = min(xy[i, 1] + ui, xy[j, 1] + uj) - max(xy[i, 1] - di, xy[j, 1] - dj)
+                if ox > 0 and oy > 0:
+                    k = 0 if ox < oy else 1
+                    step = (min(ox, oy) / 2 + 0.5) * (1 if xy[i, k] >= xy[j, k] else -1)
+                    xy[i, k] += step
+                    xy[j, k] -= step
+                    moved = True
+        if not moved:
+            break
+    p = dict(zip(names, xy))
     fig, ax = plt.subplots(figsize=(22, 15), facecolor="#f6f5f0")
     nx.draw_networkx_edges(H, p, ax=ax, edge_color="#5a5f66", alpha=0.13, width=0.8)
     for t, (color, marker) in STYLE.items():
@@ -119,7 +144,11 @@ def draw(G, pos, path, title, top=110, labels=80):
                                node_size=[area[n] for n in ns], edgecolors="#f6f5f0", linewidths=0.8)
         ax.plot([], [], marker, color=color, markersize=11, label=t.title())
     ax.axis("off")
-    ax.margins(0.05)
+    ax.set_position([0, 0, 1, 0.94])
+    w, h = fig.get_size_inches() * 72 * [1, 0.94]
+    cx, cy = (xy.min(0) + xy.max(0)) / 2
+    ax.set_xlim(cx - w / 2, cx + w / 2)
+    ax.set_ylim(cy - h / 2, cy + h / 2)
     fig.canvas.draw()
     r = fig.canvas.get_renderer()
     pt = fig.dpi / 72
@@ -129,26 +158,21 @@ def draw(G, pos, path, title, top=110, labels=80):
         x, y = ax.transData.transform(p[n])
         h = area[n] ** 0.5 / 2 * pt
         boxes[n] = Bbox([[x - h, y - h], [x + h, y + h]])
-    placed = 0
     for n in keep:
         off = area[n] ** 0.5 / 2 + 2
-        big = S.degree(n) >= 40
         for dx, dy, ha, va in ((0, -off, "center", "top"), (0, off, "center", "bottom"),
                                (off, 0, "left", "center"), (-off, 0, "right", "center")):
             t = ax.annotate(G.nodes[n]["label"], p[n], xytext=(dx, dy), textcoords="offset points", ha=ha, va=va,
-                            fontsize=15 if big else 11, color="#1d2126", fontweight="bold" if big else "normal",
+                            fontsize=15 if n in big else 11, color="#1d2126", fontweight="bold" if n in big else "normal",
                             path_effects=[withStroke(linewidth=3, foreground="#f6f5f0")])
             b = t.get_window_extent(r)
-            # the main figures must be named, so they may cover a minor symbol
-            if any(b.overlaps(x) for k, x in boxes.items()
-                   if k != n and not (big and k in H and S.degree(k) < 40)):
+            if any(b.overlaps(x) for k, x in boxes.items() if k != n):
                 t.remove()
                 continue
             boxes["label " + n] = b
-            placed += 1
             break
-        if placed >= labels:
-            break
+        else:
+            print("no room for the label of", G.nodes[n]["label"])
     ax.legend(loc="upper left", frameon=False, fontsize=14)
     ax.set_title(title, fontsize=22, loc="left", color="#1d2126", pad=14)
     fig.savefig(path, dpi=130, bbox_inches="tight", facecolor=fig.get_facecolor())
@@ -176,7 +200,7 @@ def run(G):
     jgf = to_jgf(G, pos)
     write_json(GRAPH / "hotg-graph.json", jgf)
     seasons = ", ".join(str(s["season"]) for s in jgf["graph"]["metadata"]["seasons"])
-    draw(G, pos, GRAPH / "hotg-graph-overview.png",
+    draw(G, GRAPH / "hotg-graph-overview.png",
          f"History of the Germans, season {seasons}: the best-connected people, places and events")
     write_viewer(jgf, ROOT / "dist" / "index.html")
     return jgf
