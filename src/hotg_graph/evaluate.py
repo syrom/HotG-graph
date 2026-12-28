@@ -1,5 +1,5 @@
-"""Step 8 - Evaluate entities and relations against data/gold.json (cookbook-style P/R/F1)."""
-from .paths import DATA, EXTRACTIONS, RESOLUTION, read_json, write_json
+"""Step 8 - Evaluate entities and relations against the season's gold.json (cookbook-style P/R/F1)."""
+from .paths import read_json, write_json
 from .resolve import norm
 
 
@@ -8,15 +8,18 @@ def prf(tp, n_pred, n_gold):
     return {"precision": round(p, 2), "recall": round(r, 2), "f1": round(2 * p * r / (p + r), 2) if p + r else 0}
 
 
-def run():
-    gold = read_json(DATA / "gold.json")["sections"]
-    reg = read_json(RESOLUTION / "registry.json")["entities"]
+def run(season):
+    if not season.gold.exists():
+        print("no gold.json for this season, quality not measured")
+        return None
+    gold = read_json(season.gold)["sections"]
+    reg = read_json(season.registry)["entities"]
     owner = {n: e["id"] for e in reg for n in e["names"]}
     forms = {e["id"]: {norm(x) for x in [e["name"], *e["names"]]} for e in reg}
     report = {}
     for sec, g in gold.items():
         ep, chunk = sec[2:].split("-")
-        c = read_json(EXTRACTIONS / f"ep{int(ep):03d}.json")["chunks"][int(chunk)]
+        c = read_json(season.extractions / f"ep{int(ep):03d}.json")["chunks"][int(chunk)]
         pred = {owner[e["name"]] for e in c["entities"] if e["name"] in owner}
         match = {}
         for key, names in g["entities"].items():
@@ -35,10 +38,7 @@ def run():
                        "missed_entities": sorted(set(g["entities"]) - set(match)),
                        "missed_relations": [list(w) for w in wanted if w not in found],
                        "extra_entities": sorted(pred - set(match.values()))}
-    write_json(DATA / "evaluation.json", report)
+    write_json(season.evaluation, report)
+    for sec, r in report.items():
+        print(f"{sec}: entities F1 {r['entities']['f1']}, relations found {r['relations']['recall']}")
     return report
-
-
-if __name__ == "__main__":
-    for k, v in run().items():
-        print(k, *(f"\n   {a}: {b}" for a, b in v.items()))

@@ -5,7 +5,7 @@ from datetime import date
 import matplotlib
 import networkx as nx
 
-from .paths import EXTRACTIONS, GRAPH, ROOT, read_json, write_json
+from .paths import VIEWER, read_json, write_json
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -18,6 +18,10 @@ STYLE = {
     "PERSON": ("#2b5c9e", "o"), "ORGANIZATION": ("#7b4a94", "s"), "LOCATION": ("#2f7d5b", "h"),
     "EVENT": ("#b3322c", "D"), "ARTIFACT": ("#b98313", "^"),
 }
+
+
+def page_title(number):
+    return f"History of the Germans - Season {number} Graph"
 
 
 def simple(G):
@@ -62,28 +66,27 @@ def layout(G, seed=42):
     return {n: (round(float(x), 1), round(float(y), 1)) for n, (x, y) in out.items()}
 
 
-def to_jgf(G, pos, generated=None):
-    eps = [read_json(p) for p in sorted(EXTRACTIONS.glob("ep*.json"))]
-    seasons = {}
-    for e in eps:
-        s = seasons.setdefault(e["season"], {"season": e["season"], "title": e["season_title"], "episodes": []})
-        s["episodes"].append({k: e[k] for k in ("episode", "title", "url", "published")})
+def to_jgf(season, G, pos, generated=None):
+    listing = {"season": season.number, "title": season.config["title"], "episodes": [
+        {k: e[k] for k in ("episode", "episode_to", "title", "url", "published") if k in e}
+        for e in season.load_extractions()]}
     S = simple(G)
     nodes = {n: {"label": d["label"], "metadata": {
         **{k: v for k, v in d.items() if not k.startswith("_") and k != "label"},
         "connections": S.degree(n), "x": pos[n][0], "y": pos[n][1]}} for n, d in sorted(G.nodes(data=True))}
-    edges = [{"id": f"e{i}", "source": u, "target": v, "relation": d["predicate"], "directed": True,
+    edges = [{"id": f"e{i}", "source": u, "target": v, "relation": d["predicate"],
+              "directed": d["predicate"] not in ("was married to", "was sibling of"),
               "metadata": {k: d[k] for k in ("category", "start_year", "end_year", "evidence")}}
              for i, (u, v, d) in enumerate(sorted(
                  G.edges(data=True), key=lambda e: (e[0], e[1], e[2]["predicate"])))]
     return {"graph": {
-        "id": "hotg-graph", "label": "History of the Germans knowledge graph", "type": "knowledge graph",
+        "id": f"hotg-season-{season.number:02d}", "label": page_title(season.number), "type": "knowledge graph",
         "directed": True,
         "metadata": {
             "format": "JSON Graph Format v2, https://jsongraphformat.info",
             "source": "History of the Germans Podcast by Dirk Hoffmann-Becking, https://historyofthegermans.com",
             "generated": generated or date.today().isoformat(),
-            "entity_types": list(STYLE), "seasons": [seasons[s] for s in sorted(seasons)]},
+            "entity_types": list(STYLE), "seasons": [listing]},
         "nodes": nodes, "edges": edges}}
 
 
@@ -180,27 +183,24 @@ def draw(G, path, title, top=80):
 
 
 def write_viewer(jgf, path):
-    v = ROOT / "viewer"
+    v = VIEWER
     html = (v / "template.html").read_text(encoding="utf-8")
     data = json.dumps(jgf, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    for tag, text in (("/*FONTS*/", (v / "vendor" / "fonts.css").read_text(encoding="utf-8")),
+    for tag, text in (("<!--TITLE-->", jgf["graph"]["label"]), ("/*FONTS*/", (v / "vendor" / "fonts.css").read_text(encoding="utf-8")),
                       ("/*CSS*/", (v / "viewer.css").read_text(encoding="utf-8")),
                       ("/*D3*/", (v / "vendor" / "d3.min.js").read_text(encoding="utf-8")),
                       ("/*JS*/", (v / "viewer.js").read_text(encoding="utf-8")),
                       ("/*DATA*/", data)):
-        if html.count(tag) != 1:
-            raise ValueError(f"placeholder {tag} must appear once in template.html")
+        if tag not in html:
+            raise ValueError(f"placeholder {tag} is missing in template.html")
         html = html.replace(tag, text)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding="utf-8")
 
 
-def run(G):
-    pos = layout(G)
-    jgf = to_jgf(G, pos)
-    write_json(GRAPH / "hotg-graph.json", jgf)
-    seasons = ", ".join(str(s["season"]) for s in jgf["graph"]["metadata"]["seasons"])
-    draw(G, GRAPH / "hotg-graph-overview.png",
-         f"History of the Germans, season {seasons}: the best-connected people, places and events")
-    write_viewer(jgf, ROOT / "dist" / "index.html")
+def run(season, G):
+    jgf = to_jgf(season, G, layout(G))
+    write_json(season.graph, jgf)
+    draw(G, season.image, f"History of the Germans, season {season.number}: the best-connected people, places and events")
+    write_viewer(jgf, season.viewer)
     return jgf

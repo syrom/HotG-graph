@@ -1,14 +1,14 @@
 # Data model
 
-`data/graph/hotg-graph.json` follows JSON Graph Format v2: `graph.nodes` is an object keyed by id, `graph.edges` is a list, and project fields sit under `metadata`.
+Each season has one file, for example `seasons/08/hotg-season-08.json`. It follows JSON Graph Format v2: `graph.nodes` is an object keyed by id, `graph.edges` is a list, and project fields sit under `metadata`.
 
 ## Graph
 
-`graph.metadata.seasons` lists each season with its title and episodes (number, title, URL, publication date).
+`graph.metadata.seasons` is a list with one entry: the season with its title and episodes (number, title, URL, publication date). A page that holds two episodes, such as 166/167, is stored under the first number, with the second in `episode_to`.
 
 ## Nodes
 
-The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same when seasons are added.
+The id is `type:slug`, for example `person:cola-di-rienzi`. It stays the same when the season is rebuilt. Ids are unique within a season. The same name usually gives the same id in another season, but that is not checked.
 
 | Field in `metadata` | Meaning |
 |---|---|
@@ -47,7 +47,7 @@ All dates are whole years. `birth` and `death` are used for people, `start` and 
 | `metadata.start_year`, `end_year` | Years of the relation, if stated |
 | `metadata.evidence` | List of `season`, `episode`, `paragraph` and verbatim `quote` |
 
-## Corrections in `config/overrides.json`
+## Corrections in a season's `overrides.json`
 
 Mention corrections come first, then split, merge, rename and drop, in that order.
 

@@ -11,12 +11,9 @@ import hashlib
 import json
 import os
 
-from .paths import DATA
-
 BACKEND = os.environ.get("HOTG_LLM_BACKEND", "anthropic")
 EXTRACTION_MODEL = os.environ.get("HOTG_EXTRACTION_MODEL", "claude-sonnet-5-5")
 SYNTHESIS_MODEL = os.environ.get("HOTG_SYNTHESIS_MODEL", "claude-sonnet-5-5")
-LOGS = DATA / "logs"
 
 
 def strict_schema(model_cls):
@@ -82,10 +79,10 @@ def key_of(model, prompt, model_cls):
     return hashlib.sha256(raw.encode()).hexdigest()[:24]
 
 
-def run_jobs(stage, jobs, model, model_cls, max_tokens=16000, concurrency=8):
+def run_jobs(stage, jobs, model, model_cls, logs, max_tokens=16000, concurrency=8):
     """jobs: list of (id, prompt). Returns {id: validated model instance}."""
-    LOGS.mkdir(parents=True, exist_ok=True)
-    cache_file, tries_file = LOGS / f"{stage}.results.jsonl", LOGS / f"{stage}.attempts.jsonl"
+    logs.mkdir(parents=True, exist_ok=True)
+    cache_file, tries_file = logs / f"{stage}.results.jsonl", logs / f"{stage}.attempts.jsonl"
     cache = {}
     if cache_file.exists():
         for line in cache_file.read_text(encoding="utf-8").splitlines():

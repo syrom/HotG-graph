@@ -4,8 +4,8 @@ from collections import Counter, defaultdict
 
 import networkx as nx
 
-from .paths import RESOLUTION, load_corpus, read_json
-from .resolve import episodes, load_overrides, mentions
+from .paths import read_json
+from .resolve import episodes, mentions
 
 TITLES = set("king queen emperor empress pope duke duchess count countess archbishop bishop margrave landgrave "
              "saint prince princess lord sir the of von de cardinal burgrave elector electors holy father".split())
@@ -119,12 +119,13 @@ def text_matcher(entities, surface):
     return rx, ok
 
 
-def build():
-    entities = read_json(RESOLUTION / "registry.json")["entities"]
+def build(season):
+    ov = season.overrides
+    entities = read_json(season.registry)["entities"]
     owner = {n: e["id"] for e in entities for n in e["names"]}
-    corpus = {d["episode"]: d for d in load_corpus()}
+    corpus = {d["episode"]: d for d in season.load_corpus()}
     info = {e["id"]: {"desc": [], "dates": [], "eps": {}, "aliases": Counter(), "mentions": 0} for e in entities}
-    for ep, _, m in mentions():
+    for ep, _, m in mentions(season):
         eid = owner.get(m["name"])
         if not eid:
             continue
@@ -138,7 +139,7 @@ def build():
 
     stats = Counter()
     edges = {}
-    for ep in episodes():
+    for ep in episodes(season):
         paras = [squash(x) for x in corpus[ep["episode"]]["paragraphs"]] if ep["episode"] in corpus else None
         for c in ep["chunks"]:
             for r in c["relations"]:
@@ -174,7 +175,7 @@ def build():
 
     full = {n: "\n".join(d["paragraphs"]) for n, d in corpus.items()}
     label = {e["id"]: e["name"] for e in entities}
-    wrong = {(r["source"], r["predicate"].lower(), r["target"]) for r in load_overrides().get("drop_relations", [])}
+    wrong = {(r["source"], r["predicate"].lower(), r["target"]) for r in ov.get("drop_relations", [])}
     for k in [k for k in edges if (label[k[0]], k[2], label[k[1]]) in wrong]:
         del edges[k]
         stats["dropped_by_hand"] += 1
@@ -203,7 +204,7 @@ def build():
         ys = e["years"]
         G.add_edge(a, b, predicate=e["predicate"], category=e["category"].most_common(1)[0][0],
                    start_year=min(ys, default=None), end_year=max(ys, default=None), evidence=e["evidence"])
-    for name, fix in load_overrides().get("dates", {}).items():
+    for name, fix in ov.get("dates", {}).items():
         n = next((n for n, d in G.nodes(data=True) if d["label"] == name), None)
         if n:
             dates = {"birth": None, "death": None, "start": None, "end": None, **fix}
@@ -214,10 +215,3 @@ def build():
                  components=nx.number_weakly_connected_components(G),
                  isolated=sum(1 for n in G if G.degree(n) == 0))
     return G, dict(stats)
-
-
-if __name__ == "__main__":
-    G, s = build()
-    print(s)
-    print(*(f"{d:>4} {G.nodes[n]['type'][:4]} {G.nodes[n]['label']}"
-            for n, d in sorted(G.degree(), key=lambda x: -x[1])[:40]), sep="\n")

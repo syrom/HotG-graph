@@ -1,21 +1,18 @@
 """Step 3 - Resolve surface forms into canonical entities with stable ids.
 
-The registry (data/resolution/registry.json) persists between runs. Later seasons
-are resolved against it, so ids stay stable and only new names cost a model call.
-Hand corrections live in config/overrides.json and always win.
+Each season has its own registry.json. It persists between runs, so ids stay stable
+and only new names cost a model call. Hand corrections live in the season's
+overrides.json and always win.
 """
 import re
 import unicodedata
 from collections import Counter, defaultdict
 
 from . import llm
-from .paths import EXTRACTIONS, RESOLUTION, ROOT, read_json, write_json
+from .paths import read_json, write_json
 from .schema import ENTITY_TYPES, ResolvedClusters
 
-REGISTRY = RESOLUTION / "registry.json"
-OVERRIDES = ROOT / "config" / "overrides.json"
-
-PROMPT = """Below are {etype} entities extracted from a podcast on medieval German history. Some lines are different surface forms of the same real-world entity.
+PROMPT = """Below are {etype} entities extracted from a podcast on {subject}. Some lines are different surface forms of the same real-world entity.
 
 <entities>
 {items}
@@ -42,11 +39,7 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
-def load_overrides():
-    return read_json(OVERRIDES) if OVERRIDES.exists() else {}
-
-
-def episodes(raw=False):
+def episodes(season, raw=False):
     """Read all extraction records in broadcast order, with episode-scoped name corrections applied.
 
     raw=True skips the corrections; clustering uses it so that editing overrides costs no model call.
@@ -55,10 +48,9 @@ def episodes(raw=False):
     "mention" overrides rename an entity and its relations within one episode only.
     """
     fixes = defaultdict(dict)
-    for m in [] if raw else load_overrides().get("mention", []):
+    for m in [] if raw else season.overrides.get("mention", []):
         fixes[m["episode"]][m["name"]] = m
-    for p in sorted(EXTRACTIONS.glob("ep*.json")):
-        ep = read_json(p)
+    for ep in season.load_extractions():
         fix = fixes.get(ep["episode"], {})
         for c in ep["chunks"]:
             for e in c["entities"]:
@@ -72,23 +64,23 @@ def episodes(raw=False):
         yield ep
 
 
-def mentions(raw=False):
+def mentions(season, raw=False):
     """Yield (episode record, chunk number, entity) in broadcast order."""
-    for ep in episodes(raw):
+    for ep in episodes(season, raw):
         for n, c in enumerate(ep["chunks"]):
             for e in c["entities"]:
                 yield ep, n, e
 
 
-def run():
-    ov = load_overrides()
+def run(season):
+    ov = season.overrides
     retype = ov.get("retype", {})
     groups = defaultdict(lambda: {"names": Counter(), "desc": [], "eps": set()})
     type_votes = defaultdict(Counter)
-    for ep, _, e in mentions(raw=True):
+    for ep, _, e in mentions(season, raw=True):
         type_votes[norm(e["name"])][retype.get(e["name"], e["type"])] += 1
     name_type = {}
-    for ep, _, e in mentions(raw=True):
+    for ep, _, e in mentions(season, raw=True):
         k = norm(e["name"])
         # the same name under two types becomes one node of the majority type
         t = retype.get(e["name"]) or type_votes[k].most_common(1)[0][0]
@@ -98,7 +90,7 @@ def run():
         g["desc"].append(e["description"])
         g["eps"].add(ep["episode"])
 
-    old = read_json(REGISTRY)["entities"] if REGISTRY.exists() else []
+    old = read_json(season.registry)["entities"] if season.registry.exists() else []
     known = {n for ent in old for n in ent["names"]} | (set(ov.get("drop", [])) if old else set())
     items = {t: [] for t in ENTITY_TYPES}
     for ent in old:
@@ -110,10 +102,10 @@ def run():
         desc = sorted(set(g["desc"]), key=lambda x: (-len(x), x))[:3]
         items[t].append({"id": None, "names": set(g["names"]), "label": g["names"].most_common(1)[0][0],
                          "desc": " / ".join(desc)[:420], "eps": f" [ep {', '.join(map(str, sorted(g['eps'])))}]"})
-    jobs = [(t, PROMPT.format(etype=t, items="\n".join(
+    jobs = [(t, PROMPT.format(etype=t, subject=season.config.get("subject", "German history"), items="\n".join(
         f"{i}. {x['label']}{x['eps']}: {x['desc']}" for i, x in enumerate(xs))))
         for t, xs in items.items() if any(x["id"] is None for x in xs)]
-    res = llm.run_jobs("resolve", jobs, llm.SYNTHESIS_MODEL, ResolvedClusters, max_tokens=32000)
+    res = llm.run_jobs("resolve", jobs, llm.SYNTHESIS_MODEL, ResolvedClusters, season.logs, max_tokens=32000)
 
     entities = []
     for t, xs in items.items():
@@ -143,7 +135,7 @@ def run():
             ids[e["id"]] += 1
         e["names"] = sorted(e["names"])
     entities.sort(key=lambda e: e["id"])
-    write_json(REGISTRY, {"entities": entities})
+    write_json(season.registry, {"entities": entities})
     print(f"{len(groups)} distinct names -> {len(entities)} entities: "
           f"{dict(Counter(e['type'] for e in entities))}")
 
@@ -178,6 +170,3 @@ def apply_overrides(entities, ov):
     drop = set(ov.get("drop", []))
     return [e for e in entities if e["names"] and e["name"] not in drop]
 
-
-if __name__ == "__main__":
-    run()

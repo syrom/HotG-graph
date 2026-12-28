@@ -1,9 +1,8 @@
 """Step 2 - Extract typed entities and relations from each transcript chunk."""
-import argparse
 import re
 
 from . import llm
-from .paths import EXTRACTIONS, load_corpus, write_json
+from .paths import write_json
 from .schema import ExtractedGraph
 
 CHUNK_WORDS = 1500
@@ -11,7 +10,7 @@ CHUNK_WORDS = 1500
 PROMO = re.compile(r"patreon|my patrons|historyofthegermans\.com/support|one-time donation|"
                    r"have (?:already )?signed up|special thanks to", re.I)
 
-PROMPT = """Extract a knowledge graph from one section of a podcast transcript on medieval German history.
+PROMPT = """Extract a knowledge graph from one section of a podcast transcript on {subject}.
 
 Podcast: History of the Germans, season {season} ({season_title}), episode {episode}: {title}
 Each paragraph starts with its number, like [12].
@@ -58,28 +57,25 @@ def chunks(doc):
     return ["\n\n".join(f"[{i}] {p}" for i, p in c) for c in out]
 
 
-def jobs_for(docs):
-    return [(f"ep{d['episode']}-{n}", PROMPT.format(text=c, **{k: d[k] for k in
+def jobs_for(docs, subject):
+    return [(f"ep{d['episode']}-{n}", PROMPT.format(text=c, subject=subject, **{k: d[k] for k in
              ("season", "season_title", "episode", "title")}))
             for d in docs for n, c in enumerate(chunks(d))]
 
 
-def run(seasons=None, episodes=None, model=None):
-    docs = [d for d in load_corpus(seasons) if not episodes or d["episode"] in episodes]
-    res = llm.run_jobs("extract", jobs_for(docs), model or llm.EXTRACTION_MODEL, ExtractedGraph)
+def run(season, episodes=None, model=None, redo=False):
+    docs = [d for d in season.load_corpus() if not episodes or d["episode"] in episodes]
+    if not docs:
+        raise SystemExit("No transcripts stored yet. Run the corpus step first.")
+    if not redo:  # stored results are kept, so only new episodes cost model calls
+        docs = [d for d in docs if not (season.extractions / f"ep{d['episode']:03d}.json").exists()]
+    model = model or llm.EXTRACTION_MODEL
+    res = llm.run_jobs("extract", jobs_for(docs, season.config.get("subject", "German history")), model,
+                       ExtractedGraph, season.logs)
     for d in docs:
         parts = [res[f"ep{d['episode']}-{n}"].model_dump() for n in range(len(chunks(d)))]
-        write_json(EXTRACTIONS / f"ep{d['episode']:03d}.json", {
-            **{k: d[k] for k in ("season", "season_title", "episode", "title", "url", "published")},
-            "model": model or llm.EXTRACTION_MODEL, "chunks": parts})
+        write_json(season.extractions / f"ep{d['episode']:03d}.json", {
+            **{k: d[k] for k in ("season", "season_title", "episode", "episode_to", "title", "url", "published") if k in d},
+            "model": model, "chunks": parts})
         print(f"#{d['episode']}: {sum(len(p['entities']) for p in parts)} entities, "
               f"{sum(len(p['relations']) for p in parts)} relations")
-
-
-if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--season", type=int, nargs="*")
-    ap.add_argument("--episode", type=int, nargs="*")
-    ap.add_argument("--model")
-    a = ap.parse_args()
-    run(a.season, a.episode, a.model)

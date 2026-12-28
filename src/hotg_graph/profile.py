@@ -8,10 +8,9 @@ from pydantic import BaseModel
 
 from . import llm
 from .build import describe_dates
-from .paths import DATA, write_json
+from .paths import write_json
 
 MIN_MENTIONS, BATCH, MAX_NOTES, MAX_RELATIONS = 2, 10, 14, 24
-PROFILES = DATA / "graph" / "profiles.json"
 
 
 class Profile(BaseModel):
@@ -67,13 +66,13 @@ def allowed_years(d):
     return ys | set(d["_edge_years"])
 
 
-def run(G):
+def run(season, G):
     nodes = sorted((n for n, d in G.nodes(data=True) if d["mentions"] >= MIN_MENTIONS),
                    key=lambda n: (G.nodes[n]["type"], n))
     groups = [nodes[i:i + BATCH] for i in range(0, len(nodes), BATCH)]
     jobs = [(f"profiles-{g[0]}", PROMPT.format(blocks="\n\n".join(block(i, G, n) for i, n in enumerate(g, 1))))
             for g in groups]
-    res = llm.run_jobs("profile", jobs, llm.SYNTHESIS_MODEL, Profiles, max_tokens=12000)
+    res = llm.run_jobs("profile", jobs, llm.SYNTHESIS_MODEL, Profiles, season.logs, max_tokens=12000)
     out, rejected = {}, 0
     for (jid, _), g in zip(jobs, groups):
         for p in res[jid].profiles:
@@ -97,7 +96,7 @@ def run(G):
                 years["birth"] = years["death"] = None
             basis, display = describe_dates(d["type"], years)
             out[node] = {"summary": p.summary, "dates": {**years, "basis": basis, "display": display}}
-    write_json(PROFILES, out)
+    write_json(season.profiles, out)
     print(f"{len(out)}/{len(nodes)} profiled; {rejected} years rejected as not in the transcripts")
     return apply(G, out)
 
