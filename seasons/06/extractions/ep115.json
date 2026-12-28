@@ -1,0 +1,1612 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 115,
+ "title": "Episode 115 – War with Denmark (Part 1)",
+ "url": "https://historyofthegermans.com/2023/08/115-2/",
+ "published": "2023-08-10",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards",
+      "the League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that reached the zenith of its power in the 14th century and turned from an association of merchants into one of cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1356,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Black Death",
+     "aliases": [
+      "plague",
+      "the Plague"
+     ],
+     "type": "EVENT",
+     "description": "Plague that reached Europe in 1346 and killed about a third of the population.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1346,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Caffa",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Genoese colony in Crimea from which the plague probably spread to Europe.",
+     "dates": []
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoese"
+     ],
+     "type": "LOCATION",
+     "description": "City whose traders probably brought the plague to Europe.",
+     "dates": []
+    },
+    {
+     "name": "Alexandre Yersin",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "French scientist who discovered the bacterium that causes the plague.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1894,
+       "end_year": 1894
+      }
+     ]
+    },
+    {
+     "name": "Kitasato Shibasaburo",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Japanese bacteriologist who discovered the bacterium of the plague independently of Yersin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1894,
+       "end_year": 1894
+      }
+     ]
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War between England and France in which the Hanseatic cities were hardly involved.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1337,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Western Schism",
+     "aliases": [
+      "schism",
+      "papal schism"
+     ],
+     "type": "EVENT",
+     "description": "Division of the church between popes in Avignon and Rome.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory XI",
+     "aliases": [
+      "Gregory XI"
+     ],
+     "type": "PERSON",
+     "description": "Pope who returned from Avignon to Rome and died there.",
+     "dates": []
+    },
+    {
+     "name": "Catherine of Siena",
+     "aliases": [
+      "Saint Catherine of Siena"
+     ],
+     "type": "PERSON",
+     "description": "Saint who roused public opinion for the return of the pope to Rome.",
+     "dates": []
+    },
+    {
+     "name": "Avignon",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which the papacy moved from Rome.",
+     "dates": []
+    },
+    {
+     "name": "Rome",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which Pope Gregory XI returned.",
+     "dates": []
+    },
+    {
+     "name": "Barbara Tuchman",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Author of A Distant Mirror.",
+     "dates": []
+    },
+    {
+     "name": "A Distant Mirror",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Book by Barbara Tuchman on the Calamitous 14th Century.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that recorded 6,966 names of plague victims in 1350.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1350,
+       "end_year": 1350
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that lost 16 of its 21 councillors to the plague.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Leading Hanseatic city, starting point of the fleet of 1362 against Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wendish city that Eric VI's allies besieged and that joined the war against Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wendish city, scene of a royal tournament, that joined the war against Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "City where 30% and more of the councillors died of the plague.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City where 30% and more of the councillors died of the plague.",
+     "dates": []
+    },
+    {
+     "name": "Beauvais Cathedral",
+     "aliases": [
+      "cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Tallest cathedral of France, never finished because of plague and war.",
+     "dates": []
+    },
+    {
+     "name": "Beauvais",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City north of Paris ruined by the plague and the Hundred Years' War.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark",
+      "kingdom of Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that nearly fell apart between 1241 and 1340 and was rebuilt by Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that took over Scania and lost it again in 1360.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Scandinavian kingdom allied with the Hanseatic cities against Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Valdemar II of Denmark",
+     "aliases": [
+      "Waldemar II"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark after whose reign the kingdom declined.",
+     "dates": []
+    },
+    {
+     "name": "Eric IV of Denmark",
+     "aliases": [
+      "Erik IV Ploughpenny"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark murdered while a guest of his brother Abel.",
+     "dates": []
+    },
+    {
+     "name": "Abel of Denmark",
+     "aliases": [
+      "Abel",
+      "king Abel"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark for a year and a half, killed by a rebellious peasant.",
+     "dates": []
+    },
+    {
+     "name": "Christopher I of Denmark",
+     "aliases": [
+      "King Christopher I",
+      "Christopher I"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark for seven years who died after taking Holy Communion.",
+     "dates": []
+    },
+    {
+     "name": "Eric V of Denmark",
+     "aliases": [
+      "king Eric V",
+      "Eric Klipping"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who clipped the coinage and was murdered in 1286.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1286,
+       "end_year": 1286
+      }
+     ]
+    },
+    {
+     "name": "Eric VI of Denmark",
+     "aliases": [
+      "King Eric VI",
+      "Menved",
+      "King Eric"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who mortgaged his kingdom to pay for wars and tournaments.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1319,
+       "end_year": 1319
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1286,
+       "end_year": 1319
+      }
+     ]
+    },
+    {
+     "name": "Christopher II of Denmark",
+     "aliases": [
+      "Christopher II",
+      "King Christopher II"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who inherited a bankrupt kingdom, was ousted in 1326 and died a broken man.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1332,
+       "end_year": 1332
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1319,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Eric, son of Christopher II",
+     "aliases": [
+      "Eric and Otto"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of Christopher II who died of wounds received in battle against the Holsteiners.",
+     "dates": []
+    },
+    {
+     "name": "Otto, son of Christopher II",
+     "aliases": [
+      "Eric and Otto"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of Christopher II who died of wounds received in battle against the Holsteiners.",
+     "dates": []
+    },
+    {
+     "name": "Valdemar IV of Denmark",
+     "aliases": [
+      "Waldemar Atterdag",
+      "Waldemar Dawn",
+      "Waldemar IV",
+      "king Waldemar",
+      "Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "King who rebuilt the Danish monarchy and took Scania and Visby.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1354,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Gerhard III of Holstein-Rendsburg",
+     "aliases": [
+      "Count Gerhard",
+      "Gerhard III",
+      "count Gerhard of Holstein"
+     ],
+     "type": "PERSON",
+     "description": "Count and war entrepreneur who became de facto ruler of Denmark and was killed by insurgents.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1319,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "James of Holstein-Plön",
+     "aliases": [
+      "James"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holstein who held Zealand and the southern isles as security for loans.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "counts of Holstein",
+      "Holsteiners",
+      "Holsteins"
+     ],
+     "type": "LOCATION",
+     "description": "County whose rulers lent money and armies to Danish kings against mortgages on land.",
+     "dates": []
+    },
+    {
+     "name": "Jutland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Danish peninsula mortgaged to Gerhard III.",
+     "dates": []
+    },
+    {
+     "name": "Funen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Danish island mortgaged to Gerhard III.",
+     "dates": []
+    },
+    {
+     "name": "Zealand",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Danish island mortgaged to James of Holstein-Plön.",
+     "dates": []
+    },
+    {
+     "name": "Scania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory on the eastern shore of the Øresund, site of the herring market, retaken by Denmark in 1360.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory that the counts of Holstein wanted to keep for good.",
+     "dates": []
+    },
+    {
+     "name": "Lolland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island on which Christopher II spent his last days.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1332,
+       "end_year": 1332
+      }
+     ]
+    },
+    {
+     "name": "Øresund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sound through which the sea route out of the Baltic passes, taxed by Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Mecklenburg",
+     "aliases": [
+      "dukes of Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose rulers married into the Scandinavian royal families.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "dukes of Mecklenburg and Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose rulers married into the Scandinavian royal families.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraves of Brandenburg",
+      "margrave of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate whose rulers were related to Valdemar IV and supported his bid for the crown.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order that bought Estonia from Valdemar IV and later joined the alliance against him.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Territory sold by Valdemar IV to the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Copenhagen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle and city taken from the bishop of Roskilde, new headquarters of Valdemar IV.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Roskilde",
+     "aliases": [
+      "bishop of Roskilde"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office that had to hand over the castle of Copenhagen.",
+     "dates": []
+    },
+    {
+     "name": "Danehof",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Danish parliament that elected Valdemar IV.",
+     "dates": []
+    },
+    {
+     "name": "Charter of 1354",
+     "aliases": [
+      "sign a charter"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter in which the Danish nobles gave up the rights gained since Christopher II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1354,
+       "end_year": 1354
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island taken by Valdemar IV after 1360 to secure his flank.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Visby",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Hanseatic city on Gotland taken by Valdemar IV.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Sack of Visby",
+     "aliases": [
+      "attack on Gotland",
+      "took Visby"
+     ],
+     "type": "EVENT",
+     "description": "Conquest of Gotland and Visby by Valdemar IV, which drove the League to war.",
+     "dates": []
+    },
+    {
+     "name": "Helsingborg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Mighty castle on the Øresund.",
+     "dates": []
+    },
+    {
+     "name": "Skanör-Falsterbo",
+     "aliases": [
+      "Falsterbo"
+     ],
+     "type": "LOCATION",
+     "description": "Site of the herring market that Valdemar IV controlled and taxed.",
+     "dates": []
+    },
+    {
+     "name": "Hinrich Castrop",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck known for his saying on the cost of war.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Bornhöved",
+     "aliases": [
+      "battle of Bornhöved"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Lübeck supported the German princes against Valdemar II.",
+     "dates": []
+    },
+    {
+     "name": "First Hansetag",
+     "aliases": [
+      "first Hansetag"
+     ],
+     "type": "EVENT",
+     "description": "First official gathering of the Hanseatic cities, to debate sanctions against Bruges.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City against which the first Hansetag debated sanctions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1356,
+       "end_year": 1356
+      }
+     ]
+    },
+    {
+     "name": "First Danish-Hanseatic War",
+     "aliases": [
+      "War with Denmark",
+      "first major war of the Hanseatic League"
+     ],
+     "type": "EVENT",
+     "description": "War of the Wendish cities and their allies against Valdemar IV.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1360,
+       "end_year": 1362
+      }
+     ]
+    },
+    {
+     "name": "Magnus IV of Sweden",
+     "aliases": [
+      "King Magnus of Sweden"
+     ],
+     "type": "PERSON",
+     "description": "King of Sweden allied with the Wendish cities against Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Haakon VI of Norway",
+     "aliases": [
+      "King Haakon of Norway"
+     ],
+     "type": "PERSON",
+     "description": "King of Norway and son of Magnus of Sweden, allied against Denmark in 1360.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1360,
+       "end_year": 1360
+      }
+     ]
+    },
+    {
+     "name": "Johann Wittenborg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck who led the expedition of 1362 and lost his head.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1362,
+       "end_year": 1362
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Genoa",
+     "predicate": "had traders who spread",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 12,
+     "evidence": "brought in most likely by Genoese traders who had picked it up during the siege"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "spread to Europe from",
+     "category": "place",
+     "target": "Caffa",
+     "start_year": 1346,
+     "end_year": 1346,
+     "paragraph": 12,
+     "evidence": "during the siege of their colony of Caffa in Crimea"
+    },
+    {
+     "source": "Alexandre Yersin",
+     "predicate": "discovered the cause of",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": 1894,
+     "end_year": 1894,
+     "paragraph": 13,
+     "evidence": "the Frenchman Alexandre Yersin and the Japanese bacteriologist Kitasato Shibasaburo"
+    },
+    {
+     "source": "Kitasato Shibasaburo",
+     "predicate": "discovered the cause of",
+     "category": "other",
+     "target": "Black Death",
+     "start_year": 1894,
+     "end_year": 1894,
+     "paragraph": 13,
+     "evidence": "the Frenchman Alexandre Yersin and the Japanese bacteriologist Kitasato Shibasaburo"
+    },
+    {
+     "source": "Barbara Tuchman",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "A Distant Mirror",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "as Barbara Tuchman called it in her most famous book, A Distant Mirror"
+    },
+    {
+     "source": "Catherine of Siena",
+     "predicate": "urged the return to Rome of",
+     "category": "church",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "galvanised public opinion to the point that Pope Gregory XI returned to Rome"
+    },
+    {
+     "source": "Pope Gregory XI",
+     "predicate": "moved the papacy back to",
+     "category": "church",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "galvanised public opinion to the point that Pope Gregory XI returned to Rome"
+    },
+    {
+     "source": "Western Schism",
+     "predicate": "followed the death of",
+     "category": "church",
+     "target": "Pope Gregory XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the pope promptly died, resulting in a schism"
+    },
+    {
+     "source": "Western Schism",
+     "predicate": "set a rival pope in",
+     "category": "church",
+     "target": "Avignon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the cardinals in Avignon and those in Rome each elected a pope"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed more than half the people of",
+     "category": "other",
+     "target": "Bremen",
+     "start_year": 1350,
+     "end_year": 1350,
+     "paragraph": 20,
+     "evidence": "more than half fell victim to the disease"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed most councillors of",
+     "category": "other",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "a staggering 16 out of 21 members of its council"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed many councillors of",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed many councillors of",
+     "category": "other",
+     "target": "Wismar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed many councillors of",
+     "category": "other",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Black Death",
+     "predicate": "killed many councillors of",
+     "category": "other",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Lübeck, Wismar, Reval and Lüneburg reported death rates of 30% and more"
+    },
+    {
+     "source": "Beauvais Cathedral",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Beauvais",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "The reason to stop in Beauvais is its absolutely heart-stopping cathedral"
+    },
+    {
+     "source": "Hundred Years' War",
+     "predicate": "devastated the cloth industry of",
+     "category": "conflict",
+     "target": "Beauvais",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the Hundred Years’ War devastated the rich cloth industry of the town"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eric IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Waldemar II’s eldest son king Erik IV Ploughpenny"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Abel of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "when he was a guest at his younger brother Abel’s house"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Christopher I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The next brother King Christopher I lasted 7 years"
+    },
+    {
+     "source": "Eric IV of Denmark",
+     "predicate": "was a brother of",
+     "category": "family",
+     "target": "Abel of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "murdered when he was a guest at his younger brother Abel’s house"
+    },
+    {
+     "source": "Eric IV of Denmark",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Abel of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "So, Abel became king but lasted only a year and a half"
+    },
+    {
+     "source": "Abel of Denmark",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Christopher I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The next brother King Christopher I lasted 7 years"
+    },
+    {
+     "source": "Christopher I of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eric V of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Christopher I’s son was king Eric V, called Eric Klipping"
+    },
+    {
+     "source": "Eric V of Denmark",
+     "predicate": "was held prisoner by",
+     "category": "conflict",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "most of his early life as a prisoner of the counts of Holstein"
+    },
+    {
+     "source": "Eric V of Denmark",
+     "predicate": "was held prisoner by",
+     "category": "conflict",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "a prisoner of the counts of Holstein and the margraves of Brandenburg"
+    },
+    {
+     "source": "Eric V of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eric VI of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "King Eric VI called Menved whose first act was to avenge his father’s death"
+    },
+    {
+     "source": "Eric V of Denmark",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Eric VI of Denmark",
+     "start_year": 1286,
+     "end_year": 1286,
+     "paragraph": 49,
+     "evidence": "Next up is King Eric VI called Menved"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "held a tournament in",
+     "category": "other",
+     "target": "Rostock",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "One of those he held in Rostock under the eyes of the worried citizens"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "was a brother of",
+     "category": "family",
+     "target": "Christopher II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "the crown went to his brother Christopher II"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Christopher II of Denmark",
+     "start_year": 1319,
+     "end_year": 1319,
+     "paragraph": 52,
+     "evidence": "When king Eric VI finally died in 1319 the crown went to his brother"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "had allies who besieged",
+     "category": "conflict",
+     "target": "Rostock",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "his allies tried to subdue the cities of Rostock and Wismar by siege"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "had allies who besieged",
+     "category": "conflict",
+     "target": "Wismar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "his allies tried to subdue the cities of Rostock and Wismar by siege"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "mortgaged lands to",
+     "category": "alliance_and_politics",
+     "target": "Gerhard III of Holstein-Rendsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "he ended up mortgaging more and more of his kingdom to the two counts"
+    },
+    {
+     "source": "Eric VI of Denmark",
+     "predicate": "mortgaged lands to",
+     "category": "alliance_and_politics",
+     "target": "James of Holstein-Plön",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "he ended up mortgaging more and more of his kingdom to the two counts"
+    },
+    {
+     "source": "Gerhard III of Holstein-Rendsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Jutland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Gerhard ended up with all of Jutland and Funen"
+    },
+    {
+     "source": "Gerhard III of Holstein-Rendsburg",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Funen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Gerhard ended up with all of Jutland and Funen"
+    },
+    {
+     "source": "James of Holstein-Plön",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Zealand",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "James gained Zealand and the southern isles"
+    },
+    {
+     "source": "Gerhard III of Holstein-Rendsburg",
+     "predicate": "was a count of",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "One was Gerhard III of Holstein-Rendsburg"
+    },
+    {
+     "source": "James of Holstein-Plön",
+     "predicate": "was a count of",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "the other James of Holstein-Plön"
+    },
+    {
+     "source": "Gerhard III of Holstein-Rendsburg",
+     "predicate": "was de facto ruler of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1332,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Count Gerhard of Holstein-Rendsburg becomes the de facto ruler of Denmark"
+    },
+    {
+     "source": "Christopher II of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1319,
+     "end_year": 1332,
+     "paragraph": 52,
+     "evidence": "the crown went to his brother Christopher II who inherited a kingdom"
+    },
+    {
+     "source": "Scania",
+     "predicate": "sought the protection of",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of Sweden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "the peasants of Scania asked the Swedish king to assume control over them"
+    },
+    {
+     "source": "Christopher II of Denmark",
+     "predicate": "spent his last days on",
+     "category": "place",
+     "target": "Lolland",
+     "start_year": 1332,
+     "end_year": 1332,
+     "paragraph": 72,
+     "evidence": "He ends his days in a small house on Lolland to live in"
+    },
+    {
+     "source": "Christopher II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eric, son of Christopher II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Christopher II’s older sons, Eric and Otto die around the same time"
+    },
+    {
+     "source": "Christopher II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto, son of Christopher II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Christopher II’s older sons, Eric and Otto die around the same time"
+    },
+    {
+     "source": "Christopher II of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Valdemar IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "Then there is a third son of king Christopher called Waldemar"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "hosted the enemies of",
+     "category": "alliance_and_politics",
+     "target": "Gerhard III of Holstein-Rendsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "They host Gerhard’s enemies inside Lübeck"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Valdemar IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 76,
+     "evidence": "the support of his relatives, the margraves of Brandenburg"
+    },
+    {
+     "source": "Gerhard III of Holstein-Rendsburg",
+     "predicate": "demanded the cession of",
+     "category": "alliance_and_politics",
+     "target": "Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 77,
+     "evidence": "against a permanent cession of Schleswig to the Holsteins"
+    },
+    {
+     "source": "Danehof",
+     "predicate": "elected",
+     "category": "rule_and_office",
+     "target": "Valdemar IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "to be elected by the Danehof, the Danish parliament as king Waldemar IV"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "the Danish parliament as king Waldemar IV"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "took the castle of",
+     "category": "conflict",
+     "target": "Copenhagen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "forcing the bishop of Roskilde to hand over the castle of Copenhagen"
+    },
+    {
+     "source": "Bishopric of Roskilde",
+     "predicate": "handed over",
+     "category": "conflict",
+     "target": "Copenhagen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "forcing the bishop of Roskilde to hand over the castle of Copenhagen"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "sold",
+     "category": "alliance_and_politics",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 81,
+     "evidence": "He sold Estonia to the Teutonic Knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "bought",
+     "category": "alliance_and_politics",
+     "target": "Estonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 81,
+     "evidence": "He sold Estonia to the Teutonic Knights"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "imposed",
+     "category": "rule_and_office",
+     "target": "Charter of 1354",
+     "start_year": 1354,
+     "end_year": 1354,
+     "paragraph": 82,
+     "evidence": "gathered all the nobles and made them sign a charter"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "took back",
+     "category": "conflict",
+     "target": "Scania",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 83,
+     "evidence": "In 1360 he used a succession crisis in Sweden to take back Scania"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Sack of Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Waldemar Dawn took his army to Gotland and took Visby"
+    },
+    {
+     "source": "Sack of Visby",
+     "predicate": "struck",
+     "category": "conflict",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Waldemar Dawn took his army to Gotland and took Visby"
+    },
+    {
+     "source": "Visby",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 83,
+     "evidence": "Waldemar Dawn took his army to Gotland and took Visby"
+    },
+    {
+     "source": "Visby",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "Visby, a member of the Hanseatic League, still an important city"
+    },
+    {
+     "source": "Sack of Visby",
+     "predicate": "provoked",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 84,
+     "evidence": "That is the point where the Hanseatic League cannot take it any longer"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "held the castle of",
+     "category": "rule_and_office",
+     "target": "Helsingborg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 85,
+     "evidence": "he by now had built several castles including the mighty Helsingborg"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "taxed the traffic through",
+     "category": "rule_and_office",
+     "target": "Øresund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 86,
+     "evidence": "King Waldemar needed the tax income from the Øresund"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "controlled the herring market of",
+     "category": "rule_and_office",
+     "target": "Skanör-Falsterbo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 86,
+     "evidence": "apart from the herring market in Falsterbo he now controlled and taxed as well"
+    },
+    {
+     "source": "Hinrich Castrop",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "As the legendary Lübeck Bürgermeister Hinrich Castrop put it"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Bornhöved",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "they supported the German princes against Waldemar II in the battle of Bornhöved"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "provided soldiers to",
+     "category": "alliance_and_politics",
+     "target": "Abel of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 69,
+     "evidence": "they helped king Abel to get on the throne by providing soldiers"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "held",
+     "category": "participation",
+     "target": "First Hansetag",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 89,
+     "evidence": "the Hanseatic cities came together for their first Hansetag"
+    },
+    {
+     "source": "First Hansetag",
+     "predicate": "debated sanctions against",
+     "category": "alliance_and_politics",
+     "target": "Bruges",
+     "start_year": 1356,
+     "end_year": 1356,
+     "paragraph": 89,
+     "evidence": "then to debate the sanctions against the city of Bruges"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "the Wendish cities, Lübeck, Wismar and Rostock decided to take on Waldemar"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "the Wendish cities, Lübeck, Wismar and Rostock decided to take on Waldemar"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "the Wendish cities, Lübeck, Wismar and Rostock decided to take on Waldemar"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "joined the alliance in",
+     "category": "alliance_and_politics",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "They formed an alliance with Waldemar’s enemies, the Holsteiners"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "joined the alliance in",
+     "category": "alliance_and_politics",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "King Magnus of Sweden, his son King Haakon of Norway"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "joined the alliance in",
+     "category": "alliance_and_politics",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "King Magnus of Sweden, his son King Haakon of Norway"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "joined the alliance in",
+     "category": "alliance_and_politics",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "his son King Haakon of Norway as well as the Teutonic Knights"
+    },
+    {
+     "source": "Magnus IV of Sweden",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Haakon VI of Norway",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 90,
+     "evidence": "King Magnus of Sweden, his son King Haakon of Norway"
+    },
+    {
+     "source": "Haakon VI of Norway",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Norway",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "King Magnus of Sweden, his son King Haakon of Norway"
+    },
+    {
+     "source": "Valdemar IV of Denmark",
+     "predicate": "fought against the cities in",
+     "category": "conflict",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1360,
+     "end_year": 1360,
+     "paragraph": 90,
+     "evidence": "Lübeck, Wismar and Rostock decided to take on Waldemar"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "led the fleet in",
+     "category": "participation",
+     "target": "First Danish-Hanseatic War",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 92,
+     "evidence": "The man who led the expedition was Johann Wittenborg"
+    },
+    {
+     "source": "Johann Wittenborg",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": 1362,
+     "end_year": 1362,
+     "paragraph": 92,
+     "evidence": "Johann Wittenborg, the Bürgermeister of Lübeck"
+    }
+   ]
+  }
+ ]
+}

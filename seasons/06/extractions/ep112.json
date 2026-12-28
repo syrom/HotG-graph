@@ -1,0 +1,1461 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 112,
+ "title": "Episode 112 – Grain & Beer",
+ "url": "https://historyofthegermans.com/2023/07/112-2/",
+ "published": "2023-07-13",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hansa",
+      "Hanse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League without a register of members, whose cities exported grain, beer, wood and amber from the southern Baltic.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Only city that belonged to the League from start to finish, and a free imperial city.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that was at first reluctant to join the League or was expelled at times, famous for beer.",
+     "dates": []
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the Baltic with city rights from 1226, settled mostly from Lübeck and known for beer.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1226,
+       "end_year": 1226
+      }
+     ]
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the Baltic with city rights from 1218, whose four settlements merged in 1265.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1218,
+       "end_year": 1218
+      },
+      {
+       "kind": "activity",
+       "start_year": 1265,
+       "end_year": 1265
+      }
+     ]
+    },
+    {
+     "name": "Stralsund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the Baltic founded by the Slavic princes of Rügen or Pomerania.",
+     "dates": []
+    },
+    {
+     "name": "Greifswald",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the Baltic founded by the Slavic princes of Rügen or Pomerania.",
+     "dates": []
+    },
+    {
+     "name": "Szczecin",
+     "aliases": [
+      "Stettin",
+      "Stettin/Szczecin"
+     ],
+     "type": "LOCATION",
+     "description": "Sizeable Slavic trading city that received German city law from the duke of Pomerania in 1237.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Kolobrzeg",
+     "aliases": [
+      "Kolberg",
+      "Kolberg/Kolobrzeg"
+     ],
+     "type": "LOCATION",
+     "description": "City on the Baltic coast of Pomerania.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig",
+      "Danzig/Gdansk"
+     ],
+     "type": "LOCATION",
+     "description": "Greatest city of the southern Baltic, made up of six separate towns until the late 15th century, the main grain harbour.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Elblag",
+     "aliases": [
+      "Elbing",
+      "Elbing (Elbląg)",
+      "Elbląg"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city founded by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Königsberg",
+     "aliases": [
+      "Kaliningrad"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city founded by the Teutonic Knights, modern-day Kaliningrad.",
+     "dates": []
+    },
+    {
+     "name": "Torun",
+     "aliases": [
+      "Thorn",
+      "Toruń"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city founded by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Chelmno",
+     "aliases": [
+      "Kulm",
+      "Chełmno"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city founded by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Kraków",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Polish ducal city, wiped out by the Mongols in 1241 and refounded with a German merchant town that joined the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Einbeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Small town in Lower Saxony whose luxury beer was drunk as far as Bergen and Stockholm.",
+     "dates": []
+    },
+    {
+     "name": "Einbecker beer",
+     "aliases": [
+      "Einbecker",
+      "Einbeck beer"
+     ],
+     "type": "ARTIFACT",
+     "description": "Europe's favourite medieval beer, exported from Einbeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1378,
+       "end_year": 1378
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Mecklenburg",
+     "aliases": [
+      "Mecklenburg",
+      "princes of Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Slavic princes who invited German merchants to found Rostock and Wismar.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who returned to Sicily and left Germany to his infant son and a regency council.",
+     "dates": []
+    },
+    {
+     "name": "Niklot",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Pagan Slavic leader who fought and lost against Henry the Lion, ancestor of the princes of Mecklenburg.",
+     "dates": []
+    },
+    {
+     "name": "Pribislav of Mecklenburg",
+     "aliases": [
+      "Pribislav"
+     ],
+     "type": "PERSON",
+     "description": "First Christian prince of Mecklenburg, recognised as a magnate by Henry the Lion and Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke who defeated Niklot and recognised Pribislav.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick Barbarossa",
+     "aliases": [
+      "emperor Frederick Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who recognised Pribislav as a magnate of the empire.",
+     "dates": []
+    },
+    {
+     "name": "Principality of Rügen",
+     "aliases": [
+      "princes of Rügen"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Slavic princes, once guardians of the last great pagan temple, who invited German settlers.",
+     "dates": []
+    },
+    {
+     "name": "Temple at Kap Arkona",
+     "aliases": [
+      "Kap Arkona"
+     ],
+     "type": "LOCATION",
+     "description": "Last great pagan temple, guarded by the princes of Rügen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "dukes of Pomerania",
+      "duchy of Pomerania",
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Slavic dukes who invited German settlers, eastern border of the Holy Roman Empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1237,
+       "end_year": 1237
+      }
+     ]
+    },
+    {
+     "name": "Otto of Bamberg",
+     "aliases": [
+      "bishop Otto von Bamberg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who converted the Pomeranians by preaching.",
+     "dates": []
+    },
+    {
+     "name": "Boleslav III of Poland",
+     "aliases": [
+      "duke Boleslav III of Poland",
+      "Boleslav III “Wrymouth”"
+     ],
+     "type": "PERSON",
+     "description": "Duke whose lances helped convert the Pomeranians and after whose death Poland broke into six duchies.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm split into six duchies after Boleslav III, which regained Gdansk in the late 15th century.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraves of Brandenburg",
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate that expanded north and east against Pomerania and Poland.",
+     "dates": []
+    },
+    {
+     "name": "Valdemar II of Denmark",
+     "aliases": [
+      "Valdemar II"
+     ],
+     "type": "PERSON",
+     "description": "Danish king who raided the Baltic shores for decades before Bornhöved.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Bornhöved",
+     "aliases": [
+      "battle of Bornhöved"
+     ],
+     "type": "EVENT",
+     "description": "Battle that ended the Danish raids on the southern Baltic coast.",
+     "dates": []
+    },
+    {
+     "name": "Mongol invasion of Poland",
+     "aliases": [
+      "Mongol invasion"
+     ],
+     "type": "EVENT",
+     "description": "Invasion of 1241 that destroyed Kraków, Lublin and Sandomierz and left the dukes in need of settlers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Batu Khan",
+     "aliases": [
+      "Batu"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Genghis Khan who led the Mongols into Poland in 1241.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Genghis Khan",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grandfather of Batu.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Chmielnik",
+     "aliases": [
+      "Chmielnik"
+     ],
+     "type": "EVENT",
+     "description": "Battle in 1241 in which the Mongols annihilated the forces of Malopolska.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Battle of Legnica",
+     "aliases": [
+      "Legnica"
+     ],
+     "type": "EVENT",
+     "description": "Battle in 1241 in which Henry the Pious was defeated by the Mongols and killed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Henry the Pious",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Duke of Silesia defeated and torn to pieces at Legnica.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Silesia",
+     "aliases": [
+      "Silesia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry the Pious, whose dukes invited settlers.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck law",
+     "aliases": [
+      "law of the city of Lübeck"
+     ],
+     "type": "ARTIFACT",
+     "description": "City law given to the new cities along the coast.",
+     "dates": []
+    },
+    {
+     "name": "Magdeburg law",
+     "aliases": [
+      "law of the city of Magdeburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "City law given to new inland cities in Poland.",
+     "dates": []
+    },
+    {
+     "name": "Kulm law",
+     "aliases": [
+      "Kulmer Handfeste"
+     ],
+     "type": "ARTIFACT",
+     "description": "City law in the lands of the Teutonic Knights that left more rights to the knights than Lübeck law.",
+     "dates": []
+    },
+    {
+     "name": "Adalbert of Prague",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Saintly friend of Otto III who set off from Gdansk to the Pruzzi and his death.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "emperor Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Friend of Adalbert of Prague.",
+     "dates": []
+    },
+    {
+     "name": "Old Prussians",
+     "aliases": [
+      "Pruzzi",
+      "pagan Pruzzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Pagan people conquered and nearly wiped out by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Pomerelia",
+     "aliases": [
+      "Pomerelia",
+      "dukes of Pomerelia"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic duchy around Gdansk, vassal of Poland, whose dukes died out in 1294.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1294,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Swietopolk of Pomerelia",
+     "aliases": [
+      "duke Swietopolk of Danzig"
+     ],
+     "type": "PERSON",
+     "description": "Duke who gave the German settlers of Gdansk city rights in 1225.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Rechtstadt of Gdansk",
+     "aliases": [
+      "Rechtstadt"
+     ],
+     "type": "LOCATION",
+     "description": "German merchant town of Gdansk with city rights from 1225, which joined the League by the end of the 13th century.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1225,
+       "end_year": 1225
+      }
+     ]
+    },
+    {
+     "name": "Hakelwerk",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Settlement of Slavic fishermen and amber collectors in Gdansk, founded by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Neustadt of Gdansk",
+     "aliases": [
+      "Newtown",
+      "Neustadt or Newtown"
+     ],
+     "type": "LOCATION",
+     "description": "Fifth town in Gdansk, founded for immigrants from the empire.",
+     "dates": []
+    },
+    {
+     "name": "Jungstadt of Gdansk",
+     "aliases": [
+      "Jungstadt"
+     ],
+     "type": "LOCATION",
+     "description": "Sixth town in Gdansk, founded when the Rechtstadt was full.",
+     "dates": []
+    },
+    {
+     "name": "Old Town of Gdansk",
+     "aliases": [
+      "Suburbium",
+      "Old Town"
+     ],
+     "type": "LOCATION",
+     "description": "Former Slavic suburb of Gdansk that was given German city law in 1377.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1377,
+       "end_year": 1377
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Knightly order that conquered Prussia, won Gdansk, founded trading cities and exported grain and amber.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1294,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Prussia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Land conquered by the Teutonic Knights, a source of grain, wood and amber.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1400,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "Conquest of Prussia by the Teutonic Knights",
+     "aliases": [
+      "50-year long brutal fight"
+     ],
+     "type": "EVENT",
+     "description": "War of fifty years that led to the near extinction of the native Prussians.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Mazovia",
+     "aliases": [
+      "duke of Mazovia"
+     ],
+     "type": "LOCATION",
+     "description": "Polish duchy whose duke called the Teutonic Knights against the Pruzzi.",
+     "dates": []
+    },
+    {
+     "name": "Vistula River",
+     "aliases": [
+      "Vistula"
+     ],
+     "type": "LOCATION",
+     "description": "River from the Carpathians via Kraków and Warsaw to Gdansk, route of grain, wood and metals.",
+     "dates": []
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region with growing cities that was the main buyer of Baltic grain.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom to which 330 grain ships a year sailed from Prussia.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Free imperial city, head of the Rhineland cities fed with Baltic grain.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with 500 houses allowed to brew beer and the nearest port to Einbeck.",
+     "dates": []
+    },
+    {
+     "name": "Reinheitsgebot",
+     "aliases": [],
+     "type": "ARTIFACT",
+     "description": "Beer regulation passed in Bavaria in 1516 and made national law in 1906.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1516,
+       "end_year": 1516
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Reformer who was given Einbecker beer before his trial and at his wedding.",
+     "dates": []
+    },
+    {
+     "name": "Pliny the Elder",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Ancient author who wrote about amber from an island called Abalus.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Lübeck",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Only Lübeck was in there from start to finish"
+    },
+    {
+     "source": "Bremen",
+     "predicate": "was at first reluctant to join",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "like Bremen, had initially been reluctant to join or were expelled at some point"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The ones we are talking about today are: Wismar, Rostock, Stralsund, Greifswald"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The ones we are talking about today are: Wismar, Rostock, Stralsund, Greifswald"
+    },
+    {
+     "source": "Stralsund",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The ones we are talking about today are: Wismar, Rostock, Stralsund, Greifswald"
+    },
+    {
+     "source": "Greifswald",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The ones we are talking about today are: Wismar, Rostock, Stralsund, Greifswald"
+    },
+    {
+     "source": "Szczecin",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Stettin/Szczecin, Kolberg/Kolobrzeg, Danzig/Gdansk, Elbing/Elbląg and Königsberg/Kaliningrad"
+    },
+    {
+     "source": "Kolobrzeg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Stettin/Szczecin, Kolberg/Kolobrzeg, Danzig/Gdansk, Elbing/Elbląg and Königsberg/Kaliningrad"
+    },
+    {
+     "source": "Elblag",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Stettin/Szczecin, Kolberg/Kolobrzeg, Danzig/Gdansk, Elbing/Elbląg and Königsberg/Kaliningrad"
+    },
+    {
+     "source": "Königsberg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Stettin/Szczecin, Kolberg/Kolobrzeg, Danzig/Gdansk, Elbing/Elbląg and Königsberg/Kaliningrad"
+    },
+    {
+     "source": "Einbeck",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "as well as the inland cities of Kraków and Einbeck"
+    },
+    {
+     "source": "Kraków",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "When these cities – like Kraków – joined the Hanseatic League"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "sent settlers to",
+     "category": "other",
+     "target": "Rostock",
+     "start_year": 1218,
+     "end_year": 1218,
+     "paragraph": 20,
+     "evidence": "in the case of Rostock and Wismar mostly came from Lübeck"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "sent settlers to",
+     "category": "other",
+     "target": "Wismar",
+     "start_year": 1226,
+     "end_year": 1226,
+     "paragraph": 20,
+     "evidence": "in the case of Rostock and Wismar mostly came from Lübeck"
+    },
+    {
+     "source": "Duchy of Mecklenburg",
+     "predicate": "had founded by its princes",
+     "category": "creation",
+     "target": "Rostock",
+     "start_year": 1218,
+     "end_year": 1218,
+     "paragraph": 24,
+     "evidence": "why the princes of Mecklenburg wanted these cities to be created"
+    },
+    {
+     "source": "Duchy of Mecklenburg",
+     "predicate": "had founded by its princes",
+     "category": "creation",
+     "target": "Wismar",
+     "start_year": 1226,
+     "end_year": 1226,
+     "paragraph": 24,
+     "evidence": "why the princes of Mecklenburg wanted these cities to be created"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "was ancestor of the princes of",
+     "category": "family",
+     "target": "Duchy of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the princes of Mecklenburg were descendants of Niklot"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Niklot",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "the pagan Slavic leader who had fought and lost against Henry the Lion"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "recognised",
+     "category": "alliance_and_politics",
+     "target": "Pribislav of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "recognised as a magnate in the Holy Roman Empire first by Henry the Lion"
+    },
+    {
+     "source": "Emperor Frederick Barbarossa",
+     "predicate": "recognised",
+     "category": "alliance_and_politics",
+     "target": "Pribislav of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "first by Henry the Lion and then by the emperor Frederick Barbarossa"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "was first Christian prince of",
+     "category": "rule_and_office",
+     "target": "Duchy of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "when the first prince, Pribislav had become Christian"
+    },
+    {
+     "source": "Principality of Rügen",
+     "predicate": "had guarded",
+     "category": "church",
+     "target": "Temple at Kap Arkona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "guardians of the last great pagan temple at Kap Arkona"
+    },
+    {
+     "source": "Principality of Rügen",
+     "predicate": "had founded by its princes",
+     "category": "creation",
+     "target": "Stralsund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "The magnates who founded them were the princes of Rügen and the dukes of Pomerania"
+    },
+    {
+     "source": "Duchy of Pomerania",
+     "predicate": "had founded by its dukes",
+     "category": "creation",
+     "target": "Kolobrzeg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "The magnates who founded them were the princes of Rügen and the dukes of Pomerania"
+    },
+    {
+     "source": "Duchy of Pomerania",
+     "predicate": "gave German city law to",
+     "category": "rule_and_office",
+     "target": "Szczecin",
+     "start_year": 1237,
+     "end_year": 1237,
+     "paragraph": 40,
+     "evidence": "the duke of Pomerania decided in 1237 to give the combined entity a German city law"
+    },
+    {
+     "source": "Otto of Bamberg",
+     "predicate": "converted",
+     "category": "church",
+     "target": "Duchy of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the silver-tongued preaching of bishop Otto von Bamberg"
+    },
+    {
+     "source": "Boleslav III of Poland",
+     "predicate": "forced into Christianity",
+     "category": "church",
+     "target": "Duchy of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the steel-tipped lances of duke Boleslav III of Poland"
+    },
+    {
+     "source": "Boleslav III of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Poland breaking up into six duchies after the death of Boleslav III"
+    },
+    {
+     "source": "Valdemar II of Denmark",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Duchy of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Danes under Valdemar II had raided along the Baltic shores for decades"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "expanded at the expense of",
+     "category": "conflict",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Brandenburg’s move east was facilitated by Poland breaking up into six duchies"
+    },
+    {
+     "source": "Batu Khan",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Mongol invasion of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 43,
+     "evidence": "In 1241 they arrived, led by Batu"
+    },
+    {
+     "source": "Genghis Khan",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Batu Khan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "Batu, the grandson of Genghis Khan"
+    },
+    {
+     "source": "Mongol invasion of Poland",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Kraków",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 44,
+     "evidence": "completely wipe out the populations of Kraków, Lublin, Sandomierz and other cities"
+    },
+    {
+     "source": "Battle of Chmielnik",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Mongol invasion of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 43,
+     "evidence": "went to face them at Chmielnik"
+    },
+    {
+     "source": "Battle of Legnica",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Mongol invasion of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 44,
+     "evidence": "was defeated at Legnica and he himself was torn to pieces"
+    },
+    {
+     "source": "Henry the Pious",
+     "predicate": "was killed in",
+     "category": "conflict",
+     "target": "Battle of Legnica",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 44,
+     "evidence": "was defeated at Legnica and he himself was torn to pieces"
+    },
+    {
+     "source": "Henry the Pious",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Silesia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "His cousin Henry the Pious, duke of Silesia, fared no better"
+    },
+    {
+     "source": "Mongol invasion of Poland",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of Poland",
+     "start_year": 1241,
+     "end_year": 1241,
+     "paragraph": 43,
+     "evidence": "What knocked Poland for six in this period was the Mongol invasion"
+    },
+    {
+     "source": "Adalbert of Prague",
+     "predicate": "was friend of",
+     "category": "other",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Adalbert of Prague, the saintly friend of emperor Otto III"
+    },
+    {
+     "source": "Adalbert of Prague",
+     "predicate": "set off from",
+     "category": "other",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "set off for the land of the Pruzzi and his utterly predictable death from here"
+    },
+    {
+     "source": "Adalbert of Prague",
+     "predicate": "died on a mission to",
+     "category": "church",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "set off for the land of the Pruzzi and his utterly predictable death"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was the seat of",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Gdansk became the seat of a local prince, the duke of Pomerelia"
+    },
+    {
+     "source": "Duchy of Pomerelia",
+     "predicate": "was a vassal of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The dukes of Pomerelia were vassals of the king of Poland"
+    },
+    {
+     "source": "Swietopolk of Pomerelia",
+     "predicate": "granted city rights to",
+     "category": "rule_and_office",
+     "target": "Rechtstadt of Gdansk",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 53,
+     "evidence": "in 1225 duke Swietopolk of Danzig granted the German settlers city rights"
+    },
+    {
+     "source": "Swietopolk of Pomerelia",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerelia",
+     "start_year": 1225,
+     "end_year": 1225,
+     "paragraph": 53,
+     "evidence": "in 1225 duke Swietopolk of Danzig granted the German settlers city rights"
+    },
+    {
+     "source": "Rechtstadt of Gdansk",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "By the end of the 13th century the Rechtstadt"
+    },
+    {
+     "source": "Rechtstadt of Gdansk",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the place we know today as Gdansk consisted of no less than six separate political entities"
+    },
+    {
+     "source": "Hakelwerk",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the place we know today as Gdansk consisted of no less than six separate political entities"
+    },
+    {
+     "source": "Neustadt of Gdansk",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the place we know today as Gdansk consisted of no less than six separate political entities"
+    },
+    {
+     "source": "Jungstadt of Gdansk",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "the place we know today as Gdansk consisted of no less than six separate political entities"
+    },
+    {
+     "source": "Old Town of Gdansk",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": 1377,
+     "end_year": 1377,
+     "paragraph": 58,
+     "evidence": "this settlement too was given German city laws in 1377 and was renamed Old Town"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Hakelwerk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "they founded another Slavic settlement, mainly for fishermen and the collectors of amber"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "and the Teutonic Knights, a war the Teutonic Knights did win"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "took over the castle of",
+     "category": "conflict",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "The Teutonic Knights took over the old ducal castle"
+    },
+    {
+     "source": "Margraviate of Brandenburg",
+     "predicate": "fought over",
+     "category": "conflict",
+     "target": "Duchy of Pomerelia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "The region was then fought over by the margraves of Brandenburg"
+    },
+    {
+     "source": "Kingdom of Poland",
+     "predicate": "regained control of",
+     "category": "rule_and_office",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "once Poland had taken control of Gdansk again"
+    },
+    {
+     "source": "Duchy of Mazovia",
+     "predicate": "called for help",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "The Teutonic Knights had been called by the duke of Mazovia"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Conquest of Prussia by the Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "conquered the land of the Pruzzi in a 50-year long brutal fight"
+    },
+    {
+     "source": "Conquest of Prussia by the Teutonic Knights",
+     "predicate": "nearly wiped out",
+     "category": "conflict",
+     "target": "Old Prussians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "led to the near extinction of its indigenous population"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "they also established their own autonomous state reporting to no one"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Torun",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "established their own trading cities namely Thorn (Toruń in Polish), Kulm (Chełmno)"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Chelmno",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "established their own trading cities namely Thorn (Toruń in Polish), Kulm (Chełmno)"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Elblag",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Elbing (Elbląg) and Königsberg (Kaliningrad)"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Königsberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Elbing (Elbląg) and Königsberg (Kaliningrad)"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "imposed on their cities",
+     "category": "rule_and_office",
+     "target": "Kulm law",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Their city law, the Kulmer Handfeste left far more rights in the hands of the knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "was considered a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "many negotiating partners of the Hansa considered him to be a member of the Hanse himself"
+    },
+    {
+     "source": "Magdeburg law",
+     "predicate": "was given to",
+     "category": "rule_and_office",
+     "target": "Kraków",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "or the law of the city of Magdeburg if they were inland"
+    },
+    {
+     "source": "Vistula River",
+     "predicate": "flowed through",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "flowing all the way from the Carpathian Mountains via Kraków and Warsaw to Gdansk"
+    },
+    {
+     "source": "Vistula River",
+     "predicate": "flowed through",
+     "category": "place",
+     "target": "Kraków",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 78,
+     "evidence": "flowing all the way from the Carpathian Mountains via Kraków and Warsaw to Gdansk"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "exported grain from",
+     "category": "other",
+     "target": "Prussia",
+     "start_year": 1400,
+     "end_year": 1400,
+     "paragraph": 77,
+     "evidence": "The greatest of these export harbours was Gdansk or Danzig"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "supplied grain to",
+     "category": "other",
+     "target": "Flanders",
+     "start_year": 1400,
+     "end_year": 1400,
+     "paragraph": 77,
+     "evidence": "330 ships a year brought grain to England, 1,100 sailed to Flanders alone"
+    },
+    {
+     "source": "Prussia",
+     "predicate": "supplied grain to",
+     "category": "other",
+     "target": "Kingdom of England",
+     "start_year": 1400,
+     "end_year": 1400,
+     "paragraph": 77,
+     "evidence": "330 ships a year brought grain to England, 1,100 sailed to Flanders alone"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "fed with grain",
+     "category": "other",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 75,
+     "evidence": "the cities of the Rhineland with Cologne at its head"
+    },
+    {
+     "source": "Einbeck",
+     "predicate": "produced",
+     "category": "creation",
+     "target": "Einbecker beer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 91,
+     "evidence": "Now let me tell you about the great Hanseatic beer city of Einbeck"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "was given",
+     "category": "other",
+     "target": "Einbecker beer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 93,
+     "evidence": "Martin Luther was given a barrel of Einbecker to get some Dutch courage"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "exported the beer of",
+     "category": "other",
+     "target": "Einbeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 91,
+     "evidence": "The nearest port is Hamburg 230km away and Lübeck 290km away"
+    },
+    {
+     "source": "Pliny the Elder",
+     "predicate": "wrote about the amber of",
+     "category": "creation",
+     "target": "Prussia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "Pliny the Elder – always a most reliable source – talks about amber"
+    }
+   ]
+  }
+ ]
+}

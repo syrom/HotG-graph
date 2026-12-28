@@ -1,0 +1,852 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 109,
+ "title": "Episode 109– Gotlandfahrer",
+ "url": "https://historyofthegermans.com/2023/06/109-2/",
+ "published": "2023-06-22",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic",
+      "the League",
+      "Hansa",
+      "League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Trust-based network of merchants and cities with hardly any permanent institutions, which ceased to exist in 1669.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1669,
+       "end_year": 1669
+      }
+     ]
+    },
+    {
+     "name": "King's Lynn",
+     "aliases": [
+      "King’s Lynn"
+     ],
+     "type": "LOCATION",
+     "description": "English town that still calls itself a Hanseatic city.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Free and Hanseatic City of Hamburg",
+      "Hansestadt Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "Hanseatic city, today Germany's second-largest.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on the Baltic refounded by Henry the Lion, whose port linked Gotland with Saxony and Westphalia.",
+     "dates": []
+    },
+    {
+     "name": "Marienkirche in Lübeck",
+     "aliases": [
+      "Marienkirche"
+     ],
+     "type": "ARTIFACT",
+     "description": "Great church of Lübeck that shows the wealth and civic pride of the city.",
+     "dates": []
+    },
+    {
+     "name": "Gotlandfahrer",
+     "aliases": [
+      "Society of Germans who frequently travel to Gotland",
+      "society of Germans who frequently sail to Gotland",
+      "Gotlandfahrer society"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Society of German merchants from all over the empire who sailed to Gotland, the earliest form of the Hanseatic League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1226,
+       "end_year": 1226
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Large Swedish island halfway up the Baltic, a hub of the trade with Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Gotlanders",
+     "aliases": [
+      "Gutenses"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Farmers and seafaring traders of Gotland who carried wax and furs from the northern Baltic to Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry",
+      "duke of Saxony and Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony and Bavaria who took over Lübeck and guaranteed the safety of the Gotlanders in 1161.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Artlenburg",
+     "aliases": [
+      "treaty of Artlenburg",
+      "Artlenburg Privileg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter of 1161 that ended the strife between Germans and Gotlanders; the oldest remaining copy dates from 1225.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "stem duchy of Saxony",
+      "duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry the Lion, whose central power disappeared in 1180.",
+     "dates": []
+    },
+    {
+     "name": "Soest",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city in Westphalia whose merchants were invited to Lübeck and held a key to the Novgorod strongbox.",
+     "dates": []
+    },
+    {
+     "name": "Dortmund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city in Westphalia, a founding member and one of the leaders of the Hanseatic League.",
+     "dates": []
+    },
+    {
+     "name": "Westphalia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region with the trading cities Soest and Dortmund, a source of linen and merchants.",
+     "dates": []
+    },
+    {
+     "name": "Olderich",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Bailiff appointed by Henry the Lion to judge between the members of the Gotland merchants' guild.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Port through which the Gotlanders sent wax and furs to western Europe before Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Visby",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City on Gotland settled by German merchants, with 18 churches and long walls by the middle of the 13th century.",
+     "dates": []
+    },
+    {
+     "name": "St. Mary of the Germans",
+     "aliases": [
+      "church of St. Mary of the Germans",
+      "church of St. Mary in Visby"
+     ],
+     "type": "ARTIFACT",
+     "description": "Biggest church of Visby, where the strongbox of the Novgorod yard was kept.",
+     "dates": []
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Great trading city south of modern St. Petersburg, entry point to the markets of the Rus and source of fur and beeswax.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Yard",
+     "aliases": [
+      "yard of St. Peter",
+      "St. Peter’s Yard",
+      "St. Peter’s yard",
+      "St. Peter yard"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Fortified trading yard of the German merchants in Novgorod, built around a church that served as a storeroom.",
+     "dates": []
+    },
+    {
+     "name": "Olaf yard",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Older fortified compound of the Gotlanders in Novgorod, named after a holy king Olaf.",
+     "dates": []
+    },
+    {
+     "name": "Kyivan Rus",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Realm that began to disintegrate in the 12th century, leaving Novgorod as the dominant force.",
+     "dates": []
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City to which honey from the Russian forests was sent and from which spices and silks came back.",
+     "dates": []
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Great cloth city of Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Ghent",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Great cloth city of Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Ypres",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Cloth city of Flanders.",
+     "dates": []
+    },
+    {
+     "name": "Flanders",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "County with the great cloth cities that wove English wool.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City near Lübeck with large salt mines.",
+     "dates": []
+    },
+    {
+     "name": "Oldesloe",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Place near Lübeck with large salt mines.",
+     "dates": []
+    },
+    {
+     "name": "Kotlin",
+     "aliases": [
+      "Kronstadt"
+     ],
+     "type": "LOCATION",
+     "description": "Island off today's St. Petersburg where the merchant convoys gathered and moved goods to lighter vessels.",
+     "dates": []
+    },
+    {
+     "name": "Neva River",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River from the Ladoga Sea to the Baltic, threatened by Karelian and Swedish raiders.",
+     "dates": []
+    },
+    {
+     "name": "Volkov River",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River between Ladoga and Novgorod with impassable rapids.",
+     "dates": []
+    },
+    {
+     "name": "Ladoga",
+     "aliases": [
+      "town of Ladoga"
+     ],
+     "type": "LOCATION",
+     "description": "Town at the mouth of the Volkov where goods were moved again.",
+     "dates": []
+    },
+    {
+     "name": "Medebach",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Tiny town in the Sauerland whose traders still travelled as far as Novgorod.",
+     "dates": []
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "King Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "English king who in 1468 asked the Hanseatic merchants to declare what they were.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1468,
+       "end_year": 1468
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hanseatic League",
+     "predicate": "had as a former member",
+     "category": "membership",
+     "target": "King's Lynn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "the Dutch former members of the League"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Treaty of Artlenburg",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 23,
+     "evidence": "At that time Henry the Lion wrote to the Gotlanders"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "refounded",
+     "category": "creation",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "In 1161, just three years after the re-founding of Lübeck"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Henry the Lion, duke of Saxony and Bavaria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "guaranteed the safety of",
+     "category": "alliance_and_politics",
+     "target": "Gotlanders",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 26,
+     "evidence": "So, Henry goes and personally guarantees their safety"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "invited merchants from",
+     "category": "alliance_and_politics",
+     "target": "Soest",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the two great trading cities there, Soest and Dortmund. He invited merchants from there to trade in Lübeck"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "invited merchants from",
+     "category": "alliance_and_politics",
+     "target": "Dortmund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the two great trading cities there, Soest and Dortmund. He invited merchants from there to trade in Lübeck"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "appointed as bailiff",
+     "category": "rule_and_office",
+     "target": "Olderich",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 38,
+     "evidence": "Henry the Lion appoints a certain Olderich as his bailiff or representative"
+    },
+    {
+     "source": "Olderich",
+     "predicate": "judged the members of",
+     "category": "rule_and_office",
+     "target": "Gotlandfahrer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "now possessed the right to sit in judgement over his fellow society members"
+    },
+    {
+     "source": "Treaty of Artlenburg",
+     "predicate": "granted free trade to",
+     "category": "alliance_and_politics",
+     "target": "Gotlanders",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 27,
+     "evidence": "they should be exempt from tolls in all our cities"
+    },
+    {
+     "source": "Gotlanders",
+     "predicate": "lived on",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "those were the inhabitants of Gotland"
+    },
+    {
+     "source": "Gotlanders",
+     "predicate": "carried wax and furs to",
+     "category": "other",
+     "target": "Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "transport of wax and furs from the far north of the Baltic to Schleswig"
+    },
+    {
+     "source": "Gotlanders",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "The Gotlanders had been trading with Novgorod for probably centuries"
+    },
+    {
+     "source": "Gotlanders",
+     "predicate": "maintained",
+     "category": "creation",
+     "target": "Olaf yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "had acquired their own fortified compound inside the city, called the Olaf yard"
+    },
+    {
+     "source": "Olaf yard",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "had acquired their own fortified compound inside the city, called the Olaf yard"
+    },
+    {
+     "source": "Gotlanders",
+     "predicate": "took on their ships",
+     "category": "alliance_and_politics",
+     "target": "Gotlandfahrer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "So they allowed the German merchants to sail on their vessels"
+    },
+    {
+     "source": "Gotlandfahrer",
+     "predicate": "sailed to",
+     "category": "other",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "The society of Germans who frequently sail to Gotland"
+    },
+    {
+     "source": "Gotlandfahrer",
+     "predicate": "was the earliest form of",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "are the earliest forms of the Hanseatic League"
+    },
+    {
+     "source": "Gotlandfahrer",
+     "predicate": "had members from",
+     "category": "membership",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Gotlandfahrer were not exclusively from Lübeck"
+    },
+    {
+     "source": "Dortmund",
+     "predicate": "provided capital for",
+     "category": "other",
+     "target": "Gotlandfahrer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "It came from established trading cities like for instance Dortmund and Soest in Westphalia"
+    },
+    {
+     "source": "Soest",
+     "predicate": "provided capital for",
+     "category": "other",
+     "target": "Gotlandfahrer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "It came from established trading cities like for instance Dortmund and Soest in Westphalia"
+    },
+    {
+     "source": "Dortmund",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Westphalia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "established trading cities like for instance Dortmund and Soest in Westphalia"
+    },
+    {
+     "source": "Soest",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Westphalia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "established trading cities like for instance Dortmund and Soest in Westphalia"
+    },
+    {
+     "source": "Visby",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "German merchants settled on Gotland, in the city of Visby"
+    },
+    {
+     "source": "Gotlandfahrer",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "German merchants settled on Gotland, in the city of Visby"
+    },
+    {
+     "source": "St. Mary of the Germans",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Visby",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "the biggest of which was the church of St. Mary of the Germans"
+    },
+    {
+     "source": "Visby",
+     "predicate": "grew rich from trade with",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "What made Visby rich was the trade with Novgorod"
+    },
+    {
+     "source": "Novgorod",
+     "predicate": "sent honey to",
+     "category": "other",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "The honey went along the great river systems down to Constantinople"
+    },
+    {
+     "source": "Novgorod",
+     "predicate": "bought cloth from",
+     "category": "other",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The great cloth cities of Flanders: Bruges, Ghent, Ypres and so forth wove English wool"
+    },
+    {
+     "source": "Bruges",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The great cloth cities of Flanders: Bruges, Ghent, Ypres"
+    },
+    {
+     "source": "Ghent",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The great cloth cities of Flanders: Bruges, Ghent, Ypres"
+    },
+    {
+     "source": "Ypres",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Flanders",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "The great cloth cities of Flanders: Bruges, Ghent, Ypres"
+    },
+    {
+     "source": "Lüneburg",
+     "predicate": "supplied salt through",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "There were the large salt mines in Lüneburg and Oldesloe, both not far from Lübeck"
+    },
+    {
+     "source": "Oldesloe",
+     "predicate": "supplied salt through",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "There were the large salt mines in Lüneburg and Oldesloe, both not far from Lübeck"
+    },
+    {
+     "source": "Gotlandfahrer",
+     "predicate": "gathered their convoys at",
+     "category": "place",
+     "target": "Kotlin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "sail up in separate convoys and then congregate on the island of Kotlin or Kronstadt"
+    },
+    {
+     "source": "Neva River",
+     "predicate": "was the trade route to",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "They then proceeded along the Neva River"
+    },
+    {
+     "source": "Volkov River",
+     "predicate": "was the trade route to",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "they travelled another 200km on the Volkov River until they finally reached Novgorod"
+    },
+    {
+     "source": "Ladoga",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Volkov River",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "reached the town of Ladoga at the mouth of the Volkov River"
+    },
+    {
+     "source": "Novgorod",
+     "predicate": "rose after the decline of",
+     "category": "other",
+     "target": "Kyivan Rus",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "When the Kyivan Rus began to disintegrate in the 12th century, the princes of Novgorod became the dominant force"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "established their own yard, the yard of St. Peter in Novgorod"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "was an early form of",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the subsequent organisation of the St. Peter’s yard in Novgorod are the earliest forms of the Hanseatic League"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "kept its strongbox in",
+     "category": "other",
+     "target": "St. Mary of the Germans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "This strongbox was then deposited in the church of St. Mary in Visby"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "held a key to the strongbox of",
+     "category": "rule_and_office",
+     "target": "St. Peter's Yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "these keys were held by the representatives of Lübeck"
+    },
+    {
+     "source": "Visby",
+     "predicate": "held a key to the strongbox of",
+     "category": "rule_and_office",
+     "target": "St. Peter's Yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "the representatives of Lübeck, obviously, but also Visby"
+    },
+    {
+     "source": "Soest",
+     "predicate": "held a key to the strongbox of",
+     "category": "rule_and_office",
+     "target": "St. Peter's Yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Soest near Münster in Westphalia and Dortmund"
+    },
+    {
+     "source": "Dortmund",
+     "predicate": "held a key to the strongbox of",
+     "category": "rule_and_office",
+     "target": "St. Peter's Yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Soest near Münster in Westphalia and Dortmund"
+    },
+    {
+     "source": "Dortmund",
+     "predicate": "was a founding member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Dortmund was also one of the founding members of the Hanseatic League and one of its leaders"
+    },
+    {
+     "source": "Medebach",
+     "predicate": "sent traders to",
+     "category": "other",
+     "target": "St. Peter's Yard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "We have records of traders from the tiny townlet of Medebach in the Sauerland"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "demanded a legal definition from",
+     "category": "alliance_and_politics",
+     "target": "Hanseatic League",
+     "start_year": 1468,
+     "end_year": 1468,
+     "paragraph": 72,
+     "evidence": "the English King Edward IV demanded that the Hanseatic merchants declare what they are"
+    },
+    {
+     "source": "Marienkirche in Lübeck",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the magnificent churches, including the astounding Marienkirche"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Free and Hanseatic City of Hamburg"
+    }
+   ]
+  }
+ ]
+}

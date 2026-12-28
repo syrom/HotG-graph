@@ -56,6 +56,23 @@ def clean(text):
     return re.sub(r"(\d) (st|nd|rd|th)\b", r"\1\2", text)
 
 
+def split_long(text, limit=500, size=120):
+    """Cut a paragraph of more than `limit` words into parts of about `size` words, at sentence ends.
+
+    A page can hold most of its transcript in one paragraph. The supporter filter drops whole
+    paragraphs, so without this it would drop the history along with the thank-you.
+    """
+    if len(text.split()) <= limit:
+        return [text]
+    parts, cur = [], []
+    for sentence in re.split(r"(?<=[.?!][”\"’)])\s+|(?<=[.?!])\s+", text):
+        cur.append(sentence)
+        if sum(len(x.split()) for x in cur) >= size:
+            parts.append(" ".join(cur))
+            cur = []
+    return parts + ([" ".join(cur)] if cur else [])
+
+
 def parse_page(page):
     """Return (episode numbers from the page header, title, transcript paragraphs)."""
     soup = BeautifulSoup(page, "html.parser")
@@ -82,7 +99,7 @@ def parse_page(page):
         t = clean(b.get_text(" "))
         if t and t not in seen:
             seen.add(t)
-            paras.append(t)
+            paras += split_long(t)
     return numbers, title, paras, has_marker
 
 
