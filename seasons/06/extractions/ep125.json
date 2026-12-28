@@ -1,0 +1,1659 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 125,
+ "title": "Episode 125 - The Rise of Hamburg",
+ "url": "https://historyofthegermans.com/2023/10/125-2/",
+ "published": "2023-10-20",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that lost power in the 16th century although its cities prospered, reorganised with a common budget and a Syndicus.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1537,
+       "end_year": 1669
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that kept its protectionist rules and fell behind Hamburg and Gdansk.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1537,
+       "end_year": 1669
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City open to foreign merchants that became the largest in Germany by the early 17th century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1500,
+       "end_year": 1766
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Grain and timber port that supplied both sides of the Eighty Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1537,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "One of the four lead cities of the reorganised League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1537,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "One of the four lead cities of the reorganised League.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Co-owner of the Antwerp Kontor.",
+     "dates": []
+    },
+    {
+     "name": "Elblag",
+     "aliases": [
+      "Elbing"
+     ],
+     "type": "LOCATION",
+     "description": "City that opened its doors to the English.",
+     "dates": []
+    },
+    {
+     "name": "Jürgen Wullenwever",
+     "aliases": [
+      "Wullenwever"
+     ],
+     "type": "PERSON",
+     "description": "Populist ruler of Lübeck, defeated and executed.",
+     "dates": []
+    },
+    {
+     "name": "Christian III of Denmark",
+     "aliases": [
+      "Christian III"
+     ],
+     "type": "PERSON",
+     "description": "Protestant king of Denmark with whom Lübeck made peace.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "Charles V"
+     ],
+     "type": "PERSON",
+     "description": "Catholic emperor who supported another candidate for the Danish throne until 1544.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1537,
+       "end_year": 1544
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ferdinand I",
+     "aliases": [
+      "Ferdinand I"
+     ],
+     "type": "PERSON",
+     "description": "Brother and successor of Charles V.",
+     "dates": []
+    },
+    {
+     "name": "Nordic Seven Years' War",
+     "aliases": [
+      "Nordic Seven Years’ War",
+      "war over the three crowns"
+     ],
+     "type": "EVENT",
+     "description": "War between Denmark and Sweden and the last military venture of Lübeck.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1570,
+       "end_year": 1570
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that controlled the Øresund.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that seized 32 ships of Lübeck and conquered Livonia.",
+     "dates": []
+    },
+    {
+     "name": "Ivan IV of Russia",
+     "aliases": [
+      "Ivan IV",
+      "Ivan the Terrible"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who conquered most of Livonia and supported Narva.",
+     "dates": []
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Province fought over by Ivan IV and Sweden.",
+     "dates": []
+    },
+    {
+     "name": "Gotthard Kettler",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Last Landmeister in Livonia, who became duke of Courland.",
+     "dates": []
+    },
+    {
+     "name": "Livonian Sword Brothers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Order dissolved by Gotthard Kettler.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Courland",
+     "aliases": [
+      "Courland"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by Gotthard Kettler as a vassal of the king of Poland.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Former rulers of Livonia, pushed back to Courland.",
+     "dates": []
+    },
+    {
+     "name": "Narva",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Preferred harbour of Ivan IV for fur and beeswax, kept out of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1570,
+       "end_year": 1570
+      }
+     ]
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "City that blocked Narva and sought the protection of Sweden.",
+     "dates": []
+    },
+    {
+     "name": "Adler von Lübeck",
+     "aliases": [
+      "Adler of Lübeck",
+      "Adler"
+     ],
+     "type": "ARTIFACT",
+     "description": "Warship of 78 metres with 68 large cannon, never used in battle.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1567,
+       "end_year": 1567
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Island off which the fleet of Lübeck was lost in a storm.",
+     "dates": []
+    },
+    {
+     "name": "Merchant Adventurers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English merchants who settled in Emden, Stade and Hamburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1553,
+       "end_year": 1766
+      }
+     ]
+    },
+    {
+     "name": "Muscovy Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English trading company.",
+     "dates": []
+    },
+    {
+     "name": "Levant Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English trading company.",
+     "dates": []
+    },
+    {
+     "name": "East India Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English trading company.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic Diet",
+     "aliases": [
+      "Hanseatic diets"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly of the League that met for the last time in 1669.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1609,
+       "end_year": 1669
+      }
+     ]
+    },
+    {
+     "name": "Last Hanseatic Diet",
+     "aliases": [
+      "very last Hanseatic Diet"
+     ],
+     "type": "EVENT",
+     "description": "Final assembly of the League.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1669,
+       "end_year": 1669
+      }
+     ]
+    },
+    {
+     "name": "Heinrich Sudermann",
+     "aliases": [
+      "Sudermann"
+     ],
+     "type": "PERSON",
+     "description": "Doctor of law from Cologne and first Syndicus of the League, in post for 35 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1566,
+       "end_year": 1598
+      }
+     ]
+    },
+    {
+     "name": "Bruges",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Declining trading city from which the merchants moved to Antwerp.",
+     "dates": []
+    },
+    {
+     "name": "Kontor of Bruges",
+     "aliases": [
+      "Kontor in Bruges"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Hanseatic office with vast privileges but little trade left.",
+     "dates": []
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Trading city that was sacked and besieged during the Eighty Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1566,
+       "end_year": 1585
+      }
+     ]
+    },
+    {
+     "name": "Kontor of Antwerp",
+     "aliases": [
+      "Kontor in Antwerp",
+      "enormous trading Kontor",
+      "Antwerp Kontor"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Huge Hanseatic trading house that emptied out and burned down in 1893.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1566,
+       "end_year": 1591
+      },
+      {
+       "kind": "ended",
+       "start_year": 1893,
+       "end_year": 1893
+      }
+     ]
+    },
+    {
+     "name": "Museum aan de Stroom",
+     "aliases": [
+      "Museum am Stroom"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Museum of the port and city of Antwerp on the site of the Kontor.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 2011,
+       "end_year": 2011
+      }
+     ]
+    },
+    {
+     "name": "Philip II of Spain",
+     "aliases": [
+      "King Philip II of Spain"
+     ],
+     "type": "PERSON",
+     "description": "King of Spain and overlord of the Low Countries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1566,
+       "end_year": 1585
+      }
+     ]
+    },
+    {
+     "name": "Beeldenstorm",
+     "aliases": [
+      "wave of iconoclasm"
+     ],
+     "type": "EVENT",
+     "description": "Iconoclastic uprising in Antwerp.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1566,
+       "end_year": 1566
+      }
+     ]
+    },
+    {
+     "name": "Sack of Antwerp",
+     "aliases": [
+      "Spanish troops sacked the city"
+     ],
+     "type": "EVENT",
+     "description": "Plunder of the city by Spanish troops.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1576,
+       "end_year": 1576
+      }
+     ]
+    },
+    {
+     "name": "Napoleon",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Emperor who restructured Antwerp harbour.",
+     "dates": []
+    },
+    {
+     "name": "London Steelyard",
+     "aliases": [
+      "Stahlhof"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor in London seized by Elizabeth I in 1598 and returned 20 years later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1598,
+       "end_year": 1618
+      }
+     ]
+    },
+    {
+     "name": "London",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with a Hanseatic Kontor.",
+     "dates": []
+    },
+    {
+     "name": "Edward VI of England",
+     "aliases": [
+      "Edward VI"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry VIII who recalled the League's privileges.",
+     "dates": []
+    },
+    {
+     "name": "Henry VIII of England",
+     "aliases": [
+      "Henry VIII"
+     ],
+     "type": "PERSON",
+     "description": "Father of Edward VI.",
+     "dates": []
+    },
+    {
+     "name": "Mary I of England",
+     "aliases": [
+      "Mary I",
+      "Bloody Mary"
+     ],
+     "type": "PERSON",
+     "description": "Queen who readmitted the Hansards on paper.",
+     "dates": []
+    },
+    {
+     "name": "Elizabeth I of England",
+     "aliases": [
+      "Elizabeth I",
+      "Elizabeth"
+     ],
+     "type": "PERSON",
+     "description": "Queen who ended the privileges of the League in England.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1598,
+       "end_year": 1598
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose merchants broke into the trade of the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1598,
+       "end_year": 1598
+      }
+     ]
+    },
+    {
+     "name": "Emden",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "First base of the English merchants on the German coast, not a member of the League.",
+     "dates": []
+    },
+    {
+     "name": "Stade",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Port on the Elbe that let in the Merchant Adventurers for 20 years.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Rudolf II",
+     "aliases": [
+      "Emperor Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Emperor in Prague who expelled the Merchant Adventurers from Germany.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Residence of Rudolf II.",
+     "dates": []
+    },
+    {
+     "name": "Spanish Armada",
+     "aliases": [
+      "Armada"
+     ],
+     "type": "EVENT",
+     "description": "Spanish naval campaign against England.",
+     "dates": []
+    },
+    {
+     "name": "Eighty Years' War",
+     "aliases": [
+      "Eighty Years’ War",
+      "80 Years’ War",
+      "Dutch Revolt"
+     ],
+     "type": "EVENT",
+     "description": "War of the Low Countries against Habsburg Spain that made the Hanseatic cities rich as neutrals.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1572,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Capture of Den Briel",
+     "aliases": [
+      "captured the undefended port of Den Briel"
+     ],
+     "type": "EVENT",
+     "description": "Capture of an undefended port by Dutch rebels.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1572,
+       "end_year": 1572
+      }
+     ]
+    },
+    {
+     "name": "Truce of 1609",
+     "aliases": [
+      "truce in 1609"
+     ],
+     "type": "EVENT",
+     "description": "Truce of 12 years in the Eighty Years' War.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1609,
+       "end_year": 1609
+      }
+     ]
+    },
+    {
+     "name": "Peace of Westphalia",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peace that ended the Eighty Years' War and the Thirty Years' War.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1648,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Thirty Years' War",
+     "aliases": [
+      "Thirty Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War that ended in 1648.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1648,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Dutch Republic",
+     "aliases": [
+      "United Provinces"
+     ],
+     "type": "LOCATION",
+     "description": "State that came out of the Eighty Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1572,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Spanish Netherlands",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Part of the Low Countries that stayed Spanish, roughly modern Belgium.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1648,
+       "end_year": 1648
+      }
+     ]
+    },
+    {
+     "name": "Maurice of Orange",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Dutch commander who reformed the army.",
+     "dates": []
+    },
+    {
+     "name": "Dutch East India Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "First joint-stock company in the world.",
+     "dates": []
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "State with fertile lands that included Gdansk.",
+     "dates": []
+    },
+    {
+     "name": "Vistula River",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "River that carried grain to Gdansk.",
+     "dates": []
+    },
+    {
+     "name": "Øresund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sound passed by 795 ships in 1497 and 6,673 at the end of the next century.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1497,
+       "end_year": 1600
+      }
+     ]
+    },
+    {
+     "name": "Admiralty of Hamburg",
+     "aliases": [
+      "admiralty"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office that protected the ships of Hamburg from North African pirates.",
+     "dates": []
+    },
+    {
+     "name": "Portuguese merchants in Hamburg",
+     "aliases": [
+      "Portuguese"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Refugees from the war in the Netherlands who made Hamburg a centre of sugar and spices.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg Stock Exchange",
+     "aliases": [
+      "bourse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Exchange opened in Hamburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1558,
+       "end_year": 1558
+      }
+     ]
+    },
+    {
+     "name": "Hamburger Bank",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Central bank of Hamburg.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1619,
+       "end_year": 1619
+      }
+     ]
+    },
+    {
+     "name": "Bank of Amsterdam",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Model for the Hamburger Bank.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1609,
+       "end_year": 1609
+      }
+     ]
+    },
+    {
+     "name": "Adam Smith",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Economist quoted on free competition.",
+     "dates": []
+    },
+    {
+     "name": "Thomas Nugent",
+     "aliases": [
+      "Dr. Nugent",
+      "Dr. Thomas Nugent"
+     ],
+     "type": "PERSON",
+     "description": "Fellow of the London Society of Antiquarians who visited Hamburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1766,
+       "end_year": 1766
+      }
+     ]
+    },
+    {
+     "name": "St. Michael's Church in Hamburg",
+     "aliases": [
+      "new church of St. Michael’s"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church beside the bowling green of the English merchants.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1766,
+       "end_year": 1766
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Charles V",
+     "predicate": "supported a rival of",
+     "category": "conflict",
+     "target": "Christian III of Denmark",
+     "start_year": 1537,
+     "end_year": 1544,
+     "paragraph": 6,
+     "evidence": "supporting another candidate for the Danish throne"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Christian III of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "quickly made peace with the king of Denmark, the Protestant Christian III"
+    },
+    {
+     "source": "Kingdom of Denmark",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Nordic Seven Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "between the successors of Christian III of Denmark and Gustav Vasa of Sweden"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Nordic Seven Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "between the successors of Christian III of Denmark and Gustav Vasa of Sweden"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Nordic Seven Years' War",
+     "start_year": null,
+     "end_year": 1570,
+     "paragraph": 9,
+     "evidence": "It declared war on Sweden and tried to gather support"
+    },
+    {
+     "source": "Ivan IV of Russia",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "pursued a successful expansion policy that gained him most of Livonia"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "dissolved",
+     "category": "rule_and_office",
+     "target": "Livonian Sword Brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Gotthard Kettler dissolved the ancient order of the Livonian Sword Brothers"
+    },
+    {
+     "source": "Gotthard Kettler",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Courland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "became duke of Courland as a vassal of the king of Poland"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The Teutonic Knights who used to rule the territory were pushed back to just Courland"
+    },
+    {
+     "source": "Ivan IV of Russia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Narva",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "had sponsored the city of Narva as his preferred harbour"
+    },
+    {
+     "source": "Tallinn",
+     "predicate": "kept out of the League",
+     "category": "membership",
+     "target": "Narva",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Narva had not been allowed to join the Hanse thanks to the opposition of Reval"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "traded with",
+     "category": "alliance_and_politics",
+     "target": "Narva",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Lübeck merchants travelled there instead of going to Tallinn"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "protected",
+     "category": "alliance_and_politics",
+     "target": "Tallinn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Tallinn sought protection from Russians and Lübeck under the mighty arm of Sweden"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "seized ships of",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Sweden seized 32 Lübeck ships"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Sweden conquered the province and took over Narva"
+    },
+    {
+     "source": "Kingdom of Sweden",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Narva",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Sweden conquered the province and took over Narva"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Adler von Lübeck",
+     "start_year": 1567,
+     "end_year": 1567,
+     "paragraph": 10,
+     "evidence": "built the largest warships of its time, the Adler of Lübeck"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "lost its fleet near",
+     "category": "conflict",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "had been lost in a storm off Gotland"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "received patents to form",
+     "category": "creation",
+     "target": "Muscovy Company",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "who received patents to form the Muscovy Company, the Levant Company"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "received patents to form",
+     "category": "creation",
+     "target": "Levant Company",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "who received patents to form the Muscovy Company, the Levant Company"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "received patents to form",
+     "category": "creation",
+     "target": "East India Company",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "the Levant Company and most famously the East India Company"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Ferdinand I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Charles V and later his brother Ferdinand I"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was a lead city of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the four lead cities, Cologne, Brunswick, Lübeck and Danzig"
+    },
+    {
+     "source": "Brunswick",
+     "predicate": "was a lead city of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the four lead cities, Cologne, Brunswick, Lübeck and Danzig"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "was a lead city of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the four lead cities, Cologne, Brunswick, Lübeck and Danzig"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "was a lead city of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the four lead cities, Cologne, Brunswick, Lübeck and Danzig"
+    },
+    {
+     "source": "Heinrich Sudermann",
+     "predicate": "was Syndicus of",
+     "category": "rule_and_office",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The first Syndicus was Heinrich Sudermann, a merchant from Cologne"
+    },
+    {
+     "source": "Heinrich Sudermann",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "The first Syndicus was Heinrich Sudermann, a merchant from Cologne"
+    },
+    {
+     "source": "Kontor of Bruges",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Bruges",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the Hanse kept insisting on the continued existence of the Kontor in Bruges"
+    },
+    {
+     "source": "Heinrich Sudermann",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Kontor of Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "So Sudermann had an enormous trading Kontor built, near the harbour of Antwerp"
+    },
+    {
+     "source": "Kontor of Antwerp",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "an enormous trading Kontor built, near the harbour of Antwerp"
+    },
+    {
+     "source": "Kontor of Antwerp",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "to rebuild the power of the Hanse in Flanders, they needed to move to Antwerp"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Kontor of Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "still owned by the Hanseatic cities of Lübeck, Hamburg and Bremen"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Kontor of Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "still owned by the Hanseatic cities of Lübeck, Hamburg and Bremen"
+    },
+    {
+     "source": "Bremen",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Kontor of Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "still owned by the Hanseatic cities of Lübeck, Hamburg and Bremen"
+    },
+    {
+     "source": "Museum aan de Stroom",
+     "predicate": "was built on the site of",
+     "category": "place",
+     "target": "Kontor of Antwerp",
+     "start_year": 2011,
+     "end_year": 2011,
+     "paragraph": 25,
+     "evidence": "In May 2011 the Museum am Stroom opened on the site"
+    },
+    {
+     "source": "Napoleon",
+     "predicate": "restructured the harbour of",
+     "category": "creation",
+     "target": "Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "when Napoleon restructured Antwerp harbour"
+    },
+    {
+     "source": "Philip II of Spain",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Antwerp",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "King Philip II of Spain, now overlord of the Low Countries"
+    },
+    {
+     "source": "Philip II of Spain",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "which brought about a sharp response from King Philip II of Spain"
+    },
+    {
+     "source": "Beeldenstorm",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Antwerp",
+     "start_year": 1566,
+     "end_year": 1566,
+     "paragraph": 35,
+     "evidence": "the Beeldenstorm, the iconoclastic uprising in Antwerp"
+    },
+    {
+     "source": "Beeldenstorm",
+     "predicate": "was an early part of",
+     "category": "conflict",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "One date could have been the Beeldenstorm"
+    },
+    {
+     "source": "Sack of Antwerp",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Antwerp",
+     "start_year": 1576,
+     "end_year": 1576,
+     "paragraph": 25,
+     "evidence": "In 1576 the Spanish troops sacked the city"
+    },
+    {
+     "source": "Sack of Antwerp",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "If they succeeded, they sacked them, most famously Antwerp"
+    },
+    {
+     "source": "Edward VI of England",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Henry VIII of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Edward VI, the son of Henry VIII was to recall the Hanse privileges"
+    },
+    {
+     "source": "Edward VI of England",
+     "predicate": "withdrew the privileges of",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Edward VI, the son of Henry VIII was to recall the Hanse privileges"
+    },
+    {
+     "source": "Mary I of England",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Edward VI of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "his sister and successor, Mary I, Bloody Mary"
+    },
+    {
+     "source": "Mary I of England",
+     "predicate": "readmitted",
+     "category": "alliance_and_politics",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Mary I, Bloody Mary, readmitted the Hansards but only on paper"
+    },
+    {
+     "source": "Elizabeth I of England",
+     "predicate": "seized",
+     "category": "conflict",
+     "target": "London Steelyard",
+     "start_year": 1598,
+     "end_year": 1598,
+     "paragraph": 30,
+     "evidence": "throws the remaining German merchants out and seizes the Stahlhof"
+    },
+    {
+     "source": "Elizabeth I of England",
+     "predicate": "ended the privileges of",
+     "category": "conflict",
+     "target": "Hanseatic League",
+     "start_year": 1598,
+     "end_year": 1598,
+     "paragraph": 30,
+     "evidence": "In 1598 the Hanse privileges in England end for good"
+    },
+    {
+     "source": "Elizabeth I of England",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "When fellow Protestant Elizabeth I came in, the situation improved a bit"
+    },
+    {
+     "source": "London Steelyard",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "London",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the closure of the Stahlhof in London"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "had their first base in",
+     "category": "place",
+     "target": "Emden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Emden had been their first base"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "They stayed in Stade for 20 years"
+    },
+    {
+     "source": "Merchant Adventurers",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the city of Hamburg who had so far been hesitant opened its doors to the English"
+    },
+    {
+     "source": "Heinrich Sudermann",
+     "predicate": "tried to stop the English deal of",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "He tried to force Hamburg to call off the deal with the English"
+    },
+    {
+     "source": "Emperor Rudolf II",
+     "predicate": "expelled",
+     "category": "conflict",
+     "target": "Merchant Adventurers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "Now the emperor orders the Merchant Adventurers expelled from Germany"
+    },
+    {
+     "source": "Emperor Rudolf II",
+     "predicate": "resided in",
+     "category": "place",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Emperor Rudolf leaving his cabinet of curiosities in Prague"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Spanish Armada",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "pursued the Spanish back into Cadiz in the year after the Spanish Armada"
+    },
+    {
+     "source": "Hanseatic Diet",
+     "predicate": "met for the last time at",
+     "category": "participation",
+     "target": "Last Hanseatic Diet",
+     "start_year": 1669,
+     "end_year": 1669,
+     "paragraph": 31,
+     "evidence": "the Hanse keeps shrinking until the very last Hanseatic Diet in 1669"
+    },
+    {
+     "source": "Capture of Den Briel",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Eighty Years' War",
+     "start_year": 1572,
+     "end_year": 1572,
+     "paragraph": 35,
+     "evidence": "Dutch rebels against Spanish rule captured the undefended port of Den Briel"
+    },
+    {
+     "source": "Dutch Republic",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": 1648,
+     "paragraph": 37,
+     "evidence": "divided into the Spanish Netherlands, broadly speaking modern-day Belgium and the Dutch Republic"
+    },
+    {
+     "source": "Eighty Years' War",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Dutch Republic",
+     "start_year": 1648,
+     "end_year": 1648,
+     "paragraph": 37,
+     "evidence": "divided into the Spanish Netherlands, broadly speaking modern-day Belgium and the Dutch Republic"
+    },
+    {
+     "source": "Eighty Years' War",
+     "predicate": "left behind",
+     "category": "creation",
+     "target": "Spanish Netherlands",
+     "start_year": 1648,
+     "end_year": 1648,
+     "paragraph": 37,
+     "evidence": "At the end of this war the Low Countries were divided into the Spanish Netherlands"
+    },
+    {
+     "source": "Truce of 1609",
+     "predicate": "interrupted",
+     "category": "conflict",
+     "target": "Eighty Years' War",
+     "start_year": 1609,
+     "end_year": 1609,
+     "paragraph": 38,
+     "evidence": "from these unknown beginnings to a truce in 1609"
+    },
+    {
+     "source": "Peace of Westphalia",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Eighty Years' War",
+     "start_year": 1648,
+     "end_year": 1648,
+     "paragraph": 38,
+     "evidence": "It ended in 1648 with the Peace of Westphalia"
+    },
+    {
+     "source": "Peace of Westphalia",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Thirty Years' War",
+     "start_year": 1648,
+     "end_year": 1648,
+     "paragraph": 38,
+     "evidence": "the Peace of Westphalia that also ended the Thirty Years’ War"
+    },
+    {
+     "source": "Maurice of Orange",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "when Maurice of Orange reformed the army and created modern warfare"
+    },
+    {
+     "source": "Dutch East India Company",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Dutch Republic",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "These are the beginnings of the Dutch East India Company"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "supplied both sides in",
+     "category": "other",
+     "target": "Eighty Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "As a neutral party, Danzig could supply both sides"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "it was now part of the Polish-Lithuanian Commonwealth"
+    },
+    {
+     "source": "Vistula River",
+     "predicate": "carried grain to",
+     "category": "place",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "barley of Ukraine and Poland that came down the Vistula River"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "established",
+     "category": "creation",
+     "target": "Admiralty of Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Hamburg established an admiralty to protect their ships from North African pirates"
+    },
+    {
+     "source": "Portuguese merchants in Hamburg",
+     "predicate": "found refuge in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "so they moved north to Hamburg"
+    },
+    {
+     "source": "Portuguese merchants in Hamburg",
+     "predicate": "first found refuge in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "had found refuge initially in Cologne"
+    },
+    {
+     "source": "Hamburg Stock Exchange",
+     "predicate": "opened in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": 1558,
+     "end_year": 1558,
+     "paragraph": 56,
+     "evidence": "A bourse was opened in 1558"
+    },
+    {
+     "source": "Hamburger Bank",
+     "predicate": "became the central bank of",
+     "category": "rule_and_office",
+     "target": "Hamburg",
+     "start_year": 1619,
+     "end_year": 1619,
+     "paragraph": 56,
+     "evidence": "in 1619 the Hamburger Bank became its central bank"
+    },
+    {
+     "source": "Hamburger Bank",
+     "predicate": "was modelled on",
+     "category": "creation",
+     "target": "Bank of Amsterdam",
+     "start_year": 1619,
+     "end_year": 1619,
+     "paragraph": 56,
+     "evidence": "modelled on the Bank of Amsterdam 10 years earlier"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "accused",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": 1609,
+     "end_year": 1609,
+     "paragraph": 57,
+     "evidence": "In 1609 the council of Lübeck accused Hamburg before the Hanseatic Diet"
+    },
+    {
+     "source": "Thomas Nugent",
+     "predicate": "visited",
+     "category": "other",
+     "target": "Merchant Adventurers",
+     "start_year": 1766,
+     "end_year": 1766,
+     "paragraph": 61,
+     "evidence": "Dr. Nugent visited the English Merchant Adventurers at their “factory”"
+    },
+    {
+     "source": "Thomas Nugent",
+     "predicate": "visited",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": 1766,
+     "end_year": 1766,
+     "paragraph": 60,
+     "evidence": "who visited the city in 1766"
+    },
+    {
+     "source": "St. Michael's Church in Hamburg",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "an English bowling green next to the most significant new church in the city"
+    },
+    {
+     "source": "Adam Smith",
+     "predicate": "argued for free trade like that of",
+     "category": "other",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "To say it with good old Adam Smith"
+    }
+   ]
+  }
+ ]
+}
