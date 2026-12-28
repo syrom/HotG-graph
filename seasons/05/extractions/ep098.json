@@ -1,0 +1,2061 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 98,
+ "title": "Episode 98 - The Rift",
+ "url": "https://historyofthegermans.com/2026/01/episode-98-the-rift/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that had been the centre of imperial power and drifted away under Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Henry II",
+      "emperor Henry II",
+      "Henry",
+      "Duke Henry of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria elected king after Otto III, who turned against Poland and allied with the pagan Liutzi.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1024
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III",
+      "emperor Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who died young and childless, a friend of Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Boleslav the Brave",
+     "aliases": [
+      "Boleslav the Brave",
+      "Boleslav",
+      "Polish Boleslav"
+     ],
+     "type": "PERSON",
+     "description": "Duke and later king of Poland, who fought Henry II for Meissen, Lusatia and Bohemia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Realm of Boleslav the Brave, largely independent from the empire by 1018.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1025
+      }
+     ]
+    },
+    {
+     "name": "Gniezno",
+     "aliases": [
+      "Gniezno"
+     ],
+     "type": "LOCATION",
+     "description": "City raised to an archbishopric by Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Otto III's journey to Gniezno",
+     "aliases": [
+      "act of Gniezno",
+      "famous pilgrimage to Gniezno"
+     ],
+     "type": "EVENT",
+     "description": "Visit of Otto III at which Boleslav may have been crowned.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Slavic rebellion of 983",
+     "aliases": [
+      "Slavic rebellion of 983",
+      "great Slavic uprising of 983"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that led to the joint Saxon and Polish strategy against the Slavs.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Liutzi",
+     "aliases": [
+      "Liutzi"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Federation of pagan Slavic tribes, allied with Henry II against Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic federation between Elbe and Oder.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Harald Bluetooth",
+     "aliases": [
+      "Harald Bluetooth",
+      "King Harald Bluetooth"
+     ],
+     "type": "PERSON",
+     "description": "Danish king overthrown by his son Sweyn.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Sweyn Forkbeard",
+     "aliases": [
+      "Sweyn Forkbeard",
+      "Sweyn Otto",
+      "Sweyn"
+     ],
+     "type": "PERSON",
+     "description": "Son of Harald Bluetooth, king of Denmark and conqueror of England.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 986,
+       "end_year": 1014
+      },
+      {
+       "kind": "death",
+       "start_year": 1014,
+       "end_year": 1014
+      }
+     ]
+    },
+    {
+     "name": "Overthrow of Harald Bluetooth",
+     "aliases": [
+      "He defeated his father"
+     ],
+     "type": "EVENT",
+     "description": "Decisive battle in which Sweyn beat his father Harald.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that was no longer a vassal of the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 986,
+       "end_year": 1014
+      }
+     ]
+    },
+    {
+     "name": "Adam of Bremen",
+     "aliases": [
+      "Adam of Bremen",
+      "Adam von Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who claimed that Sweyn returned to paganism and was exiled.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishop of Hamburg",
+      "Hamburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose claim over the Scandinavian churches was in doubt.",
+     "dates": []
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom conquered by Sweyn Forkbeard.",
+     "dates": []
+    },
+    {
+     "name": "Aethelred the Unready",
+     "aliases": [
+      "king Aethelred the Unready"
+     ],
+     "type": "PERSON",
+     "description": "English king who committed the St. Brice massacres.",
+     "dates": []
+    },
+    {
+     "name": "St. Brice's Day massacre",
+     "aliases": [
+      "St. Brice massacres"
+     ],
+     "type": "EVENT",
+     "description": "Massacre by king Aethelred that preceded the conquest of England.",
+     "dates": []
+    },
+    {
+     "name": "King Knut",
+     "aliases": [
+      "king Knut"
+     ],
+     "type": "PERSON",
+     "description": "Son of Sweyn Forkbeard, ruler of Denmark, Norway and England.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "type": "LOCATION",
+     "description": "City that received a new wall against Viking raids.",
+     "dates": []
+    },
+    {
+     "name": "Haithabu",
+     "aliases": [
+      "Hedeby"
+     ],
+     "type": "LOCATION",
+     "description": "Trading city near Schleswig back in Danish hands.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "Henry the Quarrelsome"
+     ],
+     "type": "PERSON",
+     "description": "Father of Henry II.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Worms",
+     "aliases": [
+      "Otto of Worms"
+     ],
+     "type": "PERSON",
+     "description": "Candidate for the throne after Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Bernhard I of Saxony",
+     "aliases": [
+      "Bernhard Billung",
+      "duke Bernhard of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony, a candidate for the throne and a relative and rescuer of Boleslav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Father of duke Bernhard.",
+     "dates": []
+    },
+    {
+     "name": "Ekkehard I of Meissen",
+     "aliases": [
+      "count Ekkehard of Meissen",
+      "Ekkehard of Meissen",
+      "Ekkehard"
+     ],
+     "type": "PERSON",
+     "description": "Celebrated warrior and margrave of Meissen, a candidate for the throne, murdered at Pöhlde.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 998,
+       "end_year": 1002
+      },
+      {
+       "kind": "death",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Storming of Castel Sant'Angelo",
+     "aliases": [
+      "storming of the Castel Sant’Angelo"
+     ],
+     "type": "EVENT",
+     "description": "Most famous feat of Ekkehard of Meissen.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 998,
+       "end_year": 998
+      }
+     ]
+    },
+    {
+     "name": "Castel Sant'Angelo",
+     "aliases": [
+      "Castel Sant’Angelo"
+     ],
+     "type": "ARTIFACT",
+     "description": "Fortress in Rome stormed in 998.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 998,
+       "end_year": 998
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose title was revived for Ekkehard after 200 years.",
+     "dates": []
+    },
+    {
+     "name": "Royal election of 1002",
+     "aliases": [
+      "succession of Otto III"
+     ],
+     "type": "EVENT",
+     "description": "Contest for the throne after the death of Otto III, won by Henry II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Imperial regalia",
+     "aliases": [
+      "imperial regalia"
+     ],
+     "type": "ARTIFACT",
+     "description": "Royal insignia that Henry II secured for his coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Holy Lance",
+     "aliases": [
+      "Holy Lance"
+     ],
+     "type": "ARTIFACT",
+     "description": "Part of the regalia, handed over under pressure by the archbishop of Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Heribert of Cologne",
+     "aliases": [
+      "Heribert of Cologne",
+      "archbishop of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who backed the duke of Swabia and had to hand over the Holy Lance.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Hermann II of Swabia",
+     "aliases": [
+      "duke of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia, candidate for the throne against Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Liuthar of the Northern March",
+     "aliases": [
+      "Liuthard"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble who worked against Ekkehard and for Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Mathilda, Ottonian abbess",
+     "aliases": [
+      "Mathilda"
+     ],
+     "type": "PERSON",
+     "description": "Abbess of the imperial family who pleaded for Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Sophie, Ottonian abbess",
+     "aliases": [
+      "Sophie"
+     ],
+     "type": "PERSON",
+     "description": "Abbess of the imperial family who pleaded for Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Murder of Ekkehard",
+     "aliases": [
+      "Killing Ekkehard"
+     ],
+     "type": "EVENT",
+     "description": "Night attack on the candidate for the throne in Pöhlde.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Pöhlde",
+     "aliases": [
+      "Pöhlde",
+      "Pfalz in Pöhlde"
+     ],
+     "type": "LOCATION",
+     "description": "Royal palace where Ekkehard was murdered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City where Otto III was to be buried.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Empress Kunigunde",
+     "aliases": [
+      "Kunigunde"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Henry II, crowned in Paderborn.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric whose holder crowned Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Assembly of Merseburg (1002)",
+     "aliases": [
+      "this time in Merseburg"
+     ],
+     "type": "EVENT",
+     "description": "Meeting at which the Saxons accepted Henry II in return for their old rights.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Saxon city where Henry II met the Saxons and Boleslav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1013
+      }
+     ]
+    },
+    {
+     "name": "Paderborn",
+     "aliases": [
+      "Paderborn"
+     ],
+     "type": "LOCATION",
+     "description": "Saxon city where Kunigunde was crowned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Gunzelin of Meissen",
+     "aliases": [
+      "Gunzelin"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Ekkehard and brother-in-law of Boleslav, margrave of Meissen until he was removed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "March of Meissen",
+      "Meissen",
+      "county and city of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March occupied by Boleslav and then given to Gunzelin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lusatia",
+      "Lausitz",
+      "March of Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "March contested between Poland and the empire, kept by Boleslav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Ambush on Boleslav at Merseburg",
+     "aliases": [
+      "he and his entourage were ambushed"
+     ],
+     "type": "EVENT",
+     "description": "Attack by unknown knights that injured the duke of Poland.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Strehla",
+     "aliases": [
+      "Strehla",
+      "town of Strehla"
+     ],
+     "type": "LOCATION",
+     "description": "Town sacked by Boleslav in revenge for the ambush.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar of Merseburg",
+      "Thietmar"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who denied that Henry II ordered the ambush.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy disputed between its dukes, Boleslav the Brave and Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Boleslaus III of Bohemia",
+     "aliases": [
+      "Boleslaus III",
+      "Bohemian Boleslaus"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bohemia, called the Red, who murdered his nobles and was blinded by Boleslav the Brave.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 999,
+       "end_year": 999
+      },
+      {
+       "kind": "death",
+       "start_year": 1037,
+       "end_year": 1037
+      }
+     ]
+    },
+    {
+     "name": "Jaromir of Bohemia",
+     "aliases": [
+      "Jaromir"
+     ],
+     "type": "PERSON",
+     "description": "Stepbrother of Boleslaus III, castrated by him and later made duke with the help of Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 1013
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Bohemia",
+     "aliases": [
+      "Ulrich"
+     ],
+     "type": "PERSON",
+     "description": "Stepbrother of Boleslaus III who fled to Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 999
+      }
+     ]
+    },
+    {
+     "name": "Wlodowej of Bohemia",
+     "aliases": [
+      "Wlodowej"
+     ],
+     "type": "PERSON",
+     "description": "Usurper in Bohemia who soon died, allegedly of drink.",
+     "dates": []
+    },
+    {
+     "name": "Massacre of the Bohemian nobles",
+     "aliases": [
+      "had them all killed"
+     ],
+     "type": "EVENT",
+     "description": "Dinner at which Boleslaus III had the leading nobles of Bohemia killed.",
+     "dates": []
+    },
+    {
+     "name": "Hermann I of Meissen",
+     "aliases": [
+      "Hermann",
+      "Hermann, the son of Margrave Ekkehard"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Ekkehard, son-in-law of Boleslav and margrave of Meissen after Gunzelin.",
+     "dates": []
+    },
+    {
+     "name": "Friends of Boleslav",
+     "aliases": [
+      "Friends of Boleslav",
+      "friends of Boleslav"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Alliance of Saxon magnates close to the duke of Poland.",
+     "dates": []
+    },
+    {
+     "name": "Wars of Henry II against Poland",
+     "aliases": [
+      "War had now become inevitable"
+     ],
+     "type": "EVENT",
+     "description": "Series of wars between Henry II and Boleslav the Brave, ended by the peace of Bautzen.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1004,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Alliance of Henry II with the Liutzi",
+     "aliases": [
+      "alliance with the Liutzi"
+     ],
+     "type": "EVENT",
+     "description": "Pact of a Christian king with pagan Slavs against Poland.",
+     "dates": []
+    },
+    {
+     "name": "Brun of Querfurt",
+     "aliases": [
+      "Brun of Querfurt"
+     ],
+     "type": "PERSON",
+     "description": "Missionary who wrote a letter of complaint to Henry II.",
+     "dates": []
+    },
+    {
+     "name": "Letter of Brun of Querfurt to Henry II",
+     "aliases": [
+      "very unusual letter of complaint"
+     ],
+     "type": "ARTIFACT",
+     "description": "Letter against the alliance with the pagan Liutzi.",
+     "dates": []
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Bohemian capital from which Henry II expelled Boleslav.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Krossen",
+     "aliases": [
+      "a place called Krossen"
+     ],
+     "type": "EVENT",
+     "description": "Encounter at which Boleslav had to flee.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1005,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "Siege of Poznan",
+     "aliases": [
+      "besieged Poznan"
+     ],
+     "type": "EVENT",
+     "description": "Failed siege by Henry II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1005,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "Poznan",
+     "aliases": [
+      "Poznan"
+     ],
+     "type": "LOCATION",
+     "description": "Major Polish town besieged by Henry II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1005,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "Peace of 1005 with Poland",
+     "aliases": [
+      "peace agreement in 1005"
+     ],
+     "type": "EVENT",
+     "description": "Peace between Henry II and Boleslav.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1005,
+       "end_year": 1005
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Merseburg",
+     "aliases": [
+      "bishopric of Merseburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric recreated by Henry II.",
+     "dates": []
+    },
+    {
+     "name": "Peace of Merseburg (1013)",
+     "aliases": [
+      "attempt at a more lasting peace"
+     ],
+     "type": "EVENT",
+     "description": "Agreement in which Boleslav promised to be a faithful vassal.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1013,
+       "end_year": 1013
+      }
+     ]
+    },
+    {
+     "name": "Silesia",
+     "aliases": [
+      "Silesia"
+     ],
+     "type": "LOCATION",
+     "description": "Region kept by Boleslav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1013,
+       "end_year": 1013
+      }
+     ]
+    },
+    {
+     "name": "Peace of Bautzen",
+     "aliases": [
+      "peace agreement signed at the castle of Bautzen"
+     ],
+     "type": "EVENT",
+     "description": "Peace that left Boleslav almost everything he wanted.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1018,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Bautzen",
+     "aliases": [
+      "castle of Bautzen",
+      "Bautzen"
+     ],
+     "type": "LOCATION",
+     "description": "Castle on imperial territory where the peace with Poland was signed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1018,
+       "end_year": 1018
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "Mieszko I"
+     ],
+     "type": "PERSON",
+     "description": "Father of Boleslav, with him a founder of Poland.",
+     "dates": []
+    },
+    {
+     "name": "Coronation of Boleslav the Brave",
+     "aliases": [
+      "had himself crowned king of Poland"
+     ],
+     "type": "EVENT",
+     "description": "Boleslav's crowning after the death of Henry II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1025,
+       "end_year": 1025
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Overthrow of Harald Bluetooth",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 6,
+     "evidence": "He defeated his father who died of wounds sustained in the decisive battle"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was mortally wounded in",
+     "category": "participation",
+     "target": "Overthrow of Harald Bluetooth",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 6,
+     "evidence": "He defeated his father who died of wounds sustained in the decisive battle"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sweyn Forkbeard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "He had a son who may even have been the godson of Otto I, called Sweyn Otto"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 986,
+     "end_year": 1014,
+     "paragraph": 9,
+     "evidence": "Sweyn Forkbeard ruled continuously from 986 to his death in 1014"
+    },
+    {
+     "source": "Adam of Bremen",
+     "predicate": "accused of paganism",
+     "category": "other",
+     "target": "Sweyn Forkbeard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Adam of Bremen reports that Sweyn, though baptised a Christian, gave up his faith"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "appointed Danish bishops without",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Sweyn placed Danish-speaking clerics from England into Danish bishoprics"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Sweyn Forkbeard who first raided and then conquered England"
+    },
+    {
+     "source": "Aethelred the Unready",
+     "predicate": "committed",
+     "category": "conflict",
+     "target": "St. Brice's Day massacre",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "after king Aethelred the Unready had committed the St. Brice massacres"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "King Knut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "He is also the father of king Knut"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "king Knut who ruled over Denmark, Norway and England"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "king Knut who ruled over Denmark, Norway and England"
+    },
+    {
+     "source": "Haithabu",
+     "predicate": "was part of",
+     "category": "place",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Hedeby, the trading city near Schleswig, was back in Danish hands"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Henry, duke of Bavaria, son of Henry the Quarrelsome"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Royal election of 1002",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 26,
+     "evidence": "managed to rustle up enough magnates to call it a quorum for an election"
+    },
+    {
+     "source": "Otto of Worms",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1002",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 15,
+     "evidence": "These included the duke of Swabia, Otto of Worms and the son of Hermann Billung"
+    },
+    {
+     "source": "Hermann II of Swabia",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1002",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 15,
+     "evidence": "These included the duke of Swabia, Otto of Worms and the son of Hermann Billung"
+    },
+    {
+     "source": "Bernhard I of Saxony",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1002",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 15,
+     "evidence": "Bernhard Billung who was now duke of Saxony"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was a candidate in",
+     "category": "participation",
+     "target": "Royal election of 1002",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 16,
+     "evidence": "there was, however, an even more ambitious man, count Ekkehard of Meissen"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bernhard I of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the son of Hermann Billung, Bernhard Billung"
+    },
+    {
+     "source": "Bernhard I of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 15,
+     "evidence": "Bernhard Billung who was now duke of Saxony"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Storming of Castel Sant'Angelo",
+     "start_year": 998,
+     "end_year": 998,
+     "paragraph": 16,
+     "evidence": "His most famous feat was the storming of the Castel Sant’Angelo in Rome in 998"
+    },
+    {
+     "source": "Storming of Castel Sant'Angelo",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Castel Sant'Angelo",
+     "start_year": 998,
+     "end_year": 998,
+     "paragraph": 16,
+     "evidence": "His most famous feat was the storming of the Castel Sant’Angelo in Rome in 998"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was recognised by many as duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "he was recognised by many as duke of Thuringia"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "secured",
+     "category": "other",
+     "target": "Imperial regalia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 17,
+     "evidence": "He managed to get hold of the imperial regalia"
+    },
+    {
+     "source": "Heribert of Cologne",
+     "predicate": "handed over to Henry II",
+     "category": "other",
+     "target": "Holy Lance",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 17,
+     "evidence": "make this bishop’s brother hand over the all-important Holy Lance"
+    },
+    {
+     "source": "Heribert of Cologne",
+     "predicate": "promoted the candidacy of",
+     "category": "alliance_and_politics",
+     "target": "Hermann II of Swabia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 38,
+     "evidence": "Heribert of Cologne who had actively promoted the candidacy of the duke of Swabia"
+    },
+    {
+     "source": "Liuthar of the Northern March",
+     "predicate": "worked against",
+     "category": "conflict",
+     "target": "Ekkehard I of Meissen",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 21,
+     "evidence": "had a firm view that Ekkehard should not become king under any circumstances"
+    },
+    {
+     "source": "Liuthar of the Northern March",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry II",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 21,
+     "evidence": "he travelled down to Bavaria to discuss next steps with Henry"
+    },
+    {
+     "source": "Mathilda, Ottonian abbess",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry II",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 21,
+     "evidence": "to plead Henry’s case in front of the Saxon nobles"
+    },
+    {
+     "source": "Sophie, Ottonian abbess",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry II",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 21,
+     "evidence": "to plead Henry’s case in front of the Saxon nobles"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "snubbed",
+     "category": "conflict",
+     "target": "Sophie, Ottonian abbess",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 22,
+     "evidence": "They sent the ladies up to their room without dinner"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "snubbed",
+     "category": "conflict",
+     "target": "Mathilda, Ottonian abbess",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 22,
+     "evidence": "They sent the ladies up to their room without dinner"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Ekkehard",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 23,
+     "evidence": "cut off his head and gruesomely mutilate his body before retreating"
+    },
+    {
+     "source": "Murder of Ekkehard",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pöhlde",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 23,
+     "evidence": "En route to Aachen Ekkehard stayed at the Pfalz in Pöhlde"
+    },
+    {
+     "source": "Empress Kunigunde",
+     "predicate": "was related to the assailants in",
+     "category": "family",
+     "target": "Murder of Ekkehard",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 24,
+     "evidence": "The assailants were relatives of Henry’s wife Kunigunde"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was suspected of involvement in",
+     "category": "conflict",
+     "target": "Murder of Ekkehard",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 24,
+     "evidence": "But some things point to Henry as well"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Kunigunde",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "The assailants were relatives of Henry’s wife Kunigunde"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "crowned through its archbishop",
+     "category": "church",
+     "target": "Emperor Henry II",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 26,
+     "evidence": "got the archbishop of Mainz to crown him"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "won the allegiance of the Saxons at",
+     "category": "participation",
+     "target": "Assembly of Merseburg (1002)",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 27,
+     "evidence": "Henry appeared in person, wearing the royal robes and crown"
+    },
+    {
+     "source": "Assembly of Merseburg (1002)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 27,
+     "evidence": "met for the third time to discuss the succession, this time in Merseburg"
+    },
+    {
+     "source": "Assembly of Merseburg (1002)",
+     "predicate": "secured the rights of",
+     "category": "alliance_and_politics",
+     "target": "Duchy of Saxony",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 27,
+     "evidence": "The Saxons yielded, but only after having secured their ancient rights"
+    },
+    {
+     "source": "Empress Kunigunde",
+     "predicate": "was crowned in",
+     "category": "place",
+     "target": "Paderborn",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 27,
+     "evidence": "Here his wife, Kunigunde, was formally crowned"
+    },
+    {
+     "source": "Gunzelin of Meissen",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ekkehard I of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "namely his brother Gunzelin was married to Boleslav’s sister"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Gunzelin of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "namely his brother Gunzelin was married to Boleslav’s sister"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "March of Meissen",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 31,
+     "evidence": "Within days Boleslav had taken hold of the Lausitz, and the town of Meissen"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "March of Lusatia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 31,
+     "evidence": "Within days Boleslav had taken hold of the Lausitz, and the town of Meissen"
+    },
+    {
+     "source": "Gunzelin of Meissen",
+     "predicate": "helped",
+     "category": "alliance_and_politics",
+     "target": "Boleslav the Brave",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 31,
+     "evidence": "helped by his brother-in-law, Gunzelin"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "granted Meissen to",
+     "category": "rule_and_office",
+     "target": "Gunzelin of Meissen",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 33,
+     "evidence": "The compromise over the county and city of Meissen was that it went to Gunzelin"
+    },
+    {
+     "source": "Gunzelin of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 33,
+     "evidence": "The compromise over the county and city of Meissen was that it went to Gunzelin"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was injured in",
+     "category": "participation",
+     "target": "Ambush on Boleslav at Merseburg",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 34,
+     "evidence": "Boleslav gets severely injured in the melee"
+    },
+    {
+     "source": "Ambush on Boleslav at Merseburg",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 34,
+     "evidence": "As Boleslav departed from Merseburg, he and his entourage were ambushed"
+    },
+    {
+     "source": "Bernhard I of Saxony",
+     "predicate": "saved Boleslav in",
+     "category": "participation",
+     "target": "Ambush on Boleslav at Merseburg",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 34,
+     "evidence": "The reason he survived was an intervention by duke Bernhard of Saxony"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "sacked",
+     "category": "conflict",
+     "target": "Strehla",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 35,
+     "evidence": "on his way home, sacked the town of Strehla to make his point"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "suspected of ordering the ambush",
+     "category": "conflict",
+     "target": "Emperor Henry II",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 35,
+     "evidence": "Did Henry order the ambush? Boleslav definitely believed that to be true"
+    },
+    {
+     "source": "Thietmar of Merseburg",
+     "predicate": "defended against the charge of ordering the ambush",
+     "category": "other",
+     "target": "Emperor Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "Thietmar of Merseburg explicitly said that it happened without Henry’s knowledge"
+    },
+    {
+     "source": "Boleslaus III of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": 999,
+     "end_year": 999,
+     "paragraph": 40,
+     "evidence": "Boleslaus III (937-1037) called the Red had become duke of Bohemia"
+    },
+    {
+     "source": "Boleslaus III of Bohemia",
+     "predicate": "castrated",
+     "category": "conflict",
+     "target": "Jaromir of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Boleslaus III had Jaromir castrated"
+    },
+    {
+     "source": "Boleslaus III of Bohemia",
+     "predicate": "was stepbrother of",
+     "category": "family",
+     "target": "Jaromir of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "quickly got into conflict with his stepbrothers Jaromir and Ulrich"
+    },
+    {
+     "source": "Boleslaus III of Bohemia",
+     "predicate": "was stepbrother of",
+     "category": "family",
+     "target": "Ulrich of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "quickly got into conflict with his stepbrothers Jaromir and Ulrich"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "gave refuge to",
+     "category": "alliance_and_politics",
+     "target": "Jaromir of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the two brothers fled into exile at the court of Henry II in Bavaria"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "gave refuge to",
+     "category": "alliance_and_politics",
+     "target": "Ulrich of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the two brothers fled into exile at the court of Henry II in Bavaria"
+    },
+    {
+     "source": "Wlodowej of Bohemia",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Boleslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Boleslaus III was deposed by a certain Wlodowej, a relative of the ducal family"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "restored to power",
+     "category": "alliance_and_politics",
+     "target": "Boleslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "before Boleslaus III returned with the support of Boleslav the Brave"
+    },
+    {
+     "source": "Boleslaus III of Bohemia",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Massacre of the Bohemian nobles",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "invited all the major nobles of the duchy to dinner"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "blinded and imprisoned",
+     "category": "conflict",
+     "target": "Boleslaus III of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "lured Bohemian Boleslaus into a trap and had him blinded and imprisoned"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "And then Boleslav the Brave made himself duke of Bohemia"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Hermann I of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "marrying his daughter to Hermann, the son of Margrave Ekkehard"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Hermann I of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Hermann, the son of Margrave Ekkehard"
+    },
+    {
+     "source": "Bernhard I of Saxony",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Friends of Boleslav",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "“Friends of Boleslav” that even included the duke of Saxony himself"
+    },
+    {
+     "source": "Friends of Boleslav",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Boleslav the Brave",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "they would pass on information to Boleslav and hold back their troops"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Alliance of Henry II with the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Henry II went into an alliance with the Liutzi"
+    },
+    {
+     "source": "Liutzi",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Alliance of Henry II with the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Henry II went into an alliance with the Liutzi"
+    },
+    {
+     "source": "Brun of Querfurt",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Letter of Brun of Querfurt to Henry II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Brun of Querfurt who wrote a very unusual letter of complaint"
+    },
+    {
+     "source": "Letter of Brun of Querfurt to Henry II",
+     "predicate": "condemned",
+     "category": "church",
+     "target": "Alliance of Henry II with the Liutzi",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Him allying with pagans upsets a lot of people, not least the missionaries like Brun of Querfurt"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wars of Henry II against Poland",
+     "start_year": 1005,
+     "end_year": 1018,
+     "paragraph": 52,
+     "evidence": "Henry II would build up his forces, invade Poland, get stuck in the vast territory"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wars of Henry II against Poland",
+     "start_year": 1005,
+     "end_year": 1018,
+     "paragraph": 58,
+     "evidence": "Henry realised that he could not beat Boleslav"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "expelled Boleslav from",
+     "category": "conflict",
+     "target": "Prague",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Henry expelled Boleslav from Prague"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "restored as duke",
+     "category": "rule_and_office",
+     "target": "Jaromir of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "put Jaromir back on the ducal throne"
+    },
+    {
+     "source": "Jaromir of Bohemia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "put Jaromir back on the ducal throne"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Krossen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "he confronted Boleslav at a place called Krossen, where Boleslav had to flee"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Krossen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "he confronted Boleslav at a place called Krossen, where Boleslav had to flee"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Poznan",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 51,
+     "evidence": "Henry II progressed further into Poland and besieged Poznan"
+    },
+    {
+     "source": "Siege of Poznan",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Poznan",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 51,
+     "evidence": "Henry II progressed further into Poland and besieged Poznan"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of 1005 with Poland",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 51,
+     "evidence": "the two sides concluded a peace agreement in 1005"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of 1005 with Poland",
+     "start_year": 1005,
+     "end_year": 1005,
+     "paragraph": 51,
+     "evidence": "the two sides concluded a peace agreement in 1005"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "removed from office",
+     "category": "rule_and_office",
+     "target": "Gunzelin of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "was removed as the margrave of the crucial March of Meissen"
+    },
+    {
+     "source": "Hermann I of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "His successor was Hermann, the oldest son of the murdered Ekkehard"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "recreated",
+     "category": "church",
+     "target": "Bishopric of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "recreated the bishopric of Merseburg"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Merseburg (1013)",
+     "start_year": 1013,
+     "end_year": 1013,
+     "paragraph": 56,
+     "evidence": "In 1013 both sides became preoccupied with different things and made an attempt at a more lasting peace"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Merseburg (1013)",
+     "start_year": 1013,
+     "end_year": 1013,
+     "paragraph": 56,
+     "evidence": "Boleslav promised to be a faithful vassal of king Henry"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "kept",
+     "category": "rule_and_office",
+     "target": "Silesia",
+     "start_year": 1013,
+     "end_year": 1013,
+     "paragraph": 56,
+     "evidence": "what he had acquired, i.e., Lusatia, Silesia"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "kept",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1013,
+     "end_year": 1013,
+     "paragraph": 56,
+     "evidence": "what he had acquired, i.e., Lusatia, Silesia"
+    },
+    {
+     "source": "Peace of Bautzen",
+     "predicate": "ended",
+     "category": "alliance_and_politics",
+     "target": "Wars of Henry II against Poland",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 58,
+     "evidence": "The two parties concluded a peace agreement signed at the castle of Bautzen"
+    },
+    {
+     "source": "Peace of Bautzen",
+     "predicate": "was signed at",
+     "category": "place",
+     "target": "Bautzen",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 58,
+     "evidence": "The two parties concluded a peace agreement signed at the castle of Bautzen"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Bautzen",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 58,
+     "evidence": "Boleslav had won almost everything he set out to gain"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Peace of Bautzen",
+     "start_year": 1018,
+     "end_year": 1018,
+     "paragraph": 58,
+     "evidence": "a final humiliation for Henry since Bautzen was on Imperial territory"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Boleslav the Brave",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Boleslav and his father Mieszko I, were the founders of Poland"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Boleslav the Brave",
+     "start_year": 1025,
+     "end_year": 1025,
+     "paragraph": 58,
+     "evidence": "Boleslav had himself crowned king of Poland"
+    },
+    {
+     "source": "Boleslav the Brave",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1000,
+     "end_year": 1025,
+     "paragraph": 3,
+     "evidence": "Poland’s new ruler, Boleslav the Brave"
+    }
+   ]
+  }
+ ]
+}

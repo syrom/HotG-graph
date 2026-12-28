@@ -28,6 +28,51 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 24. **Season 10 was made like seasons 6, 7 and 9.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 18 episodes. Points 18 to 20 apply, with the notes in `seasons/10/notes/`.
 25. **Season 11 was made like seasons 6, 7, 9 and 10.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 35 episodes. Points 18 to 20 apply, with the notes in `seasons/11/notes/`.
 26. **An empty entry under `dates` in `overrides.json` means "no year".** Entries without a year borrow the years of the events they are linked to, which would date a modern historian to the war he wrote about. The empty entry now also stops that borrowing.
+27. **Season 5 was made like seasons 6, 7, 9, 10 and 11.** The model service again refused a test call for lack of credit, so Perplexity Computer read all 14 episodes. Points 18 to 20 apply, with the notes in `seasons/05/notes/`.
+
+## Judgements in season 5
+
+The website spreads these episodes over four upload folders. Its season 5 category holds exactly episodes 95 to 108, and only those were read. The title is the website's own.
+
+Corrected slips (the quotes stay as spoken):
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 98 | Boleslaus III of Bohemia lived 937 to 1037 | only the death, 1037 |
+| 103, 104 | "Westenholz" | Battle of Welfesholz |
+| 103 | "battle of Langensalza" (1075) | Battle on the Unstrut |
+| 103 | "Ornulf" of Saxony | Ordulf |
+| 104 | "Dobbin", "temple in Radegast" | Demmin, Rethra |
+| 105 | "Wagnitz", "Lionstown" | Wakenitz, Löwenstadt |
+| 106 | the empress as mother of Henry the Proud | his mother-in-law, Richenza |
+| 106 | "Berthold" of Anhalt | Bernhard |
+| 107 | Rudolf of Habsburg died in 1290 | 1291 |
+| 108 | Legnano and Chiavenna in 1177 | 1176 |
+
+Not recorded, because the statement cannot be right as told: Lusatia on the Saale (95, it is the Spree), and an event of 1066 credited to Thietmar of Merseburg, who died in 1018 (101).
+
+Kept as told, although history books differ:
+
+| Episode | In the graph | Usually given as |
+|---|---|---|
+| 95 | Danish raid on Hamburg 839 to 840 | 845 |
+| 101 | John as bishop of Oldenburg | bishop of Mecklenburg |
+| 108 | Lower Saxony since 1945 | 1946 |
+
+Conflicts and open points:
+
+- The Hevellers had their centre at Brandenburg (95) or Havelberg (97). The graph has Brandenburg.
+- The bishop of Prague was under Mainz (96) or Magdeburg (97). The graph has Mainz.
+- The plot against Henry III is told for 1047 (99) and 1046 (100). The graph has 1047.
+- Poland was united again in 1107 (107) or 1106 (108). The graph gives 1106 to 1107.
+- Episode 103 puts Welfesholz (1115) days after Lothar's submission of 1112. The years are kept as told.
+- Rumours and claims of chroniclers are worded as such: the crowning of Boleslav the Brave by Otto III, the scene at Chiavenna, the poisoning of Dietrich the Pressured and the bite that gave Frederick the Bitten his name.
+- "Division of the Carolingian Empire" and Treaty of Verdun are one entry, as are Holstein and County of Holstein, and Pomerania and Duchy of Pomerania.
+- Modern historians and the chroniclers have no year unless the podcast gives one.
+
+Some years are calculated from ages in the podcast, for example the births of Henry the Lion (1129), Henry the Venerable (1215) and Henry of Stade (1102).
+
+Some names and years are not in the transcripts and were supplied from general knowledge. Names: Gaudentius of Gniezno (97), Hermann II of Swabia and Liuthar of the Northern March (98), Clement II (101), Gebhard of Supplinburg (103), Battle of Verchen and Battle of Bornhöved (105), Petrissa (106), and descriptive names for events. Years: birth of Otto III 980, wars with Poland from 1004, Krossen 1005, Sutri 1046, Kaiserswerth 1062, assemblies of Trebur 1066 and 1076, Canossa 1077, coronation of Henry IV 1084, Pleichfeld 1086, Verchen 1164, Bornhöved 1227, and the end of Gero's march in 964.
 
 ## Judgements in season 6
 
@@ -244,6 +289,18 @@ As for season 9, this is Perplexity Computer checking its own work, and no histo
 | Quotes found in the transcript | all; the notes step rejects others |
 | 60 random relations read against the transcripts | all supported, a few loosely worded |
 | Years of all relations compared with the dates of the people and events they link | 4 events had too short a span and were corrected |
+| Entities and relations missed | not measured, no test set |
+
+As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.
+
+## Quality checks for season 5
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| Episodes covered | 95 to 108 only, 14 of 14 |
+| 60 random relations read against the transcripts | all supported |
+| Years of all relations compared with the dates of the people and events they link | 3 dates corrected, 9 borrowed years removed |
 | Entities and relations missed | not measured, no test set |
 
 As for the other seasons read this way, this is Perplexity Computer checking its own work, and no historian has reviewed the results.

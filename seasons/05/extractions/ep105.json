@@ -1,0 +1,2348 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 105,
+ "title": "Episode 105 – The Foundation of Lübeck",
+ "url": "https://historyofthegermans.com/2023/05/105-2/",
+ "published": "2023-05-18",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "City founded in 1143, rebuilt in 1159, imperial, Danish and finally free, which became the second-largest city of the kingdom.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1143,
+       "end_year": 1143
+      },
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Liubice",
+     "aliases": [
+      "Liubice",
+      "Old Liubice"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic settlement of the Abodrites near modern Lübeck, burned down by the Wagrians.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 819,
+       "end_year": 819
+      },
+      {
+       "kind": "ended",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that Lübeck joined with others.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "County of Holstein",
+      "Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County that became Danish after the battle of Stellau.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "House of Schauenburg",
+     "aliases": [
+      "counts of Holstein"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Holstein, all called Adolph.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Adolf II of Holstein",
+     "aliases": [
+      "Adolph of Schauenburg",
+      "Count Adolph of Holstein"
+     ],
+     "type": "PERSON",
+     "description": "Count who founded Lübeck, had to sell it to Henry the Lion and fell against the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1164
+      },
+      {
+       "kind": "death",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Oldenburg in Holstein",
+     "aliases": [
+      "Oldenburg in Holstein",
+      "Oldenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Main town of the Wagrians, taken over by the Saxons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Wagrians",
+     "aliases": [
+      "Wagrier",
+      "Wagriens",
+      "Wagrarier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people who burned Liubice and were defeated in 1143.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Defeat of the Wagrians",
+     "aliases": [
+      "comprehensively defeated in 1143"
+     ],
+     "type": "EVENT",
+     "description": "Defeat after which the Wagrians were moved to reservations.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people who founded Liubice and lost their land to Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 819,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who invited the Abodrites to settle.",
+     "dates": []
+    },
+    {
+     "name": "Bardowick",
+     "aliases": [
+      "Bardowick"
+     ],
+     "type": "LOCATION",
+     "description": "Trading town of Henry the Lion that lost its merchants to Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1143,
+       "end_year": 1159
+      }
+     ]
+    },
+    {
+     "name": "Gottschalk",
+     "aliases": [
+      "Gottschalk"
+     ],
+     "type": "PERSON",
+     "description": "Prince who had fortifications and a church built at Liubice.",
+     "dates": []
+    },
+    {
+     "name": "Henry of the Abodrites",
+     "aliases": [
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Prince who made Liubice his main residence and invited merchants.",
+     "dates": []
+    },
+    {
+     "name": "Destruction of Liubice",
+     "aliases": [
+      "burnt to the ground"
+     ],
+     "type": "EVENT",
+     "description": "Burning of the old town by the Wagrians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Trave",
+     "aliases": [
+      "Trave",
+      "Trave River"
+     ],
+     "type": "LOCATION",
+     "description": "River on which Lübeck lies.",
+     "dates": []
+    },
+    {
+     "name": "Wakenitz",
+     "aliases": [
+      "Wakenitz",
+      "Wagnitz",
+      "Wagnitz River"
+     ],
+     "type": "LOCATION",
+     "description": "River that meets the Trave at Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Foundation of Lübeck",
+     "aliases": [
+      "established a merchant city with a marketplace"
+     ],
+     "type": "EVENT",
+     "description": "Founding of the new town by the count of Holstein.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1143,
+       "end_year": 1143
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony who re-founded Lübeck, conquered the land of the Abodrites and lost his duchy in 1180.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1157,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy split up after the fall of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1159,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Grandfather of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Oldesloe",
+     "aliases": [
+      "Oldesloe"
+     ],
+     "type": "LOCATION",
+     "description": "Place with a lucrative salt mine.",
+     "dates": []
+    },
+    {
+     "name": "Market ban on Lübeck",
+     "aliases": [
+      "prohibited the market in Lübeck"
+     ],
+     "type": "EVENT",
+     "description": "Edict that forced merchants back to Bardowick.",
+     "dates": []
+    },
+    {
+     "name": "Fire of Lübeck (1157)",
+     "aliases": [
+      "in 1157 the remaining building caught fire"
+     ],
+     "type": "EVENT",
+     "description": "Fire after which the site was abandoned.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1157,
+       "end_year": 1157
+      }
+     ]
+    },
+    {
+     "name": "Löwenstadt",
+     "aliases": [
+      "Lionstown"
+     ],
+     "type": "LOCATION",
+     "description": "Failed new town of Henry the Lion on the Wakenitz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1157,
+       "end_year": 1159
+      }
+     ]
+    },
+    {
+     "name": "Refoundation of Lübeck",
+     "aliases": [
+      "rebuilt their town"
+     ],
+     "type": "EVENT",
+     "description": "Third building of the town under Henry the Lion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1159,
+       "end_year": 1159
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Oldenburg",
+     "aliases": [
+      "bishopric of Oldenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric moved to Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1159,
+       "end_year": 1159
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Only German city larger than Lübeck by 1300.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1300,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa",
+      "Barbarossa",
+      "emperor Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who took Lübeck and made it an imperial city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1153,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Fritz Rörig",
+     "aliases": [
+      "Fritz Rörig",
+      "Rörig"
+     ],
+     "type": "PERSON",
+     "description": "Historian whose theories on the cog and on a founding consortium are now debunked.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1882,
+       "end_year": 1882
+      },
+      {
+       "kind": "death",
+       "start_year": 1952,
+       "end_year": 1952
+      }
+     ]
+    },
+    {
+     "name": "Cog",
+     "aliases": [
+      "Cog",
+      "Cogs"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ship type once held to be the secret of Lübeck's success.",
+     "dates": []
+    },
+    {
+     "name": "Knarr",
+     "aliases": [
+      "Knarr"
+     ],
+     "type": "ARTIFACT",
+     "description": "Ship type preferred by Danish traders.",
+     "dates": []
+    },
+    {
+     "name": "Joachim Ehlers",
+     "aliases": [
+      "Joachim Ehlers"
+     ],
+     "type": "PERSON",
+     "description": "Biographer of Henry the Lion who sees no master plan.",
+     "dates": []
+    },
+    {
+     "name": "Munich",
+     "aliases": [
+      "Munich"
+     ],
+     "type": "LOCATION",
+     "description": "City founded by Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Soest",
+     "aliases": [
+      "Soest"
+     ],
+     "type": "LOCATION",
+     "description": "Trading hub whose laws were the model for Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "City rights of Lübeck",
+     "aliases": [
+      "Stadtrechte",
+      "city rights"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rights and privileges granted by Henry the Lion after the model of Soest.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1159,
+       "end_year": 1159
+      }
+     ]
+    },
+    {
+     "name": "Gotland",
+     "aliases": [
+      "Gotland"
+     ],
+     "type": "LOCATION",
+     "description": "Island that was the centre of Northern European trade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Gotland merchants",
+     "aliases": [
+      "merchants of Gotland",
+      "Gotlanders",
+      "Gotlander"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Traders who had a falling out with Lübeck and were later cut out of the Russian trade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Peace with the Gotlanders",
+     "aliases": [
+      "Henry the Lion who resolved the issue"
+     ],
+     "type": "EVENT",
+     "description": "Settlement between the merchants of Gotland and Lübeck.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Visby",
+     "aliases": [
+      "Visby"
+     ],
+     "type": "LOCATION",
+     "description": "Town where a German trading city sprang up.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1161,
+       "end_year": 1161
+      }
+     ]
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [
+      "Novgorod"
+     ],
+     "type": "LOCATION",
+     "description": "Great trading place for furs, honey and beeswax.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1170,
+       "end_year": 1170
+      }
+     ]
+    },
+    {
+     "name": "Trade agreements with Novgorod",
+     "aliases": [
+      "trading agreements with the prince of Novgorod"
+     ],
+     "type": "EVENT",
+     "description": "Agreements that gave Lübeck direct access to the Russian trade.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1170,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Haithabu",
+     "aliases": [
+      "Haithabu"
+     ],
+     "type": "LOCATION",
+     "description": "Danish port that moved to Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [
+      "Schleswig"
+     ],
+     "type": "LOCATION",
+     "description": "Danish trading town that lost its trade to Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Limfjord",
+     "aliases": [
+      "Limfjord"
+     ],
+     "type": "LOCATION",
+     "description": "Passage through Jutland that closed in the 12th century.",
+     "dates": []
+    },
+    {
+     "name": "Wendish Crusade",
+     "aliases": [
+      "Wendish Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade that ended without result.",
+     "dates": []
+    },
+    {
+     "name": "Niklot",
+     "aliases": [
+      "Niclot",
+      "Niklot"
+     ],
+     "type": "PERSON",
+     "description": "Prince of the Abodrites who attacked Lübeck and was killed at Werle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1160
+      },
+      {
+       "kind": "death",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Mecklenburg",
+     "aliases": [
+      "Mecklenburg",
+      "Mecklenburg-Vorpommern"
+     ],
+     "type": "LOCATION",
+     "description": "Land of the Abodrites, conquered by Henry the Lion and later a duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Campaign of Henry the Lion against Niklot",
+     "aliases": [
+      "campaign in the autumn"
+     ],
+     "type": "EVENT",
+     "description": "Campaign of 1160 that brought the land of the Abodrites under the duke.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Attack on Lübeck (1160)",
+     "aliases": [
+      "attempt to destroy Lübeck"
+     ],
+     "type": "EVENT",
+     "description": "Failed attack by Niklot.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Werle Castle",
+     "aliases": [
+      "Werle"
+     ],
+     "type": "LOCATION",
+     "description": "Largest fortress of Niklot, burned by his sons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Siege of Werle",
+     "aliases": [
+      "besieged by Henry the Lion"
+     ],
+     "type": "EVENT",
+     "description": "Siege during which Niklot was captured and killed.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Pribislav of Mecklenburg",
+     "aliases": [
+      "Pribislav"
+     ],
+     "type": "PERSON",
+     "description": "Son of Niklot who rebelled in 1163, converted and became prince of Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Werislav, son of Niklot",
+     "aliases": [
+      "Werislav",
+      "brother of Pribislav"
+     ],
+     "type": "PERSON",
+     "description": "Son of Niklot, hanged before Malchow.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1164
+      },
+      {
+       "kind": "death",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Schwerin",
+     "aliases": [
+      "Schwerin"
+     ],
+     "type": "LOCATION",
+     "description": "County given to a vassal of Henry the Lion and later residence of the dukes of Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Schwerin Castle",
+     "aliases": [
+      "one of the most photographed castles"
+     ],
+     "type": "ARTIFACT",
+     "description": "Castle rebuilt between 1822 and 1851.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1822,
+       "end_year": 1851
+      }
+     ]
+    },
+    {
+     "name": "Statue of Niklot",
+     "aliases": [
+      "great statue of Niklot"
+     ],
+     "type": "ARTIFACT",
+     "description": "Statue over the gate of Schwerin Castle.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1855,
+       "end_year": 1855
+      }
+     ]
+    },
+    {
+     "name": "Malchow",
+     "aliases": [
+      "Malchow"
+     ],
+     "type": "LOCATION",
+     "description": "Castle taken by Pribislav and besieged by Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Quetzin",
+     "aliases": [
+      "Quetzin"
+     ],
+     "type": "LOCATION",
+     "description": "Castle and county taken by Pribislav.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Ilow Castle",
+     "aliases": [
+      "Ilhow",
+      "castle of Ilow"
+     ],
+     "type": "LOCATION",
+     "description": "Castle that Pribislav could not take.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of the sons of Niklot",
+     "aliases": [
+      "came back in 1163 to regain their ancestral land"
+     ],
+     "type": "EVENT",
+     "description": "War of Pribislav and the Pomeranians against the Saxons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1163,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic duchy east of the Abodrites, later under Danish influence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1216
+      }
+     ]
+    },
+    {
+     "name": "Dukes of Pomerania",
+     "aliases": [
+      "duke of Pomerania",
+      "Pomeranian duke"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic rulers who supported the sons of Niklot.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Battle of Verchen",
+     "aliases": [
+      "early morning of the 6th of July 1164"
+     ],
+     "type": "EVENT",
+     "description": "Costly victory of the Saxons over Pribislav on 6 July 1164.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Reinhold of Dithmarschen",
+     "aliases": [
+      "count Reinhold of Dithmarschen"
+     ],
+     "type": "PERSON",
+     "description": "Count killed at the gate of the camp.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Waldemar I of Denmark",
+     "aliases": [
+      "Waldemar I",
+      "king Waldemar I, the Great",
+      "Waldemar"
+     ],
+     "type": "PERSON",
+     "description": "King who brought peace to Denmark, took Rügen and extended his power to Pomerania.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1154,
+       "end_year": 1182
+      }
+     ]
+    },
+    {
+     "name": "Dukes of Mecklenburg",
+     "aliases": [
+      "dukes of Mecklenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Descendants of Pribislav who regained Schwerin in 1358.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1358
+      }
+     ]
+    },
+    {
+     "name": "Fall of Henry the Lion",
+     "aliases": [
+      "Henry the Lion had lost the duchy of Saxony"
+     ],
+     "type": "EVENT",
+     "description": "Loss of the duchy, which was split among his opponents.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Opponents of Henry the Lion who gained part of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that gained part of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Barbarossa privilege for Lübeck",
+     "aliases": [
+      "charter Barbarossa had given them"
+     ],
+     "type": "ARTIFACT",
+     "description": "Charter that the city falsified in 1201.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II",
+      "emperor Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who confirmed the falsified charter of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1216,
+       "end_year": 1216
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that ruled Holstein, Hamburg and Lübeck after 1201.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Absalon",
+     "aliases": [
+      "Absalon"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Roskilde and best friend of Waldemar I.",
+     "dates": []
+    },
+    {
+     "name": "Knut Lavard",
+     "aliases": [
+      "Knut Lavard"
+     ],
+     "type": "PERSON",
+     "description": "Father of Waldemar I and once prince of the Abodrites.",
+     "dates": []
+    },
+    {
+     "name": "Rügen",
+     "aliases": [
+      "Rügen"
+     ],
+     "type": "LOCATION",
+     "description": "Island occupied by Waldemar I.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1170,
+       "end_year": 1170
+      }
+     ]
+    },
+    {
+     "name": "Danish conquest of Rügen",
+     "aliases": [
+      "invades and occupies Rügen"
+     ],
+     "type": "EVENT",
+     "description": "Conquest of the island by Waldemar I.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1170,
+       "end_year": 1179
+      }
+     ]
+    },
+    {
+     "name": "Waldemar II of Denmark",
+     "aliases": [
+      "Waldemar II, the Victorious",
+      "Waldemar II"
+     ],
+     "type": "PERSON",
+     "description": "King who took Holstein and Hamburg and became a great supporter of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Philip of Swabia",
+      "Philipp"
+     ],
+     "type": "PERSON",
+     "description": "Claimant to the German crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto IV",
+     "aliases": [
+      "Otto IV"
+     ],
+     "type": "PERSON",
+     "description": "Claimant to the German crown, backed by Waldemar II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Adolf III of Holstein",
+     "aliases": [
+      "Adolph III"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holstein who lost his county to the Danes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Battle of Stellau",
+     "aliases": [
+      "battle of Stellau"
+     ],
+     "type": "EVENT",
+     "description": "Defeat and capture of Adolf III.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "City occupied by Waldemar II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1201
+      }
+     ]
+    },
+    {
+     "name": "Riga",
+     "aliases": [
+      "Riga"
+     ],
+     "type": "LOCATION",
+     "description": "City with a trading post of the Lübeck merchants.",
+     "dates": []
+    },
+    {
+     "name": "Scania",
+     "aliases": [
+      "Scania"
+     ],
+     "type": "LOCATION",
+     "description": "Rich herring grounds in southern Sweden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1201,
+       "end_year": 1227
+      }
+     ]
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [
+      "Lüneburg"
+     ],
+     "type": "LOCATION",
+     "description": "Town whose salt went to Scania.",
+     "dates": []
+    },
+    {
+     "name": "King Knut",
+     "aliases": [
+      "Canute"
+     ],
+     "type": "PERSON",
+     "description": "King who gave Danish traders equal rights in England.",
+     "dates": []
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Market to which Lübeck gained privileged access.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Bornhöved",
+     "aliases": [
+      "lost a crucial battle against the Saxons"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Waldemar II after which Lübeck was free.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1227,
+       "end_year": 1227
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Abodrites",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Liubice",
+     "start_year": 819,
+     "end_year": 819,
+     "paragraph": 10,
+     "evidence": "founded in 819 by the Abodrites who had been invited to settle here by Charlemagne"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "settled in Holstein",
+     "category": "alliance_and_politics",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the Abodrites who had been invited to settle here by Charlemagne"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "fortified",
+     "category": "creation",
+     "target": "Liubice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Gottschalk has new fortifications and a church built"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "His son, Henry would make Liubice his main residence"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Liubice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "His son, Henry would make Liubice his main residence"
+    },
+    {
+     "source": "Wagrians",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Destruction of Liubice",
+     "start_year": 1138,
+     "end_year": 1138,
+     "paragraph": 11,
+     "evidence": "Liubice was burnt to the ground by the Wagriens in 1138"
+    },
+    {
+     "source": "Destruction of Liubice",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Liubice",
+     "start_year": 1138,
+     "end_year": 1138,
+     "paragraph": 11,
+     "evidence": "Liubice was burnt to the ground by the Wagriens in 1138"
+    },
+    {
+     "source": "Wagrians",
+     "predicate": "were defeated in",
+     "category": "participation",
+     "target": "Defeat of the Wagrians",
+     "start_year": 1143,
+     "end_year": 1143,
+     "paragraph": 7,
+     "evidence": "when the Wagrier had been comprehensively defeated in 1143"
+    },
+    {
+     "source": "Oldenburg in Holstein",
+     "predicate": "was the main settlement of",
+     "category": "place",
+     "target": "Wagrians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Oldenburg in Holstein had been the main town of the Wagrier"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "carried out",
+     "category": "creation",
+     "target": "Foundation of Lübeck",
+     "start_year": 1143,
+     "end_year": 1143,
+     "paragraph": 14,
+     "evidence": "He built a castle in the north of the peninsula and established a merchant city"
+    },
+    {
+     "source": "Foundation of Lübeck",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1143,
+     "end_year": 1143,
+     "paragraph": 14,
+     "evidence": "He built a castle in the north of the peninsula and established a merchant city"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": 1143,
+     "end_year": 1164,
+     "paragraph": 42,
+     "evidence": "Count Adolph of Holstein and count Reinhold of Dithmarschen"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Schauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "the count of Holstein, Adolph of Schauenburg and his successors"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "lay on",
+     "category": "place",
+     "target": "Trave",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "Lübeck lies on a small river, the Trave"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "lay on",
+     "category": "place",
+     "target": "Wakenitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "at the confluence of the Trave and the Wakenitz"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "drew merchants away from",
+     "category": "conflict",
+     "target": "Bardowick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the merchants who used to trade out of Bardowick"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "owned",
+     "category": "rule_and_office",
+     "target": "Bardowick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Bardowick was part of the personal property of the duke of Saxony, Henry the Lion"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The new duke of Saxony is his grandson, the self-same Henry the Lion"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": 1180,
+     "paragraph": 48,
+     "evidence": "In 1180 Henry the Lion had lost the duchy of Saxony"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Adolf II of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "He suggests to Adolph of Schauenburg that they should share the income"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "demanded the salt mine of",
+     "category": "conflict",
+     "target": "Oldesloe",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "why doesn’t he hand over the lucrative salt mine in Oldesloe as well"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ordered",
+     "category": "rule_and_office",
+     "target": "Market ban on Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry the Lion now prohibited the market in Lübeck"
+    },
+    {
+     "source": "Market ban on Lübeck",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry the Lion now prohibited the market in Lübeck"
+    },
+    {
+     "source": "Fire of Lübeck (1157)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1157,
+     "end_year": 1157,
+     "paragraph": 18,
+     "evidence": "in 1157 the remaining building caught fire"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Löwenstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "So Henry established the Lionstown, somewhere upriver"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "carried out",
+     "category": "creation",
+     "target": "Refoundation of Lübeck",
+     "start_year": 1159,
+     "end_year": 1159,
+     "paragraph": 21,
+     "evidence": "In 1159, the merchants, tradesmen and other inhabitants returned"
+    },
+    {
+     "source": "Refoundation of Lübeck",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1159,
+     "end_year": 1159,
+     "paragraph": 21,
+     "evidence": "for the third time in 20 years – rebuilt their town"
+    },
+    {
+     "source": "Bishopric of Oldenburg",
+     "predicate": "was moved to",
+     "category": "church",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "The bishopric of Oldenburg was moved to Lübeck"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "granted",
+     "category": "rule_and_office",
+     "target": "City rights of Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Henry the Lion granted it city rights"
+    },
+    {
+     "source": "City rights of Lübeck",
+     "predicate": "applied in",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "The set of rights and privileges for Lübeck, the Stadtrechte"
+    },
+    {
+     "source": "City rights of Lübeck",
+     "predicate": "were modelled on those of",
+     "category": "creation",
+     "target": "Soest",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "were modelled on those of the city of Soest"
+    },
+    {
+     "source": "Fritz Rörig",
+     "predicate": "explained the rise of Lübeck by",
+     "category": "other",
+     "target": "Cog",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "They designed a new type of ship, the Cog, that could take larger loads"
+    },
+    {
+     "source": "Fritz Rörig",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "this third rebuilding of Lübeck was organised by a consortium of Rhenish and Westphalian merchants"
+    },
+    {
+     "source": "Cog",
+     "predicate": "was compared with",
+     "category": "other",
+     "target": "Knarr",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "was easier to steer than the Knarr"
+    },
+    {
+     "source": "Joachim Ehlers",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "more recent biographies like the one by Joachim Ehlers"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "After all he is the founder of Munich"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "arranged",
+     "category": "participation",
+     "target": "Peace with the Gotlanders",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 31,
+     "evidence": "it was Henry the Lion who resolved the issue"
+    },
+    {
+     "source": "Gotland merchants",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Peace with the Gotlanders",
+     "start_year": 1161,
+     "end_year": 1161,
+     "paragraph": 31,
+     "evidence": "In that year the merchants of Gotland and Lübeck had a major falling out"
+    },
+    {
+     "source": "Gotland merchants",
+     "predicate": "traded from",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "the merchants of Gotland and Lübeck had a major falling out"
+    },
+    {
+     "source": "Visby",
+     "predicate": "was located on",
+     "category": "place",
+     "target": "Gotland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "a veritable German trading city springing up in Visby"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Trade agreements with Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Henry the Lion signs trading agreements with the prince of Novgorod"
+    },
+    {
+     "source": "Trade agreements with Novgorod",
+     "predicate": "opened the market of",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Lübeck gained direct access to the lucrative Russia trade"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "displaced in the Russian trade",
+     "category": "conflict",
+     "target": "Gotland merchants",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "That way the Gotlander were cut out of the trade"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Campaign of Henry the Lion against Niklot",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "Henry arrived with such overwhelming force that Niclot vacated all forward defences"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Campaign of Henry the Lion against Niklot",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "Niclot vacated all forward defences and sealed himself into his largest fortress at Werle"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Attack on Lübeck (1160)",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 35,
+     "evidence": "made an attempt to destroy Lübeck which had only been rebuilt the year before"
+    },
+    {
+     "source": "Attack on Lübeck (1160)",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 35,
+     "evidence": "made an attempt to destroy Lübeck"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": 1160,
+     "paragraph": 34,
+     "evidence": "Niclot, the prince of the Abodrites"
+    },
+    {
+     "source": "Siege of Werle",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Campaign of Henry the Lion against Niklot",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "There he was besieged by Henry the Lion"
+    },
+    {
+     "source": "Siege of Werle",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Werle Castle",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "sealed himself into his largest fortress at Werle"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Siege of Werle",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "His severed head was paraded to Henry’s tent"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Werle",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 36,
+     "evidence": "There he was besieged by Henry the Lion"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Pribislav of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the sons of Niklot, Pribislav and Werislav"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Werislav, son of Niklot",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the sons of Niklot, Pribislav and Werislav"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Mecklenburg",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 37,
+     "evidence": "Henry intended to fully incorporate the land of the Abodrites into his duchy"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "placed a count in",
+     "category": "rule_and_office",
+     "target": "Schwerin",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 37,
+     "evidence": "into key positions as counts of Quetzin, Malchow, Ilhow and Schwerin"
+    },
+    {
+     "source": "Statue of Niklot",
+     "predicate": "depicted",
+     "category": "creation",
+     "target": "Niklot",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "depicts none other than our friend, the now headless Niclot"
+    },
+    {
+     "source": "Statue of Niklot",
+     "predicate": "was placed in",
+     "category": "place",
+     "target": "Schwerin Castle",
+     "start_year": 1855,
+     "end_year": 1855,
+     "paragraph": 43,
+     "evidence": "The great statue of Niklot was added in 1855"
+    },
+    {
+     "source": "Schwerin Castle",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Schwerin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Schwerin is today the capital of Mecklenburg-Vorpommern and site of one of the most photographed castles"
+    },
+    {
+     "source": "Dukes of Mecklenburg",
+     "predicate": "rebuilt",
+     "category": "creation",
+     "target": "Schwerin Castle",
+     "start_year": 1822,
+     "end_year": 1851,
+     "paragraph": 43,
+     "evidence": "They rebuilt the castle in a weird and wonderful mixture of styles between 1822 and 1851"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of the sons of Niklot",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 39,
+     "evidence": "They came back in 1163 to regain their ancestral land"
+    },
+    {
+     "source": "Dukes of Pomerania",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Rebellion of the sons of Niklot",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 39,
+     "evidence": "supported by the duke of Pomerania"
+    },
+    {
+     "source": "Dukes of Pomerania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "the duke of Pomerania was a Slavic ruler"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "burned",
+     "category": "conflict",
+     "target": "Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Pribislav burned down Mecklenburg killing everybody there"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "failed to take",
+     "category": "conflict",
+     "target": "Ilow Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Pribislav was unable to take the castle"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Malchow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "He was more successful in Quetzin and Malchow"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Quetzin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "He was more successful in Quetzin and Malchow"
+    },
+    {
+     "source": "Waldemar I of Denmark",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Henry the Lion",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 41,
+     "evidence": "also secured the help of king Waldemar I of Denmark"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "had hanged",
+     "category": "conflict",
+     "target": "Werislav, son of Niklot",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 41,
+     "evidence": "he had the brother of Pribislav hanged for all the defenders to see"
+    },
+    {
+     "source": "Battle of Verchen",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Rebellion of the sons of Niklot",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 42,
+     "evidence": "In the early morning of the 6th of July 1164"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of Verchen",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 42,
+     "evidence": "are overthrown and trampled into the dust"
+    },
+    {
+     "source": "Reinhold of Dithmarschen",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of Verchen",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 42,
+     "evidence": "are overthrown and trampled into the dust"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Verchen",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 42,
+     "evidence": "the Saxons face up to Pribislav and his allies"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "became a vassal of",
+     "category": "rule_and_office",
+     "target": "Henry the Lion",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 43,
+     "evidence": "Pribislav formally converts and becomes a vassal of Henry the Lion"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Mecklenburg",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 43,
+     "evidence": "he becomes the prince of Mecklenburg, Kessin and Rostock"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Dukes of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "His descendants became the dukes of Mecklenburg"
+    },
+    {
+     "source": "Dukes of Mecklenburg",
+     "predicate": "regained",
+     "category": "rule_and_office",
+     "target": "Schwerin",
+     "start_year": 1358,
+     "end_year": 1358,
+     "paragraph": 43,
+     "evidence": "the dukes of Mecklenburg who regained Schwerin in 1358"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "lost his duchy in",
+     "category": "participation",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 48,
+     "evidence": "In 1180 Henry the Lion had lost the duchy of Saxony"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "gained part of Saxony through",
+     "category": "participation",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 48,
+     "evidence": "who split the old duchy amongst themselves"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "gained part of Saxony through",
+     "category": "participation",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 48,
+     "evidence": "the archbishop of Cologne who split the old duchy amongst themselves"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "made an imperial city",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "They surrendered and Barbarossa made Lübeck an imperial fief"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "granted",
+     "category": "rule_and_office",
+     "target": "Barbarossa privilege for Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "falsify the charter Barbarossa had given them"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "falsified",
+     "category": "creation",
+     "target": "Barbarossa privilege for Lübeck",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 48,
+     "evidence": "In 1201 they even went so far as to falsify the charter"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "confirmed",
+     "category": "rule_and_office",
+     "target": "Barbarossa privilege for Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "That they later presented to Frederick II who reissued the charter"
+    },
+    {
+     "source": "Waldemar I of Denmark",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 1154,
+     "end_year": 1182,
+     "paragraph": 49,
+     "evidence": "king Waldemar I, the Great (1154-1182) who brought peace to the kingdom"
+    },
+    {
+     "source": "Absalon",
+     "predicate": "was a friend and adviser of",
+     "category": "alliance_and_politics",
+     "target": "Waldemar I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the good offices of his best friend, Absalon, the bishop of Roskilde"
+    },
+    {
+     "source": "Knut Lavard",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Waldemar I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Waldemar was the son of Knut Lavard"
+    },
+    {
+     "source": "Waldemar I of Denmark",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Danish conquest of Rügen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "In the 1170s he invades and occupies Rügen"
+    },
+    {
+     "source": "Danish conquest of Rügen",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Rügen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "In the 1170s he invades and occupies Rügen"
+    },
+    {
+     "source": "Waldemar I of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Waldemar II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "His son, Waldemar II, the Victorious builds on his father’s success"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto IV",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 49,
+     "evidence": "Waldemar sides with Otto IV and attacks Holstein"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "when Philip of Swabia and Otto IV fight over the crown"
+    },
+    {
+     "source": "Adolf III of Holstein",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Philip of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "we are now at Adolph III, had sided with Philipp"
+    },
+    {
+     "source": "Adolf III of Holstein",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Battle of Stellau",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 49,
+     "evidence": "At the battle of Stellau in 1201 Adolph is defeated and captured"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Stellau",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 49,
+     "evidence": "At the battle of Stellau in 1201 Adolph is defeated and captured"
+    },
+    {
+     "source": "Adolf III of Holstein",
+     "predicate": "gave up",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": 1201,
+     "end_year": 1201,
+     "paragraph": 49,
+     "evidence": "In captivity he renounced the county of Holstein and is released"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "as was Hamburg which Waldemar had occupied"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Pomerania",
+     "start_year": 1216,
+     "end_year": 1216,
+     "paragraph": 50,
+     "evidence": "In 1216 he became duke of Pomerania, courtesy of emperor Frederick II"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "recognised as lord",
+     "category": "rule_and_office",
+     "target": "Waldemar II of Denmark",
+     "start_year": 1201,
+     "end_year": 1227,
+     "paragraph": 50,
+     "evidence": "Lübeck recognised Waldemar in 1201"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "within the city of Riga that he had just conquered"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "set up a trading post in",
+     "category": "other",
+     "target": "Riga",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "set up another trading post within the city of Riga"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "traded with",
+     "category": "other",
+     "target": "Scania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "They are bringing the salt from the rich salt mines in Lüneburg, Salzwedel and Oldesloe to Scania"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "bought salt from",
+     "category": "other",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the salt from the rich salt mines in Lüneburg"
+    },
+    {
+     "source": "Limfjord",
+     "predicate": "lost its importance for the trade of",
+     "category": "other",
+     "target": "Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "One reason that could explain the relative decline of Schleswig could be the closing of the Limfjord"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "took over the trade of",
+     "category": "conflict",
+     "target": "Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "more and more trade is diverted from Schleswig to Lübeck"
+    },
+    {
+     "source": "King Knut",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "When Canute had been king of England"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Bornhöved",
+     "start_year": 1227,
+     "end_year": 1227,
+     "paragraph": 60,
+     "evidence": "who had lost a crucial battle against the Saxons"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "able to join others in what we call the Hanseatic League"
+    }
+   ]
+  }
+ ]
+}

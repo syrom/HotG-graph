@@ -1,0 +1,2967 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 108,
+ "title": "Episode 108 – From Saxony to Saxonies",
+ "url": "https://historyofthegermans.com/2023/06/108-2/",
+ "published": "2023-06-08",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "stem duchy of Saxony",
+      "duchy of Saxony",
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy that Henry the Lion tried to turn into a territorial principality and that was split up in 1180.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1422
+      },
+      {
+       "kind": "ended",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion",
+      "the Lion"
+     ],
+     "type": "PERSON",
+     "description": "Welf duke of Saxony and Bavaria who gathered inheritances and bishoprics until the Saxon nobles and Barbarossa brought him down in 1180.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1129,
+       "end_year": 1129
+      },
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Fall of Henry the Lion",
+     "aliases": [
+      "his fall in 1180"
+     ],
+     "type": "EVENT",
+     "description": "Loss of both duchies and break-up of Saxony.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "Welf",
+      "Guelphs",
+      "House of Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Henry the Lion, in long rivalry with the Hohenstaufen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenstaufen",
+     "aliases": [
+      "Hohenstaufen",
+      "Ghibellines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial family in rivalry with the Welf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that could emerge among warring mid-sized principalities.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Knights"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order in Prussia that could emerge in the world of fragmented power.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg",
+      "Lothar III",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who decided which magnates became the great territorial princes of the north.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "emperor Henry IV",
+      "Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor credited with the idea of a territorial principality.",
+     "dates": []
+    },
+    {
+     "name": "House of Schauenburg",
+     "aliases": [
+      "minor Westphalian noblemen",
+      "counts of Holstein"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Holstein, loyal vassals of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "county of Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County given out by Lothar.",
+     "dates": []
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who wanted to replace Henry the Lion as duke of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "March of Brandenburg",
+     "aliases": [
+      "Mark Brandenburg",
+      "Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "March of Albrecht the Bear.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "House of Wettin",
+      "Wettiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that gained the title of duke of Saxony in 1422 and split in 1485.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Meissen",
+      "margraviate of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March of the Wettins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Henry the Black",
+     "aliases": [
+      "Henry the Black"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria who switched to Lothar in return for a marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duchy of Bavaria",
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy given to the Babenbergs, split and returned to Henry the Lion, who lost it in 1180.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Election of Lothar III",
+     "aliases": [
+      "contesting the election as king of the Romans"
+     ],
+     "type": "EVENT",
+     "description": "Election decided by the Bavarians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "Frederick of Hohenstaufen"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia, nephew and heir of Henry V, who lost the election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Last Salian emperor.",
+     "dates": []
+    },
+    {
+     "name": "Gertrud of Supplinburg",
+     "aliases": [
+      "Gertrud"
+     ],
+     "type": "PERSON",
+     "description": "Only child of Lothar, given in marriage to Henry the Proud.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Proud",
+     "aliases": [
+      "Henry the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony and Bavaria, too powerful to become king.",
+     "dates": []
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [
+      "Konrad III",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Weak king caught in a constant struggle with the Welf.",
+     "dates": []
+    },
+    {
+     "name": "Richenza of Northeim",
+     "aliases": [
+      "dowager empress Richeza"
+     ],
+     "type": "PERSON",
+     "description": "Grandmother who saved the Welf property for Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "House of Babenberg",
+     "aliases": [
+      "Babenbergs",
+      "Babenberger count of Austria"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that gained Bavaria from Konrad III and then became dukes of Austria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1138,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy split off from Bavaria for the Babenbergs.",
+     "dates": []
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa",
+      "Barbarossa",
+      "emperor Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who backed Henry the Lion for a quarter of a century and then joined his enemies.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1152,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Settlement between Barbarossa and the Welf",
+     "aliases": [
+      "reconciliation between the Hohenstaufen and the Welf"
+     ],
+     "type": "EVENT",
+     "description": "Deal that returned Bavaria and gave Henry a free hand in Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Konrad of Wettin",
+     "aliases": [
+      "Konrad of Wettin",
+      "Konrad of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen whose example Henry the Lion followed.",
+     "dates": []
+    },
+    {
+     "name": "Brunones",
+     "aliases": [
+      "Brunones of Brunswick"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family whose lands came to Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billungs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family whose lands came to Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Northeim",
+     "aliases": [
+      "Northeims"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family whose lands came to Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Stade",
+     "aliases": [
+      "county of Stade",
+      "Stade"
+     ],
+     "type": "LOCATION",
+     "description": "County claimed by Henry the Lion and gained in the end by the archbishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Counts of Stade",
+     "aliases": [
+      "counts of Stade",
+      "Stades"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ancient dynasty between Hamburg and Bremen that died out.",
+     "dates": []
+    },
+    {
+     "name": "Hartwig of Hamburg-Bremen",
+     "aliases": [
+      "Hartwich",
+      "Hartwich of Stade",
+      "Hartwig of Stade",
+      "Hartwig of Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Last heir of Stade, archbishop of Hamburg-Bremen and implacable enemy of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archdiocese of Hamburg-Bremen",
+      "archbishopric of Hamburg-Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric kept down by Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1145,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Dispute over Stade (1145)",
+     "aliases": [
+      "dispute between Henry the Lion and the Archbishop"
+     ],
+     "type": "EVENT",
+     "description": "Court of the Saxon nobles at which Henry drew his sword and seized the archbishop and Hartwig.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1145,
+       "end_year": 1145
+      }
+     ]
+    },
+    {
+     "name": "Lund",
+     "aliases": [
+      "Lund"
+     ],
+     "type": "LOCATION",
+     "description": "Danish city that became an archbishopric.",
+     "dates": []
+    },
+    {
+     "name": "Hermann II of Winzenburg",
+     "aliases": [
+      "Hermann II of Winzenburg"
+     ],
+     "type": "PERSON",
+     "description": "Brutal count with a fortune between Hannover and northern Hesse, murdered in his bedchamber.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Hermann II of Winzenburg",
+     "aliases": [
+      "broke into the count’s bedchamber"
+     ],
+     "type": "EVENT",
+     "description": "Killing of the count and his wife by two ministeriales of the bishop of Hildesheim.",
+     "dates": []
+    },
+    {
+     "name": "Lutgard of Stade",
+     "aliases": [
+      "Liutgard"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Hartwig and wife of Hermann, murdered with him.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Hildesheim",
+     "aliases": [
+      "bishops of Hildesheim",
+      "Hildesheim"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric surrounded by the lands of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "March of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "Land of the Abodrites and target of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people attacked by Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Wendish Crusade",
+     "aliases": [
+      "Wendish Crusade"
+     ],
+     "type": "EVENT",
+     "description": "First attempt of Henry the Lion on the land of the Abodrites.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Campaign of Henry the Lion against Niklot",
+     "aliases": [
+      "1160 campaign"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that gave Henry a march around Schwerin.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Schwerin",
+     "aliases": [
+      "Schwerin"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the march of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "City taken from Adolf II by Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Adolf II of Holstein",
+     "aliases": [
+      "Adolph II of Schauenburg"
+     ],
+     "type": "PERSON",
+     "description": "Count who lost Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric of Wichmann.",
+     "dates": []
+    },
+    {
+     "name": "Wichmann of Magdeburg",
+     "aliases": [
+      "Wichmann",
+      "Wichmann of Magdeburg"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Magdeburg, confidant of Barbarossa and opponent of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Haldensleben Castle",
+     "aliases": [
+      "castle of Haldensleben"
+     ],
+     "type": "LOCATION",
+     "description": "Key fortress of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1166,
+       "end_year": 1166
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric given to a man of Henry's choosing.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1155,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Halberstadt",
+     "aliases": [
+      "Ulrich",
+      "Ulrich of Halberstadt"
+     ],
+     "type": "PERSON",
+     "description": "Bishop stripped of his fiefs in 1155 and expelled in 1159.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1155,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Pope Alexander III",
+     "aliases": [
+      "pope Alexander III"
+     ],
+     "type": "PERSON",
+     "description": "Pope opposed by Barbarossa, who had to make peace with him.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1159,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Verden",
+     "aliases": [
+      "Verden"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric subjected by Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Minden",
+     "aliases": [
+      "Minden"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric subjected by Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Grant of investiture (1154)",
+     "aliases": [
+      "royal rights of investiture"
+     ],
+     "type": "EVENT",
+     "description": "Grant of the right to install the bishops of the march.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1154,
+       "end_year": 1154
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Ratzeburg",
+     "aliases": [
+      "Ratzeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric in the march of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1154
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Oldenburg",
+     "aliases": [
+      "Oldenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric in the march of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1154
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Mecklenburg",
+     "aliases": [
+      "Mecklenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric in the march of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1154
+      }
+     ]
+    },
+    {
+     "name": "Dankwarderode Castle",
+     "aliases": [
+      "Dankwarderode"
+     ],
+     "type": "ARTIFACT",
+     "description": "Palace of Henry the Lion that rivalled the imperial palaces.",
+     "dates": []
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [
+      "Brunswick"
+     ],
+     "type": "LOCATION",
+     "description": "City with the palace of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of England",
+     "aliases": [
+      "Matilda"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Henry II of England and wife of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1168,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Henry II of England",
+     "aliases": [
+      "Henry II of England",
+      "king Henry II of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England, father-in-law of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1168,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "Richard the Lionheart"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Matilda.",
+     "dates": []
+    },
+    {
+     "name": "Wedding of Henry the Lion and Matilda",
+     "aliases": [
+      "the wedding took place in the cathedral of Minden"
+     ],
+     "type": "EVENT",
+     "description": "Marriage that raised the status of the duke.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1168,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Alliance of 1163 against Henry the Lion",
+     "aliases": [
+      "In 1163 these men got in touch"
+     ],
+     "type": "EVENT",
+     "description": "Plan of Saxon nobles and imperial princes, given up on Barbarossa's plea.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1163,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Landgraves of Thuringia",
+     "aliases": [
+      "landgraves of Thuringia"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princes who joined the opposition.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1163
+      }
+     ]
+    },
+    {
+     "name": "Counts palatine of Saxony",
+     "aliases": [
+      "counts palatine of Saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Nobles cheated of inheritances by Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1163,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Revolt of 1164 against Henry the Lion",
+     "aliases": [
+      "try again but get defeated"
+     ],
+     "type": "EVENT",
+     "description": "Failed attempt of Albrecht the Bear and the count palatine.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1164,
+       "end_year": 1164
+      }
+     ]
+    },
+    {
+     "name": "Fourth Italian campaign of Barbarossa",
+     "aliases": [
+      "fourth and largest Italian campaign"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that ended with the loss of the army to disease in 1167.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1166,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Saxon war against Henry the Lion (1166-1168)",
+     "aliases": [
+      "the war of 1167/68"
+     ],
+     "type": "EVENT",
+     "description": "War of the Saxon princes during the emperor's absence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1166,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne",
+      "Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric that joined the opposition and gained Westphalia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1166,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Pribislav of Mecklenburg",
+     "aliases": [
+      "Pribislav"
+     ],
+     "type": "PERSON",
+     "description": "Prince of the Abodrites with whom Henry made peace.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Mecklenburg",
+     "aliases": [
+      "concedes him Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Land given back to a Slavic ruler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1167
+      }
+     ]
+    },
+    {
+     "name": "Dukes of Mecklenburg",
+     "aliases": [
+      "dukes of Mecklenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial princes of Slavic descent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Lombard League",
+     "aliases": [
+      "Lombard League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of Italian cities that fought Barbarossa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1167,
+       "end_year": 1177
+      }
+     ]
+    },
+    {
+     "name": "Sieges of Milan",
+     "aliases": [
+      "first and second siege of Milan"
+     ],
+     "type": "EVENT",
+     "description": "Sieges in which Henry the Lion brought up to 1,000 knights.",
+     "dates": []
+    },
+    {
+     "name": "Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "City besieged by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Hartwig of Magdeburg",
+     "aliases": [
+      "Hartwig of Magdeburg"
+     ],
+     "type": "PERSON",
+     "description": "Intermediary between Henry IV and the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fat",
+     "aliases": [
+      "Henry the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Intermediary between Henry IV and the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Pleissenland",
+     "aliases": [
+      "Pleissenland"
+     ],
+     "type": "LOCATION",
+     "description": "Land where Barbarossa took up colonisation.",
+     "dates": []
+    },
+    {
+     "name": "Egerland",
+     "aliases": [
+      "Egerland"
+     ],
+     "type": "LOCATION",
+     "description": "Land where Barbarossa took up colonisation.",
+     "dates": []
+    },
+    {
+     "name": "Meeting of Chiavenna",
+     "aliases": [
+      "famous meeting in Chiavenna",
+      "footfall of Chiavenna"
+     ],
+     "type": "EVENT",
+     "description": "Meeting at which Barbarossa is said to have begged Henry the Lion in vain for troops; historians debate whether it happened.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Chiavenna",
+     "aliases": [
+      "Chiavenna"
+     ],
+     "type": "LOCATION",
+     "description": "Place on the Italian side of the Alpine passes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Alessandria",
+     "aliases": [
+      "Alessandria"
+     ],
+     "type": "LOCATION",
+     "description": "City of straw before which Barbarossa failed.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Legnano",
+     "aliases": [
+      "final defeat at Legnano"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of Barbarossa by a Milanese army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1176,
+       "end_year": 1176
+      }
+     ]
+    },
+    {
+     "name": "Joachim Ehlers",
+     "aliases": [
+      "Joachim Ehlers"
+     ],
+     "type": "PERSON",
+     "description": "Biographer of Henry the Lion who argues that Barbarossa did kneel.",
+     "dates": []
+    },
+    {
+     "name": "Saxon war against Henry the Lion (1178-1180)",
+     "aliases": [
+      "the conflict between Henry the Lion and the Saxon nobles resumed in 1178"
+     ],
+     "type": "EVENT",
+     "description": "War that ended the rule of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1178,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Philipp of Cologne",
+     "aliases": [
+      "Philipp of Cologne"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop of Cologne and leader of the war against Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1178,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "exile to his father-in-law"
+     ],
+     "type": "LOCATION",
+     "description": "Place of exile of Henry the Lion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1185
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Westphalia",
+     "aliases": [
+      "duchy of Westphalia",
+      "Westphalia"
+     ],
+     "type": "LOCATION",
+     "description": "Western part of Saxony, given to Cologne.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Bernhard of Anhalt",
+     "aliases": [
+      "Bernhard of Anhalt",
+      "Bernhard"
+     ],
+     "type": "PERSON",
+     "description": "Youngest son of Albrecht the Bear and duke of a shrunken Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1180
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto IV",
+     "aliases": [
+      "Otto IV"
+     ],
+     "type": "PERSON",
+     "description": "Son of Henry the Lion who became king and emperor.",
+     "dates": []
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Philip of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Son of Barbarossa and rival of Otto IV.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who could not restore central power.",
+     "dates": []
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom united from 1154 to 1241 and then torn by civil war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Waldemar I of Denmark",
+     "aliases": [
+      "Waldemar I"
+     ],
+     "type": "PERSON",
+     "description": "King of a united and expansionist Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1154,
+       "end_year": 1154
+      }
+     ]
+    },
+    {
+     "name": "Waldemar II of Denmark",
+     "aliases": [
+      "Waldemar I and II"
+     ],
+     "type": "PERSON",
+     "description": "King of a united and expansionist Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1241,
+       "end_year": 1241
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Country united in 1106 and divided into five duchies in 1138.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Boleslaw III of Poland",
+     "aliases": [
+      "Boleslaw III, called Wrymouth"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who united Poland, which was divided at his death.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1138
+      },
+      {
+       "kind": "death",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Division of Poland (1138)",
+     "aliases": [
+      "Poland was divided into 5 separate duchies"
+     ],
+     "type": "EVENT",
+     "description": "Division into Silesia, Masovia, Greater Poland, Sandomierz and Pomerania.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Lower Saxony",
+     "aliases": [
+      "Niedersachsen",
+      "Lower Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "German state that covers a large part of the old stem duchy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "Saxony-Anhalt",
+     "aliases": [
+      "Sachsen-Anhalt"
+     ],
+     "type": "LOCATION",
+     "description": "German state formed from the Prussian province of Saxony and Anhalt.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1945,
+       "end_year": 1945
+      }
+     ]
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "princes of Anhalt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Descendants of Bernhard who split into ever more lines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1180,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Division of the Ascanian lands (1252)",
+     "aliases": [
+      "the possessions of Bernhard were divided into three lines"
+     ],
+     "type": "EVENT",
+     "description": "Division between dukes of Saxony and princes of Anhalt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "Principality of Anhalt",
+     "aliases": [
+      "Anhalt"
+     ],
+     "type": "LOCATION",
+     "description": "Lands of the princes of Anhalt.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1252,
+       "end_year": 1252
+      }
+     ]
+    },
+    {
+     "name": "Sachsen-Lauenburg",
+     "aliases": [
+      "Sachsen-Lauenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of an Ascanian line.",
+     "dates": []
+    },
+    {
+     "name": "Sachsen-Wittenberg",
+     "aliases": [
+      "Sachsen-Wittenberg"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that carried the rank of elector.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Saxony",
+     "aliases": [
+      "Frederick, margrave of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen who received the title of duke and elector of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1422,
+       "end_year": 1422
+      }
+     ]
+    },
+    {
+     "name": "Division of the House of Wettin (1485)",
+     "aliases": [
+      "The Wettiner then split into two lines in 1485"
+     ],
+     "type": "EVENT",
+     "description": "Division between Meissen and Thuringia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "landgraviate of Thuringia",
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Land of one Wettin line with many small duchies of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "appointed as count of Holstein",
+     "category": "rule_and_office",
+     "target": "House of Schauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "He gave some minor Westphalian noblemen the county of Holstein"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "installed in Meissen",
+     "category": "rule_and_office",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "he installed the House of Wettin in Meissen and Lusatia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 6,
+     "evidence": "making him king and later emperor Lothar III"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was the defeated candidate in",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 6,
+     "evidence": "One was Frederick of Hohenstaufen, duke of Swabia"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "tilted for Lothar",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 6,
+     "evidence": "Henry the Black switched over to Lothar"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "nephew and heir of the last Salian emperor Henry V"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "the great election bribe to Henry the Black, duke of Bavaria"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Lothar gave his only child, Gertrud, in marriage"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Lothar gave his only child, Gertrud, in marriage to Henry’s son, Henry the Proud"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Proud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "in marriage to Henry’s son, Henry the Proud"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Henry the Proud became duke of Saxony on top of his title as duke of Bavaria"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "Henry the Proud became duke of Saxony on top of his title as duke of Bavaria"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Hence they elected Frederick’s brother, Konrad III"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "a weak king caught in a constant struggle with his largest vassal"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "who left behind a small boy, also imaginatively called Henry, Henry the Lion"
+    },
+    {
+     "source": "Richenza of Northeim",
+     "predicate": "was grandmother of",
+     "category": "family",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Henry’s grandmother, the dowager empress Richeza"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "gave Bavaria to",
+     "category": "rule_and_office",
+     "target": "House of Babenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the duchy of Bavaria that Konrad had given to his half-brother"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Settlement between Barbarossa and the Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "The capstone of his policy is the reconciliation between the Hohenstaufen and the Welf"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Settlement between Barbarossa and the Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "splitting the duchy into two parts, one going to Henry the Lion"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": 1180,
+     "paragraph": 57,
+     "evidence": "the one of Saxony and the one of Bavaria"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Austria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "the Babenbergs who are elevated to dukes of Austria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": 1180,
+     "paragraph": 57,
+     "evidence": "Henry was stripped of both his ducal titles"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was heir of",
+     "category": "family",
+     "target": "Brunones",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the heir to some of the richest and most powerful families in the duchy, the Brunones of Brunswick"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was heir of",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the Brunones of Brunswick, the Northeims and the Billungs"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was heir of",
+     "category": "family",
+     "target": "Counts of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the Brunones of Brunswick, the Northeims and the Billungs"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Hartwich was the heir to the family lands"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "promised his lands to",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "He would make the archbishopric the heir to most of his vast fortune"
+    },
+    {
+     "source": "Counts of Stade",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the counts of Stade were an ancient dynasty that controlled the lands between Hamburg and Bremen"
+    },
+    {
+     "source": "Lund",
+     "predicate": "took the place of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the creation of an archbishopric in the then Danish city of Lund"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Stade",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 18,
+     "evidence": "He immediately declares a claim on the lands of the counts of Stade"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "used force at",
+     "category": "conflict",
+     "target": "Dispute over Stade (1145)",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 19,
+     "evidence": "has his men hold back the judges and apprehends the archbishop and Hartwich of Stade"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Dispute over Stade (1145)",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 19,
+     "evidence": "apprehends the archbishop and Hartwich of Stade"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "was a party in",
+     "category": "participation",
+     "target": "Dispute over Stade (1145)",
+     "start_year": 1145,
+     "end_year": 1145,
+     "paragraph": 19,
+     "evidence": "the Saxon nobles get together to adjudicate the dispute between Henry the Lion and the Archbishop"
+    },
+    {
+     "source": "Hermann II of Winzenburg",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Hermann II of Winzenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "broke into the count’s bedchamber, murdered him and his wife"
+    },
+    {
+     "source": "Lutgard of Stade",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Hermann II of Winzenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "broke into the count’s bedchamber, murdered him and his wife"
+    },
+    {
+     "source": "Bishopric of Hildesheim",
+     "predicate": "supplied the killers in",
+     "category": "conflict",
+     "target": "Murder of Hermann II of Winzenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the ones who really hated him were the bishops of Hildesheim and his ministeriales"
+    },
+    {
+     "source": "Hermann II of Winzenburg",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Lutgard of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Liutgard, the sister of Hartwich"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Lutgard of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Liutgard, the sister of Hartwich"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "inherited the lands of",
+     "category": "rule_and_office",
+     "target": "Hermann II of Winzenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The possessions of the count of Winzenburg are added to the already massive fortune of Henry the Lion"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 24,
+     "evidence": "He first tries in 1147 during the Wendish Crusade"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Campaign of Henry the Lion against Niklot",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 24,
+     "evidence": "again in 1160, in the latter case with a lot more success"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "set up a march around",
+     "category": "rule_and_office",
+     "target": "Schwerin",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 24,
+     "evidence": "he establishes his own centrally controlled march centred around Schwerin"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the land of the Abodrites"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "took from the count of Holstein",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "wrests Lübeck out of the hands of Adolph II of Schauenburg"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Adolf II of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "wrests Lübeck out of the hands of Adolph II of Schauenburg"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the man Henry had expropriated had become archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Hartwig of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "was unsurprisingly an implacable enemy"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "confiscated lands of",
+     "category": "conflict",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": 1155,
+     "end_year": 1155,
+     "paragraph": 25,
+     "evidence": "who expropriated further bits of the Bremen church in 1155"
+    },
+    {
+     "source": "Wichmann of Magdeburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the other archbishopric in Saxony, that was held by bishop Wichmann"
+    },
+    {
+     "source": "Wichmann of Magdeburg",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Wichmann was a close confidant of Barbarossa and his former chancellor"
+    },
+    {
+     "source": "Wichmann of Magdeburg",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "duke and archbishop were constantly facing off against each other at the castle of Haldensleben"
+    },
+    {
+     "source": "Ulrich of Halberstadt",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": 1159,
+     "paragraph": 26,
+     "evidence": "The bishop of Halberstadt, Ulrich was stripped of his fiefs"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "stripped of his fiefs",
+     "category": "rule_and_office",
+     "target": "Ulrich of Halberstadt",
+     "start_year": 1155,
+     "end_year": 1155,
+     "paragraph": 26,
+     "evidence": "Ulrich was stripped of his fiefs by Barbarossa in 1155"
+    },
+    {
+     "source": "Ulrich of Halberstadt",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Pope Alexander III",
+     "start_year": 1159,
+     "end_year": 1159,
+     "paragraph": 26,
+     "evidence": "when he sided with pope Alexander III during the schism"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "chose the bishop of",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Henry the Lion then placed a docile man of his choosing on the episcopal throne"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "gained control over",
+     "category": "church",
+     "target": "Bishopric of Hildesheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "In Hildesheim the bishop found himself entirely surrounded by Henry the Lion’s lands"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "gained control over",
+     "category": "church",
+     "target": "Bishopric of Verden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The same happened in Verden and Minden"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "gained control over",
+     "category": "church",
+     "target": "Bishopric of Minden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The same happened in Verden and Minden"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Grant of investiture (1154)",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 27,
+     "evidence": "In 1154 Barbarossa granted Henry the Lion the royal rights of investiture"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "received rights through",
+     "category": "participation",
+     "target": "Grant of investiture (1154)",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 27,
+     "evidence": "In 1154 Barbarossa granted Henry the Lion the royal rights of investiture"
+    },
+    {
+     "source": "Grant of investiture (1154)",
+     "predicate": "applied to",
+     "category": "church",
+     "target": "Bishopric of Ratzeburg",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 27,
+     "evidence": "the royal rights of investiture over Ratzeburg, Oldenburg and Mecklenburg"
+    },
+    {
+     "source": "Grant of investiture (1154)",
+     "predicate": "applied to",
+     "category": "church",
+     "target": "Bishopric of Oldenburg",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 27,
+     "evidence": "the royal rights of investiture over Ratzeburg, Oldenburg and Mecklenburg"
+    },
+    {
+     "source": "Grant of investiture (1154)",
+     "predicate": "applied to",
+     "category": "church",
+     "target": "Bishopric of Mecklenburg",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 27,
+     "evidence": "the royal rights of investiture over Ratzeburg, Oldenburg and Mecklenburg"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Dankwarderode Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "his enormous palace of Dankwarderode"
+    },
+    {
+     "source": "Dankwarderode Castle",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Brunswick",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Dankwarderode, today part of Brunswick"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda of England",
+     "start_year": 1168,
+     "end_year": 1168,
+     "paragraph": 29,
+     "evidence": "he married Matilda, the daughter of Henry II of England"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Matilda of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Matilda, the daughter of Henry II of England"
+    },
+    {
+     "source": "Richard the Lionheart",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Matilda of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "the daughter of Henry II of England and sister of Richard the Lionheart"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was married at",
+     "category": "participation",
+     "target": "Wedding of Henry the Lion and Matilda",
+     "start_year": 1168,
+     "end_year": 1168,
+     "paragraph": 29,
+     "evidence": "in 1168 the wedding took place in the cathedral of Minden"
+    },
+    {
+     "source": "Matilda of England",
+     "predicate": "was married at",
+     "category": "participation",
+     "target": "Wedding of Henry the Lion and Matilda",
+     "start_year": 1168,
+     "end_year": 1168,
+     "paragraph": 29,
+     "evidence": "in 1168 the wedding took place in the cathedral of Minden"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Barbarossa had intended to forge a closer link with Henry II"
+    },
+    {
+     "source": "House of Schauenburg",
+     "predicate": "were loyal vassals of",
+     "category": "alliance_and_politics",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "The counts of Holstein who had risen to prominence owed their elevation to Lothar III"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "One was Albrecht the Bear who had tried to take over the duchy of Saxony"
+    },
+    {
+     "source": "Counts palatine of Saxony",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "the counts palatine of Saxony who had been tricked out of various inheritances"
+    },
+    {
+     "source": "Wichmann of Magdeburg",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "Wichmann of Magdeburg and Hartwig of Bremen I already mentioned"
+    },
+    {
+     "source": "Hartwig of Hamburg-Bremen",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "Wichmann of Magdeburg and Hartwig of Bremen I already mentioned"
+    },
+    {
+     "source": "Ulrich of Halberstadt",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "like the deposed Ulrich of Halberstadt"
+    },
+    {
+     "source": "Landgraves of Thuringia",
+     "predicate": "were approached for",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "including the landgraves of Thuringia, the duke of Austria and the king of Bohemia"
+    },
+    {
+     "source": "House of Babenberg",
+     "predicate": "was approached for",
+     "category": "participation",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": 1163,
+     "end_year": 1163,
+     "paragraph": 33,
+     "evidence": "including the landgraves of Thuringia, the duke of Austria and the king of Bohemia"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "ended by persuasion",
+     "category": "alliance_and_politics",
+     "target": "Alliance of 1163 against Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "convinces the major princes to abandon their plan"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Revolt of 1164 against Henry the Lion",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 34,
+     "evidence": "Albrecht the Bear and the count palatine of Saxony try again but get defeated"
+    },
+    {
+     "source": "Counts palatine of Saxony",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Revolt of 1164 against Henry the Lion",
+     "start_year": 1164,
+     "end_year": 1164,
+     "paragraph": 34,
+     "evidence": "Albrecht the Bear and the count palatine of Saxony try again but get defeated"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "as long as Barbarossa was on the Lion’s side, he was untouchable"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Fourth Italian campaign of Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "in 1166 Barbarossa sets off on his fourth and largest Italian campaign"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1166-1168)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Their ranks had been swelled by the sons of Konrad of Wettin"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1166-1168)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "who had intermarried with Albrecht the Bear’s family"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1166-1168)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "when the archbishop of Cologne joined their side"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was attacked in",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1166-1168)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "His enemies were ravaging his lands and he was losing supporters"
+    },
+    {
+     "source": "Saxon war against Henry the Lion (1166-1168)",
+     "predicate": "began at",
+     "category": "place",
+     "target": "Haldensleben Castle",
+     "start_year": 1166,
+     "end_year": 1166,
+     "paragraph": 36,
+     "evidence": "They attacked the castle of Haldensleben, one of Henry the Lion’s key fortresses"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "ended",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1166-1168)",
+     "start_year": 1168,
+     "end_year": 1168,
+     "paragraph": 38,
+     "evidence": "He demanded an end to the war that he blamed on the defeat in his Italian campaign"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Pribislav of Mecklenburg",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 37,
+     "evidence": "he reconciles with Pribislav, the prince of the Abodrites"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Mecklenburg",
+     "start_year": 1167,
+     "end_year": 1167,
+     "paragraph": 37,
+     "evidence": "In this agreement Henry concedes him Mecklenburg"
+    },
+    {
+     "source": "Pribislav of Mecklenburg",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Dukes of Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "opens up the way for a Slavic ruler to become duke of Mecklenburg"
+    },
+    {
+     "source": "Lombard League",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Frederick Barbarossa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the war against the Lombard League and the pope"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "fought for the emperor in",
+     "category": "participation",
+     "target": "Sieges of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He played an important role in the first and second siege of Milan"
+    },
+    {
+     "source": "Sieges of Milan",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "He played an important role in the first and second siege of Milan"
+    },
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "mediated between the Saxons and",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "These intermediaries were initially Hartwig of Magdeburg and Henry the Fat for emperor Henry IV"
+    },
+    {
+     "source": "Henry the Fat",
+     "predicate": "mediated between the Saxons and",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "These intermediaries were initially Hartwig of Magdeburg and Henry the Fat for emperor Henry IV"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "promoted colonisation in",
+     "category": "creation",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "engaged in some light colonisation in the Pleissenland and the Egerland"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "promoted colonisation in",
+     "category": "creation",
+     "target": "Egerland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "engaged in some light colonisation in the Pleissenland and the Egerland"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was said to have begged at",
+     "category": "participation",
+     "target": "Meeting of Chiavenna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "There Barbarossa first demanded and then begged Henry to supply him with additional troops"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was said to have refused troops at",
+     "category": "participation",
+     "target": "Meeting of Chiavenna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Henry the Lion still refused, making it an unforgivable affront"
+    },
+    {
+     "source": "Meeting of Chiavenna",
+     "predicate": "was said to have taken place in",
+     "category": "place",
+     "target": "Chiavenna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "Barbarossa had asked Henry the Lion to meet in Chiavenna"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "failed before",
+     "category": "conflict",
+     "target": "Alessandria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "That failed already before Alessandria, the city of straw"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Legnano",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "Barbarossa suffered his final defeat at Legnano"
+    },
+    {
+     "source": "Milan",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Legnano",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "his relatively small contingent of soldiers was defeated by a Milanese army"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Pope Alexander III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 51,
+     "evidence": "forced him to reconcile with pope Alexander III and the Lombard League"
+    },
+    {
+     "source": "Joachim Ehlers",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Meeting of Chiavenna",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the most recent biography of Henry the Lion by Joachim Ehlers argues quite forcefully for a prostration"
+    },
+    {
+     "source": "Joachim Ehlers",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the most recent biography of Henry the Lion by Joachim Ehlers"
+    },
+    {
+     "source": "Philipp of Cologne",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1178-1180)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The main protagonists were the archbishops Philipp of Cologne and Wichmann of Magdeburg"
+    },
+    {
+     "source": "Wichmann of Magdeburg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1178-1180)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "The main protagonists were the archbishops Philipp of Cologne and Wichmann of Magdeburg"
+    },
+    {
+     "source": "Philipp of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "the archbishops Philipp of Cologne and Wichmann of Magdeburg"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1178-1180)",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 56,
+     "evidence": "when Barbarossa joined the campaign in person in 1180 it was over quite quickly"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Saxon war against Henry the Lion (1178-1180)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Henry’s position deteriorated rapidly"
+    },
+    {
+     "source": "Saxon war against Henry the Lion (1178-1180)",
+     "predicate": "led to",
+     "category": "conflict",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 57,
+     "evidence": "Henry was stripped of both his ducal titles"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "lost his duchy in",
+     "category": "participation",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 57,
+     "evidence": "Henry was stripped of both his ducal titles"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "The archbishop of Hamburg-Bremen even got Stade after all"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was exiled to",
+     "category": "place",
+     "target": "England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Henry the Lion had to go into exile to his father-in-law, king Henry II of England"
+    },
+    {
+     "source": "Henry II of England",
+     "predicate": "gave refuge to",
+     "category": "alliance_and_politics",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Henry the Lion had to go into exile to his father-in-law, king Henry II of England"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Westphalia",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 58,
+     "evidence": "The western part became the duchy of Westphalia and was given the archbishop of Cologne"
+    },
+    {
+     "source": "Bernhard of Anhalt",
+     "predicate": "became duke through",
+     "category": "participation",
+     "target": "Fall of Henry the Lion",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 58,
+     "evidence": "The eastern part went to Bernhard of Anhalt"
+    },
+    {
+     "source": "Bernhard of Anhalt",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 58,
+     "evidence": "The eastern part went to Bernhard of Anhalt"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Bernhard of Anhalt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "Bernhard of Anhalt, the youngest son of Albrecht the Bear"
+    },
+    {
+     "source": "Fall of Henry the Lion",
+     "predicate": "broke up",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1180,
+     "end_year": 1180,
+     "paragraph": 58,
+     "evidence": "The great stem duchy of Saxony was split up"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "his son, Otto IV, will rise to become king and even be crowned emperor"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "a civil war against Barbarossa’s son Philip of Swabia"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "a civil war against Barbarossa’s son Philip of Swabia"
+    },
+    {
+     "source": "Waldemar I of Denmark",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 1154,
+     "end_year": 1154,
+     "paragraph": 61,
+     "evidence": "there is a period between 1154 and 1241 under Waldemar I and II"
+    },
+    {
+     "source": "Waldemar II of Denmark",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": 1241,
+     "paragraph": 61,
+     "evidence": "there is a period between 1154 and 1241 under Waldemar I and II"
+    },
+    {
+     "source": "Boleslaw III of Poland",
+     "predicate": "unified",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 62,
+     "evidence": "managed to unite the country again in 1106"
+    },
+    {
+     "source": "Division of Poland (1138)",
+     "predicate": "broke up",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1138,
+     "end_year": 1138,
+     "paragraph": 62,
+     "evidence": "upon his death in 1138 Poland was divided into 5 separate duchies"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "House of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "a context of rivalry between the Welf and the Hohenstaufen"
+    },
+    {
+     "source": "Fall of Henry the Lion",
+     "predicate": "prepared the rise of",
+     "category": "other",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "allowed alternative structures like the Hanseatic League and the Teutonic Knights to emerge"
+    },
+    {
+     "source": "Fall of Henry the Lion",
+     "predicate": "prepared the rise of",
+     "category": "other",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "allowed alternative structures like the Hanseatic League and the Teutonic Knights to emerge"
+    },
+    {
+     "source": "Lower Saxony",
+     "predicate": "covered a large part of",
+     "category": "place",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Though Niedersachsen comprised a large part of the old stem duchy of Saxony"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "was split by",
+     "category": "participation",
+     "target": "Division of the Ascanian lands (1252)",
+     "start_year": 1252,
+     "end_year": 1252,
+     "paragraph": 65,
+     "evidence": "in 1252 the possessions of Bernhard were divided into three lines"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Principality of Anhalt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "the other called themselves princes of Anhalt"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Sachsen-Wittenberg",
+     "start_year": null,
+     "end_year": 1422,
+     "paragraph": 65,
+     "evidence": "the dukes of Sachsen-Wittenberg died out in 1422"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Sachsen-Lauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "like Sachsen-Lauenburg and Sachsen-Wittenberg"
+    },
+    {
+     "source": "Frederick I of Saxony",
+     "predicate": "received the title of",
+     "category": "rule_and_office",
+     "target": "Sachsen-Wittenberg",
+     "start_year": 1422,
+     "end_year": 1422,
+     "paragraph": 65,
+     "evidence": "the title was reassigned and came to Frederick, margrave of Meissen"
+    },
+    {
+     "source": "Frederick I of Saxony",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "His family from then onwards used the title duke or elector of Saxony"
+    },
+    {
+     "source": "Frederick I of Saxony",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "came to Frederick, margrave of Meissen"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "was split by",
+     "category": "participation",
+     "target": "Division of the House of Wettin (1485)",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 65,
+     "evidence": "The Wettiner then split into two lines in 1485"
+    },
+    {
+     "source": "Division of the House of Wettin (1485)",
+     "predicate": "separated from Thuringia",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 65,
+     "evidence": "one who held on to the margraviate of Meissen and the other to the landgraviate of Thuringia"
+    },
+    {
+     "source": "Division of the House of Wettin (1485)",
+     "predicate": "separated from Meissen",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 65,
+     "evidence": "one who held on to the margraviate of Meissen and the other to the landgraviate of Thuringia"
+    },
+    {
+     "source": "Saxony-Anhalt",
+     "predicate": "took in the lands of",
+     "category": "place",
+     "target": "Principality of Anhalt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "the Prussian province of Saxony and the lands of the princes of Anhalt"
+    }
+   ]
+  }
+ ]
+}

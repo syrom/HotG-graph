@@ -1,0 +1,2618 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 107,
+ "title": "Episode 107 – The House of Wettin",
+ "url": "https://historyofthegermans.com/2023/06/107-2/",
+ "published": "2023-06-01",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "House of Wettin",
+      "Wettiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled Meissen and later Saxony for 800 years on the wealth of its silver mines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1904
+      }
+     ]
+    },
+    {
+     "name": "Fürstenzug",
+     "aliases": [
+      "Fürstenzug",
+      "procession of princes"
+     ],
+     "type": "ARTIFACT",
+     "description": "Porcelain mural in Dresden, 102 metres long, that shows 35 rulers of the House of Wettin.",
+     "dates": []
+    },
+    {
+     "name": "Dresden",
+     "aliases": [
+      "Dresden"
+     ],
+     "type": "LOCATION",
+     "description": "City created by Dietrich the Pressured, whose court became the centre of high medieval culture.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1198,
+       "end_year": 1264
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Wettin",
+     "aliases": [
+      "Konrad, count of Wettin",
+      "Konrad",
+      "Konrad the Great",
+      "Konrad of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the dynasty, margrave of Meissen and Lusatia, who built up a coherent territory over 35 years.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1123,
+       "end_year": 1157
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Eilenburg",
+     "aliases": [
+      "Henry of Eilenburg"
+     ],
+     "type": "PERSON",
+     "description": "First Wettin margrave of Meissen, cousin of Konrad.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar III",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Future emperor who gave out Meissen and Lusatia in 1123.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who lost Lusatia after the murder of Udo of Frecksleben.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Udo of Frecksleben",
+     "aliases": [
+      "Udo of Frecksleben"
+     ],
+     "type": "PERSON",
+     "description": "Count murdered by Albrecht's men.",
+     "dates": []
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Mark of Meissen",
+      "margraviate of Meissen",
+      "Margraviate of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March of the Wettins, one of the earliest territorial principalities, fought over by kings for its silver.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Mark of Lusatia",
+      "margraviate of Lusatia",
+      "Lausitz"
+     ],
+     "type": "LOCATION",
+     "description": "March that passed from Albrecht to Konrad.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1131
+      }
+     ]
+    },
+    {
+     "name": "Wiprecht of Groitzsch",
+     "aliases": [
+      "Wiprecht of Groitzsch"
+     ],
+     "type": "PERSON",
+     "description": "Lord of Slavic stock who invited settlers from Franconia as early as 1104.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Struggle for Meissen",
+     "aliases": [
+      "brief conflict with Wiprecht of Groitzsch"
+     ],
+     "type": "EVENT",
+     "description": "Conflict in the first two years of Konrad's rule.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1123,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Bautzen",
+     "aliases": [
+      "county of Bautzen",
+      "Bautzen"
+     ],
+     "type": "LOCATION",
+     "description": "County bought by Konrad.",
+     "dates": []
+    },
+    {
+     "name": "Rochlitz",
+     "aliases": [
+      "county of Rochlitz"
+     ],
+     "type": "LOCATION",
+     "description": "County granted to Konrad.",
+     "dates": []
+    },
+    {
+     "name": "Franconia",
+     "aliases": [
+      "Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Region from which Wiprecht's settlers came.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1104
+      }
+     ]
+    },
+    {
+     "name": "German eastward settlement",
+     "aliases": [
+      "colonisation"
+     ],
+     "type": "EVENT",
+     "description": "Settlement that began in Meissen earlier than elsewhere.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1104,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "type": "LOCATION",
+     "description": "Fast-growing trading city that never became a free city.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Meissen",
+     "aliases": [
+      "town of Meissen",
+      "Meissen itself"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic settlement turned into a German town by Henry the Fowler, seat of a bishop.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1295,
+       "end_year": 1295
+      }
+     ]
+    },
+    {
+     "name": "Henry I the Fowler",
+     "aliases": [
+      "King Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who made Meissen a German town.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy and soon kingdom south of Meissen.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Poland",
+     "aliases": [
+      "Poland",
+      "kingdom of Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom split among five sons in 1138.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1107,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "Boleslaw III of Poland",
+     "aliases": [
+      "Boleslav III Wrymouth"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who unified Poland and then had to split it among his sons.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1107,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Division of Poland (1138)",
+     "aliases": [
+      "split his kingdom amongst his five sons"
+     ],
+     "type": "EVENT",
+     "description": "Division that lasted until 1320.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1138,
+       "end_year": 1138
+      }
+     ]
+    },
+    {
+     "name": "Otto the Rich of Meissen",
+     "aliases": [
+      "Otto the Rich",
+      "Otto",
+      "Margrave Otto"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of Konrad, margrave of Meissen, on whose land silver was found.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1162,
+       "end_year": 1190
+      },
+      {
+       "kind": "death",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Altzelle Abbey",
+     "aliases": [
+      "monastery of Altzelle",
+      "monks of Altzelle"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cistercian house monastery of the Wettins.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1162,
+       "end_year": 1162
+      }
+     ]
+    },
+    {
+     "name": "Thietmar of Merseburg",
+     "aliases": [
+      "Thietmar of Merseburg"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who called the forest Mircwidu.",
+     "dates": []
+    },
+    {
+     "name": "Freiberg",
+     "aliases": [
+      "Christiansdorf",
+      "Freiberg"
+     ],
+     "type": "LOCATION",
+     "description": "Mining town that grew out of the village of Christiansdorf, with city status from 1168.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1168,
+       "end_year": 1168
+      },
+      {
+       "kind": "activity",
+       "start_year": 1168,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Christian, locator of Christiansdorf",
+     "aliases": [
+      "Christian"
+     ],
+     "type": "PERSON",
+     "description": "Locator after whom the village of Christiansdorf was named.",
+     "dates": []
+    },
+    {
+     "name": "Discovery of silver at Freiberg",
+     "aliases": [
+      "huge deposit of silver"
+     ],
+     "type": "EVENT",
+     "description": "Find that made the Wettins rich.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1162,
+       "end_year": 1168
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Mining town whose miners were called to Freiberg.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry III",
+     "aliases": [
+      "Henry III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who built his great palace in Goslar.",
+     "dates": []
+    },
+    {
+     "name": "Free right of mining",
+     "aliases": [
+      "free right"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rule that anyone might dig for one tenth of the find.",
+     "dates": []
+    },
+    {
+     "name": "Augustalis",
+     "aliases": [
+      "Augustales"
+     ],
+     "type": "ARTIFACT",
+     "description": "Gold coin of Frederick II.",
+     "dates": []
+    },
+    {
+     "name": "Ore Mountains",
+     "aliases": [
+      "Erzgebirge",
+      "Ore Mountains"
+     ],
+     "type": "LOCATION",
+     "description": "Mountain range between Saxony and Bohemia, rich in silver and tin.",
+     "dates": []
+    },
+    {
+     "name": "Joachimsthal",
+     "aliases": [
+      "Joachimstal",
+      "Jachymov"
+     ],
+     "type": "LOCATION",
+     "description": "Bohemian town famous for its silver coins.",
+     "dates": []
+    },
+    {
+     "name": "Thaler",
+     "aliases": [
+      "Joachimsthaler",
+      "Thaler"
+     ],
+     "type": "ARTIFACT",
+     "description": "Silver coin whose name became dollar.",
+     "dates": []
+    },
+    {
+     "name": "Dollar",
+     "aliases": [
+      "dollar",
+      "dollars"
+     ],
+     "type": "ARTIFACT",
+     "description": "Spanish silver coin that became the money of account of the United States.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1792,
+       "end_year": 1792
+      }
+     ]
+    },
+    {
+     "name": "Alexander Hamilton",
+     "aliases": [
+      "Alexander Hamilton"
+     ],
+     "type": "PERSON",
+     "description": "Treasury secretary who declared the dollar the money of account.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1792,
+       "end_year": 1792
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Martin Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who translated the Bible on the Wartburg.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Wise",
+     "aliases": [
+      "Elector Frederick the Wise"
+     ],
+     "type": "PERSON",
+     "description": "Elector who hosted Luther.",
+     "dates": []
+    },
+    {
+     "name": "Wartburg",
+     "aliases": [
+      "Wartburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the landgraves of Thuringia and centre of Minnesang culture.",
+     "dates": []
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family whose divisions were permanent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1290,
+       "end_year": 1290
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Proud",
+     "aliases": [
+      "Albrecht the Proud",
+      "Albrecht called the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of Otto the Rich who jailed his father.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1190,
+       "end_year": 1195
+      },
+      {
+       "kind": "death",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Dietrich the Pressured",
+     "aliases": [
+      "Dietrich the Pressured",
+      "Dietrich called the Pressured",
+      "Dietrich der Bedrängte"
+     ],
+     "type": "PERSON",
+     "description": "Younger son of Otto the Rich who regained Meissen, founded Dresden and beat Leipzig.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1198,
+       "end_year": 1221
+      },
+      {
+       "kind": "death",
+       "start_year": 1221,
+       "end_year": 1221
+      }
+     ]
+    },
+    {
+     "name": "Hedwig of Meissen",
+     "aliases": [
+      "Hedwig"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Otto the Rich who favoured her younger son.",
+     "dates": []
+    },
+    {
+     "name": "Capture of Otto the Rich",
+     "aliases": [
+      "apprehended his father and threw him in jail"
+     ],
+     "type": "EVENT",
+     "description": "Seizure of the margrave by his elder son.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1188,
+       "end_year": 1188
+      }
+     ]
+    },
+    {
+     "name": "Frederick Barbarossa",
+     "aliases": [
+      "Frederick Barbarossa",
+      "Barbarossa"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who had Otto the Rich released.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1188,
+       "end_year": 1188
+      },
+      {
+       "kind": "death",
+       "start_year": 1190,
+       "end_year": 1190
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry VI",
+     "aliases": [
+      "Henry VI",
+      "emperor Henry VI"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who took back the march of Meissen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Hermann I of Thuringia",
+     "aliases": [
+      "landgrave Hermann of Thuringia"
+     ],
+     "type": "PERSON",
+     "description": "Father-in-law and helper of Dietrich the Pressured.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1191,
+       "end_year": 1198
+      }
+     ]
+    },
+    {
+     "name": "Landgraviate of Thuringia",
+     "aliases": [
+      "landgraviate",
+      "landgraviate of Thuringia",
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Rich principality that came largely to the Wettins.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1190,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Landgraves of Thuringia",
+     "aliases": [
+      "Landgraves"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich and astute dynasty that died out in 1247.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1247,
+       "end_year": 1247
+      }
+     ]
+    },
+    {
+     "name": "War of the Meissen brothers",
+     "aliases": [
+      "the two sides fight for 4 years"
+     ],
+     "type": "EVENT",
+     "description": "War between Albrecht and Dietrich.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1191,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Weissenfels",
+     "aliases": [
+      "Weissenfels"
+     ],
+     "type": "LOCATION",
+     "description": "Dietrich's only gain from the war with his brother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1195,
+       "end_year": 1195
+      }
+     ]
+    },
+    {
+     "name": "Crusade of Henry VI",
+     "aliases": [
+      "Henry VI’s crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade on which Dietrich learned of the emperor's death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1197,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Holy Land",
+     "aliases": [
+      "Holy Land"
+     ],
+     "type": "LOCATION",
+     "description": "Goal of the crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1197,
+       "end_year": 1197
+      }
+     ]
+    },
+    {
+     "name": "Philip of Swabia",
+     "aliases": [
+      "Philip of Swabia",
+      "Philip"
+     ],
+     "type": "PERSON",
+     "description": "King backed at first by Dietrich, murdered in 1208.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1198,
+       "end_year": 1208
+      },
+      {
+       "kind": "death",
+       "start_year": 1208,
+       "end_year": 1208
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto IV",
+     "aliases": [
+      "Otto IV"
+     ],
+     "type": "PERSON",
+     "description": "King joined by Dietrich shortly before Philip's death.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1198,
+       "end_year": 1213
+      }
+     ]
+    },
+    {
+     "name": "Emperor Frederick II",
+     "aliases": [
+      "emperor Frederick II",
+      "Frederick II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who granted the princes their rights and gave Thuringia to Henry the Venerable.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1213,
+       "end_year": 1247
+      }
+     ]
+    },
+    {
+     "name": "Chemnitz",
+     "aliases": [
+      "Chemnitz"
+     ],
+     "type": "LOCATION",
+     "description": "City built out by Dietrich.",
+     "dates": []
+    },
+    {
+     "name": "Revolt of Leipzig",
+     "aliases": [
+      "in 1217 Dietrich prevailed"
+     ],
+     "type": "EVENT",
+     "description": "Struggle of the citizens for the status of a free imperial city.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1217,
+       "end_year": 1217
+      }
+     ]
+    },
+    {
+     "name": "Henry the Venerable",
+     "aliases": [
+      "Henry the Venerable",
+      "Henry nicknamed the Venerable"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen for 67 years who gained Thuringia and became the most powerful secular lord north of the Alps.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1215,
+       "end_year": 1215
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1221,
+       "end_year": 1288
+      },
+      {
+       "kind": "death",
+       "start_year": 1288,
+       "end_year": 1288
+      }
+     ]
+    },
+    {
+     "name": "Statute in favour of the princes",
+     "aliases": [
+      "privilege in favour of the princes"
+     ],
+     "type": "ARTIFACT",
+     "description": "Privilege that gave the regalia to the imperial princes.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1231,
+       "end_year": 1232
+      }
+     ]
+    },
+    {
+     "name": "St. Elisabeth of Thuringia",
+     "aliases": [
+      "Saint Elisabeth of Thuringia"
+     ],
+     "type": "PERSON",
+     "description": "Saint of the landgraves' family.",
+     "dates": []
+    },
+    {
+     "name": "Heinrich Raspe",
+     "aliases": [
+      "Heinrich Raspe",
+      "Raspe"
+     ],
+     "type": "PERSON",
+     "description": "Last landgrave of Thuringia and anti-king of the papal party.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1247,
+       "end_year": 1247
+      }
+     ]
+    },
+    {
+     "name": "War of the Thuringian Succession",
+     "aliases": [
+      "war of succession"
+     ],
+     "type": "EVENT",
+     "description": "War over Thuringia that ended in 1249 and 1264.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1247,
+       "end_year": 1264
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Weissenfels",
+     "aliases": [
+      "treaty of Weissenfels"
+     ],
+     "type": "EVENT",
+     "description": "Treaty that split Thuringia between Hesse and the Wettins.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Counts of Hesse",
+     "aliases": [
+      "counts of Hesse"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Winners of the part of Thuringia west of the Werra.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1249,
+       "end_year": 1249
+      }
+     ]
+    },
+    {
+     "name": "Tournament of Henry the Venerable",
+     "aliases": [
+      "eight-day-long tournament"
+     ],
+     "type": "EVENT",
+     "description": "Tournament with a silver tree as first prize.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1264,
+       "end_year": 1264
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Degenerate",
+     "aliases": [
+      "Albrecht the Degenerate",
+      "der Entartete"
+     ],
+     "type": "PERSON",
+     "description": "Elder son of Henry the Venerable who fought his whole family and sold its lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Dietrich, son of Henry the Venerable",
+     "aliases": [
+      "their uncle Dietrich"
+     ],
+     "type": "PERSON",
+     "description": "Brother and enemy of Albrecht the Degenerate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1268,
+       "end_year": 1268
+      }
+     ]
+    },
+    {
+     "name": "Wettin family war",
+     "aliases": [
+      "open war",
+      "total war"
+     ],
+     "type": "EVENT",
+     "description": "War between Albrecht the Degenerate and the rest of his family.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1268,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Hohenstaufen",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of Frederick II who left her husband Albrecht the Degenerate.",
+     "dates": []
+    },
+    {
+     "name": "Isabella of England",
+     "aliases": [
+      "Isabella of England"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Frederick II and mother of Margaret.",
+     "dates": []
+    },
+    {
+     "name": "Kunigunde von Eisenberg",
+     "aliases": [
+      "Kunigunde von Eisenberg"
+     ],
+     "type": "PERSON",
+     "description": "Lady for whom Albrecht the Degenerate fell.",
+     "dates": []
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "type": "LOCATION",
+     "description": "City where Margaret died.",
+     "dates": []
+    },
+    {
+     "name": "Frederick the Bitten",
+     "aliases": [
+      "Frederick the Bitten",
+      "Friedrich der Gebissene",
+      "Friedrich the Bitten"
+     ],
+     "type": "PERSON",
+     "description": "Son of Albrecht the Degenerate who won back all Wettin lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1290,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Diezmann",
+     "aliases": [
+      "Diezmann"
+     ],
+     "type": "PERSON",
+     "description": "Brother and ally of Frederick the Bitten who died without children.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1290,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of Habsburg",
+     "aliases": [
+      "king Rudolf of Habsburg",
+      "Rudolf von Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "King who took back imperial lands, among them the Pleissenland.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1273,
+       "end_year": 1291
+      },
+      {
+       "kind": "death",
+       "start_year": 1291,
+       "end_year": 1291
+      }
+     ]
+    },
+    {
+     "name": "Ottokar II of Bohemia",
+     "aliases": [
+      "king Ottokar of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "King who lost Austria to Rudolf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1275,
+       "end_year": 1275
+      }
+     ]
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Austria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken by Rudolf of Habsburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1275,
+       "end_year": 1275
+      }
+     ]
+    },
+    {
+     "name": "Pleissenland",
+     "aliases": [
+      "Pleissenland"
+     ],
+     "type": "LOCATION",
+     "description": "Territory between Meissen and Thuringia acquired by Barbarossa.",
+     "dates": []
+    },
+    {
+     "name": "Adolf of Nassau",
+     "aliases": [
+      "Adolf of Nassau",
+      "king Adolf of Nassau",
+      "King Adolf"
+     ],
+     "type": "PERSON",
+     "description": "King who bought Meissen and Thuringia and had them laid waste.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1294,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Sale of Meissen and Thuringia",
+     "aliases": [
+      "sells the Margraviate of Meissen"
+     ],
+     "type": "EVENT",
+     "description": "Sale of the lands to the king for 12,000 marks of silver.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1291,
+       "end_year": 1294
+      }
+     ]
+    },
+    {
+     "name": "Royal invasion of Meissen",
+     "aliases": [
+      "royal troops enter the margraviate"
+     ],
+     "type": "EVENT",
+     "description": "Campaigns of 1294 and 1295 that devastated the land.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1294,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Battle of Göllheim",
+     "aliases": [
+      "battle of Göllheim"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which king Adolf fell to Albrecht of Habsburg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1298,
+       "end_year": 1298
+      }
+     ]
+    },
+    {
+     "name": "Albrecht I of Habsburg",
+     "aliases": [
+      "Albrecht of Habsburg",
+      "King Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "King who tried to take Meissen and was murdered by his nephew.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1298,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Eisenach",
+     "aliases": [
+      "Eisenach"
+     ],
+     "type": "LOCATION",
+     "description": "City that besieged Albrecht the Degenerate in the Wartburg.",
+     "dates": []
+    },
+    {
+     "name": "Siege of the Wartburg",
+     "aliases": [
+      "They besiege him in the Wartburg"
+     ],
+     "type": "EVENT",
+     "description": "Siege broken by Frederick the Bitten.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Lucka",
+     "aliases": [
+      "join battle at Lucka"
+     ],
+     "type": "EVENT",
+     "description": "Victory of Frederick and Diezmann over the royal army on 31 May 1307.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "Frederick of Nürnberg",
+     "aliases": [
+      "Count Frederick of Nürnberg"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the royal army, captured at Lucka.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1307,
+       "end_year": 1307
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenzollern",
+     "aliases": [
+      "House of Hohenzollern"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of the counts of Nürnberg.",
+     "dates": []
+    },
+    {
+     "name": "Erfurt",
+     "aliases": [
+      "Erfurt"
+     ],
+     "type": "LOCATION",
+     "description": "City where Albrecht the Degenerate died.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Henry VII",
+     "aliases": [
+      "Henry VII"
+     ],
+     "type": "PERSON",
+     "description": "King and emperor who recognised Frederick the Bitten as sole heir.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Fürstenzug",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Dresden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "If you ever come to Dresden"
+    },
+    {
+     "source": "Fürstenzug",
+     "predicate": "depicted",
+     "category": "creation",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "It was made to celebrate 800 years of the House of Wettin"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "gave to Albrecht",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 4,
+     "evidence": "the future emperor Lothar III enfeoffed him with the Mark of Lusatia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "appointed as margrave of Meissen",
+     "category": "rule_and_office",
+     "target": "Konrad of Wettin",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 5,
+     "evidence": "Lothar also enfeoffed Konrad, count of Wettin with the Mark of Meissen"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 5,
+     "evidence": "Lothar also enfeoffed Konrad, count of Wettin with the Mark of Meissen"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "is generally seen as the founder of the dynasty"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Konrad was not the first margrave of Meissen from the Wettiner family"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Henry I of Eilenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "That was Henry of Eilenburg, Konrad’s cousin"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Struggle for Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "a brief conflict with Wiprecht of Groitzsch in the first two years after his appointment"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "The margraviate of Lusatia went to Konrad without him having to do anything special"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Bautzen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "He bought the county of Bautzen east of Dresden"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Rochlitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "he was granted the county of Rochlitz"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "promoted",
+     "category": "creation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Konrad dramatically accelerated this process"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "promoted",
+     "category": "creation",
+     "target": "German eastward settlement",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 9,
+     "evidence": "Wiprecht of Groitzsch had invited settlers from Franconia as early as 1104"
+    },
+    {
+     "source": "Franconia",
+     "predicate": "sent settlers in",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 9,
+     "evidence": "Wiprecht of Groitzsch had invited settlers from Franconia as early as 1104"
+    },
+    {
+     "source": "Henry I the Fowler",
+     "predicate": "turned into a German town",
+     "category": "creation",
+     "target": "Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "was transformed from a Slavic settlement into a German town by King Henry the Fowler"
+    },
+    {
+     "source": "Boleslaw III of Poland",
+     "predicate": "unified",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1107,
+     "end_year": 1107,
+     "paragraph": 16,
+     "evidence": "Boleslav III Wrymouth had managed to unify the kingdom in 1107"
+    },
+    {
+     "source": "Boleslaw III of Poland",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Division of Poland (1138)",
+     "start_year": 1138,
+     "end_year": 1138,
+     "paragraph": 16,
+     "evidence": "he was forced by internal politics to split his kingdom amongst his five sons"
+    },
+    {
+     "source": "Division of Poland (1138)",
+     "predicate": "broke up",
+     "category": "rule_and_office",
+     "target": "Duchy of Poland",
+     "start_year": 1138,
+     "end_year": 1138,
+     "paragraph": 16,
+     "evidence": "This division lasted until 1320"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto the Rich of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "In 1162 Konrad’s eldest son Otto gave a large tract of land"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "gave land to",
+     "category": "church",
+     "target": "Altzelle Abbey",
+     "start_year": 1162,
+     "end_year": 1162,
+     "paragraph": 19,
+     "evidence": "to the monastery of Altzelle"
+    },
+    {
+     "source": "Altzelle Abbey",
+     "predicate": "was the house monastery of",
+     "category": "church",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "This was to become the house monastery for the House of Wettin"
+    },
+    {
+     "source": "Altzelle Abbey",
+     "predicate": "promoted",
+     "category": "creation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "The Cistercians began developing the land, cutting down the trees, inviting colonists"
+    },
+    {
+     "source": "Thietmar of Merseburg",
+     "predicate": "described the forest of",
+     "category": "other",
+     "target": "Altzelle Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "a forest that Thietmar of Merseburg had called Mircwidu"
+    },
+    {
+     "source": "Christian, locator of Christiansdorf",
+     "predicate": "gave his name to",
+     "category": "creation",
+     "target": "Freiberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "one of these new villages called Christiansdorf, after a locator called Christian"
+    },
+    {
+     "source": "Discovery of silver at Freiberg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Freiberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "there is a huge deposit of silver under this hill"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "took back land from",
+     "category": "conflict",
+     "target": "Altzelle Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he takes the land back from the monks of Altzelle"
+    },
+    {
+     "source": "Goslar",
+     "predicate": "sent miners to",
+     "category": "other",
+     "target": "Freiberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "who have expertise in mining silver, the miners of Goslar"
+    },
+    {
+     "source": "Emperor Henry III",
+     "predicate": "built a palace in",
+     "category": "creation",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Goslar was a massively important location and Henry III built his great palace there"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "minted",
+     "category": "creation",
+     "target": "Augustalis",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Frederick II minted his Augustales more as a demonstration of his power"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "grew rich through",
+     "category": "other",
+     "target": "Discovery of silver at Freiberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "No wonder he is called Otto the Rich"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "declared",
+     "category": "rule_and_office",
+     "target": "Free right of mining",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Otto declares the right to mine a “free right”"
+    },
+    {
+     "source": "Free right of mining",
+     "predicate": "applied in",
+     "category": "rule_and_office",
+     "target": "Freiberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "This precipitates a mining boom, first around Freiberg"
+    },
+    {
+     "source": "Frederick the Wise",
+     "predicate": "hosted",
+     "category": "alliance_and_politics",
+     "target": "Martin Luther",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the stay of Martin Luther on the Wartburg as guest of the Elector Frederick the Wise"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "stayed at",
+     "category": "place",
+     "target": "Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the stay of Martin Luther on the Wartburg"
+    },
+    {
+     "source": "Joachimsthal",
+     "predicate": "lay in",
+     "category": "place",
+     "target": "Ore Mountains",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "On the Bohemian side one place became famous for the silver coins minted there"
+    },
+    {
+     "source": "Thaler",
+     "predicate": "took its name from",
+     "category": "creation",
+     "target": "Joachimsthal",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "This coin was called the Joachimsthaler"
+    },
+    {
+     "source": "Thaler",
+     "predicate": "gave its name to",
+     "category": "creation",
+     "target": "Dollar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "The Spaniards pronounced it dollar"
+    },
+    {
+     "source": "Alexander Hamilton",
+     "predicate": "made the money of account",
+     "category": "rule_and_office",
+     "target": "Dollar",
+     "start_year": 1792,
+     "end_year": 1792,
+     "paragraph": 27,
+     "evidence": "should be expressed in dollars or fragments thereof"
+    },
+    {
+     "source": "Ore Mountains",
+     "predicate": "bordered",
+     "category": "place",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "stretched along the border between Saxony and Bohemia"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht the Proud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Otto the Rich’s two sons, Albrecht called the Proud and Dietrich called the Pressured"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Dietrich the Pressured",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Otto the Rich’s two sons, Albrecht called the Proud and Dietrich called the Pressured"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Hedwig of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Hedwig somehow convinced her husband to promise the succession"
+    },
+    {
+     "source": "Hedwig of Meissen",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Dietrich the Pressured",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Dietrich was his mother’s favourite"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": 1190,
+     "paragraph": 23,
+     "evidence": "Otto, margrave of Meissen just got himself one"
+    },
+    {
+     "source": "Albrecht the Proud",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Capture of Otto the Rich",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 31,
+     "evidence": "apprehended his father and threw him in jail"
+    },
+    {
+     "source": "Otto the Rich of Meissen",
+     "predicate": "was the victim of",
+     "category": "conflict",
+     "target": "Capture of Otto the Rich",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 31,
+     "evidence": "apprehended his father and threw him in jail"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "intervened in",
+     "category": "rule_and_office",
+     "target": "Capture of Otto the Rich",
+     "start_year": 1188,
+     "end_year": 1188,
+     "paragraph": 31,
+     "evidence": "so the emperor Frederick Barbarossa intervened. Albrecht had to release his father"
+    },
+    {
+     "source": "Albrecht the Proud",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1190,
+     "end_year": 1195,
+     "paragraph": 31,
+     "evidence": "Albrecht the Proud immediately took over as margrave"
+    },
+    {
+     "source": "Albrecht the Proud",
+     "predicate": "fought in Sicily for",
+     "category": "participation",
+     "target": "Emperor Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Henry VI invites Albrecht to come along to fight for his crown of Sicily"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Meissen brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "the younger brother Dietrich stages a coup"
+    },
+    {
+     "source": "Albrecht the Proud",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Meissen brothers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Albrecht returns and the two sides fight for 4 years"
+    },
+    {
+     "source": "Hermann I of Thuringia",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Dietrich the Pressured",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "together with his father-in-law, the landgrave Hermann of Thuringia"
+    },
+    {
+     "source": "Hermann I of Thuringia",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Dietrich the Pressured",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "together with his father-in-law, the landgrave Hermann of Thuringia"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Weissenfels",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "at the end of which Dietrich gained just Weissenfels"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "withdrew the fief of",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1195,
+     "end_year": 1195,
+     "paragraph": 34,
+     "evidence": "The emperor Henry VI cancels the enfeoffment and takes the mark of Meissen for himself"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Crusade of Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Dietrich is one of the few participants in this crusade who make it to the Holy Land"
+    },
+    {
+     "source": "Crusade of Henry VI",
+     "predicate": "headed for",
+     "category": "place",
+     "target": "Holy Land",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Dietrich is one of the few participants in this crusade who make it to the Holy Land"
+    },
+    {
+     "source": "Emperor Henry VI",
+     "predicate": "called for",
+     "category": "participation",
+     "target": "Crusade of Henry VI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "signed up for Henry VI’s crusade"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1198,
+     "end_year": 1221,
+     "paragraph": 36,
+     "evidence": "regains physical possession of his margraviate"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Philip of Swabia",
+     "start_year": 1198,
+     "end_year": 1198,
+     "paragraph": 36,
+     "evidence": "In 1198 he sides with Philip of Swabia in the civil war"
+    },
+    {
+     "source": "Philip of Swabia",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the constant back-and-forth in the war between Philip and Otto IV"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "boldly shifts to Otto IV, a move that pays out handsomely"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Frederick II",
+     "start_year": 1213,
+     "end_year": 1213,
+     "paragraph": 37,
+     "evidence": "Another 180-degree turn was needed when emperor Frederick II comes up to Germany in 1213"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Dresden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "create new ones, the most important of which was Dresden"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "expanded",
+     "category": "creation",
+     "target": "Leipzig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "build out the existing cities like Leipzig and Chemnitz"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "expanded",
+     "category": "creation",
+     "target": "Chemnitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "build out the existing cities like Leipzig and Chemnitz"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Revolt of Leipzig",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 39,
+     "evidence": "but in 1217 Dietrich prevailed"
+    },
+    {
+     "source": "Revolt of Leipzig",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Leipzig",
+     "start_year": 1217,
+     "end_year": 1217,
+     "paragraph": 39,
+     "evidence": "So Leipzig, one of the largest German cities"
+    },
+    {
+     "source": "Leipzig",
+     "predicate": "may have ordered the poisoning of",
+     "category": "conflict",
+     "target": "Dietrich the Pressured",
+     "start_year": 1221,
+     "end_year": 1221,
+     "paragraph": 40,
+     "evidence": "who in turn may have been bribed to do so by the citizens of Leipzig"
+    },
+    {
+     "source": "Dietrich the Pressured",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "Dietrich’s son, Henry nicknamed the Venerable"
+    },
+    {
+     "source": "Henry the Venerable",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1221,
+     "end_year": 1288,
+     "paragraph": 41,
+     "evidence": "ruled at least nominally for 67 years"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "issued",
+     "category": "rule_and_office",
+     "target": "Statute in favour of the princes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the privilege in favour of the princes that emperor Frederick II signed in 1231/32"
+    },
+    {
+     "source": "Hermann I of Thuringia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Henry the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Henry’s mother was a daughter of the Landgrave of Thuringia"
+    },
+    {
+     "source": "Landgraves of Thuringia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": 1247,
+     "paragraph": 44,
+     "evidence": "With that the male line of the landgraves had died out"
+    },
+    {
+     "source": "Landgraves of Thuringia",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Their castle of Wartburg became the centre of Minnesang culture"
+    },
+    {
+     "source": "St. Elisabeth of Thuringia",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Landgraves of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "a most venerable saint in their midst, Saint Elisabeth of Thuringia"
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "was the last of",
+     "category": "membership",
+     "target": "Landgraves of Thuringia",
+     "start_year": 1247,
+     "end_year": 1247,
+     "paragraph": 44,
+     "evidence": "The luck of the landgraves ran out with Heinrich Raspe"
+    },
+    {
+     "source": "Heinrich Raspe",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Emperor Frederick II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "They made him anti-king and he began a war against Frederick II’s supporters"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "gave Thuringia to",
+     "category": "rule_and_office",
+     "target": "Henry the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "gave the whole of the landgraviate to his faithful servant, Henry the Venerable"
+    },
+    {
+     "source": "Henry the Venerable",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Thuringian Succession",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "That did not go down well with other claimants and a war of succession broke out"
+    },
+    {
+     "source": "War of the Thuringian Succession",
+     "predicate": "was fought over",
+     "category": "conflict",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "One conflict ended in 1249 with the treaty of Weissenfels whereby the landgraviate was split"
+    },
+    {
+     "source": "Treaty of Weissenfels",
+     "predicate": "ended one part of",
+     "category": "alliance_and_politics",
+     "target": "War of the Thuringian Succession",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 45,
+     "evidence": "One conflict ended in 1249 with the treaty of Weissenfels"
+    },
+    {
+     "source": "Counts of Hesse",
+     "predicate": "gained land through",
+     "category": "participation",
+     "target": "Treaty of Weissenfels",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 45,
+     "evidence": "the part west of the Werra river came to the counts of Hesse"
+    },
+    {
+     "source": "House of Wettin",
+     "predicate": "gained land through",
+     "category": "participation",
+     "target": "Treaty of Weissenfels",
+     "start_year": 1249,
+     "end_year": 1249,
+     "paragraph": 45,
+     "evidence": "the remainder came to the House of Wettin"
+    },
+    {
+     "source": "Henry the Venerable",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Tournament of Henry the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Henry the Venerable organised an eight-day-long tournament"
+    },
+    {
+     "source": "Henry the Venerable",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht the Degenerate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "These two, again called Albrecht and Dietrich each got a piece"
+    },
+    {
+     "source": "Henry the Venerable",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Dietrich, son of Henry the Venerable",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "These two, again called Albrecht and Dietrich each got a piece"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wettin family war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The two brothers instantly began fighting each other and in 1268 it became open war"
+    },
+    {
+     "source": "Dietrich, son of Henry the Venerable",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wettin family war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "The two brothers instantly began fighting each other and in 1268 it became open war"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "attacked",
+     "category": "conflict",
+     "target": "Henry the Venerable",
+     "start_year": 1270,
+     "end_year": 1270,
+     "paragraph": 46,
+     "evidence": "turned on his venerable father"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Albrecht had been married to Margaret, the legitimate daughter of emperor Frederick II"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Margaret of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Margaret, the legitimate daughter of emperor Frederick II and his wife Isabella of England"
+    },
+    {
+     "source": "Isabella of England",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Margaret of Hohenstaufen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Margaret, the legitimate daughter of emperor Frederick II and his wife Isabella of England"
+    },
+    {
+     "source": "Emperor Frederick II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Isabella of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "emperor Frederick II and his wife Isabella of England"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "fell in love with",
+     "category": "family",
+     "target": "Kunigunde von Eisenberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Albrecht fell for lady Kunigunde von Eisenberg"
+    },
+    {
+     "source": "Margaret of Hohenstaufen",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "She did leave Albrecht and went to Frankfurt where she died shortly afterwards"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "The two younger ones were Frederick and Diezmann"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Diezmann",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "The two younger ones were Frederick and Diezmann"
+    },
+    {
+     "source": "Margaret of Hohenstaufen",
+     "predicate": "was said to have bitten",
+     "category": "family",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "There is the story that Margaret when saying goodbye to her sons bit Frederick in the cheek"
+    },
+    {
+     "source": "Frederick the Bitten",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wettin family war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the two younger sons also ran off, joining their uncle Dietrich"
+    },
+    {
+     "source": "Diezmann",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Wettin family war",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the two younger sons also ran off, joining their uncle Dietrich"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "took from king Ottokar",
+     "category": "conflict",
+     "target": "Austria",
+     "start_year": 1275,
+     "end_year": 1275,
+     "paragraph": 53,
+     "evidence": "he had taken Austria from king Ottokar of Bohemia"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Ottokar II of Bohemia",
+     "start_year": 1275,
+     "end_year": 1275,
+     "paragraph": 53,
+     "evidence": "he had taken Austria from king Ottokar of Bohemia"
+    },
+    {
+     "source": "Frederick Barbarossa",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "had been acquired for the crown by Frederick Barbarossa"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "took back",
+     "category": "rule_and_office",
+     "target": "Pleissenland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "That was reverted to the crown after a payment of 10,000 marks of silver"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Rudolf of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "another impecunious count with grand ambitions, Adolf of Nassau has a go"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Sale of Meissen and Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "for a mere 12,000 mark of Silver to king Adolf of Nassau"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "was the buyer in",
+     "category": "participation",
+     "target": "Sale of Meissen and Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "for a mere 12,000 mark of Silver to king Adolf of Nassau"
+    },
+    {
+     "source": "Sale of Meissen and Thuringia",
+     "predicate": "concerned",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Albrecht is now completely broke and sells the Margraviate of Meissen"
+    },
+    {
+     "source": "Sale of Meissen and Thuringia",
+     "predicate": "concerned",
+     "category": "rule_and_office",
+     "target": "Landgraviate of Thuringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "sells the Margraviate of Meissen, the landgraviate of Thuringia and the Pleissenland"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Royal invasion of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "In 1294 royal troops enter the margraviate"
+    },
+    {
+     "source": "Royal invasion of Meissen",
+     "predicate": "laid waste",
+     "category": "conflict",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "burn what is left of the once flourishing land to the ground"
+    },
+    {
+     "source": "Frederick the Bitten",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Royal invasion of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Frederick the Bitten resumes the fight in 1297"
+    },
+    {
+     "source": "Diezmann",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Royal invasion of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 57,
+     "evidence": "Friedrich and Diezmann refuse to hand over any of these lands"
+    },
+    {
+     "source": "Adolf of Nassau",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Göllheim",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 58,
+     "evidence": "King Adolf’s reign ends ignominiously at the battle of Göllheim"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Göllheim",
+     "start_year": 1298,
+     "end_year": 1298,
+     "paragraph": 58,
+     "evidence": "the anti-king, Albrecht of Habsburg beats his troops and takes over"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "reinstated in Meissen",
+     "category": "rule_and_office",
+     "target": "Albrecht the Degenerate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "He reinstalls Albrecht the Degenerate in Meissen"
+    },
+    {
+     "source": "Rudolf of Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht I of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "King Albrecht does, however, like the policies of his father"
+    },
+    {
+     "source": "Eisenach",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Siege of the Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "For Eisenach that was at the time Albrecht the Degenerate"
+    },
+    {
+     "source": "Siege of the Wartburg",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "They besiege him in the Wartburg"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "was besieged in",
+     "category": "participation",
+     "target": "Siege of the Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "They besiege him in the Wartburg"
+    },
+    {
+     "source": "Frederick the Bitten",
+     "predicate": "broke",
+     "category": "participation",
+     "target": "Siege of the Wartburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "where none other than his son Frederick relieves him"
+    },
+    {
+     "source": "Frederick the Bitten",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Lucka",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 63,
+     "evidence": "The result was a comprehensive defeat of the royalists"
+    },
+    {
+     "source": "Diezmann",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Lucka",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 62,
+     "evidence": "the army of Frederick and Diezmann comprised armed peasants"
+    },
+    {
+     "source": "Albrecht I of Habsburg",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Lucka",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 63,
+     "evidence": "The result was a comprehensive defeat of the royalists"
+    },
+    {
+     "source": "Frederick of Nürnberg",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Battle of Lucka",
+     "start_year": 1307,
+     "end_year": 1307,
+     "paragraph": 63,
+     "evidence": "Count Frederick of Nürnberg was captured"
+    },
+    {
+     "source": "Frederick of Nürnberg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Count Frederick of Nürnberg from the House of Hohenzollern"
+    },
+    {
+     "source": "Albrecht the Degenerate",
+     "predicate": "retired to",
+     "category": "place",
+     "target": "Erfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "retired to Erfurt where he died in relative obscurity"
+    },
+    {
+     "source": "Emperor Henry VII",
+     "predicate": "recognised as heir",
+     "category": "rule_and_office",
+     "target": "Frederick the Bitten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "recognised Frederick as the sole ruler and heir to the lands of the House of Wettin"
+    },
+    {
+     "source": "Frederick the Bitten",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "That left Frederick the Bitten in control of the extensive territories"
+    }
+   ]
+  }
+ ]
+}

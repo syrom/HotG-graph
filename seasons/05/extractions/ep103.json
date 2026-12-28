@@ -1,0 +1,2402 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 103,
+ "title": "Episode 103 – All the Duke's Men",
+ "url": "https://historyofthegermans.com/2023/05/episode-103-all-the-dukes-men/",
+ "published": "2023-05-04",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg",
+      "Lothar von Supplinburg",
+      "Lothar III",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Count from the Harz who became duke of Saxony in 1106, king in 1125 and emperor in 1133, and restored ducal power in Saxony.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1075,
+       "end_year": 1075
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 1106,
+       "end_year": 1125
+      },
+      {
+       "kind": "activity",
+       "start_year": 1088,
+       "end_year": 1133
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony",
+      "the duchy"
+     ],
+     "type": "LOCATION",
+     "description": "Stem duchy that Lothar turned from a free-for-all into a centrally ruled land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry IV",
+     "aliases": [
+      "Henry IV",
+      "emperor Henry IV"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who never again set foot in Saxony and was deposed by his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Ekbert II of Meissen",
+     "aliases": [
+      "Ekbert II",
+      "Ekbert"
+     ],
+     "type": "PERSON",
+     "description": "Margrave whose death ended the Saxon wars.",
+     "dates": []
+    },
+    {
+     "name": "Pope Gregory VII",
+     "aliases": [
+      "pope Gregory VII"
+     ],
+     "type": "PERSON",
+     "description": "Pope with whom the Saxons aligned themselves.",
+     "dates": []
+    },
+    {
+     "name": "Rudolf of Rheinfelden",
+     "aliases": [
+      "Rudolf von Rheinfelden"
+     ],
+     "type": "PERSON",
+     "description": "Anti-king supported by the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Harzburg",
+     "aliases": [
+      "Harzburg"
+     ],
+     "type": "LOCATION",
+     "description": "Symbol of royal encroachment in Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Only place in the Harz that remained imperial.",
+     "dates": []
+    },
+    {
+     "name": "Hartwig of Magdeburg",
+     "aliases": [
+      "Hartwig of Magdeburg",
+      "Hartwig"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who served as a buffer between the emperor and the magnates.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Fat",
+     "aliases": [
+      "Henry the Fat"
+     ],
+     "type": "PERSON",
+     "description": "Count of Frisia and largest magnate in Saxony, buffer between the emperor and the magnates.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Northeim",
+     "aliases": [
+      "Otto von Northeim",
+      "Otto of Northeim"
+     ],
+     "type": "PERSON",
+     "description": "Hero of the first decade of the Saxon wars.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billungs",
+      "Billung dynasty"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal family that never rose to be proper stem dukes and died out in 1106.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Billung dynasty who ruled on behalf of Otto the Great.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor on whose behalf Hermann Billung ruled Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Magnus of Saxony",
+     "aliases": [
+      "Magnus Billung",
+      "Duke Magnus",
+      "Magnus",
+      "Magnus of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Last Billung duke of Saxony, captured again and again.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishop of Hamburg-Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric in a perennial feud with duke Magnus.",
+     "dates": []
+    },
+    {
+     "name": "Wulfhild Billung",
+     "aliases": [
+      "Wulfhild"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of duke Magnus and wife of Henry the Black.",
+     "dates": []
+    },
+    {
+     "name": "Eilika Billung",
+     "aliases": [
+      "Eilika",
+      "Eilika Billung"
+     ],
+     "type": "PERSON",
+     "description": "Formidable daughter of duke Magnus and wife of Otto of Ballenstedt.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Black",
+     "aliases": [
+      "Henry the Black"
+     ],
+     "type": "PERSON",
+     "description": "Welf, later duke of Bavaria, who tilted the election of 1125 in Lothar's favour.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf",
+      "Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family with its power base in Swabia, Bavaria and Italy, heir to the Billung, Brunone and Northeim lands.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria",
+      "duchy of Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by the Welf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Welf V of Bavaria",
+     "aliases": [
+      "Welf V"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and brother of Henry the Black.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "St. Olaf of Norway",
+     "aliases": [
+      "saint-king Olaf II of Norway"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of Eilika Billung.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Ballenstedt",
+     "aliases": [
+      "Otto von Ballenstedt",
+      "Otto of Ballenstedt",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Count who was duke of Saxony for a brief time in 1112.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanier",
+      "Ballenstedts"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of the counts of Ballenstedt, named after Aschersleben, who ruled Anhalt until 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Aschersleben",
+     "aliases": [
+      "Aschersleben"
+     ],
+     "type": "LOCATION",
+     "description": "Possession that gave the Ascanians their name.",
+     "dates": []
+    },
+    {
+     "name": "Uta of Naumburg",
+     "aliases": [
+      "Uta"
+     ],
+     "type": "PERSON",
+     "description": "Most famous of the Ballenstedts.",
+     "dates": []
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "Wettin",
+      "Wettins"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Princely dynasty that held Meissen.",
+     "dates": []
+    },
+    {
+     "name": "House of Schauenburg",
+     "aliases": [
+      "Schauenburgs",
+      "counts of Holstein"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Westphalian family who became counts of Holstein and founders of cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Eilenburg",
+     "aliases": [
+      "Henry of Eilenburg"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of Meissen and Lusatia, killed fighting Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1089,
+       "end_year": 1103
+      },
+      {
+       "kind": "death",
+       "start_year": 1103,
+       "end_year": 1103
+      }
+     ]
+    },
+    {
+     "name": "March of Meissen",
+     "aliases": [
+      "Margraviate of Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "March disputed between Wiprecht of Groitzsch and Konrad of Wettin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1089,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "March of Lusatia",
+     "aliases": [
+      "Lusatia"
+     ],
+     "type": "LOCATION",
+     "description": "March given to Albrecht the Bear by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1103,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Northern March",
+     "aliases": [
+      "Northern March"
+     ],
+     "type": "LOCATION",
+     "description": "March held by the counts of Stade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Counts of Stade",
+     "aliases": [
+      "counts of Stade",
+      "Udones"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ancient family that held Stade and the Northern March.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1135
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Henry V",
+      "emperor Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who made Lothar duke, deposed and restored him and was beaten at Welfesholz.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Counts of Walbek",
+     "aliases": [
+      "counts of Walbek"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Relatives of Lothar's family.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Querfurt",
+     "aliases": [
+      "counts of Querfurt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Relatives of Lothar's family.",
+     "dates": []
+    },
+    {
+     "name": "Gebhard of Supplinburg",
+     "aliases": [
+      "Lothar’s father",
+      "his father"
+     ],
+     "type": "PERSON",
+     "description": "Father of Lothar, a Saxon count killed in the battle of 1075.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Gertrud of Formbach",
+     "aliases": [
+      "Gertrud, the daughter of the Bavarian counts of Formbach"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Lothar, abducted by her first husband and then wife of the duke of Lotharingia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Unstrut",
+     "aliases": [
+      "battle of Langensalza"
+     ],
+     "type": "EVENT",
+     "description": "Battle of 1075 in which Lothar's father died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Theoderic the Valiant",
+     "aliases": [
+      "Theoderic the Valiant",
+      "duke of Lothringia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lotharingia who married Lothar's mother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1075,
+       "end_year": 1075
+      }
+     ]
+    },
+    {
+     "name": "Lotharingia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Theoderic with its court in Namur.",
+     "dates": []
+    },
+    {
+     "name": "Richenza of Northeim",
+     "aliases": [
+      "Richenza"
+     ],
+     "type": "PERSON",
+     "description": "Richest heiress of the country, wife of Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1104,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Gertrude of Brunswick",
+     "aliases": [
+      "Gertrud, the heiress to the fortune of Ekbert II"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Ekbert II and mother of Richenza.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [
+      "county of Brunswick",
+      "Braunschweig"
+     ],
+     "type": "LOCATION",
+     "description": "County that came to Richenza in 1117.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1117,
+       "end_year": 1117
+      }
+     ]
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [
+      "Lüneburg"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of the old Billung possessions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "March of the Billungs",
+     "aliases": [
+      "march of the Billungs"
+     ],
+     "type": "LOCATION",
+     "description": "March that came to Lothar with the duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Wiprecht of Groitzsch",
+     "aliases": [
+      "Wiprecht of Groitzsch",
+      "Wiprecht"
+     ],
+     "type": "PERSON",
+     "description": "Warrior of Slavic descent who built up a large territory, invited colonists and lost Meissen to Konrad of Wettin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1124
+      },
+      {
+       "kind": "death",
+       "start_year": 1124,
+       "end_year": 1124
+      }
+     ]
+    },
+    {
+     "name": "Groitzsch Castle",
+     "aliases": [
+      "castle of Groitzsch",
+      "Groitzsch"
+     ],
+     "type": "LOCATION",
+     "description": "Castle south of Leipzig, seat of Wiprecht.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of Wiprecht.",
+     "dates": []
+    },
+    {
+     "name": "Vratislav of Bohemia",
+     "aliases": [
+      "duke Vratislav of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bohemia, friend and father-in-law of Wiprecht.",
+     "dates": []
+    },
+    {
+     "name": "Conquest of Rome (1084)",
+     "aliases": [
+      "walls of Rome in 1084"
+     ],
+     "type": "EVENT",
+     "description": "Attack in which Wiprecht was said to be second over the walls.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City taken in 1084.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1084,
+       "end_year": 1084
+      }
+     ]
+    },
+    {
+     "name": "Judith of Bohemia",
+     "aliases": [
+      "Judith"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of the duke of Bohemia and first wife of Wiprecht.",
+     "dates": []
+    },
+    {
+     "name": "Dresden",
+     "aliases": [
+      "Nisani"
+     ],
+     "type": "LOCATION",
+     "description": "County brought to Wiprecht by Judith.",
+     "dates": []
+    },
+    {
+     "name": "Bautzen",
+     "aliases": [
+      "Budisin",
+      "Bautzen"
+     ],
+     "type": "LOCATION",
+     "description": "County brought to Wiprecht by Judith.",
+     "dates": []
+    },
+    {
+     "name": "Zeitz",
+     "aliases": [
+      "Zeitz"
+     ],
+     "type": "LOCATION",
+     "description": "City destroyed by Wiprecht together with its cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Kunigunde of Weimar",
+     "aliases": [
+      "Kunigunde of Weimar",
+      "Kunigunde"
+     ],
+     "type": "PERSON",
+     "description": "Twice widowed second wife of Wiprecht with a claim to the Weimar lands.",
+     "dates": []
+    },
+    {
+     "name": "Santiago de Compostela",
+     "aliases": [
+      "Santiago de Compostela"
+     ],
+     "type": "LOCATION",
+     "description": "Goal of Wiprecht's pilgrimage.",
+     "dates": []
+    },
+    {
+     "name": "Pegau Abbey",
+     "aliases": [
+      "Benedictine abbey in Pegau",
+      "Pegau Monastery"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Benedictine abbey founded by Wiprecht, one of the oldest east of the Elbe.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1091,
+       "end_year": 1091
+      }
+     ]
+    },
+    {
+     "name": "Henry of Groitzsch",
+     "aliases": [
+      "Henry who died 7 years later"
+     ],
+     "type": "PERSON",
+     "description": "Son of Wiprecht who never enforced his claim to the marches.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1124,
+       "end_year": 1131
+      },
+      {
+       "kind": "death",
+       "start_year": 1131,
+       "end_year": 1131
+      }
+     ]
+    },
+    {
+     "name": "Frederick of Stade",
+     "aliases": [
+      "Frederick, Count of Stade",
+      "Frederick of Stade",
+      "Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Son of a shipwrecked English noblewoman, born a serf, who came to rule the county of Stade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1135
+      }
+     ]
+    },
+    {
+     "name": "Stade",
+     "aliases": [
+      "Stade",
+      "county of Stade"
+     ],
+     "type": "LOCATION",
+     "description": "Largest harbour of Germany before Hamburg, a rich county on the Elbe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1135
+      }
+     ]
+    },
+    {
+     "name": "Udo of Stade",
+     "aliases": [
+      "Count Udo of Stade",
+      "Udo"
+     ],
+     "type": "PERSON",
+     "description": "Count of Stade and margrave who trusted Frederick with his county.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Henry of Stade",
+     "aliases": [
+      "young Henry",
+      "little Henry",
+      "son, Henry"
+     ],
+     "type": "PERSON",
+     "description": "Heir of Stade, four years old in 1106.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1102,
+       "end_year": 1102
+      },
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1135
+      }
+     ]
+    },
+    {
+     "name": "Rudolf I of Stade",
+     "aliases": [
+      "Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Uncle and guardian of the young count, in feud with Frederick.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Feud over Stade",
+     "aliases": [
+      "open feud"
+     ],
+     "type": "EVENT",
+     "description": "Feud between Frederick and Rudolf that drew in Henry V and Lothar.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1106,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Deposition of Lothar as duke",
+     "aliases": [
+      "Henry V deposed Lothar as duke of Saxony"
+     ],
+     "type": "EVENT",
+     "description": "Brief loss of the duchy to Otto of Ballenstedt.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Ruth Hildebrand",
+     "aliases": [
+      "Ruth Hildebrand"
+     ],
+     "type": "PERSON",
+     "description": "Author of a book about Lothar as duke of Saxony.",
+     "dates": []
+    },
+    {
+     "name": "Pope Paschalis II",
+     "aliases": [
+      "pope Paschalis II"
+     ],
+     "type": "PERSON",
+     "description": "Pope from whom Henry V forced concessions.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1112
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Mainz",
+     "aliases": [
+      "archbishop Adalbert of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Former friend and later enemy of Henry V.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1112,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Battle of Welfesholz",
+     "aliases": [
+      "Westenholz"
+     ],
+     "type": "EVENT",
+     "description": "Victory of the Saxon rebels over the imperial army on 11 February 1115.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Hoyer von Mansfeld",
+     "aliases": [
+      "Hoyer von Mansfeld"
+     ],
+     "type": "PERSON",
+     "description": "Imperial general killed at Welfesholz.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1115,
+       "end_year": 1115
+      }
+     ]
+    },
+    {
+     "name": "Helmold von Bosau",
+     "aliases": [
+      "Helmold of Bosau"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Adolf I of Holstein",
+     "aliases": [
+      "count Adolf of Schauenburg",
+      "Adolf von Schauenburg"
+     ],
+     "type": "PERSON",
+     "description": "First Schauenburg count of Holstein, appointed by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "Holstein",
+      "county of Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "New county between Kiel, Hamburg and Bremen, partly inhabited by Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Holsten",
+     "aliases": [
+      "Holstens"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon group living in peasant republics.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrite federation"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic federation in part of Holstein.",
+     "dates": []
+    },
+    {
+     "name": "Godfrey of Holstein",
+     "aliases": [
+      "Godfrey"
+     ],
+     "type": "PERSON",
+     "description": "First count of Holstein, killed by Slavic raiders.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Slavic raid on Hamburg (1111)",
+     "aliases": [
+      "band of Slavic raiders"
+     ],
+     "type": "EVENT",
+     "description": "Raid after which count Godfrey was lured into a trap.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "In 1111 a small group of wooden shacks around a church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Konrad of Wettin",
+     "aliases": [
+      "Konrad of Wettin",
+      "Conrad of Wettin",
+      "Conrad von Meissen",
+      "Conrad"
+     ],
+     "type": "PERSON",
+     "description": "Relative of Henry of Eilenburg raised to margrave of Meissen by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1131
+      }
+     ]
+    },
+    {
+     "name": "Struggle for Meissen",
+     "aliases": [
+      "Conrad and Lothar defeated him"
+     ],
+     "type": "EVENT",
+     "description": "War in which Konrad and Lothar beat Wiprecht.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1123,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht",
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto of Ballenstedt, made margrave of Lusatia by Lothar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1123,
+       "end_year": 1123
+      }
+     ]
+    },
+    {
+     "name": "Principality of Anhalt",
+     "aliases": [
+      "state of Anhalt"
+     ],
+     "type": "LOCATION",
+     "description": "Principality ruled by the Ascanians until 1918.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1918,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "Concordat of Worms",
+     "aliases": [
+      "Concordat of Worms"
+     ],
+     "type": "EVENT",
+     "description": "Agreement on the choice of bishops, defied by Lothar.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "bishop of Halberstadt"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose holder was chosen by Lothar against the chapter.",
+     "dates": []
+    },
+    {
+     "name": "Election of Lothar III",
+     "aliases": [
+      "tumultuous election of Lothar III in Mainz"
+     ],
+     "type": "EVENT",
+     "description": "Election in which Henry the Black changed sides.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the election of 1125.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Swabia",
+     "aliases": [
+      "Friedrich of Hohenstaufen"
+     ],
+     "type": "PERSON",
+     "description": "Imperial nephew who lost the election of 1125.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Gertrud of Supplinburg",
+     "aliases": [
+      "Gertrud, the only child of the ageing emperor",
+      "Gertrud"
+     ],
+     "type": "PERSON",
+     "description": "Only child of Lothar and wife of Henry the Proud.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Henry the Proud",
+     "aliases": [
+      "Henry the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Welf who married Lothar's daughter and claimed Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1125,
+       "end_year": 1125
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Tuscany",
+     "aliases": [
+      "Matilda of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Lady whose lands came to Henry the Proud.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Hartwig of Magdeburg",
+     "predicate": "mediated between the Saxons and",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "These two men’s job was to keep the emperor and the magnates apart"
+    },
+    {
+     "source": "Henry the Fat",
+     "predicate": "mediated between the Saxons and",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "These two men’s job was to keep the emperor and the magnates apart"
+    },
+    {
+     "source": "Otto of Northeim",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Fat",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Henry was the eldest son of Otto von Northeim"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "founded",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "The dynasty’s founder, Hermann Billung had ruled the duchy only on behalf of Otto the Great"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "governed Saxony for",
+     "category": "rule_and_office",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Hermann Billung had ruled the duchy only on behalf of Otto the Great"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": 1106,
+     "paragraph": 14,
+     "evidence": "there is a duke of Saxony, Magnus Billung"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "was the last duke of",
+     "category": "membership",
+     "target": "House of Billung",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 17,
+     "evidence": "Duke Magnus died in 1106 without male offspring"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "was in constant conflict with",
+     "category": "conflict",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "focused on his perennial feud with the archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "went over to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "he defected to Henry IV early on in the final struggle"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Wulfhild Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Magnus had left behind two daughters. One, Wulfhild"
+    },
+    {
+     "source": "Magnus of Saxony",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eilika Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "The other daughter of duke Magnus was Eilika"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Wulfhild Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Wulfhild, had married Henry from the House of Welf, nicknamed the Black"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Henry from the House of Welf, nicknamed the Black"
+    },
+    {
+     "source": "Welf V of Bavaria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Henry the Black",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "was held by his brother Welf V"
+    },
+    {
+     "source": "Welf V of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 18,
+     "evidence": "the title of duke of Bavaria and all the rest was held by his brother Welf V"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 18,
+     "evidence": "Henry the Black threw his hat in the ring to become duke of Saxony"
+    },
+    {
+     "source": "St. Olaf of Norway",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Eilika Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 19,
+     "evidence": "she was the great-granddaughter of the axe-wielding saint-king Olaf II of Norway"
+    },
+    {
+     "source": "Otto of Ballenstedt",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eilika Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "the formidable Eilika married Otto von Ballenstedt"
+    },
+    {
+     "source": "Otto of Ballenstedt",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ascania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "his family, soon to be known as the Ascanier"
+    },
+    {
+     "source": "Uta of Naumburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ascania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "The most famous of the Ballenstedts was Uta"
+    },
+    {
+     "source": "Otto of Ballenstedt",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 21,
+     "evidence": "the two sons-in-law of Magnus Billung would very much like to become duke"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1089,
+     "end_year": 1103,
+     "paragraph": 21,
+     "evidence": "who had taken over the Margraviate of Meissen after the death of Ekbert II"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": null,
+     "end_year": 1103,
+     "paragraph": 51,
+     "evidence": "Henry of Eilenburg who was already margrave of Lusatia"
+    },
+    {
+     "source": "Henry I of Eilenburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Henry of Eilenburg, from the family of Wettin"
+    },
+    {
+     "source": "Counts of Stade",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Northern March",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "the counts of Stade who held the Northern March"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "was son and overthrower of",
+     "category": "family",
+     "target": "Emperor Henry IV",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "the hated Henry IV had just been deposed by his son, Henry V"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "appointed as duke",
+     "category": "rule_and_office",
+     "target": "Emperor Lothar III",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 29,
+     "evidence": "in 1106, Henry V selects Lothar von Supplinburg to become duke of Saxony"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 29,
+     "evidence": "Henry V selects Lothar von Supplinburg to become duke of Saxony"
+    },
+    {
+     "source": "Gebhard of Supplinburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Lothar III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Lothar was the son of a rather obscure count in the Harz Mountains"
+    },
+    {
+     "source": "Gertrud of Formbach",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Lothar III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Lothar’s father augmented his possessions by abducting and then marrying Gertrud"
+    },
+    {
+     "source": "Gebhard of Supplinburg",
+     "predicate": "abducted and married",
+     "category": "family",
+     "target": "Gertrud of Formbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "abducting and then marrying Gertrud, the daughter of the Bavarian counts of Formbach"
+    },
+    {
+     "source": "Gebhard of Supplinburg",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle on the Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 25,
+     "evidence": "his father died in the battle of Langensalza on the side of the Saxons"
+    },
+    {
+     "source": "Theoderic the Valiant",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gertrud of Formbach",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 25,
+     "evidence": "his mother married again, this time the duke of Lothringia"
+    },
+    {
+     "source": "Theoderic the Valiant",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle on the Unstrut",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 25,
+     "evidence": "on the side of emperor Henry IV at the same battle"
+    },
+    {
+     "source": "Theoderic the Valiant",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Lotharingia",
+     "start_year": 1075,
+     "end_year": 1075,
+     "paragraph": 25,
+     "evidence": "this time the duke of Lothringia"
+    },
+    {
+     "source": "Gebhard of Supplinburg",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Counts of Walbek",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "related to the counts of Walbek and the counts of Querfurt"
+    },
+    {
+     "source": "Gebhard of Supplinburg",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Counts of Querfurt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "related to the counts of Walbek and the counts of Querfurt"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "supported the rebellion of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1104,
+     "end_year": 1104,
+     "paragraph": 27,
+     "evidence": "When Henry V rebels against his father, Lothar becomes one of his key supporters"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Richenza of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "he had married the richest heiress the country had on offer at the time, Richenza"
+    },
+    {
+     "source": "Henry the Fat",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Richenza of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Richenza is the daughter of Henry the Fat"
+    },
+    {
+     "source": "Gertrude of Brunswick",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Richenza of Northeim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "She is also the daughter of Gertrud, the heiress to the fortune of Ekbert II"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "March of the Billungs",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 29,
+     "evidence": "the old Billung possessions around Lüneburg and the march of the Billungs"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Lüneburg",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 29,
+     "evidence": "the old Billung possessions around Lüneburg and the march of the Billungs"
+    },
+    {
+     "source": "Richenza of Northeim",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Brunswick",
+     "start_year": 1117,
+     "end_year": 1117,
+     "paragraph": 29,
+     "evidence": "In 1117 his mother-in-law died and the county of Brunswick comes to Richenza"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Groitzsch Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "He swapped his father’s possessions for the castle of Groitzsch"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "fled to",
+     "category": "place",
+     "target": "Duchy of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "forcing him into exile in Bohemia"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "advised",
+     "category": "alliance_and_politics",
+     "target": "Vratislav of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "he became a close friend and adviser of duke Vratislav of Bohemia"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Conquest of Rome (1084)",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 36,
+     "evidence": "was the second over the walls of Rome in 1084"
+    },
+    {
+     "source": "Conquest of Rome (1084)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 1084,
+     "end_year": 1084,
+     "paragraph": 36,
+     "evidence": "was the second over the walls of Rome in 1084"
+    },
+    {
+     "source": "Vratislav of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Judith of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the beautiful Judith, daughter of the duke of Bohemia"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Judith of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "gained him the hand of the beautiful Judith"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "received through his wife",
+     "category": "rule_and_office",
+     "target": "Dresden",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "She brought him the counties of Nisani and Budisin, modern-day Dresden and Bautzen"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "received through his wife",
+     "category": "rule_and_office",
+     "target": "Bautzen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "She brought him the counties of Nisani and Budisin, modern-day Dresden and Bautzen"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "destroyed",
+     "category": "conflict",
+     "target": "Zeitz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "the destruction of the city of Zeitz and the burning of its cathedral"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Kunigunde of Weimar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "After Judith had died, Wiprecht married Kunigunde of Weimar"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "went on pilgrimage to",
+     "category": "church",
+     "target": "Santiago de Compostela",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "he went on pilgrimage to Santiago de Compostela in Spain"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Pegau Abbey",
+     "start_year": 1091,
+     "end_year": 1091,
+     "paragraph": 37,
+     "evidence": "In 1091 he established a Benedictine abbey in Pegau close to Groitzsch"
+    },
+    {
+     "source": "Udo of Stade",
+     "predicate": "entrusted his county to",
+     "category": "rule_and_office",
+     "target": "Frederick of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "entrusted him with the management of the county of Stade"
+    },
+    {
+     "source": "Udo of Stade",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Northern March",
+     "start_year": null,
+     "end_year": 1106,
+     "paragraph": 38,
+     "evidence": "whilst he was busy with his margraviate, the Northern March"
+    },
+    {
+     "source": "Udo of Stade",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Counts of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the ancient family of the Udones, the counts of Stade"
+    },
+    {
+     "source": "Udo of Stade",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "leaving behind a four-year-old son, Henry"
+    },
+    {
+     "source": "Rudolf I of Stade",
+     "predicate": "was guardian of",
+     "category": "family",
+     "target": "Henry of Stade",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 40,
+     "evidence": "Henry’s uncle Rudolf acted as the guardian for the little count"
+    },
+    {
+     "source": "Rudolf I of Stade",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Feud over Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Frederick and Rudolf began an open feud"
+    },
+    {
+     "source": "Frederick of Stade",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Feud over Stade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "Frederick and Rudolf began an open feud"
+    },
+    {
+     "source": "Frederick of Stade",
+     "predicate": "governed",
+     "category": "rule_and_office",
+     "target": "Stade",
+     "start_year": 1106,
+     "end_year": 1135,
+     "paragraph": 42,
+     "evidence": "formally enfeoffed with the county he had controlled for 25 years"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Frederick of Stade",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 40,
+     "evidence": "The emperor Henry V sided with Frederick"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Frederick of Stade",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 40,
+     "evidence": "In 1112 Lothar apprehends Frederick whilst he was on his way to the imperial court"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "ordered",
+     "category": "rule_and_office",
+     "target": "Deposition of Lothar as duke",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 40,
+     "evidence": "Henry V deposed Lothar as duke of Saxony and replaced him with Otto von Ballenstedt"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "lost his duchy in",
+     "category": "participation",
+     "target": "Deposition of Lothar as duke",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 40,
+     "evidence": "Henry V deposed Lothar as duke of Saxony and replaced him with Otto von Ballenstedt"
+    },
+    {
+     "source": "Otto of Ballenstedt",
+     "predicate": "became duke through",
+     "category": "participation",
+     "target": "Deposition of Lothar as duke",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 40,
+     "evidence": "replaced him with Otto von Ballenstedt, one of the ambitious sons-in-law of old duke Magnus"
+    },
+    {
+     "source": "Frederick of Stade",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Lothar III",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 42,
+     "evidence": "In 1115 Frederick swapped sides and struck up a friendship with Lothar"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "freed from serfdom",
+     "category": "rule_and_office",
+     "target": "Frederick of Stade",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 42,
+     "evidence": "When Lothar becomes emperor in 1125 Frederick was released from serfdom"
+    },
+    {
+     "source": "Ruth Hildebrand",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Emperor Lothar III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Ruth Hildebrand’s book about Lothar as duke of Saxony"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "forced concessions from",
+     "category": "church",
+     "target": "Pope Paschalis II",
+     "start_year": 1112,
+     "end_year": 1112,
+     "paragraph": 47,
+     "evidence": "having forced the unlucky pope Paschalis II to make all sorts of concessions"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "Adalbert of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "bringing him in conflict with his former friend, the archbishop Adalbert of Mainz"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 48,
+     "evidence": "Lothar was credited with this success, which raised his profile enormously"
+    },
+    {
+     "source": "Hoyer von Mansfeld",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 48,
+     "evidence": "The general Hoyer von Mansfeld fell whilst attempting to break the centre"
+    },
+    {
+     "source": "Hoyer von Mansfeld",
+     "predicate": "commanded the army of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Henry V",
+     "start_year": 1115,
+     "end_year": 1115,
+     "paragraph": 48,
+     "evidence": "an imperial army, led by the general Hoyer von Mansfeld"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "appointed as count of Holstein",
+     "category": "rule_and_office",
+     "target": "Adolf I of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "His first major appointment was count Adolf of Schauenburg as count of Holstein"
+    },
+    {
+     "source": "Adolf I of Holstein",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "count Adolf of Schauenburg as count of Holstein"
+    },
+    {
+     "source": "Adolf I of Holstein",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Schauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The Schauenburgs were an aristocratic clan based in Westphalia"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "appointed as count of Holstein",
+     "category": "rule_and_office",
+     "target": "Godfrey of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Lothar had initially placed a man called Godfrey in charge of these defences"
+    },
+    {
+     "source": "Godfrey of Holstein",
+     "predicate": "was killed after",
+     "category": "participation",
+     "target": "Slavic raid on Hamburg (1111)",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 49,
+     "evidence": "The raiders fall upon him as he is crossing a large, wooded area"
+    },
+    {
+     "source": "Slavic raid on Hamburg (1111)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 49,
+     "evidence": "In 1111 a band of Slavic raiders had come to plunder Hamburg"
+    },
+    {
+     "source": "Helmold von Bosau",
+     "predicate": "reported on",
+     "category": "other",
+     "target": "Slavic raid on Hamburg (1111)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "How fragile his position was is explained in a story that Helmold of Bosau tells"
+    },
+    {
+     "source": "Holsten",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "the Holstens, a Saxon subgroup who lived in peasant republics"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "gave to Wiprecht",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 52,
+     "evidence": "He gives both margraviates to Wiprecht of Groitzsch"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1123,
+     "end_year": 1124,
+     "paragraph": 52,
+     "evidence": "He gives both margraviates to Wiprecht of Groitzsch"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "appointed as margrave of Meissen",
+     "category": "rule_and_office",
+     "target": "Konrad of Wettin",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 53,
+     "evidence": "the closest relative of Henry of Eilenburg and elevated him to be Margrave of Meissen"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Meissen",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 53,
+     "evidence": "From then on Conrad was de facto Margrave of Meissen"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Henry I of Eilenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "He allied with Conrad of Wettin, the closest relative of Henry of Eilenburg"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Struggle for Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "though Wiprecht put on a good fight, Conrad and Lothar defeated him"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Struggle for Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "though Wiprecht put on a good fight, Conrad and Lothar defeated him"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Struggle for Meissen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "though Wiprecht put on a good fight, Conrad and Lothar defeated him"
+    },
+    {
+     "source": "Wiprecht of Groitzsch",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of Groitzsch",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "Wiprecht had left behind a son and successor, Henry"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "took the lands of",
+     "category": "conflict",
+     "target": "Henry of Groitzsch",
+     "start_year": 1131,
+     "end_year": 1131,
+     "paragraph": 53,
+     "evidence": "was then snatched up by his enemies, the same Conrad of Wettin"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "gave to Albrecht",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 54,
+     "evidence": "that of Lusatia, Lothar gave that to Albrecht"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "March of Lusatia",
+     "start_year": 1123,
+     "end_year": 1123,
+     "paragraph": 54,
+     "evidence": "Granting Albrecht the title of Margrave was a way to partially compensate him"
+    },
+    {
+     "source": "Otto of Ballenstedt",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht the Bear",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Albrecht, the son of Otto of Ballenstedt and Eilika Billung"
+    },
+    {
+     "source": "Eilika Billung",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Albrecht the Bear",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "Albrecht, the son of Otto of Ballenstedt and Eilika Billung"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "took its name from",
+     "category": "place",
+     "target": "Aschersleben",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 55,
+     "evidence": "the Latinised form of another of its possessions, Aschersleben"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Principality of Anhalt",
+     "start_year": null,
+     "end_year": 1918,
+     "paragraph": 55,
+     "evidence": "including the state of Anhalt until 1918"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "violated",
+     "category": "church",
+     "target": "Concordat of Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "In defiance of the just recently agreed Concordat of Worms"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "chose the bishop of",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "Lothar effectively chooses the bishop of Halberstadt against the wishes of the cathedral chapter"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was elected king at",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 57,
+     "evidence": "In 1125 Lothar is elected king of the Romans"
+    },
+    {
+     "source": "Election of Lothar III",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Mainz",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 59,
+     "evidence": "You remember the tumultuous election of Lothar III in Mainz"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "tilted for Lothar",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 59,
+     "evidence": "he tilts the election in Lothar’s favour"
+    },
+    {
+     "source": "Frederick II of Swabia",
+     "predicate": "was the defeated candidate in",
+     "category": "participation",
+     "target": "Election of Lothar III",
+     "start_year": 1125,
+     "end_year": 1125,
+     "paragraph": 59,
+     "evidence": "instead of supporting the imperial nephew and his own son-in-law Friedrich of Hohenstaufen"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Frederick II of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "the imperial nephew and his own son-in-law Friedrich of Hohenstaufen"
+    },
+    {
+     "source": "Henry the Black",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Proud",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "for his son, Henry the Proud"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Henry gains the hand of Gertrud, the only child of the ageing emperor, for his son"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gertrud of Supplinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Gertrud, the only child of the ageing emperor"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "acquired the lands of",
+     "category": "rule_and_office",
+     "target": "Matilda of Tuscany",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "His son will add to that the lands of Matilda of Tuscany"
+    }
+   ]
+  }
+ ]
+}

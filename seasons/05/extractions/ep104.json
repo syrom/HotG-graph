@@ -1,0 +1,2064 @@
+{
+ "season": 5,
+ "season_title": "Saxony and Eastern Expansion (772-1400)",
+ "episode": 104,
+ "title": "EPISODE 104 – The Making of Holstein",
+ "url": "https://historyofthegermans.com/2023/05/104-2/",
+ "published": "2023-05-11",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "Holstein",
+      "County of Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County between the Elbe and the Eider, settled by Dutch, Flemish and Westphalian immigrants under the Schauenburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "House of Schauenburg",
+     "aliases": [
+      "lords of Schauenburg",
+      "Schauenburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Counts of Holstein who developed the land and founded cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Schaumburg Castle",
+     "aliases": [
+      "the Schaumburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle of the Schauenburgs between Minden and Hannover.",
+     "dates": []
+    },
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanseatic League"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League of cities that included Lübeck and Hamburg.",
+     "dates": []
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [
+      "Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "City re-founded by the counts of Holstein.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburg"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of an archbishop that had shrunk to a few hundred people around one church.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Lothar III",
+     "aliases": [
+      "Lothar of Supplinburg",
+      "emperor Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Duke and emperor who placed loyal men in key positions and built the castle of Segeberg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1111,
+       "end_year": 1137
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry V",
+     "aliases": [
+      "Henry V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor defeated by Lothar.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Welfesholz",
+     "aliases": [
+      "battle of Westenholz"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Lothar beat Henry V.",
+     "dates": []
+    },
+    {
+     "name": "Konrad of Wettin",
+     "aliases": [
+      "Konrad of Wettin",
+      "Konrad von Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Margrave whose family became electors of Saxony and a leader of the Wendish Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Albrecht the Bear",
+     "aliases": [
+      "Albrecht the Bear"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the margraviate of Brandenburg and a leader of the Wendish Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Henry the Proud",
+     "aliases": [
+      "Henry the Proud"
+     ],
+     "type": "PERSON",
+     "description": "Head of the House of Welf.",
+     "dates": []
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "House of Welf"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Henry the Proud and Henry the Lion, later kings of Hannover and England.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1146
+      }
+     ]
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Albrecht the Bear that ruled in Anhalt until 1918.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1918
+      }
+     ]
+    },
+    {
+     "name": "House of Wettin",
+     "aliases": [
+      "whose family will become the electors of Saxony"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that became electors of Saxony and kings of Poland.",
+     "dates": []
+    },
+    {
+     "name": "Adolf I of Holstein",
+     "aliases": [
+      "Adolph of Schauenburg"
+     ],
+     "type": "PERSON",
+     "description": "Nobleman from the south who received Holstein in 1111.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1111,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "Adolf II of Holstein",
+     "aliases": [
+      "count Adolph II of Schauenburg",
+      "Adolph of Schauenburg had gone furthest"
+     ],
+     "type": "PERSON",
+     "description": "Count of Holstein, friend of Niklot, who settled the Wagrians in reservations.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Eider",
+     "aliases": [
+      "Eider",
+      "Eider River"
+     ],
+     "type": "LOCATION",
+     "description": "River between Holstein and Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who deported Saxons, settled Abodrites in Holstein and left Schleswig to Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 770,
+       "end_year": 811
+      }
+     ]
+    },
+    {
+     "name": "Deportation of the Saxons",
+     "aliases": [
+      "large numbers of them deported"
+     ],
+     "type": "EVENT",
+     "description": "Removal of Saxons from north of the Elbe.",
+     "dates": []
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "Saxon tribes",
+      "the Saxons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People whose northern tribes were the most obstinate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 770,
+       "end_year": 814
+      }
+     ]
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites",
+      "Abodrite Federation"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic federation that split into the Wagrians and the people around Mecklenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 811,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Wagrians",
+     "aliases": [
+      "Wagrarians",
+      "Wagrarier",
+      "Wagrier"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abodrite tribe in eastern Holstein, defeated in the 1140s and moved to reservations.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 811,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that controlled Schleswig.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 811,
+       "end_year": 811
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [
+      "Schleswig"
+     ],
+     "type": "LOCATION",
+     "description": "Territory north of the Eider.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 811,
+       "end_year": 811
+      }
+     ]
+    },
+    {
+     "name": "Limes Saxoniae",
+     "aliases": [
+      "Limes Saxoniae"
+     ],
+     "type": "LOCATION",
+     "description": "No man's land of bogs and forest between Slavs and Saxons in Holstein.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 814,
+       "end_year": 814
+      }
+     ]
+    },
+    {
+     "name": "Adam of Bremen",
+     "aliases": [
+      "Adam of Bremen"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who named the Limes Saxoniae.",
+     "dates": []
+    },
+    {
+     "name": "Gottschalk",
+     "aliases": [
+      "Gottschalk"
+     ],
+     "type": "PERSON",
+     "description": "Former leader of the Abodrites who founded a bishopric at Oldenburg.",
+     "dates": []
+    },
+    {
+     "name": "Holsten",
+     "aliases": [
+      "Holsten",
+      "Holstens"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon group that gave its name to Holstein.",
+     "dates": []
+    },
+    {
+     "name": "Stormarns",
+     "aliases": [
+      "Stormarns",
+      "Stormarn"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon group around Hamburg.",
+     "dates": []
+    },
+    {
+     "name": "Dithmarscher",
+     "aliases": [
+      "Dithmarscher"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon group on the North Sea coast with a free peasants' republic.",
+     "dates": []
+    },
+    {
+     "name": "Dithmarschen",
+     "aliases": [
+      "Dithmarschen"
+     ],
+     "type": "LOCATION",
+     "description": "Peasant republic that lasted until the late 16th century.",
+     "dates": []
+    },
+    {
+     "name": "Counts of Stade",
+     "aliases": [
+      "counts of Stade"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Theoretical overlords of Dithmarschen.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishop of Hamburg-Bremen",
+      "Archbishop of Hamburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Neighbour of Holstein and later overlord of Dithmarschen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1111
+      }
+     ]
+    },
+    {
+     "name": "St. Ansgar",
+     "aliases": [
+      "Ansgar"
+     ],
+     "type": "PERSON",
+     "description": "First archbishop of Hamburg, who built a wooden cathedral.",
+     "dates": []
+    },
+    {
+     "name": "Stade",
+     "aliases": [
+      "Stade"
+     ],
+     "type": "LOCATION",
+     "description": "Major trading centre on the Elbe.",
+     "dates": []
+    },
+    {
+     "name": "Haithabu",
+     "aliases": [
+      "Haithabu"
+     ],
+     "type": "LOCATION",
+     "description": "Danish trading port near modern Schleswig.",
+     "dates": []
+    },
+    {
+     "name": "Oldenburg in Holstein",
+     "aliases": [
+      "Oldenburg",
+      "Oldenburg in Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "Major settlement of the Wagrians and seat of a bishopric.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Oldenburg",
+     "aliases": [
+      "Gottschalk established a bishopric there"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric abandoned after Gottschalk's fall and later restored.",
+     "dates": []
+    },
+    {
+     "name": "Plön",
+     "aliases": [
+      "Plön"
+     ],
+     "type": "LOCATION",
+     "description": "Large village of the Wagrians.",
+     "dates": []
+    },
+    {
+     "name": "Henry of the Abodrites",
+     "aliases": [
+      "Henry",
+      "Henry, the prince of the Abodrites"
+     ],
+     "type": "PERSON",
+     "description": "Christian prince of the Abodrites at Liubice who forced the Rani to pay.",
+     "dates": []
+    },
+    {
+     "name": "Liubice",
+     "aliases": [
+      "Liubice",
+      "old Lübeck"
+     ],
+     "type": "LOCATION",
+     "description": "Slavic settlement on the Trave.",
+     "dates": []
+    },
+    {
+     "name": "Rani",
+     "aliases": [
+      "Rani"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People of Rügen who guarded the most important pagan shrine.",
+     "dates": []
+    },
+    {
+     "name": "Rügen",
+     "aliases": [
+      "Rügen"
+     ],
+     "type": "LOCATION",
+     "description": "Island of the Rani.",
+     "dates": []
+    },
+    {
+     "name": "Cap Arcona",
+     "aliases": [
+      "Cap Arcona"
+     ],
+     "type": "LOCATION",
+     "description": "Last great temple and treasure of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Rethra",
+     "aliases": [
+      "temple in Radegast"
+     ],
+     "type": "LOCATION",
+     "description": "Temple whose gold was taken by the Saxons.",
+     "dates": []
+    },
+    {
+     "name": "Helmold von Bosau",
+     "aliases": [
+      "Helmold von Bosau",
+      "Helmold of Bosau"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler of the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "St. Adalbert of Prague",
+     "aliases": [
+      "Adalbert of Prague"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the first wave of missionaries.",
+     "dates": []
+    },
+    {
+     "name": "Brun of Querfurt",
+     "aliases": [
+      "Bruno of Querfurt"
+     ],
+     "type": "PERSON",
+     "description": "Missionary of the first wave.",
+     "dates": []
+    },
+    {
+     "name": "Otto of Bamberg",
+     "aliases": [
+      "Otto of Bamberg",
+      "Otto von Bamberg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who made two missionary journeys to Pomerania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1128,
+       "end_year": 1128
+      }
+     ]
+    },
+    {
+     "name": "Mission to Pomerania",
+     "aliases": [
+      "two missionary journeys into Pomerania"
+     ],
+     "type": "EVENT",
+     "description": "Journeys on which 22,000 people were said to be baptised in one session.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1128,
+       "end_year": 1128
+      }
+     ]
+    },
+    {
+     "name": "Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Land converted by Otto of Bamberg and attacked in the Wendish Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1128,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pomeranians",
+     "aliases": [
+      "Pomeranians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people baptised in great numbers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1128,
+       "end_year": 1128
+      }
+     ]
+    },
+    {
+     "name": "Vicelin",
+     "aliases": [
+      "Vizelin",
+      "Vicelin"
+     ],
+     "type": "PERSON",
+     "description": "Missionary of humble birth who founded Neumünster and won the emperor for a castle at Segeberg.",
+     "dates": []
+    },
+    {
+     "name": "Neumünster",
+     "aliases": [
+      "Neumünster",
+      "Wippendorf"
+     ],
+     "type": "LOCATION",
+     "description": "Village where Vicelin founded his monastery.",
+     "dates": []
+    },
+    {
+     "name": "Neumünster Abbey",
+     "aliases": [
+      "new minster"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Monastery founded by Vicelin.",
+     "dates": []
+    },
+    {
+     "name": "Knut Lavard",
+     "aliases": [
+      "Knut Lavard",
+      "Knut"
+     ],
+     "type": "PERSON",
+     "description": "Danish claimant who brought the Abodrites under his control and was murdered.",
+     "dates": []
+    },
+    {
+     "name": "Pribislav of Wagria",
+     "aliases": [
+      "Pribislav"
+     ],
+     "type": "PERSON",
+     "description": "Pagan leader of the Wagrians after the split of the Abodrites.",
+     "dates": []
+    },
+    {
+     "name": "Niklot",
+     "aliases": [
+      "Niklot"
+     ],
+     "type": "PERSON",
+     "description": "Pagan prince of the Abodrites around Mecklenburg who came through the Wendish Crusade unbeaten.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Mecklenburg",
+     "aliases": [
+      "Mecklenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Base of Niklot.",
+     "dates": []
+    },
+    {
+     "name": "Segeberg Castle",
+     "aliases": [
+      "castle in Segeberg",
+      "Segeberg"
+     ],
+     "type": "LOCATION",
+     "description": "Mountaintop castle from which the counts controlled Holstein.",
+     "dates": []
+    },
+    {
+     "name": "Hevellers",
+     "aliases": [
+      "Hevellers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people in the Northern March whom Vicelin tried to convert.",
+     "dates": []
+    },
+    {
+     "name": "German eastward settlement",
+     "aliases": [
+      "great organised migration",
+      "eastern colonisation",
+      "medieval migration east"
+     ],
+     "type": "EVENT",
+     "description": "Migration of about 200,000 people between 1106 and 1250, followed by a second wave of the same size.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1104,
+       "end_year": 1250
+      }
+     ]
+    },
+    {
+     "name": "Flanders",
+     "aliases": [
+      "Flanders"
+     ],
+     "type": "LOCATION",
+     "description": "Overpopulated region from which many settlers came.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Holland",
+     "aliases": [
+      "Holland",
+      "Dutch"
+     ],
+     "type": "LOCATION",
+     "description": "Overpopulated region whose settlers knew how to drain land.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Rhineland",
+     "aliases": [
+      "Rhineland"
+     ],
+     "type": "LOCATION",
+     "description": "Overpopulated region from which settlers came.",
+     "dates": []
+    },
+    {
+     "name": "Westphalia",
+     "aliases": [
+      "Westphalia"
+     ],
+     "type": "LOCATION",
+     "description": "Region where locators recruited after 1160.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1160,
+       "end_year": 1160
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Hamburg-Bremen",
+     "aliases": [
+      "Archbishop of Hamburg, Frederick I",
+      "archbishop Frederick"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who signed the first known contract with settlers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Settlement contract of 1106",
+     "aliases": [
+      "signed an agreement with a group of settlers"
+     ],
+     "type": "EVENT",
+     "description": "Contract giving settlers swampland for one penny a year.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1106,
+       "end_year": 1106
+      }
+     ]
+    },
+    {
+     "name": "Hollerland",
+     "aliases": [
+      "Hollerland"
+     ],
+     "type": "LOCATION",
+     "description": "Region near Bremen where settlers' contracts were agreed.",
+     "dates": []
+    },
+    {
+     "name": "Altes Land",
+     "aliases": [
+      "Alte Land"
+     ],
+     "type": "LOCATION",
+     "description": "Region near Hamburg where the first settlers may have gone.",
+     "dates": []
+    },
+    {
+     "name": "Locators",
+     "aliases": [
+      "locators"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Agents who recruited settlers and laid out villages.",
+     "dates": []
+    },
+    {
+     "name": "Vierlande",
+     "aliases": [
+      "Vierlande"
+     ],
+     "type": "LOCATION",
+     "description": "Drained marshland near Hamburg, famous for fruit and vegetables.",
+     "dates": []
+    },
+    {
+     "name": "Eutin",
+     "aliases": [
+      "Eutin"
+     ],
+     "type": "LOCATION",
+     "description": "One of the first settlements further east.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Ratzeburg",
+     "aliases": [
+      "bishopric of Ratzeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric whose tithe villages rose from 35 in 1194 to 125 in 1230.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1194,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Ratzeburg tithe register",
+     "aliases": [
+      "Ratzeburg register",
+      "church tax inventory"
+     ],
+     "type": "ARTIFACT",
+     "description": "List of villages that paid tithes.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1230,
+       "end_year": 1230
+      }
+     ]
+    },
+    {
+     "name": "Charles Higounet",
+     "aliases": [
+      "Charles Higounet"
+     ],
+     "type": "PERSON",
+     "description": "Historian who counted Slavic village names in the register.",
+     "dates": []
+    },
+    {
+     "name": "Fehmarn",
+     "aliases": [
+      "Fehmarn"
+     ],
+     "type": "LOCATION",
+     "description": "Island given to the Wagrians as a kind of reservation.",
+     "dates": []
+    },
+    {
+     "name": "Wendish Crusade",
+     "aliases": [
+      "Wendish Crusade"
+     ],
+     "type": "EVENT",
+     "description": "Crusade of 1147 against the pagan Slavs, given up when the Saxons saw they were burning their own land.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "aliases": [
+      "Bernard of Clairvaux",
+      "Saint Bernard",
+      "Bernard"
+     ],
+     "type": "PERSON",
+     "description": "Saint who initiated the Wendish Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Pope Eugene III",
+     "aliases": [
+      "pope Eugene III"
+     ],
+     "type": "PERSON",
+     "description": "Pope through whom the instruction to the crusaders was issued.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Konrad III",
+     "aliases": [
+      "Konrad III"
+     ],
+     "type": "PERSON",
+     "description": "King who took the cross in 1146 and was in conflict with the Welf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Henry the Lion",
+     "aliases": [
+      "Henry the Lion"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony who led one part of the Wendish Crusade.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1146,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duchy of Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "duchy of Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy taken from the family of Henry the Lion.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Demmin",
+     "aliases": [
+      "besieged Dobbin"
+     ],
+     "type": "EVENT",
+     "description": "Weak siege by the first group of crusaders.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Siege of Stettin",
+     "aliases": [
+      "headed for Stettin"
+     ],
+     "type": "EVENT",
+     "description": "Siege given up on the plea of the bishop of Pomerania.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Stettin",
+     "aliases": [
+      "Stettin"
+     ],
+     "type": "LOCATION",
+     "description": "City in Pomerania besieged by the crusaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Pomerania",
+     "aliases": [
+      "bishop Adalbert of Pomerania"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who persuaded the crusaders to leave Stettin.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Siege of Dobin",
+     "aliases": [
+      "besiege Dobin"
+     ],
+     "type": "EVENT",
+     "description": "Siege of Niklot's stronghold, ended by an agreement.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    },
+    {
+     "name": "Dobin Castle",
+     "aliases": [
+      "Dobin"
+     ],
+     "type": "LOCATION",
+     "description": "Stronghold built by Niklot.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1147,
+       "end_year": 1147
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "won",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Henry V whom he had comprehensively defeated at the battle of Westenholz"
+    },
+    {
+     "source": "Emperor Henry V",
+     "predicate": "lost",
+     "category": "participation",
+     "target": "Battle of Welfesholz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Henry V whom he had comprehensively defeated at the battle of Westenholz"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "House of Wettin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Konrad of Wettin, whose family will become the electors of Saxony"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Ascania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "whose family, the Ascanier or dukes of Anhalt"
+    },
+    {
+     "source": "Henry the Proud",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "Henry the Proud, head of the House of Welf"
+    },
+    {
+     "source": "Eider",
+     "predicate": "formed the northern border of",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "its northern border is the river Eider"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Deportation of the Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Charlemagne had large numbers of them deported into the south"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "were the victims of",
+     "category": "conflict",
+     "target": "Deportation of the Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Charlemagne had large numbers of them deported into the south"
+    },
+    {
+     "source": "Charlemagne",
+     "predicate": "settled in Holstein",
+     "category": "alliance_and_politics",
+     "target": "Wagrians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "invited the Slavic Abodrites, specifically the tribe of the Wagrarians to settle in Holstein"
+    },
+    {
+     "source": "Denmark",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Schleswig",
+     "start_year": 811,
+     "end_year": 811,
+     "paragraph": 8,
+     "evidence": "In 811 Charlemagne had confirmed Denmark in its control of Schleswig"
+    },
+    {
+     "source": "Wagrians",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": 814,
+     "end_year": 814,
+     "paragraph": 9,
+     "evidence": "Holstein was split between the Wagrarians and other Abodrites in the eastern parts"
+    },
+    {
+     "source": "Wagrians",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "The Wagrarians were part of the Abodrite Federation"
+    },
+    {
+     "source": "Limes Saxoniae",
+     "predicate": "divided",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Between them lay what Adam of Bremen called the Limes Saxoniae"
+    },
+    {
+     "source": "Adam of Bremen",
+     "predicate": "described",
+     "category": "other",
+     "target": "Limes Saxoniae",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Between them lay what Adam of Bremen called the Limes Saxoniae"
+    },
+    {
+     "source": "Holsten",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "There were the Holsten who gave their name to the county"
+    },
+    {
+     "source": "Stormarns",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "then the Stormarns who lived around Hamburg"
+    },
+    {
+     "source": "Dithmarscher",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Saxons",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "the Dithmarscher who settled along the North Sea coast"
+    },
+    {
+     "source": "Holsten",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "There were the Holsten who gave their name to the county"
+    },
+    {
+     "source": "Stormarns",
+     "predicate": "lived near",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "then the Stormarns who lived around Hamburg"
+    },
+    {
+     "source": "Dithmarscher",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Dithmarschen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "This system of a free peasants’ republic persisted in Dithmarschen"
+    },
+    {
+     "source": "Counts of Stade",
+     "predicate": "were nominal lords of",
+     "category": "rule_and_office",
+     "target": "Dithmarschen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "under the rather theoretical overlordship of the counts of Stade"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "was nominal lord of",
+     "category": "rule_and_office",
+     "target": "Dithmarschen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "the counts of Stade and later the archbishop of Hamburg-Bremen"
+    },
+    {
+     "source": "St. Ansgar",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "The first archbishop, Ansgar had built a wooden cathedral"
+    },
+    {
+     "source": "Oldenburg in Holstein",
+     "predicate": "was the main settlement of",
+     "category": "place",
+     "target": "Wagrians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "The major settlement of the Wagrarier was Oldenburg"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "the son of Gottschalk and his successor as leader of the Abodrites, Henry"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Liubice",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Henry had based himself in Liubice, or old Lübeck"
+    },
+    {
+     "source": "Holsten",
+     "predicate": "fought alongside",
+     "category": "alliance_and_politics",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "would regularly come to the aid of Henry, the prince of the Abodrites"
+    },
+    {
+     "source": "Stormarns",
+     "predicate": "fought alongside",
+     "category": "alliance_and_politics",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "would regularly come to the aid of Henry, the prince of the Abodrites"
+    },
+    {
+     "source": "Rani",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Rügen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "The Rani, inhabitants of the island of Rügen"
+    },
+    {
+     "source": "Rani",
+     "predicate": "worshipped at",
+     "category": "church",
+     "target": "Cap Arcona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "guardians of the most important shrine of the pagan deities"
+    },
+    {
+     "source": "Henry of the Abodrites",
+     "predicate": "forced tribute from",
+     "category": "conflict",
+     "target": "Rani",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "he forced the Rani of Rügen to part with 4,400 marks of silver"
+    },
+    {
+     "source": "Adolf I of Holstein",
+     "predicate": "ruled as count",
+     "category": "rule_and_office",
+     "target": "County of Holstein",
+     "start_year": 1111,
+     "end_year": 1111,
+     "paragraph": 18,
+     "evidence": "In 1111 this patchwork of peoples and castles was granted to Adolph of Schauenburg"
+    },
+    {
+     "source": "Adolf I of Holstein",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "House of Schauenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "granted to Adolph of Schauenburg as the County of Holstein"
+    },
+    {
+     "source": "House of Schauenburg",
+     "predicate": "had their seat at",
+     "category": "place",
+     "target": "Schaumburg Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Their castle, the Schaumburg lay between Minden and Hannover"
+    },
+    {
+     "source": "House of Schauenburg",
+     "predicate": "re-founded",
+     "category": "creation",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "found or re-found two of the most significant cities of the Hanseatic League, Lübeck and Hamburg"
+    },
+    {
+     "source": "House of Schauenburg",
+     "predicate": "re-founded",
+     "category": "creation",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "found or re-found two of the most significant cities of the Hanseatic League, Lübeck and Hamburg"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "two of the most significant cities of the Hanseatic League, Lübeck and Hamburg"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "two of the most significant cities of the Hanseatic League, Lübeck and Hamburg"
+    },
+    {
+     "source": "Otto of Bamberg",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Mission to Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "he staged two missionary journeys into Pomerania"
+    },
+    {
+     "source": "Mission to Pomerania",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Pomerania",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "he staged two missionary journeys into Pomerania"
+    },
+    {
+     "source": "Pomeranians",
+     "predicate": "were baptised in",
+     "category": "participation",
+     "target": "Mission to Pomerania",
+     "start_year": 1128,
+     "end_year": 1128,
+     "paragraph": 24,
+     "evidence": "22,000 of them took baptism in one great session in 1128"
+    },
+    {
+     "source": "Vicelin",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Neumünster Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "Vizelin founded a monastery there that he called new minster or Neumünster"
+    },
+    {
+     "source": "Neumünster Abbey",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Neumünster",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "the name the city has to this day"
+    },
+    {
+     "source": "Helmold von Bosau",
+     "predicate": "wrote about",
+     "category": "other",
+     "target": "Vicelin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "as Helmold of Bosau writes, who was born to parents who were distinguished more by their probity"
+    },
+    {
+     "source": "Vicelin",
+     "predicate": "hoped for the support of",
+     "category": "church",
+     "target": "Henry of the Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Vizelin had initially put his hopes in Henry the prince of the Abodrites"
+    },
+    {
+     "source": "Knut Lavard",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "Knut Lavard, one of the claimants to the ever-disputed Danish throne brought the Abodrites under his control"
+    },
+    {
+     "source": "Pribislav of Wagria",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Wagrians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the Wagrarians were led by Pribislav"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Abodrites",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the other, based around Mecklenburg by Niklot"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "resided at",
+     "category": "place",
+     "target": "Mecklenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the other, based around Mecklenburg by Niklot"
+    },
+    {
+     "source": "Vicelin",
+     "predicate": "persuaded to build Segeberg",
+     "category": "alliance_and_politics",
+     "target": "Emperor Lothar III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Vicelin convinced the emperor Lothar to build a castle in Segeberg"
+    },
+    {
+     "source": "Emperor Lothar III",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Segeberg Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Vicelin convinced the emperor Lothar to build a castle in Segeberg"
+    },
+    {
+     "source": "Segeberg Castle",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "the key military position from where the counts of Holstein controlled their territory"
+    },
+    {
+     "source": "Vicelin",
+     "predicate": "preached to",
+     "category": "church",
+     "target": "Hevellers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "Vicelin departed to proselytise amongst the Hevellers in the Northern Marches"
+    },
+    {
+     "source": "Frederick I of Hamburg-Bremen",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Hamburg-Bremen",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "The Archbishop of Hamburg, Frederick I"
+    },
+    {
+     "source": "Frederick I of Hamburg-Bremen",
+     "predicate": "concluded",
+     "category": "participation",
+     "target": "Settlement contract of 1106",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "signed an agreement with a group of settlers"
+    },
+    {
+     "source": "Settlement contract of 1106",
+     "predicate": "opened",
+     "category": "creation",
+     "target": "German eastward settlement",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 34,
+     "evidence": "The first wave of migrants we hear about dates back to 1106"
+    },
+    {
+     "source": "Settlement contract of 1106",
+     "predicate": "may have concerned",
+     "category": "place",
+     "target": "Hollerland",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 35,
+     "evidence": "a region that is still today called Hollerland"
+    },
+    {
+     "source": "Settlement contract of 1106",
+     "predicate": "may have concerned",
+     "category": "place",
+     "target": "Altes Land",
+     "start_year": 1106,
+     "end_year": 1106,
+     "paragraph": 35,
+     "evidence": "what is today called the Alte Land near Hamburg"
+    },
+    {
+     "source": "Flanders",
+     "predicate": "sent settlers in",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "from the overpopulated Rhineland, Holland and Flanders into Northern Germany"
+    },
+    {
+     "source": "Holland",
+     "predicate": "sent settlers in",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "from the overpopulated Rhineland, Holland and Flanders into Northern Germany"
+    },
+    {
+     "source": "Rhineland",
+     "predicate": "sent settlers in",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "from the overpopulated Rhineland, Holland and Flanders into Northern Germany"
+    },
+    {
+     "source": "Westphalia",
+     "predicate": "sent settlers in",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": 1160,
+     "end_year": 1160,
+     "paragraph": 41,
+     "evidence": "After 1160 recruitment spread wider and locators were sent into Westphalia"
+    },
+    {
+     "source": "Locators",
+     "predicate": "recruited settlers for",
+     "category": "participation",
+     "target": "German eastward settlement",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "They would then send agents, so-called locators, to the large cities in the west"
+    },
+    {
+     "source": "German eastward settlement",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Vierlande",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "They built dykes for instance in Vierlande south of Hamburg"
+    },
+    {
+     "source": "German eastward settlement",
+     "predicate": "reached",
+     "category": "place",
+     "target": "Eutin",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The first settlements there were around Eutin and Lütjenburg"
+    },
+    {
+     "source": "German eastward settlement",
+     "predicate": "reached",
+     "category": "place",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The settlement process in Holstein started on the Elbe River"
+    },
+    {
+     "source": "Gottschalk",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Bishopric of Oldenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "you may remember that Gottschalk established a bishopric there"
+    },
+    {
+     "source": "Bishopric of Oldenburg",
+     "predicate": "had its seat at",
+     "category": "place",
+     "target": "Oldenburg in Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The bishop now returned, and a new church is constructed"
+    },
+    {
+     "source": "Ratzeburg tithe register",
+     "predicate": "listed the villages of",
+     "category": "other",
+     "target": "Bishopric of Ratzeburg",
+     "start_year": 1230,
+     "end_year": 1230,
+     "paragraph": 42,
+     "evidence": "In 1194 the bishopric of Ratzeburg counted 35 villages as payers of tithes"
+    },
+    {
+     "source": "Charles Higounet",
+     "predicate": "studied",
+     "category": "other",
+     "target": "Ratzeburg tithe register",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Charles Higounet counted as many as 50 out of the 125 villages"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "moved to reservations",
+     "category": "conflict",
+     "target": "Wagrians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "granted the Wagrarians the island of Fehmarn and territories near Oldenburg as a sort of reservation"
+    },
+    {
+     "source": "Wagrians",
+     "predicate": "were assigned",
+     "category": "place",
+     "target": "Fehmarn",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "granted the Wagrarians the island of Fehmarn"
+    },
+    {
+     "source": "Bernard of Clairvaux",
+     "predicate": "called for",
+     "category": "church",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 47,
+     "evidence": "the so-called Wendish Crusade of 1147, initiated by the famous Saint Bernard of Clairvaux"
+    },
+    {
+     "source": "Pope Eugene III",
+     "predicate": "gave indulgence for",
+     "category": "church",
+     "target": "Wendish Crusade",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "via his pope Eugene III issued to the crusaders"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "came into conflict with",
+     "category": "conflict",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "His reign was dominated by his conflict with the House of Welf"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "was head of",
+     "category": "membership",
+     "target": "House of Welf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the House of Welf, led by Henry the Lion"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Henry the Lion, the new duke of Saxony"
+    },
+    {
+     "source": "Konrad III",
+     "predicate": "deprived of Bavaria",
+     "category": "conflict",
+     "target": "Henry the Lion",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "who had deprived him of his ancestral duchy of Bavaria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "who had deprived him of his ancestral duchy of Bavaria"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 60,
+     "evidence": "The other contingent led by Henry the Lion went down to besiege Dobin"
+    },
+    {
+     "source": "Albrecht the Bear",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "One, led by Konrad von Meissen and Albrecht the Bear headed for Pomerania"
+    },
+    {
+     "source": "Konrad of Wettin",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "One, led by Konrad von Meissen and Albrecht the Bear headed for Pomerania"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 58,
+     "evidence": "Adolph of Schauenburg were hesitant"
+    },
+    {
+     "source": "Adolf II of Holstein",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Niklot",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 58,
+     "evidence": "had signed a treaty of friendship with Niklot, the prince of the Abodrites"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "was attacked in",
+     "category": "participation",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 58,
+     "evidence": "Niklot struck first and destroyed some settlements of Westphalian and Dutch settlers in Holstein"
+    },
+    {
+     "source": "Siege of Demmin",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "They besieged Dobbin with not much vigour and then headed for Stettin"
+    },
+    {
+     "source": "Siege of Stettin",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "They besieged Dobbin with not much vigour and then headed for Stettin"
+    },
+    {
+     "source": "Siege of Stettin",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Stettin",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "then headed for Stettin"
+    },
+    {
+     "source": "Adalbert of Pomerania",
+     "predicate": "ended by persuasion",
+     "category": "church",
+     "target": "Siege of Stettin",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 59,
+     "evidence": "convinced the crusaders to abandon the siege"
+    },
+    {
+     "source": "Adalbert of Pomerania",
+     "predicate": "accompanied",
+     "category": "church",
+     "target": "Otto of Bamberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "one of the missionaries who had come there with Otto von Bamberg"
+    },
+    {
+     "source": "Siege of Dobin",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Wendish Crusade",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 60,
+     "evidence": "led by Henry the Lion went down to besiege Dobin"
+    },
+    {
+     "source": "Siege of Dobin",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Dobin Castle",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 60,
+     "evidence": "went down to besiege Dobin, a castle Niklot had built as a stronghold for his people"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Dobin Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "Dobin, a castle Niklot had built as a stronghold for his people"
+    },
+    {
+     "source": "Henry the Lion",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Dobin",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 60,
+     "evidence": "The other contingent led by Henry the Lion went down to besiege Dobin"
+    },
+    {
+     "source": "Niklot",
+     "predicate": "made peace at",
+     "category": "participation",
+     "target": "Siege of Dobin",
+     "start_year": 1147,
+     "end_year": 1147,
+     "paragraph": 61,
+     "evidence": "the Saxons signed an agreement with Niklot"
+    }
+   ]
+  }
+ ]
+}
