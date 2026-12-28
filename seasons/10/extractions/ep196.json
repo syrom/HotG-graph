@@ -1,0 +1,2158 @@
+{
+ "season": 10,
+ "season_title": "The Holy Roman Empire in the 15th Century",
+ "episode": 196,
+ "title": "Episode 196 – Agnes Bernauer - Love and War in Bavaria (Part 1)",
+ "url": "https://historyofthegermans.com/2025/06/196/",
+ "published": "2025-06-09",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Only stem duchy that survived to the 15th century, divided in 1392.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1329,
+       "end_year": 1450
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [
+      "House of Wittelsbach",
+      "Wittelsbachs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ducal family of Bavaria that lost its place among the top three families of the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1323,
+       "end_year": 1450
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburgs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rival family that gained the Tyrol in 1363 and split its lands in 1379.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1363,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgers",
+      "Luxemburgs",
+      "Luxembourgers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rival family that bought Brandenburg in 1373.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1373,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "Emperor Ludwig the Bavarian",
+     "aliases": [
+      "Ludwig the Bavarian",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gained Brandenburg, the Tyrol and Holland for his family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1323,
+       "end_year": 1347
+      },
+      {
+       "kind": "death",
+       "start_year": 1347,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Electoral Palatinate",
+     "aliases": [
+      "Palatinate"
+     ],
+     "type": "LOCATION",
+     "description": "Rich Wittelsbach territory, separate from Bavaria from 1329 to 1777.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1329,
+       "end_year": 1777
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Pavia",
+     "aliases": [
+      "Treaty of Pavia"
+     ],
+     "type": "EVENT",
+     "description": "Treaty that divided the Wittelsbachs into a Palatine and a Bavarian line.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1329,
+       "end_year": 1329
+      }
+     ]
+    },
+    {
+     "name": "Karl Theodor of the Palatinate",
+     "aliases": [
+      "Count Palatine Karl Theodor"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine who inherited both territories.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1777,
+       "end_year": 1777
+      }
+     ]
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "Brandenburg",
+      "margraviate of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Margraviate held by the Wittelsbachs from 1323 to 1373.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1323,
+       "end_year": 1373
+      }
+     ]
+    },
+    {
+     "name": "County of Tyrol",
+     "aliases": [
+      "Tyrol"
+     ],
+     "type": "LOCATION",
+     "description": "County gained in 1342 and lost to the Habsburgs in 1363.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1342,
+       "end_year": 1409
+      }
+     ]
+    },
+    {
+     "name": "County of Holland",
+     "aliases": [
+      "Holland",
+      "counties of Holland, Seeland & Hennegau"
+     ],
+     "type": "LOCATION",
+     "description": "Rich county gained by the Wittelsbachs in 1347 and taken over by Burgundy in 1433.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1347,
+       "end_year": 1433
+      }
+     ]
+    },
+    {
+     "name": "Ludwig V of Bavaria",
+     "aliases": [
+      "Ludwig V"
+     ],
+     "type": "PERSON",
+     "description": "Eldest son of the emperor, who held Brandenburg, Tyrol and Upper Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1323,
+       "end_year": 1347
+      }
+     ]
+    },
+    {
+     "name": "Stephen II of Bavaria",
+     "aliases": [
+      "Stephen II",
+      "Duke Stephen II"
+     ],
+     "type": "PERSON",
+     "description": "Duke who reunited Bavaria and gave up the Tyrol.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1347,
+       "end_year": 1375
+      },
+      {
+       "kind": "death",
+       "start_year": 1375,
+       "end_year": 1375
+      }
+     ]
+    },
+    {
+     "name": "Margarete Maultasch",
+     "aliases": [
+      "Margarete Maultasch"
+     ],
+     "type": "PERSON",
+     "description": "Duchess who passed the Tyrol to the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1363,
+       "end_year": 1363
+      }
+     ]
+    },
+    {
+     "name": "Bad Reichenhall",
+     "aliases": [
+      "Bad Reichenhall"
+     ],
+     "type": "LOCATION",
+     "description": "Centre of salt production in Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Stephen III of Bavaria-Ingolstadt",
+     "aliases": [
+      "Stephen III"
+     ],
+     "type": "PERSON",
+     "description": "Eldest of the three dukes and father of Isabeau and Ludwig the Bearded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1397
+      }
+     ]
+    },
+    {
+     "name": "Friedrich of Bavaria-Landshut",
+     "aliases": [
+      "Friedrich"
+     ],
+     "type": "PERSON",
+     "description": "Duke who ruled Bavaria together with his brothers and married a Visconti.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "Johann II of Bavaria-Munich",
+     "aliases": [
+      "his three sons"
+     ],
+     "type": "PERSON",
+     "description": "Third of the brothers who ruled Bavaria together.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1375,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "House of Visconti",
+     "aliases": [
+      "Visconti dukes of Milan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Immensely rich family of Milan that gave lavish dowries.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Division of Bavaria",
+     "aliases": [
+      "Bavaria was divided up into three, later four separate duchies"
+     ],
+     "type": "EVENT",
+     "description": "Division that ended the joint rule of the three brothers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1392,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria-Munich",
+     "aliases": [
+      "Bavaria-Munich",
+      "Bayern-München"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the most harmonious of the Bavarian lines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria-Ingolstadt",
+     "aliases": [
+      "Bayern-Ingolstadt"
+     ],
+     "type": "LOCATION",
+     "description": "Rich but scattered duchy that ended with Ludwig the Bearded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria-Landshut",
+     "aliases": [
+      "Bayern-Landshut",
+      "Bavaria-Landshut"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the rich dukes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1392
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria-Straubing",
+     "aliases": [
+      "Bayern-Straubing"
+     ],
+     "type": "LOCATION",
+     "description": "Smallest of the duchies, shared out after the last male heir was poisoned.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1425
+      }
+     ]
+    },
+    {
+     "name": "Wenceslaus the Lazy",
+     "aliases": [
+      "King Wenceslaus",
+      "king Wenceslaus"
+     ],
+     "type": "PERSON",
+     "description": "King in constant conflict with his own family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1390,
+       "end_year": 1400
+      }
+     ]
+    },
+    {
+     "name": "John the Fearless",
+     "aliases": [
+      "John the Fearless"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy who had the duke of Orléans murdered and was himself hacked to death.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1407
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Bavaria",
+     "aliases": [
+      "Margaret of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Wittelsbach princess from the Dutch line, married to John the Fearless.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1385
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [
+      "dukes of Burgundy",
+      "Burgundy"
+     ],
+     "type": "LOCATION",
+     "description": "Immensely rich duchy that took over Holland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1433
+      }
+     ]
+    },
+    {
+     "name": "Isabeau of Bavaria",
+     "aliases": [
+      "Isabeau of Bavaria",
+      "Isabeau"
+     ],
+     "type": "PERSON",
+     "description": "Queen of France, daughter of Stephen III, much blamed in her time and later.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Charles VI of France",
+     "aliases": [
+      "king Charles VI of France",
+      "Charles VI",
+      "King Charles VI"
+     ],
+     "type": "PERSON",
+     "description": "King of France who fell into insanity and disinherited his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1393,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom torn by the rivalry of two parties during the Hundred Years' War.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1385,
+       "end_year": 1420
+      }
+     ]
+    },
+    {
+     "name": "Ball of the Burning Men",
+     "aliases": [
+      "masked ball where the king and his friends dressed up as savages"
+     ],
+     "type": "EVENT",
+     "description": "Ball at which four dancers burned to death.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1393,
+       "end_year": 1393
+      }
+     ]
+    },
+    {
+     "name": "Louis of Orléans",
+     "aliases": [
+      "duke of Orléans",
+      "Louis of Orleans"
+     ],
+     "type": "PERSON",
+     "description": "Brother of the king and leader of the Armagnacs, murdered in 1407.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1393,
+       "end_year": 1407
+      },
+      {
+       "kind": "death",
+       "start_year": 1407,
+       "end_year": 1407
+      }
+     ]
+    },
+    {
+     "name": "Philip the Bold",
+     "aliases": [
+      "Philip the Bold"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Burgundy and leader of the Burgundians.",
+     "dates": []
+    },
+    {
+     "name": "Hundred Years' War",
+     "aliases": [
+      "Hundred Years’ War"
+     ],
+     "type": "EVENT",
+     "description": "War between France and England.",
+     "dates": []
+    },
+    {
+     "name": "Murder of Louis of Orléans",
+     "aliases": [
+      "had his rival and cousin, the duke of Orléans murdered"
+     ],
+     "type": "EVENT",
+     "description": "Murder that led to civil war in France.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1407,
+       "end_year": 1407
+      }
+     ]
+    },
+    {
+     "name": "Charles VII of France",
+     "aliases": [
+      "the future king Charles VII",
+      "Dauphin"
+     ],
+     "type": "PERSON",
+     "description": "Disinherited heir of France who lured John the Fearless into a trap.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Agincourt",
+     "aliases": [
+      "battle of Agincourt"
+     ],
+     "type": "EVENT",
+     "description": "Battle in the Hundred Years' War.",
+     "dates": []
+    },
+    {
+     "name": "Treaty of Troyes",
+     "aliases": [
+      "Treaty of Troyes"
+     ],
+     "type": "EVENT",
+     "description": "Treaty that made Henry V heir to the French throne.",
+     "dates": []
+    },
+    {
+     "name": "Henry V of England",
+     "aliases": [
+      "king Henry V of England",
+      "Henry V of England"
+     ],
+     "type": "PERSON",
+     "description": "King of England named as successor to Charles VI.",
+     "dates": []
+    },
+    {
+     "name": "Joan of Arc",
+     "aliases": [
+      "a farmer’s girl called Joan"
+     ],
+     "type": "PERSON",
+     "description": "Farmer's daughter who saved France.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig the Bearded",
+     "aliases": [
+      "Ludwig the Bearded",
+      "Ludwig"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria-Ingolstadt who fought his cousins for honour and died as a prisoner.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Rising of Munich (1397)",
+     "aliases": [
+      "the artisans of Munich rose up against the patricians"
+     ],
+     "type": "EVENT",
+     "description": "Rising that turned into a war between the Bavarian dukes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1397,
+       "end_year": 1397
+      }
+     ]
+    },
+    {
+     "name": "Munich",
+     "aliases": [
+      "Munich"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the dukes of Bavaria-Munich.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1397,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Ruprecht of the Palatinate",
+     "aliases": [
+      "Count Palatine Ruprecht",
+      "Ruprecht of the Palatinate",
+      "Ruprecht"
+     ],
+     "type": "PERSON",
+     "description": "Count Palatine and king who lacked the support of his whole family.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Heinrich the Rich of Bavaria-Landshut",
+     "aliases": [
+      "Heinrich of Landshut",
+      "Heinrich von Landshut",
+      "Heinrich"
+     ],
+     "type": "PERSON",
+     "description": "Cold and calculating duke who isolated and defeated Ludwig the Bearded.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Landshut",
+     "aliases": [
+      "Landshut"
+     ],
+     "type": "LOCATION",
+     "description": "Seat of the duke Heinrich, who beheaded protesting citizens in 1408.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1408
+      }
+     ]
+    },
+    {
+     "name": "Council of Constance",
+     "aliases": [
+      "Council of Constance"
+     ],
+     "type": "EVENT",
+     "description": "Church council at which Ludwig and Heinrich clashed.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Sigismund",
+     "aliases": [
+      "emperor Sigismund",
+      "Sigismund"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who refused satisfaction to Ludwig the Bearded.",
+     "dates": []
+    },
+    {
+     "name": "War between Ludwig the Bearded and Heinrich the Rich",
+     "aliases": [
+      "Ludwig ultimately got his war with Heinrich"
+     ],
+     "type": "EVENT",
+     "description": "War over honour and land that Ludwig lost.",
+     "dates": []
+    },
+    {
+     "name": "Nuremberg Castle",
+     "aliases": [
+      "famous castle above Nürnberg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Castle burned down by Ludwig the Bearded.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig VIII of Bavaria-Ingolstadt",
+     "aliases": [
+      "His only son"
+     ],
+     "type": "PERSON",
+     "description": "Only son of Ludwig the Bearded, who joined with Heinrich against his father.",
+     "dates": []
+    },
+    {
+     "name": "Siege of Neuburg",
+     "aliases": [
+      "besieged Ludwig in his castle at Neuburg"
+     ],
+     "type": "EVENT",
+     "description": "Siege in which Ludwig the Bearded was captured by his own son.",
+     "dates": []
+    },
+    {
+     "name": "Wilhelm III of Bavaria-Munich",
+     "aliases": [
+      "Wilhelm"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria-Munich and representative of Sigismund at the Council of Basel.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1392,
+       "end_year": 1435
+      },
+      {
+       "kind": "death",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Ernst of Bavaria-Munich",
+     "aliases": [
+      "Ernst"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria-Munich who had Agnes Bernauer drowned.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1372,
+       "end_year": 1372
+      },
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Council of Basel",
+     "aliases": [
+      "Council of Basel"
+     ],
+     "type": "EVENT",
+     "description": "Church council at which Wilhelm helped to make peace with the Hussites.",
+     "dates": []
+    },
+    {
+     "name": "Hussites",
+     "aliases": [
+      "Hussites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bohemian reform movement that made peace at Basel.",
+     "dates": []
+    },
+    {
+     "name": "Elisabeth of Cleves",
+     "aliases": [
+      "Elisabeth of Cleves"
+     ],
+     "type": "PERSON",
+     "description": "Princess who married Wilhelm at the age of 17.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1416,
+       "end_year": 1416
+      },
+      {
+       "kind": "activity",
+       "start_year": 1433,
+       "end_year": 1433
+      }
+     ]
+    },
+    {
+     "name": "Adolf of Bavaria-Munich",
+     "aliases": [
+      "Adolf"
+     ],
+     "type": "PERSON",
+     "description": "Infant son of Wilhelm.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1433,
+       "end_year": 1433
+      },
+      {
+       "kind": "activity",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Elisabetta Visconti",
+     "aliases": [
+      "Elisabetta Visconti"
+     ],
+     "type": "PERSON",
+     "description": "Wife of duke Ernst from Milan with a huge dowry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1396,
+       "end_year": 1396
+      }
+     ]
+    },
+    {
+     "name": "Albrecht III of Bavaria-Munich",
+     "aliases": [
+      "Albrecht"
+     ],
+     "type": "PERSON",
+     "description": "Son of Ernst who loved Agnes Bernauer and reconciled with his father after her death.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1428,
+       "end_year": 1437
+      }
+     ]
+    },
+    {
+     "name": "Agnes Bernauer",
+     "aliases": [
+      "Agnes Bernauer",
+      "Agnes"
+     ],
+     "type": "PERSON",
+     "description": "Daughter of a barber-surgeon and lover of duke Albrecht, drowned in the Danube.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1428,
+       "end_year": 1435
+      },
+      {
+       "kind": "death",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "City in which Albrecht met Agnes Bernauer.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1428,
+       "end_year": 1428
+      }
+     ]
+    },
+    {
+     "name": "Execution of Agnes Bernauer",
+     "aliases": [
+      "her execution by drowning in the Danube"
+     ],
+     "type": "EVENT",
+     "description": "Drowning of Agnes Bernauer at Straubing on the order of duke Ernst.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Straubing",
+     "aliases": [
+      "Straubing"
+     ],
+     "type": "LOCATION",
+     "description": "Town where Agnes Bernauer died and is remembered.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Agnes Bernauer Chapel",
+     "aliases": [
+      "a chapel for Agnes Bernauer in Straubing"
+     ],
+     "type": "ARTIFACT",
+     "description": "Chapel with her tombstone, later a tourist destination.",
+     "dates": []
+    },
+    {
+     "name": "Ludwig I of Bavaria (king)",
+     "aliases": [
+      "Bavarian king Ludwig I"
+     ],
+     "type": "PERSON",
+     "description": "King who wrote a poem about Agnes Bernauer.",
+     "dates": []
+    },
+    {
+     "name": "Friedrich Hebbel",
+     "aliases": [
+      "Friedrich Hebbel"
+     ],
+     "type": "PERSON",
+     "description": "Author of a tragedy about Agnes Bernauer.",
+     "dates": []
+    },
+    {
+     "name": "Carl Orff",
+     "aliases": [
+      "Carl Orff"
+     ],
+     "type": "PERSON",
+     "description": "Composer of an opera about Agnes Bernauer.",
+     "dates": []
+    },
+    {
+     "name": "Agnes Bernauer Festspiele",
+     "aliases": [
+      "Agnes Bernauer Festspiele"
+     ],
+     "type": "EVENT",
+     "description": "Festival held in Straubing every four years.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Sempach",
+     "aliases": [
+      "battle of Sempach"
+     ],
+     "type": "EVENT",
+     "description": "Defeat of the Habsburgs by the Swiss cantons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Swiss Confederation",
+     "aliases": [
+      "Swiss Cantons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Cantons that defeated the Habsburgs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "since its ducal family, the House of Wittelsbach had kept its position"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "gave to his son",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1323,
+     "end_year": 1323,
+     "paragraph": 7,
+     "evidence": "In 1323 Ludwig enfeoffed his son Ludwig with the vacant margraviate of Brandenburg"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "when Ludwig the Bavarian became emperor, things accelerated rapidly"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": 1342,
+     "end_year": 1342,
+     "paragraph": 7,
+     "evidence": "in 1342 they gained the Tyrol in an audacious move"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1347,
+     "end_year": 1347,
+     "paragraph": 7,
+     "evidence": "The last acquisitions were the counties of Holland, Seeland & Hennegau in 1347"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Treaty of Pavia",
+     "start_year": 1329,
+     "end_year": 1329,
+     "paragraph": 11,
+     "evidence": "In 1329 the Treaty of Pavia established two separate Wittelsbach lines"
+    },
+    {
+     "source": "Treaty of Pavia",
+     "predicate": "divided",
+     "category": "family",
+     "target": "House of Wittelsbach",
+     "start_year": 1329,
+     "end_year": 1329,
+     "paragraph": 11,
+     "evidence": "In 1329 the Treaty of Pavia established two separate Wittelsbach lines"
+    },
+    {
+     "source": "Karl Theodor of the Palatinate",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1777,
+     "end_year": 1777,
+     "paragraph": 11,
+     "evidence": "in 1777 Count Palatine Karl Theodor inherited both"
+    },
+    {
+     "source": "Karl Theodor of the Palatinate",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Electoral Palatinate",
+     "start_year": 1777,
+     "end_year": 1777,
+     "paragraph": 11,
+     "evidence": "in 1777 Count Palatine Karl Theodor inherited both"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig V of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "he left behind six sons who each received one bit of the great inheritance"
+    },
+    {
+     "source": "Emperor Ludwig the Bavarian",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Stephen II of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the sons of Ludwig the Bavarian proved largely unable to produce heirs"
+    },
+    {
+     "source": "Ludwig V of Bavaria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "The eldest, Ludwig V received the lion’s share, Brandenburg, Tyrol and Upper Bavaria"
+    },
+    {
+     "source": "Ludwig V of Bavaria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "The eldest, Ludwig V received the lion’s share, Brandenburg, Tyrol and Upper Bavaria"
+    },
+    {
+     "source": "Margarete Maultasch",
+     "predicate": "gave to the Habsburgs",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": 1363,
+     "end_year": 1363,
+     "paragraph": 13,
+     "evidence": "The Tyrol was lost to the Habsburgs in 1363, when Margarete Maultasch"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": 1363,
+     "end_year": 1363,
+     "paragraph": 13,
+     "evidence": "The Tyrol was lost to the Habsburgs in 1363, when Margarete Maultasch"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "gave up his claim to",
+     "category": "rule_and_office",
+     "target": "County of Tyrol",
+     "start_year": 1369,
+     "end_year": 1369,
+     "paragraph": 13,
+     "evidence": "he conceded the transfer to the Habsburgs in 1369"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "sold",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1373,
+     "end_year": 1373,
+     "paragraph": 14,
+     "evidence": "sold it to the Luxemburgs in 1373"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "bought",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1373,
+     "end_year": 1373,
+     "paragraph": 14,
+     "evidence": "sold it to the Luxemburgs in 1373"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": null,
+     "end_year": 1375,
+     "paragraph": 15,
+     "evidence": "Stephen II could reconsolidate at least Bavaria proper"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "organised the salt production of",
+     "category": "other",
+     "target": "Bad Reichenhall",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "organised key industries, like the salt production in Bad Reichenhall"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Stephen III of Bavaria-Ingolstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two of his sons, Stephen III and Friedrich"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Friedrich of Bavaria-Landshut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two of his sons, Stephen III and Friedrich"
+    },
+    {
+     "source": "Stephen II of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Johann II of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "he urged his three sons to keep peace and harmony amongst themselves"
+    },
+    {
+     "source": "Stephen III of Bavaria-Ingolstadt",
+     "predicate": "married into",
+     "category": "family",
+     "target": "House of Visconti",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two of his sons, Stephen III and Friedrich to the immensely rich family of the Visconti"
+    },
+    {
+     "source": "Friedrich of Bavaria-Landshut",
+     "predicate": "married into",
+     "category": "family",
+     "target": "House of Visconti",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "two of his sons, Stephen III and Friedrich to the immensely rich family of the Visconti"
+    },
+    {
+     "source": "Stephen III of Bavaria-Ingolstadt",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Division of Bavaria",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "In 1392, following a couple of bad strategic decisions, the joint government had become untenable"
+    },
+    {
+     "source": "Friedrich of Bavaria-Landshut",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Division of Bavaria",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "In 1392, following a couple of bad strategic decisions, the joint government had become untenable"
+    },
+    {
+     "source": "Johann II of Bavaria-Munich",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Division of Bavaria",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "In 1392, following a couple of bad strategic decisions, the joint government had become untenable"
+    },
+    {
+     "source": "Division of Bavaria",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Duchy of Bavaria-Munich",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "Bavaria-Munich, Bayern-Ingolstadt, Bayern-Landshut and Bayern-Straubing"
+    },
+    {
+     "source": "Division of Bavaria",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Duchy of Bavaria-Ingolstadt",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "Bavaria-Munich, Bayern-Ingolstadt, Bayern-Landshut and Bayern-Straubing"
+    },
+    {
+     "source": "Division of Bavaria",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Duchy of Bavaria-Landshut",
+     "start_year": 1392,
+     "end_year": 1392,
+     "paragraph": 21,
+     "evidence": "Bavaria-Munich, Bayern-Ingolstadt, Bayern-Landshut and Bayern-Straubing"
+    },
+    {
+     "source": "Division of Bavaria",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Duchy of Bavaria-Straubing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Bavaria-Munich, Bayern-Ingolstadt, Bayern-Landshut and Bayern-Straubing"
+    },
+    {
+     "source": "Wenceslaus the Lazy",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the hapless King Wenceslaus, the wily Sigismund and the rich brothers Jobst and Prokop"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Luxemburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "the hapless King Wenceslaus, the wily Sigismund and the rich brothers Jobst and Prokop"
+    },
+    {
+     "source": "House of Habsburg",
+     "predicate": "was defeated at",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 18,
+     "evidence": "a massive defeat at the hands of the Swiss Cantons at the battle of Sempach"
+    },
+    {
+     "source": "Swiss Confederation",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Sempach",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 18,
+     "evidence": "a massive defeat at the hands of the Swiss Cantons at the battle of Sempach"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Margaret of Bavaria",
+     "start_year": 1385,
+     "end_year": 1385,
+     "paragraph": 26,
+     "evidence": "In 1385 John the Fearless, the heir to Burgundy and Flanders married Margaret of Bavaria"
+    },
+    {
+     "source": "Margaret of Bavaria",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "from the branch of the family that ruled Holland, Seeland and Friesland"
+    },
+    {
+     "source": "Duchy of Burgundy",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "County of Holland",
+     "start_year": 1433,
+     "end_year": 1433,
+     "paragraph": 27,
+     "evidence": "by Burgundy, something that actually happened in 1433"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": 1407,
+     "end_year": 1407,
+     "paragraph": 39,
+     "evidence": "John the Fearless, the duke of Burgundy had his rival and cousin"
+    },
+    {
+     "source": "Stephen III of Bavaria-Ingolstadt",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Isabeau of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "that of the daughter of Stephen III, the eldest of the three Bavarian dukes"
+    },
+    {
+     "source": "Isabeau of Bavaria",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "to king Charles VI of France"
+    },
+    {
+     "source": "Isabeau of Bavaria",
+     "predicate": "was queen of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "She became known as the most detested queen of France"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "to king Charles VI of France"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "survived",
+     "category": "participation",
+     "target": "Ball of the Burning Men",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 32,
+     "evidence": "The king only survived because his aunt shielded him from the flames"
+    },
+    {
+     "source": "Louis of Orléans",
+     "predicate": "caused",
+     "category": "participation",
+     "target": "Ball of the Burning Men",
+     "start_year": 1393,
+     "end_year": 1393,
+     "paragraph": 31,
+     "evidence": "the duke of Orléans, however, appeared drunk, carrying a torch"
+    },
+    {
+     "source": "Louis of Orléans",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "led by Louis of Orleans, the brother of the king"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Philip the Bold, the duke of Burgundy, the uncle of king Charles VI"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "Philip the Bold, the duke of Burgundy, the uncle of king Charles VI"
+    },
+    {
+     "source": "Philip the Bold",
+     "predicate": "was a rival of",
+     "category": "conflict",
+     "target": "Louis of Orléans",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "which quickly fractured into two parties"
+    },
+    {
+     "source": "John the Fearless",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Murder of Louis of Orléans",
+     "start_year": 1407,
+     "end_year": 1407,
+     "paragraph": 39,
+     "evidence": "had his rival and cousin, the duke of Orléans murdered"
+    },
+    {
+     "source": "Louis of Orléans",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Murder of Louis of Orléans",
+     "start_year": 1407,
+     "end_year": 1407,
+     "paragraph": 39,
+     "evidence": "had his rival and cousin, the duke of Orléans murdered"
+    },
+    {
+     "source": "Charles VII of France",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "John the Fearless",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "luring the duke of Burgundy, John the Fearless into a trap and hacking him to pieces"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "disinherited",
+     "category": "family",
+     "target": "Charles VII of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "disinherited his only surviving son and appointed Henry V of England as his successor"
+    },
+    {
+     "source": "Charles VI of France",
+     "predicate": "agreed to",
+     "category": "participation",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the Treaty of Troyes whereby king Charles VI of France disinherited his only surviving son"
+    },
+    {
+     "source": "Isabeau of Bavaria",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "A policy Isabeau supported"
+    },
+    {
+     "source": "Henry V of England",
+     "predicate": "gained from",
+     "category": "participation",
+     "target": "Treaty of Troyes",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "appointed Henry V of England as his successor"
+    },
+    {
+     "source": "Henry V of England",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "near-complete defeat and capitulation of Charles VI to king Henry V of England"
+    },
+    {
+     "source": "Joan of Arc",
+     "predicate": "saved",
+     "category": "conflict",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "France would have fallen had not a farmer’s girl called Joan appeared out of nowhere"
+    },
+    {
+     "source": "Battle of Agincourt",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "the battle of Agincourt and the Treaty of Troyes"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "fought in",
+     "category": "conflict",
+     "target": "Hundred Years' War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 34,
+     "evidence": "a largely incapacitated king in the midst of the Hundred Years’ War"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Isabeau of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "is in her brother, Ludwig the Bearded, duke of Bayern-Ingolstadt"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Ingolstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "is in her brother, Ludwig the Bearded, duke of Bayern-Ingolstadt"
+    },
+    {
+     "source": "Stephen III of Bavaria-Ingolstadt",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Ingolstadt",
+     "start_year": 1392,
+     "end_year": null,
+     "paragraph": 42,
+     "evidence": "Though their share of the duchy, Bayern-Ingolstadt did include some of the richest parts"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "served at the court of",
+     "category": "membership",
+     "target": "Charles VI of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "a sort of royal brother-in-law slash condottiere slash ambassador"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "supported the rebels in",
+     "category": "conflict",
+     "target": "Rising of Munich (1397)",
+     "start_year": 1397,
+     "end_year": 1397,
+     "paragraph": 43,
+     "evidence": "Ludwig and his father immediately threw their weight behind the rebels"
+    },
+    {
+     "source": "Stephen III of Bavaria-Ingolstadt",
+     "predicate": "supported the rebels in",
+     "category": "conflict",
+     "target": "Rising of Munich (1397)",
+     "start_year": 1397,
+     "end_year": 1397,
+     "paragraph": 43,
+     "evidence": "Ludwig and his father immediately threw their weight behind the rebels"
+    },
+    {
+     "source": "Rising of Munich (1397)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Munich",
+     "start_year": 1397,
+     "end_year": 1397,
+     "paragraph": 43,
+     "evidence": "in 1397 the artisans of Munich rose up against the patricians"
+    },
+    {
+     "source": "Ruprecht of the Palatinate",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Wittelsbach",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "when once more a Wittelsbach became king, the Count Palatine Ruprecht"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Ruprecht of the Palatinate",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "when Ludwig supported Ruprecht of the Palatinate as king"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Landshut",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "his cousin Heinrich, the Bavarian duke of Landshut"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Ludwig the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "his cousin Heinrich, the Bavarian duke of Landshut"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "punished the citizens of",
+     "category": "conflict",
+     "target": "Landshut",
+     "start_year": 1408,
+     "end_year": 1408,
+     "paragraph": 45,
+     "evidence": "beheaded them and burned their houses down"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "had attacked",
+     "category": "conflict",
+     "target": "Ludwig the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "by having his thugs rough up Ludwig"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Ludwig and Heinrich met and then clashed at the Council of Constance"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Council of Constance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Ludwig and Heinrich met and then clashed at the Council of Constance"
+    },
+    {
+     "source": "Emperor Sigismund",
+     "predicate": "refused satisfaction to",
+     "category": "conflict",
+     "target": "Ludwig the Bearded",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "before the court of emperor Sigismund, he was denied"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "War between Ludwig the Bearded and Heinrich the Rich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He had to give up some land to Heinrich"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "War between Ludwig the Bearded and Heinrich the Rich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Running out of cash to pay his mercenaries, Ludwig had to concede"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "burned down",
+     "category": "conflict",
+     "target": "Nuremberg Castle",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Ludwig still managed to burn down the famous castle above Nürnberg"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Ludwig VIII of Bavaria-Ingolstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "His only son felt that his father was about to lose it all"
+    },
+    {
+     "source": "Ludwig VIII of Bavaria-Ingolstadt",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Siege of Neuburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "he teamed up with Heinrich of Landshut and besieged Ludwig in his castle"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "led",
+     "category": "conflict",
+     "target": "Siege of Neuburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "he teamed up with Heinrich of Landshut and besieged Ludwig in his castle"
+    },
+    {
+     "source": "Ludwig the Bearded",
+     "predicate": "was captured in",
+     "category": "conflict",
+     "target": "Siege of Neuburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "The siege was successful and Ludwig was kept in prison until he died"
+    },
+    {
+     "source": "Heinrich the Rich of Bavaria-Landshut",
+     "predicate": "gained",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Ingolstadt",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 49,
+     "evidence": "Most of Ludwig’s lands went to his arch-enemy, Heinrich von Landshut"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Munich",
+     "start_year": null,
+     "end_year": 1435,
+     "paragraph": 52,
+     "evidence": "It was initially run jointly by two brothers, Wilhelm and Ernst"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "It was initially run jointly by two brothers, Wilhelm and Ernst"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Ernst of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "It was initially run jointly by two brothers, Wilhelm and Ernst"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus the Lazy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the Munich brothers supported king Wenceslaus and the Luxembourgers"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Wenceslaus the Lazy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "the Munich brothers supported king Wenceslaus and the Luxembourgers"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "represented",
+     "category": "membership",
+     "target": "Emperor Sigismund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "became Sigismund’s representative at the Council of Basel"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Council of Basel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "became Sigismund’s representative at the Council of Basel"
+    },
+    {
+     "source": "Hussites",
+     "predicate": "made peace at",
+     "category": "church",
+     "target": "Council of Basel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "he amongst other things facilitated the peace with the Hussites"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabeth of Cleves",
+     "start_year": 1433,
+     "end_year": 1433,
+     "paragraph": 56,
+     "evidence": "in 1433 Wilhelm changed his mind and married 17-year-old Elisabeth of Cleves"
+    },
+    {
+     "source": "Wilhelm III of Bavaria-Munich",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Adolf of Bavaria-Munich",
+     "start_year": 1433,
+     "end_year": 1433,
+     "paragraph": 67,
+     "evidence": "His brother’s son, a baby called Adolf, was barely 2 years old"
+    },
+    {
+     "source": "Elisabeth of Cleves",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Adolf of Bavaria-Munich",
+     "start_year": 1433,
+     "end_year": 1433,
+     "paragraph": 56,
+     "evidence": "who gave him two sons in quick succession"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Elisabetta Visconti",
+     "start_year": 1396,
+     "end_year": 1396,
+     "paragraph": 59,
+     "evidence": "Ernst had married Elisabetta Visconti from Milan in 1396"
+    },
+    {
+     "source": "Elisabetta Visconti",
+     "predicate": "was a member of",
+     "category": "family",
+     "target": "House of Visconti",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "Ernst had married Elisabetta Visconti from Milan in 1396"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Albrecht III of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "bore him a son, Albrecht. Albrecht lived to adulthood"
+    },
+    {
+     "source": "Elisabetta Visconti",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Albrecht III of Bavaria-Munich",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "bore him a son, Albrecht. Albrecht lived to adulthood"
+    },
+    {
+     "source": "Albrecht III of Bavaria-Munich",
+     "predicate": "was the lover of",
+     "category": "family",
+     "target": "Agnes Bernauer",
+     "start_year": 1428,
+     "end_year": 1435,
+     "paragraph": 61,
+     "evidence": "He took her home to Munich and she became his mistress"
+    },
+    {
+     "source": "Agnes Bernauer",
+     "predicate": "met duke Albrecht in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": 1428,
+     "end_year": 1428,
+     "paragraph": 60,
+     "evidence": "in 1428, Albrecht went to a great tournament in Augsburg"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "ordered",
+     "category": "conflict",
+     "target": "Execution of Agnes Bernauer",
+     "start_year": 1435,
+     "end_year": 1435,
+     "paragraph": 68,
+     "evidence": "Ernst rode into Straubing and had Agnes Bernauer arrested"
+    },
+    {
+     "source": "Agnes Bernauer",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Execution of Agnes Bernauer",
+     "start_year": 1435,
+     "end_year": 1435,
+     "paragraph": 68,
+     "evidence": "her execution by drowning in the Danube was ordered for the same day"
+    },
+    {
+     "source": "Execution of Agnes Bernauer",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Straubing",
+     "start_year": 1435,
+     "end_year": 1435,
+     "paragraph": 68,
+     "evidence": "Ernst rode into Straubing and had Agnes Bernauer arrested"
+    },
+    {
+     "source": "Ernst of Bavaria-Munich",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "Agnes Bernauer Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "the two dukes commissioned a chapel for Agnes Bernauer in Straubing"
+    },
+    {
+     "source": "Albrecht III of Bavaria-Munich",
+     "predicate": "commissioned",
+     "category": "creation",
+     "target": "Agnes Bernauer Chapel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "the two dukes commissioned a chapel for Agnes Bernauer in Straubing"
+    },
+    {
+     "source": "Agnes Bernauer Chapel",
+     "predicate": "is located in",
+     "category": "place",
+     "target": "Straubing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "a chapel for Agnes Bernauer in Straubing where we can now find her elaborate tombstone"
+    },
+    {
+     "source": "Ludwig I of Bavaria (king)",
+     "predicate": "wrote a poem about",
+     "category": "creation",
+     "target": "Agnes Bernauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "the Bavarian king Ludwig I composed a poem in her honour"
+    },
+    {
+     "source": "Friedrich Hebbel",
+     "predicate": "wrote a tragedy about",
+     "category": "creation",
+     "target": "Agnes Bernauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Friedrich Hebbel wrote a tragedy and Carl Orff an opera"
+    },
+    {
+     "source": "Carl Orff",
+     "predicate": "wrote an opera about",
+     "category": "creation",
+     "target": "Agnes Bernauer",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Friedrich Hebbel wrote a tragedy and Carl Orff an opera"
+    },
+    {
+     "source": "Agnes Bernauer Festspiele",
+     "predicate": "take place in",
+     "category": "place",
+     "target": "Straubing",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Every four years Straubing holds the Agnes Bernauer Festspiele"
+    }
+   ]
+  }
+ ]
+}
