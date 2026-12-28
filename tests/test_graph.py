@@ -106,6 +106,12 @@ def test_corrections_all_apply(season):
     owner = {n: e["id"] for e in read_json(season.registry)["entities"] for n in e["names"]}
     for m in ov.get("merge", []):
         assert len({owner[n] for n in m["names"] if n in owner}) <= 1, m
+    entities = {e["name"]: e["id"] for e in read_json(season.registry)["entities"]}
+    edges = {(e["source"], e["relation"], e["target"]) for e in read_json(season.graph)["graph"]["edges"]}
+    for m in ov.get("same_relation", []):
+        a, b = entities[m["source"]], entities[m["target"]]
+        assert (a, m["predicate"], b) in edges, m
+        assert not [p for p in m["also"] if (a, p, b) in edges or (b, p, a) in edges], m
     names = {n for _, n in raw}
     assert not [n for s in ov.get("split", []) for n in s["names"] if n not in names]
 
@@ -185,3 +191,15 @@ def test_stored_episodes_are_not_extracted_again(tmp_path, monkeypatch):
     monkeypatch.setattr(llm, "run_jobs", lambda stage, jobs, *a, **k: seen.extend(jobs) or {})
     extract.run(s)
     assert not seen
+
+
+def test_reading_notes_become_records_and_wrong_quotes_are_reported():
+    from hotg_graph.notes import parse
+    doc = {"paragraphs": ["Intro.", "In 1419 Jan Test led the town’s army to Tabor."]}
+    good = ("E|Jan Test|PERSON|Jan Test;Nobody|Leader.|activity:1419\nE|Tabor|LOCATION||Town.|\n"
+            "R|Jan Test|led an army to|conflict|Tabor|1419|0|led the town's army to Tabor")
+    record, problems = parse(good, doc, range(2))
+    assert not problems
+    assert record["relations"][0]["paragraph"] == 1 and record["relations"][0]["evidence"] == "led the town’s army to Tabor"
+    assert record["entities"][0]["aliases"] == ["Jan Test"]
+    assert parse(good + " and won", doc, range(2))[1]

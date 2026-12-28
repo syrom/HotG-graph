@@ -635,6 +635,15 @@
      "type": "ARTIFACT",
      "description": "Wagon fort replaced by pike and shot squares.",
      "dates": []
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "aliases": [
+      "Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom of Matthias Corvinus.",
+     "dates": []
     }
    ],
    "relations": [
@@ -1177,6 +1186,16 @@
      "end_year": null,
      "paragraph": 50,
      "evidence": "Cities like Pilsen and barons like Ulrich von Rosenberg were catholic and undeniably Czech"
+    },
+    {
+     "source": "Matthias Corvinus",
+     "predicate": "created his library in",
+     "category": "creation",
+     "target": "Kingdom of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Matthias Corvinus was creating his famous library in Hungary"
     }
    ]
   }

@@ -19,6 +19,32 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 15. **Shortest path avoids hubs.** Among equally short paths, the one through less-connected entries is shown, because a shared link to the Holy Roman Empire says little. Only links that pass the filters count.
 16. **Timeline range.** It covers the shortest span that holds 85% of the dated events, so a few far-off dates do not stretch it. The year filter overrides it. Entries fade three years after their last known year.
 17. **No family tree for now.** The transcripts give too few family links, and the main dynasties are easy to look up elsewhere.
+18. **Season 9 was read by Perplexity Computer, not by the extraction model.** The model service completed one section of episode 164 and then refused further calls for lack of credit. Perplexity Computer read the other sections and wrote the notes in `seasons/09/notes/`. `model` and `section_models` in each extraction file name the source. The program checks every quote against the transcript.
+19. **Names in season 9 were merged by hand.** The program joins only identical names, and `overrides.json` holds the rest. Different wordings of one fact, often from different episodes, are joined with `same_relation`.
+20. **Clear slips in the podcast are corrected.** The quotes stay as spoken. See the list below.
+
+## Judgements in season 9
+
+Corrected slips:
+
+| Episode | Podcast | Recorded as |
+|---|---|---|
+| 164 | Hussite Revolt from 1415 | 1419 to 1437 |
+| 165 | Benedict XIII, for the pope in Rome | Boniface IX |
+| 166 | Boniface escaped to Provence | Benedict XIII |
+| 166 | John XXII, in 1413 | John XXIII |
+| 166 | Clement V | Clement VI |
+| 182 | Sigismund died in 1347 | 1437 |
+
+Conflicts and open points:
+
+- The death of Elisabeth of Bosnia is given as 1387 (episode 169) and 1386 (184). 1387 is kept.
+- The marriage of Elisabeth of Luxemburg and Albrecht V is given as 1421 (179) and 1422 (184).
+- The year of Barbara of Cilli's wedding is left open, because the podcast calls it unclear. Her alleged affairs are marked as rumours.
+
+Assumed to be the same: "John Lakfi" (184) and Istvan Lackfi (169), "Baron Rosenberg" (176) and Ulrich of Rosenberg, Duchy of Sachsen-Wittenberg and Electorate of Saxony, County and Duchy of Luxemburg. Usti near Tabor (178) and Aussig, also called Usti (182), are kept apart.
+
+Some names are not in the transcripts and were supplied from general knowledge: Ladislaus the Posthumous, Elisabeth of Pomerania, Decree of Kutná Hora, Frederick III of Hohenzollern, Battle of Sudomer, Defence of Rheden Castle and Battle of Nekmer. "War of the Seven Saints" is shown as War of the Eight Saints.
 
 ## Quality checks for season 8
 
@@ -31,3 +57,13 @@ Where this project differs from the suggested path or the cookbook guide, and wh
 | Extracted years found literally in the episode | 573 of 608; the other 35 were worked out from the wording |
 
 An AI assistant labelled the test set, before seeing the model output for those sections, and read the 60 relations. Two sections are a small sample, and no historian has reviewed the results.
+
+## Quality checks for season 9
+
+| Check | Result |
+|---|---|
+| Quotes found in the transcript | all; the notes step rejects others |
+| 60 random relations read against the transcripts | all supported, a few loosely worded |
+| Entities and relations missed | not measured, no test set |
+
+Perplexity Computer read the 60 relations, which are its own work, so this is not an independent check. No historian has reviewed the results.

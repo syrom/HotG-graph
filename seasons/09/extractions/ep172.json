@@ -868,6 +868,15 @@
      "type": "PERSON",
      "description": "Companion of Hus also condemned and executed.",
      "dates": []
+    },
+    {
+     "name": "Duchy of Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Gian Maria Visconti.",
+     "dates": []
     }
    ],
    "relations": [
@@ -1800,6 +1809,36 @@
      "end_year": null,
      "paragraph": 84,
      "evidence": "the condemnation and execution of Jan Hus and Hieronymus of Prague"
+    },
+    {
+     "source": "Gian Maria Visconti",
+     "predicate": "was duke of",
+     "category": "rule_and_office",
+     "target": "Duchy of Milan",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "the murder of the duke Gian Maria Visconti of Milan"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "had participants search the library of",
+     "category": "participation",
+     "target": "Reichenau Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Two of the oldest and greatest were nearby, Reichenau and St. Gallen"
+    },
+    {
+     "source": "Council of Constance",
+     "predicate": "had participants search the library of",
+     "category": "participation",
+     "target": "Abbey of St. Gallen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Two of the oldest and greatest were nearby, Reichenau and St. Gallen"
     }
    ]
   }
