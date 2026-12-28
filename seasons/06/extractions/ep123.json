@@ -1,0 +1,2082 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 123,
+ "title": "Episode 123 – Decline & Fall (Part 1)",
+ "url": "https://historyofthegermans.com/2023/10/123-2/",
+ "published": "2023-10-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League squeezed by strengthening princes, the Reformation and new trade routes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1474,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Jürgen Wullenwever",
+     "aliases": [
+      "Wullenwever"
+     ],
+     "type": "PERSON",
+     "description": "Merchant from Hamburg who became ruler of Lübeck and wanted to close the Øresund to the Dutch.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 1488,
+       "end_year": 1488
+      },
+      {
+       "kind": "activity",
+       "start_year": 1526,
+       "end_year": 1533
+      }
+     ]
+    },
+    {
+     "name": "Marx Meier",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Companion of Jürgen Wullenwever.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1531,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "General secretary of the League in relative decline, Protestant from 1531.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1408,
+       "end_year": 1533
+      }
+     ]
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that gained from the shift of trade to the Atlantic, home of the Wullenwever family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1529,
+       "end_year": 1529
+      }
+     ]
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Main export harbour for grain and wood, now part of Catholic Poland-Lithuania.",
+     "dates": []
+    },
+    {
+     "name": "Bremen",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that became richer through its position near the North Sea.",
+     "dates": []
+    },
+    {
+     "name": "Maximilian of Habsburg",
+     "aliases": [
+      "Maximilian",
+      "emperor Maximilian",
+      "Maximilian of the House of Habsburg"
+     ],
+     "type": "PERSON",
+     "description": "Habsburg who married Mary of Burgundy and borrowed from Jakob Fugger.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Mary of Burgundy",
+     "aliases": [
+      "Mary"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of the duchy of Burgundy and the county of Flanders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "House of Habsburg",
+     "aliases": [
+      "Habsburg empire"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that built a pan-European empire through marriages.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1496
+      }
+     ]
+    },
+    {
+     "name": "Philip the Fair",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Son of Maximilian and Mary, husband of Joanna of Castile.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1496,
+       "end_year": 1496
+      }
+     ]
+    },
+    {
+     "name": "Joanna of Castile",
+     "aliases": [
+      "Johanna of Castile"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of the kingdoms of Aragon and Castile.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1496,
+       "end_year": 1496
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy inherited by Mary and partly taken back by France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1477,
+       "end_year": 1477
+      }
+     ]
+    },
+    {
+     "name": "Anne of Brittany",
+     "aliases": [
+      "Anne de Bretagne"
+     ],
+     "type": "PERSON",
+     "description": "Duchess whose marriage brought Brittany to the French crown.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of France",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Kingdom that gained Burgundy, Brittany and Provence.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1480,
+       "end_year": 1480
+      }
+     ]
+    },
+    {
+     "name": "Richard III of England",
+     "aliases": [
+      "Richard III"
+     ],
+     "type": "PERSON",
+     "description": "King who lost the battle of Bosworth Field.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Battle of Bosworth Field",
+     "aliases": [
+      "battle of Bosworth Field"
+     ],
+     "type": "EVENT",
+     "description": "Battle that ended the Wars of the Roses.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Wars of the Roses",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "English civil wars ended in 1485.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1485,
+       "end_year": 1485
+      }
+     ]
+    },
+    {
+     "name": "Muscovy Company",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English company with a monopoly on trade with Russia.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1555,
+       "end_year": 1555
+      }
+     ]
+    },
+    {
+     "name": "Jadwiga of Poland",
+     "aliases": [
+      "Jadwiga"
+     ],
+     "type": "PERSON",
+     "description": "Heiress of Poland who married the grand duke of Lithuania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Władysław II Jagiełło",
+     "aliases": [
+      "Jogaila",
+      "Wladyslaw Jagiello"
+     ],
+     "type": "PERSON",
+     "description": "Grand duke of Lithuania who became king of Poland by marriage.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1386
+      }
+     ]
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [
+      "Poland-Lithuania"
+     ],
+     "type": "LOCATION",
+     "description": "State that grew out of the personal union of 1386 and stretched from Ukraine to the Baltic.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1386,
+       "end_year": 1619
+      },
+      {
+       "kind": "founded",
+       "start_year": 1569,
+       "end_year": 1569
+      }
+     ]
+    },
+    {
+     "name": "Ivan III of Russia",
+     "aliases": [
+      "Ivan III"
+     ],
+     "type": "PERSON",
+     "description": "Ruler who laid the foundations of Russia.",
+     "dates": []
+    },
+    {
+     "name": "Margraviate of Brandenburg",
+     "aliases": [
+      "margraves of Brandenburg",
+      "Mark"
+     ],
+     "type": "LOCATION",
+     "description": "Electorate that passed from the Ascanians to the Wittelsbachs, the Luxemburgs and the Hohenzollern.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1320,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "House of Ascania",
+     "aliases": [
+      "Ascanier Margraves"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty of the margraves of Brandenburg that died out in 1320.",
+     "dates": [
+      {
+       "kind": "ended",
+       "start_year": 1320,
+       "end_year": 1320
+      }
+     ]
+    },
+    {
+     "name": "House of Wittelsbach",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled Brandenburg after 1320.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1320,
+       "end_year": 1374
+      }
+     ]
+    },
+    {
+     "name": "House of Luxemburg",
+     "aliases": [
+      "Luxemburgers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Imperial dynasty that ruled Brandenburg from 1374.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1374,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Brandenburg",
+     "aliases": [
+      "Frederick of Hohenzollern",
+      "burgrave of Nürnberg"
+     ],
+     "type": "PERSON",
+     "description": "Burgrave of Nuremberg who became margrave of Brandenburg by 1415.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Frederick II of Brandenburg",
+     "aliases": [
+      "In 1440 Frederick of Hohenzollern"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who forced Berlin-Cölln to submit and to leave the League; the episode calls him Frederick of Hohenzollern.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "House of Hohenzollern",
+     "aliases": [
+      "Hohenzollern"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Dynasty that ruled Brandenburg from 1415.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1415,
+       "end_year": 1415
+      }
+     ]
+    },
+    {
+     "name": "Berlin-Cölln",
+     "aliases": [
+      "Berlin",
+      "Coelln",
+      "Berlin-Coelln"
+     ],
+     "type": "LOCATION",
+     "description": "Twin city on the Spree and member of the League until its submission to the margrave.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 1251,
+       "end_year": 1261
+      },
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Berlin Palace",
+     "aliases": [
+      "Stadtschloss",
+      "castle"
+     ],
+     "type": "ARTIFACT",
+     "description": "Castle built between the two cities, later residence of kings and emperors.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1440,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Kalmar Union",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Union of Denmark, Sweden and Norway under one monarch.",
+     "dates": []
+    },
+    {
+     "name": "Margaret of Denmark",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Founder of the Kalmar Union.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1412,
+       "end_year": 1412
+      }
+     ]
+    },
+    {
+     "name": "Eric of Pomerania",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "King of the Kalmar Union, expelled in 1439.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1412,
+       "end_year": 1439
+      }
+     ]
+    },
+    {
+     "name": "Christopher of Bavaria",
+     "aliases": [
+      "King Christopher of Bavaria",
+      "king Christopher"
+     ],
+     "type": "PERSON",
+     "description": "German prince who became king of all three Scandinavian kingdoms.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1448,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Old ally of the League that shrank to East Prussia and Livonia after 1410.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Battle of Tannenberg",
+     "aliases": [
+      "battle of Tannenberg"
+     ],
+     "type": "EVENT",
+     "description": "Battle after which the Teutonic Knights declined.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Albrecht of Prussia",
+     "aliases": [
+      "Albrecht von Brandenburg"
+     ],
+     "type": "PERSON",
+     "description": "Grand Master of the Teutonic Knights who turned Protestant in 1525.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1525,
+       "end_year": 1525
+      }
+     ]
+    },
+    {
+     "name": "Reformation",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Religious upheaval that began in 1517 and divided the Hanseatic cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1517,
+       "end_year": 1537
+      }
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ],
+     "type": "PERSON",
+     "description": "Reformer whose 95 theses started the Reformation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1517,
+       "end_year": 1522
+      }
+     ]
+    },
+    {
+     "name": "95 Theses",
+     "aliases": [
+      "95 theses"
+     ],
+     "type": "ARTIFACT",
+     "description": "Theses nailed by Luther to church doors in Wittenberg.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1517,
+       "end_year": 1517
+      }
+     ]
+    },
+    {
+     "name": "Wittenberg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City in which the Reformation began.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1517,
+       "end_year": 1521
+      }
+     ]
+    },
+    {
+     "name": "Diet of Worms",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Imperial diet before which Luther was summoned.",
+     "dates": []
+    },
+    {
+     "name": "Johannes Bugenhagen",
+     "aliases": [
+      "Bugenhagen"
+     ],
+     "type": "PERSON",
+     "description": "Reformer who organised the Lutheran churches of northern Germany and Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1521,
+       "end_year": 1537
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City with a Lutheran church from 1528.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1528,
+       "end_year": 1528
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Pomerania",
+     "aliases": [
+      "Pomerania"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy with a Lutheran church from 1535.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1535,
+       "end_year": 1535
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charles V",
+     "aliases": [
+      "emperor Charles V",
+      "Charles V"
+     ],
+     "type": "PERSON",
+     "description": "Emperor and ruler of the Low Countries, brother-in-law and supporter of Christian II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1513,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Committee of 64",
+     "aliases": [
+      "committee of 64"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Committee of non-patricians that made Lübeck Protestant and limited the council.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1531,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Schmalkaldic League",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Military alliance of Protestant princes and cities.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1531,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City that did not accept the Reformation.",
+     "dates": []
+    },
+    {
+     "name": "Jakob Fugger",
+     "aliases": [
+      "Fuggers",
+      "Fugger"
+     ],
+     "type": "PERSON",
+     "description": "Merchant and banker from Augsburg who broke into the Hanseatic copper trade and paid for Christian II's war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1494,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Home city of Jakob Fugger.",
+     "dates": []
+    },
+    {
+     "name": "Falun Copper Mine",
+     "aliases": [
+      "copper mine at Falu Gruva"
+     ],
+     "type": "LOCATION",
+     "description": "Swedish copper mine wanted by both Jakob Fugger and the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "King who confirmed the League's privileges in 1474.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1474,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo X",
+     "aliases": [
+      "pope Leo X"
+     ],
+     "type": "PERSON",
+     "description": "Pope who excommunicated Luther and supported Christian II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1513,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Øresund",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Sound that Wullenwever wanted closed to Dutch ships.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1531,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Christian I of Denmark",
+     "aliases": [
+      "Christian of Oldenburg",
+      "Christian"
+     ],
+     "type": "PERSON",
+     "description": "Count of Oldenburg who inherited Schleswig and Holstein and became king of Denmark in 1448.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1448,
+       "end_year": 1481
+      }
+     ]
+    },
+    {
+     "name": "Adolf VIII of Holstein",
+     "aliases": [
+      "Adolphus of Holstein",
+      "Adolphus count of Holstein",
+      "Adolphus"
+     ],
+     "type": "PERSON",
+     "description": "Childless count who declined the Danish crown and named his nephew Christian as heir.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "County of Oldenburg",
+     "aliases": [
+      "county of Oldenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Small county in Frisia from which the Danish royal house came.",
+     "dates": []
+    },
+    {
+     "name": "Dorothea of Brandenburg",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Widow of king Christopher who had to marry Christian of Oldenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1448
+      }
+     ]
+    },
+    {
+     "name": "Danish royal council",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Council that chose the kings of Denmark.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Elective monarchy ruled by the house of Oldenburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that broke away from the Kalmar Union.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Norway",
+     "aliases": [
+      "Norway"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom contested between Denmark and Sweden.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Charles VIII of Sweden",
+     "aliases": [
+      "Karl Knudsson",
+      "king Charles VIII",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Swedish noble elected king in 1448, deposed in 1457 and restored in 1464.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1448,
+       "end_year": 1470
+      },
+      {
+       "kind": "death",
+       "start_year": 1470,
+       "end_year": 1470
+      }
+     ]
+    },
+    {
+     "name": "Sten Sture the Elder",
+     "aliases": [
+      "Sten Sture",
+      "Sture"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Charles VIII who ruled Sweden and defeated the Danes in 1471.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1470,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "John of Denmark",
+     "aliases": [
+      "John"
+     ],
+     "type": "PERSON",
+     "description": "King of Denmark who promoted trade and built a navy.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 1481,
+       "end_year": 1513
+      },
+      {
+       "kind": "death",
+       "start_year": 1513,
+       "end_year": 1513
+      }
+     ]
+    },
+    {
+     "name": "Dithmarschen",
+     "aliases": [
+      "peasant republic of Dithmarschen"
+     ],
+     "type": "LOCATION",
+     "description": "Peasant republic that defeated king John.",
+     "dates": []
+    },
+    {
+     "name": "Christian II of Denmark",
+     "aliases": [
+      "Christian II",
+      "king Christian II"
+     ],
+     "type": "PERSON",
+     "description": "Brutal king of Denmark who took Sweden in 1520, was deposed and tried to return in 1531.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1513,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Sten Sture the Younger",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Protector of Sweden who leaned towards Protestantism.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Stockholm Bloodbath",
+     "aliases": [
+      "beheaded or hanged"
+     ],
+     "type": "EVENT",
+     "description": "Execution of 82 people in Stockholm after the coronation of Christian II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Stockholm",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Swedish city taken by Christian II in 1520.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Uppsala",
+     "aliases": [
+      "archbishop of Uppsala"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Church office whose holder drew up the list of victims.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Erik Johansson Vasa",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Swedish noble executed in the Stockholm Bloodbath.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1520,
+       "end_year": 1520
+      }
+     ]
+    },
+    {
+     "name": "Gustav Vasa",
+     "aliases": [
+      "Vasa"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Swedish war of liberation and king with the help of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1520,
+       "end_year": 1531
+      }
+     ]
+    },
+    {
+     "name": "Swedish War of Independence",
+     "aliases": [
+      "Swedish War of Independence"
+     ],
+     "type": "EVENT",
+     "description": "War that freed Sweden from Christian II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1521,
+       "end_year": 1523
+      }
+     ]
+    },
+    {
+     "name": "Frederick I of Denmark",
+     "aliases": [
+      "Frederick I"
+     ],
+     "type": "PERSON",
+     "description": "Uncle and successor of Christian II who allowed Lutheran preaching.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1523,
+       "end_year": 1531
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Maximilian of Habsburg",
+     "predicate": "married",
+     "category": "family",
+     "target": "Mary of Burgundy",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 9,
+     "evidence": "In 1477 Maximilian of the House of Habsburg married Mary"
+    },
+    {
+     "source": "Maximilian of Habsburg",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Habsburg",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 9,
+     "evidence": "In 1477 Maximilian of the House of Habsburg married Mary"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "was heiress of",
+     "category": "rule_and_office",
+     "target": "Duchy of Burgundy",
+     "start_year": 1477,
+     "end_year": 1477,
+     "paragraph": 9,
+     "evidence": "Mary, heiress to the duchy of Burgundy and the county of Flanders"
+    },
+    {
+     "source": "Maximilian of Habsburg",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Philip the Fair",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "In 1496 their son, Philip the Fair married Johanna of Castile"
+    },
+    {
+     "source": "Mary of Burgundy",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Philip the Fair",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "In 1496 their son, Philip the Fair married Johanna of Castile"
+    },
+    {
+     "source": "Philip the Fair",
+     "predicate": "married",
+     "category": "family",
+     "target": "Joanna of Castile",
+     "start_year": 1496,
+     "end_year": 1496,
+     "paragraph": 9,
+     "evidence": "In 1496 their son, Philip the Fair married Johanna of Castile"
+    },
+    {
+     "source": "Kingdom of France",
+     "predicate": "took back",
+     "category": "conflict",
+     "target": "Duchy of Burgundy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "First, they take back the duchy of Burgundy that Maximilian struggled to hold on to"
+    },
+    {
+     "source": "Anne of Brittany",
+     "predicate": "brought her duchy into",
+     "category": "alliance_and_politics",
+     "target": "Kingdom of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "the marriage with Anne de Bretagne brings this once independent duchy into the kingdom"
+    },
+    {
+     "source": "Richard III of England",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Bosworth Field",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 11,
+     "evidence": "Richard III loses the battle of Bosworth Field"
+    },
+    {
+     "source": "Battle of Bosworth Field",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Wars of the Roses",
+     "start_year": 1485,
+     "end_year": 1485,
+     "paragraph": 11,
+     "evidence": "bringing an end to the Wars of the Roses"
+    },
+    {
+     "source": "Jadwiga of Poland",
+     "predicate": "married",
+     "category": "family",
+     "target": "Władysław II Jagiełło",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 12,
+     "evidence": "the marriage in 1386 between Jadwiga, heiress to the kingdom of Poland"
+    },
+    {
+     "source": "Władysław II Jagiełło",
+     "predicate": "started the union that became",
+     "category": "creation",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": 1386,
+     "end_year": 1386,
+     "paragraph": 12,
+     "evidence": "the personal union between Poland and Lithuania that resulted in the Polish-Lithuanian Commonwealth in 1569"
+    },
+    {
+     "source": "House of Ascania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": null,
+     "end_year": 1320,
+     "paragraph": 14,
+     "evidence": "In 1320 the last of the Ascanier Margraves"
+    },
+    {
+     "source": "House of Wittelsbach",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1320,
+     "end_year": 1374,
+     "paragraph": 14,
+     "evidence": "The territory first went to the House of Wittelsbach"
+    },
+    {
+     "source": "House of Luxemburg",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1374,
+     "end_year": 1415,
+     "paragraph": 14,
+     "evidence": "in 1374 it came to the then reigning imperial family, the Luxemburgers"
+    },
+    {
+     "source": "Frederick I of Brandenburg",
+     "predicate": "was margrave of",
+     "category": "rule_and_office",
+     "target": "Margraviate of Brandenburg",
+     "start_year": 1415,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "proved to be so successful that by 1415 he became the Margrave"
+    },
+    {
+     "source": "Frederick I of Brandenburg",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "the whole thing was handed over to Frederick of Hohenzollern"
+    },
+    {
+     "source": "Frederick II of Brandenburg",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Hohenzollern",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "In 1440 Frederick of Hohenzollern as part of his consolidation drive"
+    },
+    {
+     "source": "Frederick II of Brandenburg",
+     "predicate": "subdued",
+     "category": "conflict",
+     "target": "Berlin-Cölln",
+     "start_year": 1440,
+     "end_year": 1448,
+     "paragraph": 21,
+     "evidence": "decided to force the city into submission"
+    },
+    {
+     "source": "Frederick II of Brandenburg",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Berlin Palace",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "He initiated the construction of a castle that dominated the bridge"
+    },
+    {
+     "source": "Berlin Palace",
+     "predicate": "stood in",
+     "category": "place",
+     "target": "Berlin-Cölln",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "a castle that dominated the bridge between the two cities"
+    },
+    {
+     "source": "Berlin-Cölln",
+     "predicate": "was a member of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "This dual city was a member of the Hanseatic League"
+    },
+    {
+     "source": "Berlin-Cölln",
+     "predicate": "left",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 21,
+     "evidence": "Berlin-Coelln agreed to leave the Hanse"
+    },
+    {
+     "source": "Margaret of Denmark",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Kalmar Union",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "had come together thanks to the efforts of Margaret of Denmark in the Kalmar Union"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kalmar Union",
+     "start_year": null,
+     "end_year": 1439,
+     "paragraph": 15,
+     "evidence": "That monarch was Eric of Pomerania"
+    },
+    {
+     "source": "Christopher of Bavaria",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kalmar Union",
+     "start_year": null,
+     "end_year": 1448,
+     "paragraph": 15,
+     "evidence": "Christopher of Bavaria became king of all three kingdoms"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "was succeeded by",
+     "category": "rule_and_office",
+     "target": "Christopher of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Christopher of Bavaria became king of all three kingdoms"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "declined after",
+     "category": "conflict",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 17,
+     "evidence": "a shadow of their former selves after the battle of Tannenberg in 1410"
+    },
+    {
+     "source": "Polish-Lithuanian Commonwealth",
+     "predicate": "took lands from",
+     "category": "conflict",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "the Polish-Lithuanian Commonwealth gradually picks them bare"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "was Grand Master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 25,
+     "evidence": "the conversion of the Grand Master of the Teutonic Knights, Albrecht von Brandenburg"
+    },
+    {
+     "source": "Albrecht of Prussia",
+     "predicate": "joined",
+     "category": "church",
+     "target": "Reformation",
+     "start_year": 1525,
+     "end_year": 1525,
+     "paragraph": 25,
+     "evidence": "Albrecht von Brandenburg to Protestantism in 1525"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "started",
+     "category": "church",
+     "target": "Reformation",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 24,
+     "evidence": "The Reformation kicked off in 1517 when Luther nailed his 95 theses"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "95 Theses",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 24,
+     "evidence": "The Reformation kicked off in 1517 when Luther nailed his 95 theses"
+    },
+    {
+     "source": "95 Theses",
+     "predicate": "were posted in",
+     "category": "place",
+     "target": "Wittenberg",
+     "start_year": 1517,
+     "end_year": 1517,
+     "paragraph": 24,
+     "evidence": "on the doors of the palace chapel at Wittenberg"
+    },
+    {
+     "source": "Martin Luther",
+     "predicate": "was summoned to",
+     "category": "church",
+     "target": "Diet of Worms",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Luther was excommunicated in 1521 and cited to the Diet of Worms"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "was confessor of",
+     "category": "church",
+     "target": "Martin Luther",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "had become his parish priest and confessor"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "worked in",
+     "category": "place",
+     "target": "Wittenberg",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 24,
+     "evidence": "Bugenhagen had joined Luther in Wittenberg in 1521"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "set up the Lutheran church in",
+     "category": "church",
+     "target": "Brunswick",
+     "start_year": 1528,
+     "end_year": 1528,
+     "paragraph": 25,
+     "evidence": "setting up Lutheran churches in Brunswick in 1528, Hamburg in 1529"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "set up the Lutheran church in",
+     "category": "church",
+     "target": "Hamburg",
+     "start_year": 1529,
+     "end_year": 1529,
+     "paragraph": 25,
+     "evidence": "setting up Lutheran churches in Brunswick in 1528, Hamburg in 1529"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "set up the Lutheran church in",
+     "category": "church",
+     "target": "Lübeck",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 25,
+     "evidence": "in Lübeck in 1531, in Pomerania in 1535 and in Denmark in 1537"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "set up the Lutheran church in",
+     "category": "church",
+     "target": "Duchy of Pomerania",
+     "start_year": 1535,
+     "end_year": 1535,
+     "paragraph": 25,
+     "evidence": "in Lübeck in 1531, in Pomerania in 1535 and in Denmark in 1537"
+    },
+    {
+     "source": "Johannes Bugenhagen",
+     "predicate": "set up the Lutheran church in",
+     "category": "church",
+     "target": "Kingdom of Denmark",
+     "start_year": 1537,
+     "end_year": 1537,
+     "paragraph": 25,
+     "evidence": "in Lübeck in 1531, in Pomerania in 1535 and in Denmark in 1537"
+    },
+    {
+     "source": "Committee of 64",
+     "predicate": "made Protestant",
+     "category": "church",
+     "target": "Lübeck",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 28,
+     "evidence": "the right to “preach the gospel” in all the churches in the city"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "joined",
+     "category": "membership",
+     "target": "Schmalkaldic League",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 30,
+     "evidence": "The city joined the Schmalkaldic League"
+    },
+    {
+     "source": "Schmalkaldic League",
+     "predicate": "was formed against",
+     "category": "alliance_and_politics",
+     "target": "Emperor Charles V",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "to protect each other against a backlash from emperor Charles V"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "rejected",
+     "category": "church",
+     "target": "Reformation",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "some like Cologne did not want to"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Danzig which was now part of Catholic Poland-Lithuania"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Jakob Fugger was a merchant and banker from Augsburg"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "lent money to",
+     "category": "alliance_and_politics",
+     "target": "Maximilian of Habsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "made his fortune by lending to the perennially skint emperor Maximilian"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "expanded his business to",
+     "category": "other",
+     "target": "Lübeck",
+     "start_year": 1494,
+     "end_year": 1494,
+     "paragraph": 38,
+     "evidence": "showing up in Lübeck in 1494 and a few years later in Livonia"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "seized the ships of",
+     "category": "conflict",
+     "target": "Jakob Fugger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "They seized several Fugger ships and refused to hand them back"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "confirmed the privileges of",
+     "category": "alliance_and_politics",
+     "target": "Hanseatic League",
+     "start_year": 1474,
+     "end_year": 1474,
+     "paragraph": 43,
+     "evidence": "Edward IV had agreed that the Hanse could retain its vast privileges"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "came from",
+     "category": "place",
+     "target": "Hamburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "a successful family of merchants who had settled in Hamburg"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Lübeck",
+     "start_year": 1526,
+     "end_year": 1526,
+     "paragraph": 50,
+     "evidence": "he settled in Lübeck in 1526 and became a citizen there in 1531"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": 1533,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "2 years later his position was confirmed when he was elected as Bürgermeister"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "belonged to",
+     "category": "membership",
+     "target": "Committee of 64",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 52,
+     "evidence": "He joined the committee of 64 that represented the artisans and lesser merchants"
+    },
+    {
+     "source": "Marx Meier",
+     "predicate": "was the companion of",
+     "category": "alliance_and_politics",
+     "target": "Jürgen Wullenwever",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "that man was Jürgen Wullenwever, and his sidekick, Marx Meier"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "wanted to close to the Dutch",
+     "category": "alliance_and_politics",
+     "target": "Øresund",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 55,
+     "evidence": "to compel the king of Denmark to close the Øresund for all Dutch shipping"
+    },
+    {
+     "source": "Jürgen Wullenwever",
+     "predicate": "planned to support",
+     "category": "alliance_and_politics",
+     "target": "Frederick I of Denmark",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 56,
+     "evidence": "to offer the support of the city of Lübeck to Frederick I"
+    },
+    {
+     "source": "Pope Leo X",
+     "predicate": "excommunicated",
+     "category": "church",
+     "target": "Martin Luther",
+     "start_year": 1521,
+     "end_year": 1521,
+     "paragraph": 54,
+     "evidence": "Pope Leo X, the one who excommunicated Martin Luther"
+    },
+    {
+     "source": "Adolf VIII of Holstein",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Christian I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "He grew up at the court of his uncle, Adolphus count of Holstein"
+    },
+    {
+     "source": "Adolf VIII of Holstein",
+     "predicate": "made his heir",
+     "category": "alliance_and_politics",
+     "target": "Christian I of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "his uncle made him the heir to Holstein and Schleswig"
+    },
+    {
+     "source": "Christian I of Denmark",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "County of Oldenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "From his father he had inherited the county of Oldenburg"
+    },
+    {
+     "source": "Danish royal council",
+     "predicate": "chose as king",
+     "category": "rule_and_office",
+     "target": "Christian I of Denmark",
+     "start_year": 1448,
+     "end_year": 1448,
+     "paragraph": 61,
+     "evidence": "With that Christian, son of an obscure count from the foggy North Sea shore became king"
+    },
+    {
+     "source": "Christian I of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1448,
+     "end_year": 1481,
+     "paragraph": 61,
+     "evidence": "son of an obscure count from the foggy North Sea shore became king of Denmark"
+    },
+    {
+     "source": "Christian I of Denmark",
+     "predicate": "had to marry",
+     "category": "family",
+     "target": "Dorothea of Brandenburg",
+     "start_year": 1448,
+     "end_year": 1448,
+     "paragraph": 60,
+     "evidence": "he had to marry the previous king’s wife, Dorothea of Brandenburg"
+    },
+    {
+     "source": "Christopher of Bavaria",
+     "predicate": "was the first husband of",
+     "category": "family",
+     "target": "Dorothea of Brandenburg",
+     "start_year": null,
+     "end_year": 1448,
+     "paragraph": 60,
+     "evidence": "he had to marry the previous king’s wife, Dorothea of Brandenburg"
+    },
+    {
+     "source": "Charles VIII of Sweden",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": 1448,
+     "end_year": 1470,
+     "paragraph": 62,
+     "evidence": "The Swedes elect one of their own, Karl Knudsson as king Charles VIII"
+    },
+    {
+     "source": "Christian I of Denmark",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "Charles VIII of Sweden",
+     "start_year": 1448,
+     "end_year": 1464,
+     "paragraph": 63,
+     "evidence": "Christian and Charles would fight it out"
+    },
+    {
+     "source": "Charles VIII of Sweden",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Sten Sture the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "ruled by Charles’s nephew Sten Sture"
+    },
+    {
+     "source": "Sten Sture the Elder",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": 1470,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "the kingdom of Sweden is then ruled by Charles’s nephew Sten Sture"
+    },
+    {
+     "source": "Christian I of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "John of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 65,
+     "evidence": "Christian’s son John takes over in 1481"
+    },
+    {
+     "source": "John of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1481,
+     "end_year": 1513,
+     "paragraph": 65,
+     "evidence": "Christian’s son John takes over in 1481"
+    },
+    {
+     "source": "Dithmarschen",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "John of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "even suffered a defeat by the peasant republic of Dithmarschen"
+    },
+    {
+     "source": "John of Denmark",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 67,
+     "evidence": "John’s son, Christian II takes over in 1513"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1513,
+     "end_year": 1523,
+     "paragraph": 67,
+     "evidence": "John’s son, Christian II takes over in 1513"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "was brother-in-law of",
+     "category": "family",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "his brother-in-law, the emperor Charles V"
+    },
+    {
+     "source": "Emperor Charles V",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "He was supported in this effort by his brother-in-law, the emperor Charles V"
+    },
+    {
+     "source": "Pope Leo X",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "the emperor Charles V, pope Leo X and Jakob Fugger"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "paid for the war of",
+     "category": "alliance_and_politics",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "had funded the dowry and a big chunk of the war"
+    },
+    {
+     "source": "Jakob Fugger",
+     "predicate": "wanted to gain",
+     "category": "other",
+     "target": "Falun Copper Mine",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 68,
+     "evidence": "was after the great copper mine at Falu Gruva"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Stockholm",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 69,
+     "evidence": "In 1520 Christian II and his army of mercenaries"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "was crowned king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Sweden",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 69,
+     "evidence": "On November 4th 1520 Christian II is crowned king of Sweden"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Stockholm Bloodbath",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 69,
+     "evidence": "by the stroke of midnight soldiers enter the great hall and arrest several nobles"
+    },
+    {
+     "source": "Archbishopric of Uppsala",
+     "predicate": "led the trial in",
+     "category": "conflict",
+     "target": "Stockholm Bloodbath",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 69,
+     "evidence": "A proscription list is produced by the archbishop of Uppsala"
+    },
+    {
+     "source": "Stockholm Bloodbath",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Stockholm",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 69,
+     "evidence": "they are led out to the grand square before the palace and beheaded or hanged"
+    },
+    {
+     "source": "Erik Johansson Vasa",
+     "predicate": "died in",
+     "category": "conflict",
+     "target": "Stockholm Bloodbath",
+     "start_year": 1520,
+     "end_year": 1520,
+     "paragraph": 70,
+     "evidence": "One of the executed was Erik Johansson Vasa"
+    },
+    {
+     "source": "Erik Johansson Vasa",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Gustav Vasa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 70,
+     "evidence": "His son, Gustav Vasa swears revenge"
+    },
+    {
+     "source": "Gustav Vasa",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Swedish War of Independence",
+     "start_year": 1521,
+     "end_year": 1523,
+     "paragraph": 70,
+     "evidence": "Gustav Vasa swears revenge and within days Sweden is ablaze with war"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Swedish War of Independence",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 70,
+     "evidence": "The Hanse, namely Lübeck join Gustav Vasa’s efforts in 1522"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Swedish War of Independence",
+     "start_year": 1523,
+     "end_year": 1523,
+     "paragraph": 70,
+     "evidence": "by June 1523 Christian II had to withdraw completely"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Gustav Vasa",
+     "start_year": 1522,
+     "end_year": 1522,
+     "paragraph": 70,
+     "evidence": "its king owed the city on the Trave for their support"
+    },
+    {
+     "source": "Frederick I of Denmark",
+     "predicate": "was uncle of",
+     "category": "family",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "Christian II was deposed and his uncle, Frederick I became king instead"
+    },
+    {
+     "source": "Frederick I of Denmark",
+     "predicate": "replaced",
+     "category": "rule_and_office",
+     "target": "Christian II of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "Christian II was deposed and his uncle, Frederick I became king instead"
+    },
+    {
+     "source": "Frederick I of Denmark",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 73,
+     "evidence": "Frederick I was now king of Denmark"
+    },
+    {
+     "source": "Christian II of Denmark",
+     "predicate": "landed in",
+     "category": "conflict",
+     "target": "Kingdom of Norway",
+     "start_year": 1531,
+     "end_year": 1531,
+     "paragraph": 74,
+     "evidence": "he mustered an army and landed in Norway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1333 @@
+{
+ "season": 6,
+ "season_title": "The Hanseatic League (1143-1669)",
+ "episode": 122,
+ "title": "Episode 122 – Calamitous Victories",
+ "url": "https://historyofthegermans.com/2023/09/122-2/",
+ "published": "2023-09-28",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Hanseatic League",
+     "aliases": [
+      "Hanse",
+      "Hansards"
+     ],
+     "type": "ORGANIZATION",
+     "description": "League that won two great wars in the 15th century while its regional groups drifted apart.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic Diet",
+     "aliases": [
+      "Hanseatic Diets",
+      "the Diet"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Assembly of about a dozen delegates that usually followed the proposals of Lübeck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Hanseatic Diet of 1418",
+     "aliases": [
+      "Diet of 1418"
+     ],
+     "type": "EVENT",
+     "description": "Diet of 35 participants that allowed the League to expel cities which had overthrown their patricians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1418,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Constitutional crisis of Lübeck",
+     "aliases": [
+      "constitutional crisis of 1406-1418"
+     ],
+     "type": "EVENT",
+     "description": "Struggle between patricians, upper middle class and artisans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1406,
+       "end_year": 1418
+      }
+     ]
+    },
+    {
+     "name": "Lübeck",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "General secretariat of the League that put its own interests first.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1406,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Leader of the Rhenish cities, excluded from the League in 1471 and readmitted in 1474.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Exclusion of Cologne",
+     "aliases": [
+      "city of Cologne, one of the four leading cities of the Hanse is excluded"
+     ],
+     "type": "EVENT",
+     "description": "Exclusion of Cologne for refusing to join the embargo against England.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1471,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Brunswick",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Leader of the Saxon group of cities.",
+     "dates": []
+    },
+    {
+     "name": "Gdansk",
+     "aliases": [
+      "Danzig"
+     ],
+     "type": "LOCATION",
+     "description": "Leader of the Prussian cities, harmed by the closure of the Øresund.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1426,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Peace of Stralsund",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "Peace that gave the League control over the herring market in Scania.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1370,
+       "end_year": 1370
+      }
+     ]
+    },
+    {
+     "name": "Scania",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region whose fair shrank to a fish market after the English and Dutch had been banned.",
+     "dates": []
+    },
+    {
+     "name": "Skanör-Falsterbo",
+     "aliases": [
+      "Falsterbo and Skanör"
+     ],
+     "type": "LOCATION",
+     "description": "Site of the herring market from which the Dutch and English were expelled.",
+     "dates": []
+    },
+    {
+     "name": "Dogger Bank",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "North Sea bank where the Dutch began to fish for Atlantic herring.",
+     "dates": []
+    },
+    {
+     "name": "Artushof",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Merchant association in Gdansk to which some foreigners were admitted.",
+     "dates": []
+    },
+    {
+     "name": "Eric of Pomerania",
+     "aliases": [
+      "Eric",
+      "king Eric"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Margaret who taxed the Øresund, lost the war against the Wendish cities and was deposed in 1438.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1416,
+       "end_year": 1438
+      }
+     ]
+    },
+    {
+     "name": "Margaret of Denmark",
+     "aliases": [
+      "Margaret"
+     ],
+     "type": "PERSON",
+     "description": "Predecessor of Eric of Pomerania.",
+     "dates": []
+    },
+    {
+     "name": "County of Holstein",
+     "aliases": [
+      "counts of Holstein",
+      "Holstein"
+     ],
+     "type": "LOCATION",
+     "description": "County whose rulers were confirmed as dukes of Schleswig after the war with Eric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1426,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Schleswig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Duchy held by the counts of Holstein as vassals of the Danish crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1435,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Stecknitz Canal",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Canal linking the Baltic and the North Sea near Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "End of the land and river route from Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Teutonic Knights",
+     "aliases": [
+      "Teutonic Order"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Order that lost much of its strength after 1410 and ruled Livonia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Battle of Tannenberg",
+     "aliases": [
+      "battle of Tannenberg"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which many knights and their Grand Master fell.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Jungingen",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Grand Master who fell at Tannenberg.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1410,
+       "end_year": 1410
+      }
+     ]
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "aliases": [
+      "Poles and Lithuanians"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern power that took territory from the Teutonic Knights, including Gdansk.",
+     "dates": []
+    },
+    {
+     "name": "Øresund",
+     "aliases": [
+      "Sund"
+     ],
+     "type": "LOCATION",
+     "description": "Sound with a new Danish toll, closed by the Wendish cities during the war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1426,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Jordan Pleskow",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mayor of Lübeck who kept the peace with Eric until his death.",
+     "dates": []
+    },
+    {
+     "name": "Danish-Hanseatic War (1426-1435)",
+     "aliases": [
+      "Another war with Denmark",
+      "war with Denmark breaks out again",
+      "Renewed war with Denmark"
+     ],
+     "type": "EVENT",
+     "description": "Nine-year war of the Wendish cities against Eric of Pomerania.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1426,
+       "end_year": 1435
+      }
+     ]
+    },
+    {
+     "name": "Riga",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Livonian city that banned direct purchases by outsiders and seized goods from Lübeck.",
+     "dates": []
+    },
+    {
+     "name": "Tallinn",
+     "aliases": [
+      "Reval"
+     ],
+     "type": "LOCATION",
+     "description": "Livonian city harmed by the closure of the Øresund.",
+     "dates": []
+    },
+    {
+     "name": "Livonia",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Region of growing grain trade ruled by the Teutonic Knights.",
+     "dates": []
+    },
+    {
+     "name": "Bay of Bourgneuf",
+     "aliases": [
+      "Bourgneuf"
+     ],
+     "type": "LOCATION",
+     "description": "Source of the salt fleet lost to the Danes.",
+     "dates": []
+    },
+    {
+     "name": "Lüneburg",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Source of the expensive salt used while the Øresund was closed.",
+     "dates": []
+    },
+    {
+     "name": "Rostock",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wendish city that shared sole control of Bergen from 1446.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1446,
+       "end_year": 1446
+      }
+     ]
+    },
+    {
+     "name": "Wismar",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Wendish city that shared sole control of Bergen from 1446.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1446,
+       "end_year": 1446
+      }
+     ]
+    },
+    {
+     "name": "Engelbrekt Engelbrektsson",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Mine owner of German descent who led the Swedish peasants.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1434
+      }
+     ]
+    },
+    {
+     "name": "Engelbrekt rebellion",
+     "aliases": [
+      "rebellion of Swedish peasants"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that forced Eric to end the war with Holstein and the Wendish cities.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1434,
+       "end_year": 1434
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Sweden",
+     "aliases": [
+      "Sweden"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that rose against Danish rule in 1434.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1434,
+       "end_year": 1434
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Denmark",
+     "aliases": [
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that deposed Eric in 1438.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1438,
+       "end_year": 1438
+      }
+     ]
+    },
+    {
+     "name": "Christopher of Bavaria",
+     "aliases": [
+      "Christopher, the count palatine",
+      "Christopher"
+     ],
+     "type": "PERSON",
+     "description": "German prince and last descendant of Valdemar IV made king of Denmark as a puppet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1438,
+       "end_year": 1438
+      }
+     ]
+    },
+    {
+     "name": "Danish royal council",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "Council that offered the crown to Christopher of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1438,
+       "end_year": 1438
+      }
+     ]
+    },
+    {
+     "name": "Valdemar IV of Denmark",
+     "aliases": [
+      "Waldemar IV"
+     ],
+     "type": "PERSON",
+     "description": "Ancestor of Christopher of Bavaria.",
+     "dates": []
+    },
+    {
+     "name": "Helsingør",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "Castle on the Øresund given to the Wendish cities.",
+     "dates": []
+    },
+    {
+     "name": "St. Peter's Yard",
+     "aliases": [
+      "Kontor in Novgorod"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor whose 150 merchants were jailed in 1424 and which was closed after 1471.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1424,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "Novgorod",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City conquered by Ivan the Great in 1471.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1424,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "Ivan III of Russia",
+     "aliases": [
+      "Ivan the Great"
+     ],
+     "type": "PERSON",
+     "description": "Ruler of Muscovy who conquered Novgorod.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "Ivan IV of Russia",
+     "aliases": [
+      "Ivan the Terrible"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Ivan the Great.",
+     "dates": []
+    },
+    {
+     "name": "Principality of Moscow",
+     "aliases": [
+      "principality of Muscovy",
+      "Moscow"
+     ],
+     "type": "LOCATION",
+     "description": "Principality ruled by Ivan the Great.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1471
+      }
+     ]
+    },
+    {
+     "name": "Leipzig",
+     "aliases": [],
+     "type": "LOCATION",
+     "description": "City whose fair took over the fur trade.",
+     "dates": []
+    },
+    {
+     "name": "Bryggen",
+     "aliases": [
+      "Bergen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor under the sole control of Lübeck, Rostock and Wismar from 1446.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1446,
+       "end_year": 1446
+      }
+     ]
+    },
+    {
+     "name": "London Steelyard",
+     "aliases": [
+      "London"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kontor in which the Baltic and the Rhine trade met.",
+     "dates": []
+    },
+    {
+     "name": "Merchant Adventurers",
+     "aliases": [],
+     "type": "ORGANIZATION",
+     "description": "English merchants who demanded equal rights in the Baltic.",
+     "dates": []
+    },
+    {
+     "name": "Kingdom of England",
+     "aliases": [
+      "England"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that captured a fleet of nearly 100 Hanseatic ships and fought the League for three years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Anglo-Hanseatic War",
+     "aliases": [
+      "war between England and the Hanse"
+     ],
+     "type": "EVENT",
+     "description": "War of three years within the Wars of the Roses.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1471,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Wars of the Roses",
+     "aliases": [],
+     "type": "EVENT",
+     "description": "English civil wars of which the war with the League was a part.",
+     "dates": []
+    },
+    {
+     "name": "Paul Beneke",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Privateer in the war against England.",
+     "dates": []
+    },
+    {
+     "name": "Edward IV of England",
+     "aliases": [
+      "King Edward IV",
+      "Edward IV"
+     ],
+     "type": "PERSON",
+     "description": "King restored with the help of ships from Gdansk who then turned against the League.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1471,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Peace of Utrecht",
+     "aliases": [
+      "peace of Utrecht"
+     ],
+     "type": "EVENT",
+     "description": "Peace that gave the League wide privileges in England.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 1474,
+       "end_year": 1474
+      }
+     ]
+    },
+    {
+     "name": "Bernd Pal",
+     "aliases": [],
+     "type": "PERSON",
+     "description": "Example of the merchants whose private networks held the League together.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Constitutional crisis of Lübeck",
+     "predicate": "led to",
+     "category": "other",
+     "target": "Hanseatic Diet of 1418",
+     "start_year": 1418,
+     "end_year": 1418,
+     "paragraph": 7,
+     "evidence": "The Diet of 1418 instituted the right of the League to interfere in the internal affairs"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "set the agenda of",
+     "category": "rule_and_office",
+     "target": "Hanseatic Diet",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Lübeck was in charge of the agenda for the Hanseatic Diets"
+    },
+    {
+     "source": "Hanseatic Diet",
+     "predicate": "was the assembly of",
+     "category": "membership",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "very few of the 70+ members and 200 associate members actually went to the Hanseatic diet"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "led a regional group of",
+     "category": "rule_and_office",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Cologne for the Rhenish cities, Brunswick for the Saxon ones"
+    },
+    {
+     "source": "Brunswick",
+     "predicate": "led a regional group of",
+     "category": "rule_and_office",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Cologne for the Rhenish cities, Brunswick for the Saxon ones"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "led a regional group of",
+     "category": "rule_and_office",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Gdansk for the Prussian and Westphalian ones and Lübeck for the Wendish cities"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "led a regional group of",
+     "category": "rule_and_office",
+     "target": "Hanseatic League",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Gdansk for the Prussian and Westphalian ones and Lübeck for the Wendish cities"
+    },
+    {
+     "source": "Peace of Stralsund",
+     "predicate": "gave the League control of",
+     "category": "rule_and_office",
+     "target": "Scania",
+     "start_year": 1370,
+     "end_year": 1370,
+     "paragraph": 16,
+     "evidence": "effective control of the great herring market in Scania for an indeterminate period"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "expelled its rivals from",
+     "category": "conflict",
+     "target": "Skanör-Falsterbo",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "to expel their Dutch and English competitors from Falsterbo and Skanör"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Margaret of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the great Margaret had passed, and her successor was Eric of Pomerania"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "fought",
+     "category": "conflict",
+     "target": "County of Holstein",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "helping him in his conflict with the counts of Holstein"
+    },
+    {
+     "source": "County of Holstein",
+     "predicate": "held as a fief",
+     "category": "rule_and_office",
+     "target": "Schleswig",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "The counts of Holstein had become dukes of Schleswig as vassals of the Danish crown"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "paid for",
+     "category": "creation",
+     "target": "Stecknitz Canal",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "they had spent vast amounts of money on the Stecknitz Canal"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Polish-Lithuanian Commonwealth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "He also supported the Poles and Lithuanians in their struggle with the Teutonic Knights"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 28,
+     "evidence": "at the battle of Tannenberg in 1410 many knights had fallen"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "died at",
+     "category": "participation",
+     "target": "Battle of Tannenberg",
+     "start_year": 1410,
+     "end_year": 1410,
+     "paragraph": 28,
+     "evidence": "many knights had fallen, including their grand master, Ulrich of Jungingen"
+    },
+    {
+     "source": "Ulrich of Jungingen",
+     "predicate": "was Grand Master of",
+     "category": "rule_and_office",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": 1410,
+     "paragraph": 28,
+     "evidence": "including their grand master, Ulrich of Jungingen"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "lost to the Polish-Lithuanian Commonwealth",
+     "category": "conflict",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "to the Polish-Lithuanian Commonwealth, including the city of Gdansk"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "introduced a toll on",
+     "category": "rule_and_office",
+     "target": "Øresund",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "then Eric introduced a new toll for passing through the Øresund"
+    },
+    {
+     "source": "Jordan Pleskow",
+     "predicate": "was mayor of",
+     "category": "rule_and_office",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "The Bürgermeister of Lübeck Jordan Pleskow"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "The Wendish cities declared war on Denmark and closed the Øresund"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the recently reinstalled patrician governments in Wismar, Rostock and Hamburg"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the recently reinstalled patrician governments in Wismar, Rostock and Hamburg"
+    },
+    {
+     "source": "Hamburg",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 38,
+     "evidence": "the recently reinstalled patrician governments in Wismar, Rostock and Hamburg"
+    },
+    {
+     "source": "Eric of Pomerania",
+     "predicate": "fought the Wendish cities in",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "The Wendish cities did win their war"
+    },
+    {
+     "source": "Gdansk",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "in particular Danzig, Riga and Tallinn were outraged by the blockade"
+    },
+    {
+     "source": "Riga",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "in particular Danzig, Riga and Tallinn were outraged by the blockade"
+    },
+    {
+     "source": "Tallinn",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Danish-Hanseatic War (1426-1435)",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "in particular Danzig, Riga and Tallinn were outraged by the blockade"
+    },
+    {
+     "source": "Danish-Hanseatic War (1426-1435)",
+     "predicate": "cut off the salt from",
+     "category": "conflict",
+     "target": "Bay of Bourgneuf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "because the salt did not get through from Bourgneuf"
+    },
+    {
+     "source": "Danish-Hanseatic War (1426-1435)",
+     "predicate": "raised demand for salt from",
+     "category": "other",
+     "target": "Lüneburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 39,
+     "evidence": "everyone had to buy the expensive salt from Lüneburg"
+    },
+    {
+     "source": "Engelbrekt Engelbrektsson",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Engelbrekt rebellion",
+     "start_year": 1434,
+     "end_year": 1434,
+     "paragraph": 40,
+     "evidence": "Engelbrekt Engelbrektsson, a mine owner of German extraction led a rebellion"
+    },
+    {
+     "source": "Engelbrekt rebellion",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Kingdom of Sweden",
+     "start_year": 1434,
+     "end_year": 1434,
+     "paragraph": 40,
+     "evidence": "led a rebellion of Swedish peasants"
+    },
+    {
+     "source": "Engelbrekt rebellion",
+     "predicate": "forced concessions from",
+     "category": "conflict",
+     "target": "Eric of Pomerania",
+     "start_year": 1434,
+     "end_year": 1434,
+     "paragraph": 40,
+     "evidence": "The rebellion forced Eric not only to make wide-ranging concessions"
+    },
+    {
+     "source": "Kingdom of Denmark",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Eric of Pomerania",
+     "start_year": 1438,
+     "end_year": 1438,
+     "paragraph": 41,
+     "evidence": "In 1438 king Eric is deposed in Denmark"
+    },
+    {
+     "source": "Danish royal council",
+     "predicate": "offered the crown to",
+     "category": "alliance_and_politics",
+     "target": "Christopher of Bavaria",
+     "start_year": 1438,
+     "end_year": 1438,
+     "paragraph": 41,
+     "evidence": "The Danish royal council offered the crown to the last descendant of Waldemar IV"
+    },
+    {
+     "source": "Christopher of Bavaria",
+     "predicate": "was a descendant of",
+     "category": "family",
+     "target": "Valdemar IV of Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "the last descendant of Waldemar IV, Christopher, the count palatine"
+    },
+    {
+     "source": "Christopher of Bavaria",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Eric of Pomerania",
+     "start_year": 1438,
+     "end_year": 1438,
+     "paragraph": 41,
+     "evidence": "The Danish royal council offered the crown to the last descendant of Waldemar IV"
+    },
+    {
+     "source": "Christopher of Bavaria",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Denmark",
+     "start_year": 1438,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "The Danish royal council offered the crown to the last descendant of Waldemar IV"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "gained with the Wendish cities",
+     "category": "rule_and_office",
+     "target": "Helsingør",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 41,
+     "evidence": "were given further privileges and the castle of Helsingør"
+    },
+    {
+     "source": "Teutonic Knights",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Livonia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the Teutonic Knights who ruled Livonia"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "asked for help against Riga from",
+     "category": "alliance_and_politics",
+     "target": "Teutonic Knights",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "asked them for help against the unruly city"
+    },
+    {
+     "source": "Riga",
+     "predicate": "confiscated the goods of",
+     "category": "conflict",
+     "target": "Lübeck",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "Riga retaliated by confiscating all Lübeck assets in its harbour"
+    },
+    {
+     "source": "St. Peter's Yard",
+     "predicate": "was located in",
+     "category": "place",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "the Kontor in Novgorod got under more and more pressure"
+    },
+    {
+     "source": "Novgorod",
+     "predicate": "jailed merchants of",
+     "category": "conflict",
+     "target": "St. Peter's Yard",
+     "start_year": 1424,
+     "end_year": 1424,
+     "paragraph": 45,
+     "evidence": "In 1424 150 German merchants were incarcerated as retaliation"
+    },
+    {
+     "source": "Ivan III of Russia",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "Novgorod",
+     "start_year": 1471,
+     "end_year": 1471,
+     "paragraph": 46,
+     "evidence": "grandfather of Ivan the Terrible conquered Novgorod"
+    },
+    {
+     "source": "Ivan III of Russia",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Principality of Moscow",
+     "start_year": 1471,
+     "end_year": 1471,
+     "paragraph": 46,
+     "evidence": "Ivan the Great, the ruler of the principality of Muscovy"
+    },
+    {
+     "source": "Ivan III of Russia",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Ivan IV of Russia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "grandfather of Ivan the Terrible conquered Novgorod"
+    },
+    {
+     "source": "Leipzig",
+     "predicate": "took over the fur trade from",
+     "category": "other",
+     "target": "Novgorod",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "the trade in furs shifted away from the Baltic route to the land route that ended in Leipzig"
+    },
+    {
+     "source": "Lübeck",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Bryggen",
+     "start_year": 1446,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Here Lübeck, Rostock and Wismar took sole control in 1446"
+    },
+    {
+     "source": "Rostock",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Bryggen",
+     "start_year": 1446,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Here Lübeck, Rostock and Wismar took sole control in 1446"
+    },
+    {
+     "source": "Wismar",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Bryggen",
+     "start_year": 1446,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Here Lübeck, Rostock and Wismar took sole control in 1446"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Merchant Adventurers",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the English kings, when they are not preoccupied with the Hundred Years’ War"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Anglo-Hanseatic War",
+     "start_year": 1471,
+     "end_year": 1474,
+     "paragraph": 53,
+     "evidence": "This war between England and the Hanse lasted 3 years"
+    },
+    {
+     "source": "Kingdom of England",
+     "predicate": "waged",
+     "category": "conflict",
+     "target": "Anglo-Hanseatic War",
+     "start_year": 1471,
+     "end_year": 1474,
+     "paragraph": 53,
+     "evidence": "This war between England and the Hanse lasted 3 years"
+    },
+    {
+     "source": "Anglo-Hanseatic War",
+     "predicate": "was part of",
+     "category": "conflict",
+     "target": "Wars of the Roses",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "was part of the much larger Wars of the Roses"
+    },
+    {
+     "source": "Paul Beneke",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Anglo-Hanseatic War",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "the war during which the privateer Paul Beneke captured the galley of Tommaso Portinari"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was the target of",
+     "category": "conflict",
+     "target": "Exclusion of Cologne",
+     "start_year": 1471,
+     "end_year": 1471,
+     "paragraph": 52,
+     "evidence": "In 1471 the city of Cologne, one of the four leading cities of the Hanse is excluded"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Exclusion of Cologne",
+     "start_year": 1471,
+     "end_year": 1471,
+     "paragraph": 52,
+     "evidence": "In 1471 the city of Cologne, one of the four leading cities of the Hanse is excluded"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "regained the crown with ships from",
+     "category": "alliance_and_politics",
+     "target": "Gdansk",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "King Edward IV was restored to the crown with the help of ships from Danzig"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "was king of",
+     "category": "rule_and_office",
+     "target": "Kingdom of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 53,
+     "evidence": "King Edward IV was restored to the crown with the help of ships from Danzig"
+    },
+    {
+     "source": "Edward IV of England",
+     "predicate": "agreed to boycott",
+     "category": "alliance_and_politics",
+     "target": "Cologne",
+     "start_year": 1474,
+     "end_year": 1474,
+     "paragraph": 54,
+     "evidence": "Edward IV had agreed to boycott the Cologne trade"
+    },
+    {
+     "source": "Peace of Utrecht",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Anglo-Hanseatic War",
+     "start_year": 1474,
+     "end_year": 1474,
+     "paragraph": 54,
+     "evidence": "In 1474 this episode of the conflict was over"
+    },
+    {
+     "source": "Hanseatic League",
+     "predicate": "concluded",
+     "category": "alliance_and_politics",
+     "target": "Peace of Utrecht",
+     "start_year": 1474,
+     "end_year": 1474,
+     "paragraph": 54,
+     "evidence": "The Hanse was party to the peace of Utrecht which granted them extensive privileges"
+    }
+   ]
+  }
+ ]
+}
