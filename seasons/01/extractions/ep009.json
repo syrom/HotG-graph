@@ -1,0 +1,1858 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 9,
+ "title": "Episode 9 – A Matter of Habit",
+ "url": "https://historyofthegermans.com/2026/01/episode-9-a-matter-of-habit/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II",
+      "our new emperor"
+     ],
+     "type": "PERSON",
+     "description": "Well-educated young emperor who jailed his cousin without trial and won the War of the Three Henries.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 955,
+       "end_year": 955
+      },
+      {
+       "kind": "activity",
+       "start_year": 961,
+       "end_year": 977
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "emperor Otto the Great",
+      "Otto I"
+     ],
+     "type": "PERSON",
+     "description": "Father of Otto II who had built the system his son inherited.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": 973
+      },
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg Cathedral",
+     "aliases": [
+      "cathedral of Magdeburg"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial church of Otto the Great.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantine Empire",
+      "Byzantium"
+     ],
+     "type": "ORGANIZATION",
+     "description": "State that could raise taxes and pay an army of 150,000 soldiers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Lothar of France",
+     "aliases": [
+      "the king of France was Otto’s cousin"
+     ],
+     "type": "PERSON",
+     "description": "King of France, cousin of Otto II and married to his stepsister.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Glamorous Greek wife of Otto II without connections in the German nobility.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 972,
+       "end_year": 974
+      }
+     ]
+    },
+    {
+     "name": "Warren Treadgold",
+     "aliases": [
+      "Warren Treadgold"
+     ],
+     "type": "PERSON",
+     "description": "Historian who estimated the tax income of Byzantium.",
+     "dates": []
+    },
+    {
+     "name": "Battle of the Lechfeld",
+     "aliases": [
+      "battle at the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Otto I fielded at most 8,000 soldiers.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Battle of Birten",
+     "aliases": [
+      "battle of Birten"
+     ],
+     "type": "EVENT",
+     "description": "Battle fought by the household cavalry of Otto I.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Indiculus loricatorum",
+     "aliases": [
+      "a piece of paper, or more precisely parchment"
+     ],
+     "type": "ARTIFACT",
+     "description": "Only surviving record of a demand for armed knights, 2,100 in number.",
+     "dates": []
+    },
+    {
+     "name": "Bamberg State Library",
+     "aliases": [
+      "State library in Bamberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Library that keeps the list of armed knights.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "duchy of Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy confiscated by Otto I.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 940,
+       "end_year": 940
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Homeland of the Ottonians that had gone off the emperor.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy refused to Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy cut down after the rebellion of 976.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Liudolf of Swabia",
+     "aliases": [
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Rebellious half-brother of Otto II.",
+     "dates": []
+    },
+    {
+     "name": "Conrad the Red",
+     "aliases": [
+      "Konrad the Red"
+     ],
+     "type": "PERSON",
+     "description": "Former duke and rebel, father of Otto of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony received with royal honours in Magdeburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 972
+      }
+     ]
+    },
+    {
+     "name": "Conradines",
+     "aliases": [
+      "Konradiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Clan that rebuilt its power in Franconia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave whose lands went to aristocratic clans.",
+     "dates": []
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "Henry the Quarrelsome",
+      "Heinrich der Zänker",
+      "Henry, duke of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and presumptive heir who rebelled and was jailed until 983.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "his brother Brun",
+      "Otto’s brother Brun"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who set up the royal chapel as a training ground for bishops.",
+     "dates": []
+    },
+    {
+     "name": "William of Mainz",
+     "aliases": [
+      "his son William",
+      "his own son William"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop who refused to give up part of his province for Magdeburg.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "Archbishop of Mainz",
+      "archbishopric of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See that opposed the new archbishopric.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of Brun.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Merseburg",
+     "aliases": [
+      "Merseburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded by Otto I.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Brandenburg",
+     "aliases": [
+      "Brandenburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded by Otto I.",
+     "dates": []
+    },
+    {
+     "name": "Bishopric of Havelberg",
+     "aliases": [
+      "Havelberg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Bishopric founded by Otto I.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishopric of Magdeburg",
+      "archbishopric in Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Archbishopric for the mission among Slavs and Poles.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Imperial church",
+     "aliases": [
+      "imperial church system"
+     ],
+     "type": "ORGANIZATION",
+     "description": "System in which bishops chosen by the king supplied knights and administration.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Chancery of Brun",
+     "aliases": [
+      "king’s chapel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Chapel whose chaplains drafted the royal charters.",
+     "dates": []
+    },
+    {
+     "name": "Bernhard of Halberstadt",
+     "aliases": [
+      "Bernward of Halberstadt",
+      "Bernward"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who had to be bribed with land; the podcast calls him Bernward.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Halberstadt",
+     "aliases": [
+      "his diocese"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See that lost land to Magdeburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 968
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Magdeburg",
+     "aliases": [
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "First archbishop of Magdeburg, missionary in Russia and chronicler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 972
+      }
+     ]
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "the Billungs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Saxon family related to Archbishop Adalbert.",
+     "dates": []
+    },
+    {
+     "name": "Goslar silver mines",
+     "aliases": [
+      "silver mines in Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Largest silver mines in Europe, source of cash for the kings.",
+     "dates": []
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Queen Adelheid of Italy",
+      "empress Adelheid",
+      "Queen Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Otto II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 974
+      }
+     ]
+    },
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "Master of charisma among the kings.",
+     "dates": []
+    },
+    {
+     "name": "Abbess Matilda of Quedlinburg",
+     "aliases": [
+      "Mathilda who has become abbess of Quedlinburg"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Otto II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg Abbey",
+     "aliases": [
+      "abbess of Quedlinburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Convent of the emperor's sister.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Essen",
+     "aliases": [
+      "one more niece, who is also an abbess"
+     ],
+     "type": "PERSON",
+     "description": "Niece of Otto II and abbess in Essen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Essen Abbey",
+     "aliases": [
+      "this time in Essen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Convent led by a niece of Otto II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Bavaria",
+     "aliases": [
+      "that other Henry duke of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Father of Henry the Quarrelsome.",
+     "dates": []
+    },
+    {
+     "name": "Bamberg",
+     "aliases": [
+      "city of Bamberg"
+     ],
+     "type": "LOCATION",
+     "description": "City given to Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Augsburg",
+     "aliases": [
+      "Saint Ulrich"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who had defended Augsburg against the Hungarians.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Augsburg",
+     "aliases": [
+      "bishop of Augsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See filled by a trick of Henry and Judith.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Judith of Bavaria",
+     "aliases": [
+      "his mother Judith"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Henry the Quarrelsome, sent to a nunnery.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 974
+      }
+     ]
+    },
+    {
+     "name": "Henry of Augsburg",
+     "aliases": [
+      "Henry, bishop of Augsburg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who joined Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Burkhard III of Swabia",
+     "aliases": [
+      "The old duke of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia whose death started the quarrel.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Hedwig of Swabia",
+     "aliases": [
+      "widow of the old duke",
+      "dowager duchess of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Henry the Quarrelsome and widow of the duke of Swabia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "Otto I of Swabia",
+     "aliases": [
+      "his nephew also called Otto",
+      "Otto of Swabia"
+     ],
+     "type": "PERSON",
+     "description": "Son of Liudolf, duke of Swabia and then also of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "duke of Poland, Mieszko"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Poland involved in the plot.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 974
+      }
+     ]
+    },
+    {
+     "name": "Boleslav II of Bohemia",
+     "aliases": [
+      "duke Boleslav II of Bohemia",
+      "Boleslav of Bohemia",
+      "Duke Boleslav of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bohemia who sheltered Henry and then swore loyalty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Boleslav I of Bohemia",
+     "aliases": [
+      "fratricidal Boleslav"
+     ],
+     "type": "PERSON",
+     "description": "Father of Boleslav II.",
+     "dates": []
+    },
+    {
+     "name": "Plot of Henry the Quarrelsome (974)",
+     "aliases": [
+      "to discover the plot"
+     ],
+     "type": "EVENT",
+     "description": "Conspiracy with Bohemia and Poland that ended with arrests.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 974,
+       "end_year": 974
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "Pfalz in Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Palace where Henry was held.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 974,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Widukind, Saxon leader",
+     "aliases": [
+      "Saxon folk hero Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Folk hero and ancestor of the Ottonians.",
+     "dates": []
+    },
+    {
+     "name": "War of the Three Henries",
+     "aliases": [
+      "war of the three Henries",
+      "war of the three Henrys"
+     ],
+     "type": "EVENT",
+     "description": "Rising of three men named Henry against Otto II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 976,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Bavaria, taken by Otto II in July 976.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Capture of Regensburg (976)",
+     "aliases": [
+      "By the 21st of July Otto has taken the city"
+     ],
+     "type": "EVENT",
+     "description": "Quick success of Otto II.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 976,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of Henry the Quarrelsome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Duchy of Carinthia",
+      "duchy of Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "New duchy made of Austria and north-eastern Italy.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 976,
+       "end_year": 976
+      },
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Henry the Younger of Carinthia",
+     "aliases": [
+      "Henry, duke of Carinthia",
+      "Henry of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Carinthia who joined the rebels only a year after he got his duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Berthold of Bavaria",
+     "aliases": [
+      "son of a previous duke of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Former duke of Bavaria and father of Henry of Carinthia.",
+     "dates": []
+    },
+    {
+     "name": "Defeat near Pilsen",
+     "aliases": [
+      "bathing accident"
+     ],
+     "type": "EVENT",
+     "description": "Attack of the Bohemians on bathing troops.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 976,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Pilsen",
+     "aliases": [
+      "Pilsen"
+     ],
+     "type": "LOCATION",
+     "description": "City near which the troops were surprised.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 976,
+       "end_year": 976
+      }
+     ]
+    },
+    {
+     "name": "Siege of Passau",
+     "aliases": [
+      "about a month of siege"
+     ],
+     "type": "EVENT",
+     "description": "Siege after which the three Henries gave up.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 977,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Passau",
+     "aliases": [
+      "Passau"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 977,
+       "end_year": 977
+      }
+     ]
+    },
+    {
+     "name": "Court of Magdeburg (978)",
+     "aliases": [
+      "great court assembly in Magdeburg"
+     ],
+     "type": "EVENT",
+     "description": "Court that took all posts from the three Henries.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 978,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 972,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Otto of Carinthia",
+     "aliases": [
+      "Otto of Worms",
+      "Otto of Carinthia"
+     ],
+     "type": "PERSON",
+     "description": "Son of Conrad the Red and new duke of Carinthia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 978,
+       "end_year": 978
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Otto the Great could look at his succession plan"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Magdeburg Cathedral",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 4,
+     "evidence": "we buried emperor Otto the Great under a simple stone slab in the cathedral of Magdeburg"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 2,
+     "evidence": "the king of France was Otto’s cousin, married to his stepsister"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Theophanu",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "had he not married the lovely Theophanu"
+    },
+    {
+     "source": "Warren Treadgold",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Warren Treadgold estimates Byzantium’s tax revenues in the mid tenth century"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "demanded soldiers with",
+     "category": "rule_and_office",
+     "target": "Indiculus loricatorum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Otto II demanded 2,100 armed knights to supplement his army in Italy"
+    },
+    {
+     "source": "Indiculus loricatorum",
+     "predicate": "is kept in",
+     "category": "place",
+     "target": "Bamberg State Library",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "parchment currently held in the State library in Bamberg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "confiscated",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 940,
+     "end_year": 940,
+     "paragraph": 16,
+     "evidence": "a mere 4 years later confiscated the duchy of Franconia"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 955,
+     "end_year": 973,
+     "paragraph": 17,
+     "evidence": "Hermann Billung becomes duke of Saxony"
+    },
+    {
+     "source": "Conradines",
+     "predicate": "rebuilt their power in",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 955,
+     "end_year": 977,
+     "paragraph": 17,
+     "evidence": "the Konradiner in Franconia are allowed to rebuild a power base"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 973,
+     "end_year": 976,
+     "paragraph": 44,
+     "evidence": "The next closest relative was Henry, duke of Bavaria"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "Henry the Quarrelsome, is only a cousin of Otto II"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "his brother Brun became archbishop of Cologne"
+    },
+    {
+     "source": "William of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": null,
+     "end_year": 968,
+     "paragraph": 18,
+     "evidence": "his son William became Archbishop of Mainz"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "William of Mainz",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 25,
+     "evidence": "this reluctant archbishop was his own son William"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Bishopric of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "He also founded a number of bishoprics, namely Merseburg, Brandenburg, Havelberg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Bishopric of Brandenburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "He also founded a number of bishoprics, namely Merseburg, Brandenburg, Havelberg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Bishopric of Havelberg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "He also founded a number of bishoprics, namely Merseburg, Brandenburg, Havelberg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 18,
+     "evidence": "most prominently, the archbishopric of Magdeburg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "leaned on",
+     "category": "rule_and_office",
+     "target": "Imperial church",
+     "start_year": 955,
+     "end_year": 973,
+     "paragraph": 18,
+     "evidence": "he tilted his efforts towards the church"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Chancery of Brun",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Brun set up his personal ecclesiastical shock troop of members of the king’s chapel"
+    },
+    {
+     "source": "Chancery of Brun",
+     "predicate": "trained bishops for",
+     "category": "church",
+     "target": "Imperial church",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "they would be installed in vacant bishoprics or abbeys"
+    },
+    {
+     "source": "William of Mainz",
+     "predicate": "opposed the foundation of",
+     "category": "conflict",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": null,
+     "end_year": 968,
+     "paragraph": 25,
+     "evidence": "wrote an angry letter to the pope and declared himself willing to die for the cause"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "had to consent to",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 25,
+     "evidence": "That archbishop’s investiture was made dependent on consent to the creation of Magdeburg"
+    },
+    {
+     "source": "Bernhard of Halberstadt",
+     "predicate": "opposed the foundation of",
+     "category": "conflict",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 25,
+     "evidence": "now refuses to have part of his diocese be subsumed into Magdeburg"
+    },
+    {
+     "source": "Bernhard of Halberstadt",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Halberstadt",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 25,
+     "evidence": "Another bishop, Bernward of Halberstadt now refuses"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "bribed with land",
+     "category": "alliance_and_politics",
+     "target": "Bernhard of Halberstadt",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 25,
+     "evidence": "In the end Bernward had to be bribed with large amounts of land"
+    },
+    {
+     "source": "Adalbert of Magdeburg",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 972,
+     "paragraph": 26,
+     "evidence": "Otto elevated Adalbert to become the first archbishop of Magdeburg"
+    },
+    {
+     "source": "Adalbert of Magdeburg",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "closely related to the great noble families of Saxony, namely the Billungs"
+    },
+    {
+     "source": "Adalbert of Magdeburg",
+     "predicate": "welcomed with royal honours",
+     "category": "alliance_and_politics",
+     "target": "Hermann Billung",
+     "start_year": 972,
+     "end_year": 972,
+     "paragraph": 26,
+     "evidence": "welcomed duke Hermann Billung into Magdeburg with royal honours"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "drew money from",
+     "category": "rule_and_office",
+     "target": "Goslar silver mines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "the largest silver mines in Europe giving the kings another major source of ready cash"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 40,
+     "evidence": "thanks to his mother, the glamorous Queen Adelheid of Italy"
+    },
+    {
+     "source": "Abbess Matilda of Quedlinburg",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "He only has one sister left, Mathilda who has become abbess of Quedlinburg"
+    },
+    {
+     "source": "Abbess Matilda of Quedlinburg",
+     "predicate": "was abbess of",
+     "category": "church",
+     "target": "Quedlinburg Abbey",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 43,
+     "evidence": "Mathilda who has become abbess of Quedlinburg"
+    },
+    {
+     "source": "Matilda of Essen",
+     "predicate": "was niece of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "there is one more niece, who is also an abbess"
+    },
+    {
+     "source": "Matilda of Essen",
+     "predicate": "was abbess of",
+     "category": "church",
+     "target": "Essen Abbey",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 43,
+     "evidence": "there is one more niece, who is also an abbess, this time in Essen"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto I of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "both called Otto, one is the son of Liudolf"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Otto of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "the other is the son of Konrad the Red"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "son of that other Henry duke of Bavaria, bane and brother of Otto the Great"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "gave to Henry the Quarrelsome",
+     "category": "rule_and_office",
+     "target": "Bamberg",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 46,
+     "evidence": "One of these generous donations is the city of Bamberg"
+    },
+    {
+     "source": "Judith of Bavaria",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Henry the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Henry the Quarrelsome and his mother Judith get one of her relatives elected"
+    },
+    {
+     "source": "Ulrich of Augsburg",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Augsburg",
+     "start_year": null,
+     "end_year": 973,
+     "paragraph": 47,
+     "evidence": "The previous incumbent, Saint Ulrich, defender against the Hungarians had died"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "got his candidate elected in",
+     "category": "church",
+     "target": "Bishopric of Augsburg",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 47,
+     "evidence": "Henry the Quarrelsome and his mother Judith get one of her relatives elected"
+    },
+    {
+     "source": "Judith of Bavaria",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Henry of Augsburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Henry the Quarrelsome and his mother Judith get one of her relatives elected"
+    },
+    {
+     "source": "Henry of Augsburg",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Augsburg",
+     "start_year": 973,
+     "end_year": 978,
+     "paragraph": 58,
+     "evidence": "another Henry, bishop of Augsburg, the one he had put into his post"
+    },
+    {
+     "source": "Hedwig of Swabia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Burkhard III of Swabia",
+     "start_year": null,
+     "end_year": 973,
+     "paragraph": 48,
+     "evidence": "His sister is the widow of the old duke"
+    },
+    {
+     "source": "Hedwig of Swabia",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Henry the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "His sister is the widow of the old duke"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "made duke of Swabia",
+     "category": "rule_and_office",
+     "target": "Otto I of Swabia",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 48,
+     "evidence": "He raises his nephew also called Otto to become duke of Swabia"
+    },
+    {
+     "source": "Otto I of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 973,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "He raises his nephew also called Otto to become duke of Swabia"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 48,
+     "evidence": "Henry the Quarrelsome expects to be made duke of Swabia"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Plot of Henry the Quarrelsome (974)",
+     "start_year": 973,
+     "end_year": 974,
+     "paragraph": 50,
+     "evidence": "Henry is not prepared to accept this verdict and mobilises his own supporters in Bavaria"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was involved in",
+     "category": "participation",
+     "target": "Plot of Henry the Quarrelsome (974)",
+     "start_year": 973,
+     "end_year": 974,
+     "paragraph": 50,
+     "evidence": "involves the duke of Poland, Mieszko and duke Boleslav II of Bohemia"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "was involved in",
+     "category": "participation",
+     "target": "Plot of Henry the Quarrelsome (974)",
+     "start_year": 973,
+     "end_year": 974,
+     "paragraph": 50,
+     "evidence": "involves the duke of Poland, Mieszko and duke Boleslav II of Bohemia"
+    },
+    {
+     "source": "Boleslav I of Bohemia",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Boleslav II of Bohemia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 50,
+     "evidence": "duke Boleslav II of Bohemia, son of fratricidal Boleslav"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Henry the Quarrelsome",
+     "start_year": 974,
+     "end_year": 974,
+     "paragraph": 52,
+     "evidence": "Otto II picks him up and puts him in jail"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was held prisoner at",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": 974,
+     "end_year": 976,
+     "paragraph": 51,
+     "evidence": "Henry is brought to the luxurious Pfalz in Ingelheim"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "sent to a nunnery",
+     "category": "conflict",
+     "target": "Judith of Bavaria",
+     "start_year": 974,
+     "end_year": 974,
+     "paragraph": 51,
+     "evidence": "whilst his mother has to enter a nunnery"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was descendant of",
+     "category": "family",
+     "target": "Widukind, Saxon leader",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 54,
+     "evidence": "are descendants of the Saxon folk hero Widukind"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "led",
+     "category": "participation",
+     "target": "War of the Three Henries",
+     "start_year": 976,
+     "end_year": 978,
+     "paragraph": 55,
+     "evidence": "When Henry managed to escape in 976 several Saxon and Swabian nobles joined him in armed rebellion"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "War of the Three Henries",
+     "start_year": 976,
+     "end_year": 978,
+     "paragraph": 59,
+     "evidence": "This one Otto II finally wins"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Capture of Regensburg (976)",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 55,
+     "evidence": "By the 21st of July Otto has taken the city"
+    },
+    {
+     "source": "Capture of Regensburg (976)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Regensburg",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 55,
+     "evidence": "Otto II puts up an army and arrives at the gates of Regensburg in mid-July"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Bohemia",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 55,
+     "evidence": "Henry fled to Bohemia before the siege had really begun"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 56,
+     "evidence": "Otto carved out a new Duchy of Carinthia"
+    },
+    {
+     "source": "Duchy of Carinthia",
+     "predicate": "was split off from",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 56,
+     "evidence": "deposes Henry as duke of Bavaria and then dismantles the duchy"
+    },
+    {
+     "source": "Henry the Younger of Carinthia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 976,
+     "end_year": 978,
+     "paragraph": 58,
+     "evidence": "Henry, duke of Carinthia, the guy Otto II had made duke just 12 months earlier"
+    },
+    {
+     "source": "Otto I of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 976,
+     "end_year": null,
+     "paragraph": 56,
+     "evidence": "What was then left of Bavaria was given to the emperor’s nephew, Otto of Swabia"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "lost troops in",
+     "category": "conflict",
+     "target": "Defeat near Pilsen",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 57,
+     "evidence": "they were surprised by the Bohemians and cut to pieces"
+    },
+    {
+     "source": "Defeat near Pilsen",
+     "predicate": "took place near",
+     "category": "place",
+     "target": "Pilsen",
+     "start_year": 976,
+     "end_year": 976,
+     "paragraph": 57,
+     "evidence": "in the river near the city of Pilsen"
+    },
+    {
+     "source": "Henry of Augsburg",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Three Henries",
+     "start_year": 977,
+     "end_year": 978,
+     "paragraph": 58,
+     "evidence": "The first was another Henry, bishop of Augsburg"
+    },
+    {
+     "source": "Henry the Younger of Carinthia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "War of the Three Henries",
+     "start_year": 977,
+     "end_year": 978,
+     "paragraph": 58,
+     "evidence": "the most unexpected one, it was Henry, duke of Carinthia"
+    },
+    {
+     "source": "Berthold of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Younger of Carinthia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 58,
+     "evidence": "this Henry was the son of a previous duke of Bavaria"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "swore loyalty to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto II",
+     "start_year": 977,
+     "end_year": 977,
+     "paragraph": 59,
+     "evidence": "he beats duke Boleslav of Bohemia who swears never-ending loyalty"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Passau",
+     "start_year": 977,
+     "end_year": 977,
+     "paragraph": 59,
+     "evidence": "after just about a month of siege the three Henrys had to yield"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Siege of Passau",
+     "start_year": 977,
+     "end_year": 977,
+     "paragraph": 59,
+     "evidence": "after just about a month of siege the three Henrys had to yield"
+    },
+    {
+     "source": "Siege of Passau",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Passau",
+     "start_year": 977,
+     "end_year": 977,
+     "paragraph": 59,
+     "evidence": "the Henries had taken the city of Passau"
+    },
+    {
+     "source": "Siege of Passau",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "War of the Three Henries",
+     "start_year": 977,
+     "end_year": 977,
+     "paragraph": 59,
+     "evidence": "Anyway, we now have what is called the war of the three Henries"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Court of Magdeburg (978)",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 60,
+     "evidence": "Next spring Otto holds a great court assembly in Magdeburg"
+    },
+    {
+     "source": "Court of Magdeburg (978)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 60,
+     "evidence": "Next spring Otto holds a great court assembly in Magdeburg"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "swore fealty at",
+     "category": "participation",
+     "target": "Court of Magdeburg (978)",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 60,
+     "evidence": "after swearing unending love and fealty again is allowed to go home"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "was sentenced at",
+     "category": "participation",
+     "target": "Court of Magdeburg (978)",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 60,
+     "evidence": "The three Henrys lose all their positions and are put in jail"
+    },
+    {
+     "source": "Otto of Carinthia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Carinthia",
+     "start_year": 978,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "that goes to Otto of Worms, the son of Konrad the Red"
+    },
+    {
+     "source": "Otto of Carinthia",
+     "predicate": "led",
+     "category": "family",
+     "target": "Conradines",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 61,
+     "evidence": "he is first and foremost the head of the Konradiner clan"
+    },
+    {
+     "source": "Otto of Carinthia",
+     "predicate": "was nephew of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "the son of Konrad the Red and a nephew of emperor Otto II"
+    }
+   ]
+  }
+ ]
+}

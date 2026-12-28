@@ -1,0 +1,1585 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 1,
+ "title": "Episode 1 - A New Beginning",
+ "url": "https://historyofthegermans.com/2021/05/ep001-a-new-beginning/",
+ "published": "2021-05-21",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry of Saxony",
+      "Henry, duke of Saxony"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Saxony elected king in 919 who united the duchies and beat the Hungarians.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 919,
+       "end_year": 936
+      },
+      {
+       "kind": "death",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "King Conrad I",
+     "aliases": [
+      "king Konrad",
+      "Konrad",
+      "Conrad"
+     ],
+     "type": "PERSON",
+     "description": "King of East Francia before Henry who failed to unify the kingdom.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 911,
+       "end_year": 918
+      },
+      {
+       "kind": "death",
+       "start_year": 918,
+       "end_year": 918
+      }
+     ]
+    },
+    {
+     "name": "Eberhard of Franconia",
+     "aliases": [
+      "Eberhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Franconia and brother of King Conrad who left the crown to Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Arnulf of Bavaria",
+     "aliases": [
+      "Arnulf"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria, elected rival king in 919, who recognised Henry in 921.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 921
+      }
+     ]
+    },
+    {
+     "name": "Burkhard of Swabia",
+     "aliases": [
+      "Burkhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia, the first duke to accept Henry as king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Charles the Simple",
+     "aliases": [
+      "West Francian king Charles the Simple",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "West Francian king and senior Carolingian who lost Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 923
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor against whom all later rulers were measured.",
+     "dates": []
+    },
+    {
+     "name": "East Francia",
+     "aliases": [
+      "kingdom of East Francia",
+      "East Francian kingdom",
+      "Kingdom of the Germans"
+     ],
+     "type": "LOCATION",
+     "description": "Eastern Frankish kingdom that became Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 911,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "West Francia"
+     ],
+     "type": "LOCATION",
+     "description": "Western Frankish kingdom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Carolingian dynasty",
+     "aliases": [
+      "Carolingian family",
+      "Carolingian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of Charlemagne.",
+     "dates": []
+    },
+    {
+     "name": "Royal election of 919",
+     "aliases": [
+      "the nobles of Saxony and Franconia elected Henry"
+     ],
+     "type": "EVENT",
+     "description": "Election of Henry the Fowler by Saxons and Franconians only.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Fritzlar",
+     "aliases": [
+      "royal palace of Fritzlar",
+      "Fritzlar"
+     ],
+     "type": "LOCATION",
+     "description": "Palace where Henry was elected king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg",
+     "aliases": [
+      "Henry’s castle at Quedlinburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where, in the story, Eberhard offered the crown to Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "Saxons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People of the duchy of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Bavarians",
+     "aliases": [
+      "Bavarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People who elected their own duke king in 919.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Greatest of the four duchies in 919.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that Henry brought into the kingdom.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that joined under a friendship treaty in 921.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 907,
+       "end_year": 921
+      }
+     ]
+    },
+    {
+     "name": "Rudolf II of Burgundy",
+     "aliases": [
+      "King Rudolf of Upper Burgundy",
+      "king Rudolf of Burgundy"
+     ],
+     "type": "PERSON",
+     "description": "King of Upper Burgundy who gave the Holy Lance to Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 932
+      }
+     ]
+    },
+    {
+     "name": "Friendship treaty with Burkhard of Swabia",
+     "aliases": [
+      "Amicitia"
+     ],
+     "type": "EVENT",
+     "description": "Agreement that made Burkhard duke as the king's representative.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 919,
+       "end_year": 919
+      }
+     ]
+    },
+    {
+     "name": "Friendship treaty with Arnulf of Bavaria",
+     "aliases": [
+      "Another friendship treaty was signed in 921"
+     ],
+     "type": "EVENT",
+     "description": "Agreement by which Arnulf recognised Henry as king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 921,
+       "end_year": 921
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Bavarian duke.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 921,
+       "end_year": 921
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Middle kingdom that Henry turned into a duchy of East Francia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 843,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Emperor Lothar I",
+     "aliases": [
+      "emperor Lothar",
+      "Lothar"
+     ],
+     "type": "PERSON",
+     "description": "Emperor for whom Lothringia was created.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Treaty of Verdun",
+     "aliases": [
+      "Treaty of Verdun"
+     ],
+     "type": "EVENT",
+     "description": "Division of the Carolingian empire.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 843,
+       "end_year": 843
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Charlemagne, gained with Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 843,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Robert I of France",
+     "aliases": [
+      "Robert of Neustria",
+      "Robert"
+     ],
+     "type": "PERSON",
+     "description": "King elected against Charles the Simple in 922, who died in battle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 922,
+       "end_year": 923
+      }
+     ]
+    },
+    {
+     "name": "Rudolf of France",
+     "aliases": [
+      "King Rudolf of France",
+      "King Rudolf"
+     ],
+     "type": "PERSON",
+     "description": "Successor of Robert as king of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 923,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Gilbert of Lothringia",
+     "aliases": [
+      "duke Gilbert",
+      "Gilbert"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lothringia who called on Henry and married his daughter.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 925,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Lothringian campaigns of Henry the Fowler",
+     "aliases": [
+      "Acquisition of Lothringia"
+     ],
+     "type": "EVENT",
+     "description": "Campaigns and treaties that brought Lothringia to East Francia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 923,
+       "end_year": 925
+      }
+     ]
+    },
+    {
+     "name": "Vikings",
+     "aliases": [
+      "Vikings"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Scandinavian raiders of northern Europe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 825,
+       "end_year": 934
+      }
+     ]
+    },
+    {
+     "name": "Rollo",
+     "aliases": [
+      "Rollo"
+     ],
+     "type": "PERSON",
+     "description": "Viking leader paid off with Normandy.",
+     "dates": []
+    },
+    {
+     "name": "Duchy of Normandy",
+     "aliases": [
+      "duchy of Normandy"
+     ],
+     "type": "LOCATION",
+     "description": "Land given to Rollo.",
+     "dates": []
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Magyars",
+      "Hungarians",
+      "the Magyars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Steppe people whose light cavalry raided the Carolingian lands every year.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 907,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "today’s Hungary"
+     ],
+     "type": "LOCATION",
+     "description": "Land settled by the Magyars.",
+     "dates": []
+    },
+    {
+     "name": "Luitpold of Bavaria",
+     "aliases": [
+      "Bavarian duke Luitpold"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria defeated by the Hungarians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 907,
+       "end_year": 907
+      }
+     ]
+    },
+    {
+     "name": "Battle of Pressburg (907)",
+     "aliases": [
+      "a massive defeat on the Bavarian duke Luitpold"
+     ],
+     "type": "EVENT",
+     "description": "Hungarian victory that opened the border into Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 907,
+       "end_year": 907
+      }
+     ]
+    },
+    {
+     "name": "Hungarian truce of 926",
+     "aliases": [
+      "a 9-year truce with the Hungarians"
+     ],
+     "type": "EVENT",
+     "description": "Truce of nine years bought with a captured prince and an annual tribute.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 926,
+       "end_year": 926
+      }
+     ]
+    },
+    {
+     "name": "Royal Diet of Worms (926)",
+     "aliases": [
+      "royal diet in Worms"
+     ],
+     "type": "EVENT",
+     "description": "Diet that agreed the military reforms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 926,
+       "end_year": 926
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the diet of 926.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 926,
+       "end_year": 926
+      }
+     ]
+    },
+    {
+     "name": "Burgenordnung",
+     "aliases": [
+      "Burgenordnung"
+     ],
+     "type": "ARTIFACT",
+     "description": "Castle order: one peasant in nine became a soldier and kept a fortified refuge.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 926,
+       "end_year": 926
+      }
+     ]
+    },
+    {
+     "name": "Eastern campaign of Henry the Fowler",
+     "aliases": [
+      "a campaign in 928 and 929"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that pushed the Saxon border towards the Elbe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 928,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slavs",
+      "Slavic tribes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Peoples east of the Elbe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 928,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Elbe",
+     "aliases": [
+      "Elbe"
+     ],
+     "type": "LOCATION",
+     "description": "River that became the border in the east.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 929
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemians"
+     ],
+     "type": "LOCATION",
+     "description": "Land subjected by Henry and the duke of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 930
+      }
+     ]
+    },
+    {
+     "name": "Prague",
+     "aliases": [
+      "Prague"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of the Bohemians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 929,
+       "end_year": 930
+      }
+     ]
+    },
+    {
+     "name": "Holy Lance",
+     "aliases": [
+      "Holy Lance"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relic believed to make its owner invincible, the most revered of the imperial regalia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 932,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Synod of 932",
+     "aliases": [
+      "In 932 he held a synod"
+     ],
+     "type": "EVENT",
+     "description": "Synod that asked for God's help and passed church reforms.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 932,
+       "end_year": 932
+      }
+     ]
+    },
+    {
+     "name": "Basel",
+     "aliases": [
+      "city of Basel"
+     ],
+     "type": "LOCATION",
+     "description": "City given away for the Holy Lance.",
+     "dates": []
+    },
+    {
+     "name": "Kunsthistorisches Museum",
+     "aliases": [
+      "Kunsthistorisches Museum in Vienna"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Museum that shows the Holy Lance today.",
+     "dates": []
+    },
+    {
+     "name": "Battle of Riade",
+     "aliases": [
+      "faced the Hungarians at Ried"
+     ],
+     "type": "EVENT",
+     "description": "First open battle in which a Frankish army beat the Hungarians, on 15 March 933.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 933,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Unstrut",
+     "aliases": [
+      "Unstrut River"
+     ],
+     "type": "LOCATION",
+     "description": "River at the battlefield.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 933,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Danish campaign of Henry the Fowler",
+     "aliases": [
+      "one last campaign against the Danes in 934"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that conquered Schleswig.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 934,
+       "end_year": 934
+      }
+     ]
+    },
+    {
+     "name": "County of Schleswig",
+     "aliases": [
+      "Schleswig"
+     ],
+     "type": "LOCATION",
+     "description": "Land conquered from the Danes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 934,
+       "end_year": 934
+      }
+     ]
+    },
+    {
+     "name": "Danes",
+     "aliases": [
+      "Danes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People attacked by Henry in 934.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 934,
+       "end_year": 934
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the First",
+      "his oldest son Otto",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Son and only heir of Henry the Fowler.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Undivided succession of 936",
+     "aliases": [
+      "elevate his oldest son Otto to the kingship and only him"
+     ],
+     "type": "EVENT",
+     "description": "Rule that the kingdom was no longer divided between the sons.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Merovingian dynasty",
+     "aliases": [
+      "Merovingian"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Frankish kings who divided their empire between their sons.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "King Conrad I",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "East Francia",
+     "start_year": 911,
+     "end_year": 918,
+     "paragraph": 3,
+     "evidence": "After 8 years of fruitless civil and foreign wars, Conrad, exhausted and disillusioned, gave up and died"
+    },
+    {
+     "source": "King Conrad I",
+     "predicate": "was linked by adoption to",
+     "category": "family",
+     "target": "Carolingian dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "traced his claim back to Charlemagne himself, though it was by adoption only"
+    },
+    {
+     "source": "Charles the Simple",
+     "predicate": "was the senior member of",
+     "category": "family",
+     "target": "Carolingian dynasty",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 4,
+     "evidence": "as the most senior member of the Carolingian family"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "King Conrad I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Eberhard of Franconia, brother of the deceased king Konrad"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 6,
+     "evidence": "Eberhard held the greatest of the four duchies"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "left the crown to",
+     "category": "alliance_and_politics",
+     "target": "King Henry the Fowler",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 8,
+     "evidence": "Eberhard decided that it was better to pass the buck to another duke"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "is said to have offered the crown at",
+     "category": "place",
+     "target": "Quedlinburg",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 7,
+     "evidence": "Eberhard dutifully travelled to Henry’s castle at Quedlinburg to present him with the crown"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Royal election of 919",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 9,
+     "evidence": "the nobles of Saxony and Franconia elected Henry, duke of Saxony to be king of East Francia"
+    },
+    {
+     "source": "Royal election of 919",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Fritzlar",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 9,
+     "evidence": "in May 919 at the royal palace of Fritzlar"
+    },
+    {
+     "source": "Saxons",
+     "predicate": "elected the king in",
+     "category": "participation",
+     "target": "Royal election of 919",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 10,
+     "evidence": "it was only the Saxons and Franconians who elected Henry"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "East Francia",
+     "start_year": 919,
+     "end_year": 936,
+     "paragraph": 76,
+     "evidence": "Henry died of a stroke in 936 having reigned just 17 years"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 9,
+     "evidence": "elected Henry, duke of Saxony to be king"
+    },
+    {
+     "source": "Bavarians",
+     "predicate": "elected as king",
+     "category": "rule_and_office",
+     "target": "Arnulf of Bavaria",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 10,
+     "evidence": "the Bavarians elected their own duke Arnulf to be king"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 919,
+     "end_year": 921,
+     "paragraph": 24,
+     "evidence": "Regensburg, the capital of the Bavarian duke Arnulf"
+    },
+    {
+     "source": "Burkhard of Swabia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 22,
+     "evidence": "Henry appointed Burkhard to be duke of Swabia as his representative"
+    },
+    {
+     "source": "Rudolf II of Burgundy",
+     "predicate": "put pressure on",
+     "category": "conflict",
+     "target": "Burkhard of Swabia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 21,
+     "evidence": "he was now under immense pressure from king Rudolf of Burgundy"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "offered",
+     "category": "alliance_and_politics",
+     "target": "Friendship treaty with Burkhard of Swabia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 22,
+     "evidence": "Henry offered him an Amicitia, literally an agreement of friendship"
+    },
+    {
+     "source": "Burkhard of Swabia",
+     "predicate": "accepted Henry as king in",
+     "category": "alliance_and_politics",
+     "target": "Friendship treaty with Burkhard of Swabia",
+     "start_year": 919,
+     "end_year": 919,
+     "paragraph": 22,
+     "evidence": "In exchange he had to accept Henry as king and support him in war"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "marched up to",
+     "category": "conflict",
+     "target": "Regensburg",
+     "start_year": 921,
+     "end_year": 921,
+     "paragraph": 24,
+     "evidence": "one of which brought him to the gates of Regensburg"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "signed",
+     "category": "alliance_and_politics",
+     "target": "Friendship treaty with Arnulf of Bavaria",
+     "start_year": 921,
+     "end_year": 921,
+     "paragraph": 24,
+     "evidence": "Another friendship treaty was signed in 921"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "recognised Henry as king in",
+     "category": "alliance_and_politics",
+     "target": "Friendship treaty with Arnulf of Bavaria",
+     "start_year": 921,
+     "end_year": 921,
+     "paragraph": 24,
+     "evidence": "Arnulf then recognised Henry as king and accepted the duchy from him"
+    },
+    {
+     "source": "Treaty of Verdun",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 28,
+     "evidence": "Lothringia had been created as a separate kingdom for emperor Lothar under the Treaty of Verdun in 843"
+    },
+    {
+     "source": "Emperor Lothar I",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 843,
+     "end_year": 843,
+     "paragraph": 28,
+     "evidence": "Lothringia had been created as a separate kingdom for emperor Lothar"
+    },
+    {
+     "source": "Duchy of Lothringia",
+     "predicate": "included",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 843,
+     "end_year": 925,
+     "paragraph": 30,
+     "evidence": "It included the palace of Charlemagne in Aachen making it even more desirable"
+    },
+    {
+     "source": "Charles the Simple",
+     "predicate": "won from King Conrad",
+     "category": "conflict",
+     "target": "Duchy of Lothringia",
+     "start_year": 911,
+     "end_year": 918,
+     "paragraph": 30,
+     "evidence": "Under King Konrad, Lothringia had been lost to the West Francian king Charles the Simple"
+    },
+    {
+     "source": "Charles the Simple",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "Charles the Simple had become very unpopular in France"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "had a friendship agreement with",
+     "category": "alliance_and_politics",
+     "target": "Charles the Simple",
+     "start_year": 921,
+     "end_year": 921,
+     "paragraph": 31,
+     "evidence": "despite having signed a friendship agreement with Charles a year before"
+    },
+    {
+     "source": "Robert I of France",
+     "predicate": "was elected king against",
+     "category": "conflict",
+     "target": "Charles the Simple",
+     "start_year": 922,
+     "end_year": 922,
+     "paragraph": 31,
+     "evidence": "In 922 the nobles of France elected Robert of Neustria as the new king"
+    },
+    {
+     "source": "Rudolf of France",
+     "predicate": "succeeded",
+     "category": "rule_and_office",
+     "target": "Robert I of France",
+     "start_year": 923,
+     "end_year": 923,
+     "paragraph": 33,
+     "evidence": "the French quickly lined up behind Robert’s successor, King Rudolf"
+    },
+    {
+     "source": "Rudolf of France",
+     "predicate": "fought back in",
+     "category": "participation",
+     "target": "Lothringian campaigns of Henry the Fowler",
+     "start_year": 923,
+     "end_year": 923,
+     "paragraph": 33,
+     "evidence": "behind Robert’s successor, King Rudolf and retaliated"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Lothringian campaigns of Henry the Fowler",
+     "start_year": 923,
+     "end_year": 925,
+     "paragraph": 32,
+     "evidence": "Henry saw his chance and invaded"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "called for help in",
+     "category": "participation",
+     "target": "Lothringian campaigns of Henry the Fowler",
+     "start_year": 925,
+     "end_year": 925,
+     "paragraph": 34,
+     "evidence": "duke Gilbert broke with King Rudolf of France and called on Henry for help"
+    },
+    {
+     "source": "Lothringian campaigns of Henry the Fowler",
+     "predicate": "brought into the kingdom",
+     "category": "conflict",
+     "target": "Duchy of Lothringia",
+     "start_year": 923,
+     "end_year": 925,
+     "paragraph": 36,
+     "evidence": "turned Lothringia into a duchy that was an integral part of the East Francian kingdom"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 925,
+     "end_year": 925,
+     "paragraph": 36,
+     "evidence": "He re-confirmed Gilbert as duke of Lothringia"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father-in-law of",
+     "category": "family",
+     "target": "Gilbert of Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "gave him his daughter as a wife"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "had his capital in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "He now held the capital of Charlemagne in Aachen"
+    },
+    {
+     "source": "Rollo",
+     "predicate": "received",
+     "category": "rule_and_office",
+     "target": "Duchy of Normandy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Rollo and his troops had besieged Paris and were paid off with the duchy of Normandy"
+    },
+    {
+     "source": "Rollo",
+     "predicate": "was a leader of",
+     "category": "other",
+     "target": "Vikings",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "the famous Rollo and his troops had besieged Paris"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "settled in",
+     "category": "place",
+     "target": "Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "they had migrated from northern Russia to an area that is today’s Hungary"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Pressburg (907)",
+     "start_year": 907,
+     "end_year": 907,
+     "paragraph": 50,
+     "evidence": "the Hungarians inflicted a massive defeat on the Bavarian duke Luitpold"
+    },
+    {
+     "source": "Luitpold of Bavaria",
+     "predicate": "was defeated in",
+     "category": "participation",
+     "target": "Battle of Pressburg (907)",
+     "start_year": 907,
+     "end_year": 907,
+     "paragraph": 50,
+     "evidence": "the Hungarians inflicted a massive defeat on the Bavarian duke Luitpold"
+    },
+    {
+     "source": "Luitpold of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 907,
+     "end_year": 907,
+     "paragraph": 50,
+     "evidence": "a massive defeat on the Bavarian duke Luitpold which opened the border into Germany"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "East Francia",
+     "start_year": 919,
+     "end_year": 926,
+     "paragraph": 50,
+     "evidence": "In Henry’s reign the Hungarians came through in 919, 924 and 926"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "negotiated",
+     "category": "alliance_and_politics",
+     "target": "Hungarian truce of 926",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 51,
+     "evidence": "He agreed a 9-year truce with the Hungarians in exchange for the prince and an annual tribute"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "agreed to",
+     "category": "alliance_and_politics",
+     "target": "Hungarian truce of 926",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 51,
+     "evidence": "He agreed a 9-year truce with the Hungarians in exchange for the prince and an annual tribute"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Royal Diet of Worms (926)",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 52,
+     "evidence": "He called a royal diet in Worms in November 926 to agree two major reforms"
+    },
+    {
+     "source": "Royal Diet of Worms (926)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 52,
+     "evidence": "He called a royal diet in Worms in November 926 to agree two major reforms"
+    },
+    {
+     "source": "Royal Diet of Worms (926)",
+     "predicate": "agreed",
+     "category": "rule_and_office",
+     "target": "Burgenordnung",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 53,
+     "evidence": "The first one was the “Burgenordnung”"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "introduced",
+     "category": "creation",
+     "target": "Burgenordnung",
+     "start_year": 926,
+     "end_year": 926,
+     "paragraph": 54,
+     "evidence": "whether Henry had the legal and political right to enforce the Burgenordnung"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Eastern campaign of Henry the Fowler",
+     "start_year": 928,
+     "end_year": 929,
+     "paragraph": 57,
+     "evidence": "In a campaign in 928 and 929 he pushes the border towards the Elbe"
+    },
+    {
+     "source": "Eastern campaign of Henry the Fowler",
+     "predicate": "moved the border towards",
+     "category": "conflict",
+     "target": "Elbe",
+     "start_year": 928,
+     "end_year": 929,
+     "paragraph": 57,
+     "evidence": "In a campaign in 928 and 929 he pushes the border towards the Elbe"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "subjected",
+     "category": "conflict",
+     "target": "Bohemia",
+     "start_year": 929,
+     "end_year": 930,
+     "paragraph": 58,
+     "evidence": "he teams up with the duke of Bavaria and subjects the Bohemians"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "helped to subject",
+     "category": "conflict",
+     "target": "Bohemia",
+     "start_year": 929,
+     "end_year": 930,
+     "paragraph": 58,
+     "evidence": "he teams up with the duke of Bavaria and subjects the Bohemians"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "entered",
+     "category": "conflict",
+     "target": "Prague",
+     "start_year": 929,
+     "end_year": 930,
+     "paragraph": 58,
+     "evidence": "entering their capital in Prague"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Synod of 932",
+     "start_year": 932,
+     "end_year": 932,
+     "paragraph": 60,
+     "evidence": "In 932 he held a synod of all the major bishops and abbots of his realm"
+    },
+    {
+     "source": "Rudolf II of Burgundy",
+     "predicate": "gave to Henry",
+     "category": "alliance_and_politics",
+     "target": "Holy Lance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 61,
+     "evidence": "the most important celestial help came from King Rudolf of Upper Burgundy"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "acquired",
+     "category": "rule_and_office",
+     "target": "Holy Lance",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Henry swapped a city for a stick"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "gave away for the Holy Lance",
+     "category": "alliance_and_politics",
+     "target": "Basel",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "Henry swapped a city for a stick"
+    },
+    {
+     "source": "Holy Lance",
+     "predicate": "is kept in",
+     "category": "place",
+     "target": "Kunsthistorisches Museum",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 63,
+     "evidence": "if you want to see it, it is in the Kunsthistorisches Museum in Vienna"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Riade",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 72,
+     "evidence": "it was the first time a Frankish army had beaten the Hungarians in an open battle"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Riade",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 72,
+     "evidence": "the Hungarians fled back into their homeland"
+    },
+    {
+     "source": "Battle of Riade",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Unstrut",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 72,
+     "evidence": "faced the Hungarians at Ried on the Unstrut River"
+    },
+    {
+     "source": "Slavs",
+     "predicate": "refused to join",
+     "category": "alliance_and_politics",
+     "target": "Hungarians",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 71,
+     "evidence": "sent them “ a very fat dog as a present”"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Danish campaign of Henry the Fowler",
+     "start_year": 934,
+     "end_year": 934,
+     "paragraph": 74,
+     "evidence": "Henry led one last campaign against the Danes in 934"
+    },
+    {
+     "source": "Danish campaign of Henry the Fowler",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Danes",
+     "start_year": 934,
+     "end_year": 934,
+     "paragraph": 74,
+     "evidence": "Henry led one last campaign against the Danes in 934"
+    },
+    {
+     "source": "Danish campaign of Henry the Fowler",
+     "predicate": "conquered",
+     "category": "conflict",
+     "target": "County of Schleswig",
+     "start_year": 934,
+     "end_year": 934,
+     "paragraph": 74,
+     "evidence": "conquering Schleswig and thereby bringing the threat from the Vikings to an end"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 80,
+     "evidence": "swear to elevate his oldest son Otto to the kingship"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "ordered",
+     "category": "rule_and_office",
+     "target": "Undivided succession of 936",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 80,
+     "evidence": "He made the nobles swear to elevate his oldest son Otto to the kingship and only him"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was made sole heir by",
+     "category": "rule_and_office",
+     "target": "Undivided succession of 936",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 80,
+     "evidence": "elevate his oldest son Otto to the kingship and only him"
+    },
+    {
+     "source": "Undivided succession of 936",
+     "predicate": "ended the custom of",
+     "category": "rule_and_office",
+     "target": "Merovingian dynasty",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 80,
+     "evidence": "Henry broke the damaging tradition of the Merovingian and Carolingian kings to divide their empire"
+    }
+   ]
+  }
+ ]
+}

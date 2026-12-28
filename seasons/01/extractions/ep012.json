@@ -1,0 +1,2177 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 12,
+ "title": "Episode 12 – The Regency of Theophanu and Adelheid",
+ "url": "https://historyofthegermans.com/2026/01/episode-12-the-regency-of-theophanu-and-adelheid/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III",
+      "king Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Child king under the regency of two empresses.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "Henry the Quarrelsome",
+      "Henry of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Former rebel who became a regular supporter at court.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 995,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Regent who kept the peace and allied with Poland.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 984,
+       "end_year": 991
+      },
+      {
+       "kind": "death",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Regent, ruler of Italy, coin minter and supporter of Cluny.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 931,
+       "end_year": 931
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 991,
+       "end_year": 994
+      },
+      {
+       "kind": "death",
+       "start_year": 999,
+       "end_year": 999
+      }
+     ]
+    },
+    {
+     "name": "Willigis of Mainz",
+     "aliases": [
+      "archbishop Willigis of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop in the regency council.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 994
+      }
+     ]
+    },
+    {
+     "name": "Regency council for Otto III",
+     "aliases": [
+      "regency council",
+      "the regency",
+      "the Regency"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Council that ran the country for eleven years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose policy was to conquer and convert the Slavs.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who wanted to unite Italy and Germany.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Duchy of Lothringia",
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that the regency kept.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Lothar of France",
+     "aliases": [
+      "King Lothar of France",
+      "Lothar",
+      "king Lothar"
+     ],
+     "type": "PERSON",
+     "description": "King of France who occupied Verdun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 986
+      },
+      {
+       "kind": "death",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Charles of Lower Lothringia",
+     "aliases": [
+      "Charles of Lower Lothringia",
+      "Charles of Lothringia",
+      "Charles"
+     ],
+     "type": "PERSON",
+     "description": "Last Carolingian claimant to France, captured in Laon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 987,
+       "end_year": 992
+      },
+      {
+       "kind": "death",
+       "start_year": 992,
+       "end_year": 992
+      }
+     ]
+    },
+    {
+     "name": "Emma of Italy",
+     "aliases": [
+      "Emma"
+     ],
+     "type": "PERSON",
+     "description": "Widow of King Lothar, pushed aside as regent by her son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Adalbero of Laon",
+     "aliases": [
+      "bishop of Laon"
+     ],
+     "type": "PERSON",
+     "description": "Bishop who tricked Charles and let the enemy into Laon.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Lower Lothringia",
+     "aliases": [
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Charles.",
+     "dates": []
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "City occupied by Lothar for a few days.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 978,
+       "end_year": 978
+      }
+     ]
+    },
+    {
+     "name": "Verdun",
+     "aliases": [
+      "Verdun"
+     ],
+     "type": "LOCATION",
+     "description": "Border town fought over by France and the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Siege of Verdun (985)",
+     "aliases": [
+      "Lothar came back in January 985"
+     ],
+     "type": "EVENT",
+     "description": "Recapture of the town by Lothar with a large army.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 985,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Hugh Capet",
+     "aliases": [
+      "Hugh Capet"
+     ],
+     "type": "PERSON",
+     "description": "Greatest French vassal who was elected king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 995
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 987,
+       "end_year": 995
+      },
+      {
+       "kind": "death",
+       "start_year": 995,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "Paris"
+     ],
+     "type": "LOCATION",
+     "description": "Stronghold of Hugh Capet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 987
+      }
+     ]
+    },
+    {
+     "name": "Laon",
+     "aliases": [
+      "Laon"
+     ],
+     "type": "LOCATION",
+     "description": "Royal fortress on a hill, taken by treason.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Louis V of France",
+     "aliases": [
+      "Louis V"
+     ],
+     "type": "PERSON",
+     "description": "Last Carolingian king of France, killed in a hunting accident.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 986,
+       "end_year": 987
+      },
+      {
+       "kind": "death",
+       "start_year": 987,
+       "end_year": 987
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom that changed its dynasty.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Capetians",
+     "aliases": [
+      "the Capetians",
+      "Capet family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "New royal family of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 987,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Carolingians",
+     "aliases": [
+      "the Carolingians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Old royal family of France that went into self-destruction.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Reims",
+     "aliases": [
+      "Reims"
+     ],
+     "type": "LOCATION",
+     "description": "City taken by Charles.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 987,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Reims",
+     "aliases": [
+      "archbishop of Reims"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See over which there was a fierce dispute.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Robert II of France",
+     "aliases": [
+      "Robert II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Hugh Capet who turned against his own magnates.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 995,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "the Slavs",
+      "The Slavs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Peoples between Elbe and Oder.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Slavic rebellion of 983",
+     "aliases": [
+      "a major uprising in 983"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that flattened the Christian towns.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Elbe",
+     "aliases": [
+      "Elbe"
+     ],
+     "type": "LOCATION",
+     "description": "River border of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero"
+     ],
+     "type": "PERSON",
+     "description": "General of Otto the Great who converted with fire and sword.",
+     "dates": []
+    },
+    {
+     "name": "Brandenburg",
+     "aliases": [
+      "town of Brandenburg"
+     ],
+     "type": "LOCATION",
+     "description": "Town occupied again for a time.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Danes",
+     "aliases": [
+      "The Danes",
+      "the Danes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People who raided the empire during the regency.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Sweyn Forkbeard",
+     "aliases": [
+      "Sweyn Forkbeard",
+      "Sweyn"
+     ],
+     "type": "PERSON",
+     "description": "Danish king who had his father killed.",
+     "dates": []
+    },
+    {
+     "name": "Harald Bluetooth",
+     "aliases": [
+      "Harald Bluetooth"
+     ],
+     "type": "PERSON",
+     "description": "Father of Sweyn.",
+     "dates": []
+    },
+    {
+     "name": "King Canute",
+     "aliases": [
+      "Canute"
+     ],
+     "type": "PERSON",
+     "description": "Son of Sweyn, keener on England.",
+     "dates": []
+    },
+    {
+     "name": "Boleslav II of Bohemia",
+     "aliases": [
+      "Boleslav of Bohemia"
+     ],
+     "type": "PERSON",
+     "description": "Duke who sided with Henry and captured Meissen.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Vassal duchy of the empire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Meissen",
+     "aliases": [
+      "Meissen"
+     ],
+     "type": "LOCATION",
+     "description": "Saxon county captured by the Bohemians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 984
+      }
+     ]
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Poland"
+     ],
+     "type": "LOCATION",
+     "description": "Chosen ally of the empire against the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 966,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "Mieszko",
+      "duke of Poland"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Poland who gave a camel to Otto III and his lands to the pope.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Dagome iudex",
+     "aliases": [
+      "Dagome Iudex"
+     ],
+     "type": "ARTIFACT",
+     "description": "Document that placed Poland under the pope and the foundation document of Poland.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishop of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See that lost its rights in Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "the papacy"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office that received Poland.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg",
+     "aliases": [
+      "Quedlinburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Mieszko met Theophanu.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Joint campaign against the Slavs (986)",
+     "aliases": [
+      "a joint operation with the dukes of Poland"
+     ],
+     "type": "EVENT",
+     "description": "Campaign on which six-year-old Otto III was sent.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 986,
+       "end_year": 986
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Italy",
+     "aliases": [
+      "Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom run by Adelheid for her grandson.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "Italian capital.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Hugh of Tuscany",
+     "aliases": [
+      "Hugh of Tuscany",
+      "Hugh"
+     ],
+     "type": "PERSON",
+     "description": "Loyal Italian magnate and pillar of Ottonian rule.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Tuscany",
+     "aliases": [
+      "Tuscany"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Hugh.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Spoleto",
+     "aliases": [
+      "duchy of Spoleto"
+     ],
+     "type": "LOCATION",
+     "description": "Southern duchy of Hugh.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Imperial palace near which Hugh built his own.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Antipope John XVI",
+     "aliases": [
+      "Johannes Philagathos",
+      "Philagathos"
+     ],
+     "type": "PERSON",
+     "description": "Greek adviser of Theophanu, archbishop of Piacenza and chancellor of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 988,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Diocese of Piacenza",
+     "aliases": [
+      "archbishop of Piacenza"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See given to Philagathos.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 988,
+       "end_year": 988
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome"
+     ],
+     "type": "LOCATION",
+     "description": "City visited by Theophanu.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Antipope Boniface VII",
+     "aliases": [
+      "Boniface VII",
+      "Boniface"
+     ],
+     "type": "PERSON",
+     "description": "Hated pope whose body was dragged through Rome.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 984,
+       "end_year": 985
+      },
+      {
+       "kind": "death",
+       "start_year": 985,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "House of Crescentii",
+     "aliases": [
+      "Crescenti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Roman family that dropped Boniface.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Pope John XIV",
+     "aliases": [
+      "Pope John XIV"
+     ],
+     "type": "PERSON",
+     "description": "Supporter of the Ottonians who lost his life.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XV",
+     "aliases": [
+      "John XV",
+      "pope John XV"
+     ],
+     "type": "PERSON",
+     "description": "Pope for eleven years who balanced the Crescentii and the empire.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 985,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Statue of Marcus Aurelius",
+     "aliases": [
+      "statue of Marcus Aurelius",
+      "horse of Constantine"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rider's statue before which the body of Boniface was thrown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 985,
+       "end_year": 985
+      }
+     ]
+    },
+    {
+     "name": "Theophanu's journey to Rome",
+     "aliases": [
+      "Theophanu’s trip to Rome"
+     ],
+     "type": "EVENT",
+     "description": "Journey to pray at her husband's grave.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 989,
+       "end_year": 989
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Carinthia",
+     "aliases": [
+      "Carinthia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy whose dukes are not clearly known.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 984,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Cluny Abbey",
+     "aliases": [
+      "Cluny",
+      "abbey of Cluny"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Most important reform monastery.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 910,
+       "end_year": 910
+      },
+      {
+       "kind": "activity",
+       "start_year": 910,
+       "end_year": 999
+      }
+     ]
+    },
+    {
+     "name": "Seltz Abbey",
+     "aliases": [
+      "abbey of Seltz",
+      "monastery of Seltz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Abbey founded by Adelheid where she retired and died.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Town with silver mines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Otto-Adelheid Pennies",
+     "aliases": [
+      "Adelheid and Otto Pennies"
+     ],
+     "type": "ARTIFACT",
+     "description": "Silver coins, the most common finds of their time.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 991,
+       "end_year": 995
+      }
+     ]
+    },
+    {
+     "name": "Nijmegen",
+     "aliases": [
+      "Nijmegen"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Theophanu died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "St. Pantaleon in Cologne",
+     "aliases": [
+      "St. Pantaleon"
+     ],
+     "type": "ARTIFACT",
+     "description": "Burial church of Theophanu.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 980,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "City with the grave of Theophanu.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 991,
+       "end_year": 991
+      }
+     ]
+    },
+    {
+     "name": "Assembly in Solingen",
+     "aliases": [
+      "royal assembly in Solingen"
+     ],
+     "type": "EVENT",
+     "description": "Assembly where Otto III was declared of age.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 994,
+       "end_year": 994
+      }
+     ]
+    },
+    {
+     "name": "Solingen",
+     "aliases": [
+      "Solingen"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 994,
+       "end_year": 994
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Otto III",
+     "aliases": [
+      "coronation of Otto III in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Coronation that ended Adelheid's guardianship.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 996,
+       "end_year": 996
+      }
+     ]
+    },
+    {
+     "name": "Odilo of Cluny",
+     "aliases": [
+      "abbot Odilo of Cluny"
+     ],
+     "type": "PERSON",
+     "description": "Abbot who wrote the biography of Adelheid.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 999,
+       "end_year": 999
+      }
+     ]
+    },
+    {
+     "name": "Epitaph of Adelheid",
+     "aliases": [
+      "wrote her biography"
+     ],
+     "type": "ARTIFACT",
+     "description": "Life of Adelheid that paints her as a saint.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 999,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Pope Urban II",
+     "aliases": [
+      "Pope Urban II"
+     ],
+     "type": "PERSON",
+     "description": "Pope who made Adelheid a saint.",
+     "dates": []
+    },
+    {
+     "name": "Berengar II of Italy",
+     "aliases": [
+      "Berengar"
+     ],
+     "type": "PERSON",
+     "description": "King who had imprisoned Adelheid.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Empress Theophanu",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his mother Theophanu, his grandmother Adelheid and archbishop Willigis of Mainz"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was grandmother of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his mother Theophanu, his grandmother Adelheid and archbishop Willigis of Mainz"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Regency council for Otto III",
+     "start_year": 984,
+     "end_year": 991,
+     "paragraph": 5,
+     "evidence": "Theophanu will be in charge from 984 to 991"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Regency council for Otto III",
+     "start_year": 991,
+     "end_year": 994,
+     "paragraph": 5,
+     "evidence": "Adelheid will then take over for the remaining roughly 4 years"
+    },
+    {
+     "source": "Willigis of Mainz",
+     "predicate": "belonged to",
+     "category": "rule_and_office",
+     "target": "Regency council for Otto III",
+     "start_year": 984,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "archbishop Willigis of Mainz now formed a regency council"
+    },
+    {
+     "source": "Regency council for Otto III",
+     "predicate": "ruled for",
+     "category": "rule_and_office",
+     "target": "Emperor Otto III",
+     "start_year": 984,
+     "end_year": 995,
+     "paragraph": 5,
+     "evidence": "formed a regency council that would run the country for the next 11 years"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "in the 30 years since Otto the Great’s marriage to Adelheid"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Lothar of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "King Lothar’s archenemy was his brother Charles"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "accused of adultery",
+     "category": "conflict",
+     "target": "Emma of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Charles had accused Lothar’s wife Emma of adultery with the bishop of Laon"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emma of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "Charles had accused Lothar’s wife Emma of adultery"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "made duke of Lower Lothringia",
+     "category": "rule_and_office",
+     "target": "Charles of Lower Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "by making Charles the duke of Lower Lothringia"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Lower Lothringia",
+     "start_year": 977,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "by making Charles the duke of Lower Lothringia"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Aachen",
+     "start_year": 978,
+     "end_year": 978,
+     "paragraph": 20,
+     "evidence": "occupied the capital of Charlemagne for a few days"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Verdun",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 21,
+     "evidence": "Lothar had managed to occupy Verdun in 984"
+    },
+    {
+     "source": "Regency council for Otto III",
+     "predicate": "reconquered",
+     "category": "conflict",
+     "target": "Verdun",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 21,
+     "evidence": "make an attempt at reconquering the town, which they seem to have managed by October"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Siege of Verdun (985)",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 21,
+     "evidence": "They surprised the occupiers and managed to capture them"
+    },
+    {
+     "source": "Siege of Verdun (985)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Verdun",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 21,
+     "evidence": "Lothar came back in January 985, this time with a large army"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "was rival of",
+     "category": "conflict",
+     "target": "Lothar of France",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 22,
+     "evidence": "between the king and his largest vassal, Hugh Capet"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Paris",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "Hugh Capet had Paris, and specifically the Île de la Cité"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Laon",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 22,
+     "evidence": "The king held Laon, which sits atop a solitary hill"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "urged to intervene",
+     "category": "alliance_and_politics",
+     "target": "Hugh Capet",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 23,
+     "evidence": "After the capture of the defenders of Verdun she prods Hugh Capet to intervene"
+    },
+    {
+     "source": "Emma of Italy",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 24,
+     "evidence": "King Lothar died in 986 and his wife Emma becomes regent"
+    },
+    {
+     "source": "Louis V of France",
+     "predicate": "pushed aside",
+     "category": "conflict",
+     "target": "Emma of Italy",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 24,
+     "evidence": "Emma is swiftly pushed aside by her son Louis V"
+    },
+    {
+     "source": "Emma of Italy",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Louis V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "Emma is swiftly pushed aside by her son Louis V"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Louis V of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "King Lothar died in 986 and his wife Emma becomes regent"
+    },
+    {
+     "source": "Louis V of France",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 986,
+     "end_year": 987,
+     "paragraph": 24,
+     "evidence": "paralyses the kings of France politically until Louis V succumbs to a hunting accident"
+    },
+    {
+     "source": "Louis V of France",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Carolingians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "the last Carolingian monarchs in France going into self-destruct mode"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 987,
+     "end_year": 995,
+     "paragraph": 25,
+     "evidence": "In 987 Hugh Capet is elected king of France"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Capetians",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "the Capetians are less obsessed with Lothringia compared to the Carolingians"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Charles of Lower Lothringia",
+     "start_year": 987,
+     "end_year": 991,
+     "paragraph": 26,
+     "evidence": "Since Charles is her vassal, he can expect some support from her against Hugh Capet"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "fought for the crown against",
+     "category": "conflict",
+     "target": "Hugh Capet",
+     "start_year": 987,
+     "end_year": 991,
+     "paragraph": 26,
+     "evidence": "Hugh Capet and Charles of Lothringia are beating each other over the head for several years"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Laon",
+     "start_year": 988,
+     "end_year": 988,
+     "paragraph": 26,
+     "evidence": "gets hold of Laon and even the most prestigious archdiocese in France, Reims"
+    },
+    {
+     "source": "Charles of Lower Lothringia",
+     "predicate": "took",
+     "category": "conflict",
+     "target": "Reims",
+     "start_year": 989,
+     "end_year": 989,
+     "paragraph": 26,
+     "evidence": "gets hold of Laon and even the most prestigious archdiocese in France, Reims"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "got back",
+     "category": "rule_and_office",
+     "target": "Verdun",
+     "start_year": 987,
+     "end_year": 987,
+     "paragraph": 26,
+     "evidence": "a period during which Theophanu gets Verdun back and the prisoners are released"
+    },
+    {
+     "source": "Adalbero of Laon",
+     "predicate": "betrayed",
+     "category": "conflict",
+     "target": "Charles of Lower Lothringia",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 27,
+     "evidence": "the bishop of Laon feigns a reconciliation with Charles"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Charles of Lower Lothringia",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 27,
+     "evidence": "the otherwise impregnable fortress of Laon where Charles is captured"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "interfered in the dispute over",
+     "category": "church",
+     "target": "Archbishopric of Reims",
+     "start_year": 991,
+     "end_year": 995,
+     "paragraph": 28,
+     "evidence": "a fierce dispute over who is the legitimate archbishop of Reims"
+    },
+    {
+     "source": "Hugh Capet",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Robert II of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Hugh Capet dies in 995 and his son Robert II takes over"
+    },
+    {
+     "source": "Robert II of France",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 995,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Hugh Capet dies in 995 and his son Robert II takes over"
+    },
+    {
+     "source": "Slavs",
+     "predicate": "rose in",
+     "category": "participation",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 32,
+     "evidence": "had flattened the Christian towns and churches in a major uprising in 983"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "served as general",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His general, Margrave Gero converted the locals with fire and sword"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "converted by force",
+     "category": "church",
+     "target": "Slavs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "His general, Margrave Gero converted the locals with fire and sword"
+    },
+    {
+     "source": "Regency council for Otto III",
+     "predicate": "occupied for a time",
+     "category": "conflict",
+     "target": "Brandenburg",
+     "start_year": 984,
+     "end_year": 995,
+     "paragraph": 35,
+     "evidence": "at one point re-occupied the town of Brandenburg"
+    },
+    {
+     "source": "Regency council for Otto III",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Slavs",
+     "start_year": 984,
+     "end_year": 995,
+     "paragraph": 35,
+     "evidence": "Though they invaded at regular intervals"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "had killed",
+     "category": "conflict",
+     "target": "Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "after Sweyn Forkbeard had his father Harald Bluetooth killed"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Harald Bluetooth",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "after Sweyn Forkbeard had his father Harald Bluetooth killed"
+    },
+    {
+     "source": "Sweyn Forkbeard",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "King Canute",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "Sweyn and his more famous son Canute were keener on England"
+    },
+    {
+     "source": "Danes",
+     "predicate": "raided the lands of",
+     "category": "conflict",
+     "target": "Regency council for Otto III",
+     "start_year": 984,
+     "end_year": 995,
+     "paragraph": 37,
+     "evidence": "the Danes made some incursions into the empire during the Regency"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Henry the Quarrelsome",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 38,
+     "evidence": "duke Boleslav of Bohemia had sided forcefully with Henry the Quarrelsome"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Meissen",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 38,
+     "evidence": "captured the Saxon county of Meissen in the process"
+    },
+    {
+     "source": "Boleslav II of Bohemia",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Bohemia",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 38,
+     "evidence": "duke Boleslav of Bohemia had sided forcefully with Henry the Quarrelsome"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "sided with",
+     "category": "alliance_and_politics",
+     "target": "Henry the Quarrelsome",
+     "start_year": 984,
+     "end_year": 984,
+     "paragraph": 39,
+     "evidence": "He had sided with Henry the Quarrelsome in 984"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Poland",
+     "start_year": null,
+     "end_year": 991,
+     "paragraph": 39,
+     "evidence": "their duke Mieszko had attended several royal assemblies"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "allied with",
+     "category": "alliance_and_politics",
+     "target": "Empress Theophanu",
+     "start_year": 986,
+     "end_year": 991,
+     "paragraph": 40,
+     "evidence": "So, Poland was chosen to be the ally"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was sent on",
+     "category": "participation",
+     "target": "Joint campaign against the Slavs (986)",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 40,
+     "evidence": "When Otto III was six years old he was sent to fight the Slavs"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "took part in",
+     "category": "participation",
+     "target": "Joint campaign against the Slavs (986)",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 40,
+     "evidence": "a joint operation with the dukes of Poland"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "gave a camel to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto III",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 40,
+     "evidence": "the duke of Poland gave him a camel for his bravery"
+    },
+    {
+     "source": "Joint campaign against the Slavs (986)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Slavs",
+     "start_year": 986,
+     "end_year": 986,
+     "paragraph": 40,
+     "evidence": "he was sent to fight the Slavs in a joint operation"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "gave Poland to the pope in",
+     "category": "creation",
+     "target": "Dagome iudex",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 41,
+     "evidence": "in 991 when the duke of Poland gives his lands to the pope"
+    },
+    {
+     "source": "Dagome iudex",
+     "predicate": "gave Poland to",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 41,
+     "evidence": "in 991 when the duke of Poland gives his lands to the pope"
+    },
+    {
+     "source": "Dagome iudex",
+     "predicate": "is foundation document of",
+     "category": "creation",
+     "target": "Poland",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 43,
+     "evidence": "the Dagome Iudex is the foundation document of Poland"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "lost its rights in",
+     "category": "church",
+     "target": "Poland",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 41,
+     "evidence": "the archbishop of Magdeburg who may have believed Poland to be part of his diocese loses"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "met Theophanu in",
+     "category": "place",
+     "target": "Quedlinburg",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 42,
+     "evidence": "Mieszko had met with Theophanu just months earlier in Quedlinburg"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "ruled for her grandson",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": 985,
+     "end_year": 991,
+     "paragraph": 46,
+     "evidence": "to run the country for her grandson"
+    },
+    {
+     "source": "Hugh of Tuscany",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Tuscany",
+     "start_year": 985,
+     "end_year": 991,
+     "paragraph": 46,
+     "evidence": "Hugh of Tuscany who ruled not just Tuscany but also the southern duchy of Spoleto"
+    },
+    {
+     "source": "Hugh of Tuscany",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Spoleto",
+     "start_year": 985,
+     "end_year": 991,
+     "paragraph": 46,
+     "evidence": "Hugh of Tuscany who ruled not just Tuscany but also the southern duchy of Spoleto"
+    },
+    {
+     "source": "Hugh of Tuscany",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Empress Theophanu",
+     "start_year": 985,
+     "end_year": 991,
+     "paragraph": 46,
+     "evidence": "he was even there when Theophanu died"
+    },
+    {
+     "source": "Hugh of Tuscany",
+     "predicate": "built a palace near",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "He built himself a palace near the imperial Pfalz in Ingelheim"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "promoted",
+     "category": "alliance_and_politics",
+     "target": "Antipope John XVI",
+     "start_year": 988,
+     "end_year": 988,
+     "paragraph": 47,
+     "evidence": "she makes one of her Greek advisers, Johannes Philagathos archbishop of Piacenza"
+    },
+    {
+     "source": "Antipope John XVI",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Diocese of Piacenza",
+     "start_year": 988,
+     "end_year": 988,
+     "paragraph": 47,
+     "evidence": "Johannes Philagathos archbishop of Piacenza and chancellor of the kingdom of Italy"
+    },
+    {
+     "source": "Antipope John XVI",
+     "predicate": "was chancellor of",
+     "category": "rule_and_office",
+     "target": "Kingdom of Italy",
+     "start_year": 988,
+     "end_year": 991,
+     "paragraph": 47,
+     "evidence": "Johannes Philagathos archbishop of Piacenza and chancellor of the kingdom of Italy"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "dismissed",
+     "category": "conflict",
+     "target": "Antipope John XVI",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 48,
+     "evidence": "Adelheid’s first act after she had taken over from Theophanu was to sack Johannes Philagathos"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "disagreed over Italy with",
+     "category": "conflict",
+     "target": "Empress Theophanu",
+     "start_year": 989,
+     "end_year": 989,
+     "paragraph": 47,
+     "evidence": "This is the one moment when the two empresses have a serious policy disagreement"
+    },
+    {
+     "source": "House of Crescentii",
+     "predicate": "abandoned",
+     "category": "conflict",
+     "target": "Antipope Boniface VII",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 53,
+     "evidence": "quickly became isolated and abandoned by his Crescenti supporters"
+    },
+    {
+     "source": "Antipope Boniface VII",
+     "predicate": "was thrown dead before",
+     "category": "place",
+     "target": "Statue of Marcus Aurelius",
+     "start_year": 985,
+     "end_year": 985,
+     "paragraph": 53,
+     "evidence": "threw the corpse on the ground before the feet of the horse of Constantine"
+    },
+    {
+     "source": "Pope John XV",
+     "predicate": "led",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 985,
+     "end_year": 996,
+     "paragraph": 54,
+     "evidence": "John XV held out for 11 years which is pretty much a record"
+    },
+    {
+     "source": "Pope John XV",
+     "predicate": "balanced imperial forces and",
+     "category": "alliance_and_politics",
+     "target": "House of Crescentii",
+     "start_year": 985,
+     "end_year": 996,
+     "paragraph": 54,
+     "evidence": "pursuing a policy of balancing the local Crescenti and the imperial forces"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "made",
+     "category": "participation",
+     "target": "Theophanu's journey to Rome",
+     "start_year": 989,
+     "end_year": 989,
+     "paragraph": 55,
+     "evidence": "Theophanu travelled to Rome in 989 to pray at her husband’s grave"
+    },
+    {
+     "source": "Theophanu's journey to Rome",
+     "predicate": "led to",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 989,
+     "end_year": 989,
+     "paragraph": 55,
+     "evidence": "Theophanu travelled to Rome in 989 to pray at her husband’s grave"
+    },
+    {
+     "source": "Pope John XV",
+     "predicate": "asked for help from",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto III",
+     "start_year": 996,
+     "end_year": 996,
+     "paragraph": 57,
+     "evidence": "it is Otto III himself who musters an army"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "supported",
+     "category": "church",
+     "target": "Cluny Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "Adelheid specifically was a huge supporter of Cluny"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Seltz Abbey",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 69,
+     "evidence": "She enters the monastery of Seltz in Alsace that she had founded in 991"
+    },
+    {
+     "source": "Seltz Abbey",
+     "predicate": "was daughter abbey of",
+     "category": "church",
+     "target": "Cluny Abbey",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 62,
+     "evidence": "She founded several daughter abbeys of Cluny, including the abbey of Seltz in Alsace"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "had minted",
+     "category": "creation",
+     "target": "Otto-Adelheid Pennies",
+     "start_year": 991,
+     "end_year": 995,
+     "paragraph": 64,
+     "evidence": "Adelheid increased the production of the silver in the mines near Goslar"
+    },
+    {
+     "source": "Otto-Adelheid Pennies",
+     "predicate": "were made of silver from",
+     "category": "creation",
+     "target": "Goslar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 64,
+     "evidence": "Adelheid increased the production of the silver in the mines near Goslar"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "died in",
+     "category": "place",
+     "target": "Nijmegen",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 66,
+     "evidence": "Theophanu died in Nijmegen in 991 when Otto III is just 11 years old"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "St. Pantaleon in Cologne",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 66,
+     "evidence": "She is buried in St. Pantaleon in Cologne"
+    },
+    {
+     "source": "St. Pantaleon in Cologne",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 66,
+     "evidence": "She is buried in St. Pantaleon in Cologne"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was declared of age at",
+     "category": "participation",
+     "target": "Assembly in Solingen",
+     "start_year": 994,
+     "end_year": 994,
+     "paragraph": 69,
+     "evidence": "Otto III was declared of age at the royal assembly in Solingen in 994"
+    },
+    {
+     "source": "Assembly in Solingen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Solingen",
+     "start_year": 994,
+     "end_year": 994,
+     "paragraph": 69,
+     "evidence": "declared of age at the royal assembly in Solingen in 994"
+    },
+    {
+     "source": "Emperor Otto III",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Imperial coronation of Otto III",
+     "start_year": 996,
+     "end_year": 996,
+     "paragraph": 69,
+     "evidence": "the coronation of Otto III in Rome in 996"
+    },
+    {
+     "source": "Imperial coronation of Otto III",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 996,
+     "end_year": 996,
+     "paragraph": 69,
+     "evidence": "the coronation of Otto III in Rome in 996"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "retired to",
+     "category": "church",
+     "target": "Seltz Abbey",
+     "start_year": 996,
+     "end_year": 999,
+     "paragraph": 69,
+     "evidence": "She enters the monastery of Seltz in Alsace"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "imprisoned",
+     "category": "conflict",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 71,
+     "evidence": "She had been incarcerated and probably tortured by Berengar"
+    },
+    {
+     "source": "Odilo of Cluny",
+     "predicate": "wrote",
+     "category": "creation",
+     "target": "Epitaph of Adelheid",
+     "start_year": 999,
+     "end_year": 1000,
+     "paragraph": 72,
+     "evidence": "abbot Odilo of Cluny, whom we will meet again soon, wrote her biography"
+    },
+    {
+     "source": "Epitaph of Adelheid",
+     "predicate": "is about",
+     "category": "creation",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "wrote her biography shortly after her death"
+    },
+    {
+     "source": "Odilo of Cluny",
+     "predicate": "was abbot of",
+     "category": "church",
+     "target": "Cluny Abbey",
+     "start_year": 999,
+     "end_year": 999,
+     "paragraph": 72,
+     "evidence": "abbot Odilo of Cluny, whom we will meet again soon"
+    },
+    {
+     "source": "Pope Urban II",
+     "predicate": "made a saint of",
+     "category": "church",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 72,
+     "evidence": "In 1047 she was canonised by Pope Urban II"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Seltz Abbey",
+     "start_year": 999,
+     "end_year": 999,
+     "paragraph": 72,
+     "evidence": "her grave in Seltz became a place of pilgrimage"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Regency council for Otto III",
+     "start_year": 985,
+     "end_year": 995,
+     "paragraph": 60,
+     "evidence": "Henry the Quarrelsome seems to have been a regular presence at court"
+    }
+   ]
+  }
+ ]
+}

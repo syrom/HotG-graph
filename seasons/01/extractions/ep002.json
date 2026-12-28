@@ -1,0 +1,1500 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 2,
+ "title": "Episode 2 - A Dog’s Breakfast",
+ "url": "https://historyofthegermans.com/2021/05/ep002-adogsbreakfast/",
+ "published": "2021-05-22",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "King Henry the Fowler",
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who made his son Otto his only heir.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Young king who alienated family and dukes in his first years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 935,
+       "end_year": 938
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 936,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Thankmar",
+     "aliases": [
+      "Thankmar"
+     ],
+     "type": "PERSON",
+     "description": "Oldest son of Henry the Fowler, declared a bastard, killed in rebellion.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 938
+      },
+      {
+       "kind": "death",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Hatheburg of Merseburg",
+     "aliases": [
+      "Hatheburg"
+     ],
+     "type": "PERSON",
+     "description": "Rich heiress taken from a convent, first wife of Henry the Fowler.",
+     "dates": []
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "chronicler Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Saxon chronicler of the Ottonians.",
+     "dates": []
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "city and county of Merseburg",
+      "Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Dowry of Hatheburg, kept by the ducal family.",
+     "dates": []
+    },
+    {
+     "name": "Matilda of Ringelheim",
+     "aliases": [
+      "Mathilda of Ringelheim",
+      "Mathilda",
+      "queen Mathilda"
+     ],
+     "type": "PERSON",
+     "description": "Second wife of Henry the Fowler and mother of Otto I, a power in her own right.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Widukind, Saxon leader",
+     "aliases": [
+      "being a descendant of Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Enemy of Charlemagne and Saxon folk hero.",
+     "dates": []
+    },
+    {
+     "name": "Immedinger",
+     "aliases": [
+      "Immedingers"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Clan of Saxon counts, family of Queen Matilda.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Billunger"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Large Saxon clan.",
+     "dates": []
+    },
+    {
+     "name": "Henry I of Bavaria",
+     "aliases": [
+      "Young Henry",
+      "young Henry",
+      "brother Henry"
+     ],
+     "type": "PERSON",
+     "description": "Younger brother of Otto I who claimed the throne as son of a king.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Eadgyth of England",
+     "aliases": [
+      "Eadgyth"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Otto I and granddaughter of Alfred the Great.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Alfred the Great",
+     "aliases": [
+      "king Alfred the Great"
+     ],
+     "type": "PERSON",
+     "description": "English king, grandfather of Eadgyth.",
+     "dates": []
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "Brun"
+     ],
+     "type": "PERSON",
+     "description": "Youngest brother of Otto I, destined for the church, his most reliable ally.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Otto I in Aachen",
+     "aliases": [
+      "Otto’s coronation"
+     ],
+     "type": "EVENT",
+     "description": "Coronation in August 936 in the full style of Charlemagne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Charlemagne and place of Otto's coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Erfurt",
+     "aliases": [
+      "Erfurt"
+     ],
+     "type": "LOCATION",
+     "description": "Possible place of Otto's election.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 935,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Royal election of Otto I",
+     "aliases": [
+      "the election of Otto as king"
+     ],
+     "type": "EVENT",
+     "description": "Election of which no record survives, in Erfurt in 935 or in 936.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 935,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Aachen Cathedral",
+     "aliases": [
+      "Palatine chapel"
+     ],
+     "type": "ARTIFACT",
+     "description": "Octagonal chapel modelled on the Hagia Sophia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Hagia Sophia",
+     "aliases": [
+      "Hagia Sophia in Constantinople"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church that served as model for the chapel in Aachen.",
+     "dates": []
+    },
+    {
+     "name": "Throne of Charlemagne",
+     "aliases": [
+      "throne of Charlemagne"
+     ],
+     "type": "ARTIFACT",
+     "description": "Throne on which Otto sat down at his coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Model for Otto's idea of kingship.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose archbishop led Otto into the church.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose archbishop gave Otto the insignia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg Abbey",
+     "aliases": [
+      "convent that was created over Henry the Fowler’s grave",
+      "abbess of Quedlinburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Convent on the grave of Henry the Fowler, led by Matilda.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slavic tribes",
+      "Slav army"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tribes on the eastern border of Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Wichmann the Elder",
+     "aliases": [
+      "Wichman Billung",
+      "Wichman"
+     ],
+     "type": "PERSON",
+     "description": "Powerful Saxon noble passed over for the command in the east.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Bia",
+     "aliases": [
+      "Mathilda’s sister Bia"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Queen Matilda and wife of Wichmann Billung.",
+     "dates": []
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Herman Billung"
+     ],
+     "type": "PERSON",
+     "description": "Younger brother of Wichmann who got the command against the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard, Saxon noble",
+     "aliases": [
+      "named Ekkehard"
+     ],
+     "type": "PERSON",
+     "description": "Noble who charged the Slavs with 18 companions and died.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 936,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Bohemia",
+     "aliases": [
+      "Bohemia"
+     ],
+     "type": "LOCATION",
+     "description": "Land that shook off Otto's overlordship.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders who came back at the start of Otto's reign.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 933,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Battle of Riade",
+     "aliases": [
+      "battle of Ried"
+     ],
+     "type": "EVENT",
+     "description": "Earlier victory of Henry the Fowler over the Hungarians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 933,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Eberhard of Franconia",
+     "aliases": [
+      "Eberhard",
+      "duke Eberhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Franconia, humiliated by Otto over the Bruning case.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "King Conrad I",
+     "aliases": [
+      "King Konrad the First"
+     ],
+     "type": "PERSON",
+     "description": "Former king and brother of Eberhard.",
+     "dates": []
+    },
+    {
+     "name": "Conradines",
+     "aliases": [
+      "the Konradiner"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Clan of King Conrad, the most powerful after the royal family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Eberhard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 937,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "duke of Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy held by a cousin of Eberhard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Bruning",
+     "aliases": [
+      "Bruning"
+     ],
+     "type": "PERSON",
+     "description": "Vassal who refused homage to Eberhard.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 937,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Bruning affair",
+     "aliases": [
+      "carry dogs all the way to Magdeburg"
+     ],
+     "type": "EVENT",
+     "description": "Court case that ended with Eberhard's men carrying dogs as a punishment.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 937,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "City to which the dogs were carried.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 937,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Royal assembly at Steele",
+     "aliases": [
+      "royal assembly at Steele"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that Eberhard did not attend and that gave the Saxon March to Gero.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave of the Saxon March, chosen over Thankmar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Saxon March",
+     "aliases": [
+      "Southern March of Saxony",
+      "Saxon March"
+     ],
+     "type": "LOCATION",
+     "description": "Border county that Thankmar claimed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Thankmar",
+     "aliases": [
+      "Thankmar and his companions join Eberhard"
+     ],
+     "type": "EVENT",
+     "description": "Rising of Otto's half-brother with Eberhard of Franconia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Siege of Belecke",
+     "aliases": [
+      "siege of Belecke"
+     ],
+     "type": "EVENT",
+     "description": "Siege in which young Henry was captured.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Eresburg",
+     "aliases": [
+      "Eresburg"
+     ],
+     "type": "LOCATION",
+     "description": "One of the best defended Saxon castles, where Thankmar died.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Dedi",
+     "aliases": [
+      "Dedi"
+     ],
+     "type": "PERSON",
+     "description": "Man close to Wichmann Billung whose death brought Wichmann back to Otto.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Gebhard of Swabia",
+     "aliases": [
+      "Gebhard"
+     ],
+     "type": "PERSON",
+     "description": "Relative of the duke of Swabia, killed at Belecke.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "Henry determined that his son Otto and only his son Otto should be king"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Thankmar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "Thankmar was the son of Henry the Fowler from his first marriage"
+    },
+    {
+     "source": "Hatheburg of Merseburg",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Thankmar",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "His mother was Hatheburg of Merseburg"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Hatheburg of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "So he married her on the spot"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Hatheburg of Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "at least according to the chronicler Widukind, so “enticed by her beauty"
+    },
+    {
+     "source": "Hatheburg of Merseburg",
+     "predicate": "brought as dowry",
+     "category": "rule_and_office",
+     "target": "Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "Hatheburg had brought a sizeable dowry, the city and county of Merseburg"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "kept",
+     "category": "rule_and_office",
+     "target": "Merseburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "her dowry, Merseburg, was casually added to the ducal estate"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Matilda of Ringelheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Mathilda and king Henry seemed to have had an almost modern marriage"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "was descendant of",
+     "category": "family",
+     "target": "Widukind, Saxon leader",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "being a descendant of Widukind, the enemy of Charlemagne and Saxon folk hero"
+    },
+    {
+     "source": "Widukind, Saxon leader",
+     "predicate": "was enemy of",
+     "category": "conflict",
+     "target": "Emperor Charlemagne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "being a descendant of Widukind, the enemy of Charlemagne and Saxon folk hero"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Immedinger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "Her family, the Immedingers were a clan of important Saxon counts"
+    },
+    {
+     "source": "Immedinger",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 9,
+     "evidence": "also related to another large clan, the Billunger"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "The second brother was named Henry after his father"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "their mother Mathilda may have supported Henry over Otto"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Henry I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "she preferred her second son Henry over Otto"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "may have supported against Otto",
+     "category": "alliance_and_politics",
+     "target": "Henry I of Bavaria",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 12,
+     "evidence": "their mother Mathilda may have supported Henry over Otto"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Eadgyth of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Otto had been married to Eadgyth, the granddaughter of king Alfred the Great"
+    },
+    {
+     "source": "Alfred the Great",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Eadgyth of England",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Eadgyth, the granddaughter of king Alfred the Great"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Brun of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "Brun was only 5 years old when their father died"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was closest ally of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 14,
+     "evidence": "would forever be Otto’s most reliable and most competent ally and confidant"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was elected king in",
+     "category": "participation",
+     "target": "Royal election of Otto I",
+     "start_year": 935,
+     "end_year": 936,
+     "paragraph": 15,
+     "evidence": "Otto was ultimately elected to become king"
+    },
+    {
+     "source": "Royal election of Otto I",
+     "predicate": "may have taken place in",
+     "category": "place",
+     "target": "Erfurt",
+     "start_year": 935,
+     "end_year": 935,
+     "paragraph": 15,
+     "evidence": "the election happened either in Erfurt in 935 when Henry the Fowler was still alive"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was crowned king at",
+     "category": "participation",
+     "target": "Coronation of Otto I in Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 16,
+     "evidence": "in Aachen in August 936 for Otto’s coronation"
+    },
+    {
+     "source": "Coronation of Otto I in Aachen",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 18,
+     "evidence": "the coronation took place in Aachen, the capital of Charlemagne"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Coronation of Otto I in Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 16,
+     "evidence": "a grumpy Thankmar and little Brun were the only family members present"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Coronation of Otto I in Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 16,
+     "evidence": "a grumpy Thankmar and little Brun were the only family members present"
+    },
+    {
+     "source": "Coronation of Otto I in Aachen",
+     "predicate": "was held in",
+     "category": "place",
+     "target": "Aachen Cathedral",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 18,
+     "evidence": "Its Palatine chapel, which I strongly suggest you visit"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Aachen Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Inside, Charlemagne had erected ancient Roman columns brought up from Rome and Ravenna"
+    },
+    {
+     "source": "Aachen Cathedral",
+     "predicate": "was modelled on",
+     "category": "creation",
+     "target": "Hagia Sophia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "an octagonal two-storey building modelled on the Hagia Sophia in Constantinople"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "sat down on",
+     "category": "rule_and_office",
+     "target": "Throne of Charlemagne",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 21,
+     "evidence": "climbs the steps of the throne of Charlemagne and sits down"
+    },
+    {
+     "source": "Archbishopric of Mainz",
+     "predicate": "led the king into the church at",
+     "category": "participation",
+     "target": "Coronation of Otto I in Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 20,
+     "evidence": "Otto enters the cathedral led by the archbishop of Mainz"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "gave the insignia at",
+     "category": "participation",
+     "target": "Coronation of Otto I in Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 21,
+     "evidence": "the archbishop of Cologne then invests him with the insignia of his office"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "wanted to rule like",
+     "category": "other",
+     "target": "Emperor Charlemagne",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 23,
+     "evidence": "Since Otto wants to rule like Charlemagne, he needs three things"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "pushed aside",
+     "category": "conflict",
+     "target": "Matilda of Ringelheim",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 27,
+     "evidence": "The first of those was to eliminate his mother Mathilda from the imperial power system"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Quedlinburg Abbey",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 16,
+     "evidence": "the convent she had built upon her dead husband’s grave in Quedlinburg"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Quedlinburg Abbey",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 27,
+     "evidence": "the convent that was created over Henry the Fowler’s grave"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "became abbess of",
+     "category": "church",
+     "target": "Quedlinburg Abbey",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 33,
+     "evidence": "He finally made his mother abbess of Quedlinburg"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Bia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Wichman Billung was also married to Mathilda’s sister Bia"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "was sister of",
+     "category": "family",
+     "target": "Bia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Wichman Billung was also married to Mathilda’s sister Bia"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "give the command to Wichman’s younger brother Herman Billung instead"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 28,
+     "evidence": "Wichman Billung, a powerful Saxon noble"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "gave the command against the Slavs to",
+     "category": "rule_and_office",
+     "target": "Hermann Billung",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 28,
+     "evidence": "Otto decided to give the command to Wichman’s younger brother Herman Billung instead"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "commanded against",
+     "category": "conflict",
+     "target": "Slavs",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 28,
+     "evidence": "Otto decided to resume fighting with the Slavic tribes on Saxony’s eastern border"
+    },
+    {
+     "source": "Ekkehard, Saxon noble",
+     "predicate": "charged alone against",
+     "category": "conflict",
+     "target": "Slavs",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 30,
+     "evidence": "he charged the Slav army alone with just 18 companions"
+    },
+    {
+     "source": "Ekkehard, Saxon noble",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 30,
+     "evidence": "a Saxon noble and distant relative of Otto named Ekkehard"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "failed to subdue",
+     "category": "conflict",
+     "target": "Bohemia",
+     "start_year": 936,
+     "end_year": 937,
+     "paragraph": 31,
+     "evidence": "Otto sent an army to bring the duke of Bohemia back to heel, but that endeavour failed"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "attacked again",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": 936,
+     "end_year": 937,
+     "paragraph": 32,
+     "evidence": "To top it off, the Hungarians came back"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Riade",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 32,
+     "evidence": "Otto’s father had beaten them at the battle of Ried"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "King Conrad I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "He was the brother of King Konrad the First"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Conradines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 35,
+     "evidence": "his extended family called the Konradiner, after king Konrad"
+    },
+    {
+     "source": "Conradines",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 936,
+     "end_year": 938,
+     "paragraph": 35,
+     "evidence": "King Henry the Fowler made one of Eberhard’s cousins duke of Swabia"
+    },
+    {
+     "source": "Conradines",
+     "predicate": "held",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 936,
+     "end_year": 938,
+     "paragraph": 35,
+     "evidence": "so that the family controlled two out of the five duchies"
+    },
+    {
+     "source": "Bruning",
+     "predicate": "refused homage to",
+     "category": "conflict",
+     "target": "Eberhard of Franconia",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 36,
+     "evidence": "a certain Bruning, refused to pay him homage"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "burned down the castle of",
+     "category": "conflict",
+     "target": "Bruning",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 36,
+     "evidence": "Eberhard went to Bruning’s castle and burned it down"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "seems to have encouraged to rebel",
+     "category": "conflict",
+     "target": "Bruning",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 39,
+     "evidence": "seems to have encouraged Bruning to rebel"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "judged against Eberhard in",
+     "category": "participation",
+     "target": "Bruning affair",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 43,
+     "evidence": "He decided in favour of Bruning and ordered Eberhard’s men to carry dogs all the way to Magdeburg"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "was humiliated in",
+     "category": "participation",
+     "target": "Bruning affair",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 46,
+     "evidence": "It says, Eberhard, duke of Franconia cannot protect his men from being laughed at"
+    },
+    {
+     "source": "Bruning",
+     "predicate": "won the case in",
+     "category": "participation",
+     "target": "Bruning affair",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 43,
+     "evidence": "He decided in favour of Bruning"
+    },
+    {
+     "source": "Bruning affair",
+     "predicate": "ended with a march to",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": 937,
+     "end_year": 937,
+     "paragraph": 43,
+     "evidence": "ordered Eberhard’s men to carry dogs all the way to Magdeburg"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "stayed away from",
+     "category": "participation",
+     "target": "Royal assembly at Steele",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 47,
+     "evidence": "In 938 Eberhard did not show up for the royal assembly at Steele"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Royal assembly at Steele",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 48,
+     "evidence": "At that same royal diet Otto managed to make his fourth mistake"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "gave the Saxon March to",
+     "category": "rule_and_office",
+     "target": "Margrave Gero",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 48,
+     "evidence": "Otto decided against Thankmar and installed Gero"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "ruled as margrave",
+     "category": "rule_and_office",
+     "target": "Saxon March",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 49,
+     "evidence": "Putting Gero in charge of the Saxon March is when Thankmar loses it"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Saxon March",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 48,
+     "evidence": "Otto’s half-brother Thankmar believed himself entitled to this post"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "gave Merseburg to",
+     "category": "rule_and_office",
+     "target": "Henry I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "Otto had awarded Merseburg, which was Thankmar’s mother’s inheritance after all, to his brother Henry"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Thankmar",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "Thankmar and his companions join Eberhard who is now also going into open rebellion"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Rebellion of Thankmar",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "Thankmar and his companions join Eberhard who is now also going into open rebellion"
+    },
+    {
+     "source": "Rebellion of Thankmar",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 57,
+     "evidence": "His half-brother in rebellion and now dead"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Belecke",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "They besiege the castle of Belecke where Otto’s brother Henry was holed up"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was captured in",
+     "category": "participation",
+     "target": "Siege of Belecke",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "The castle falls and Henry is captured"
+    },
+    {
+     "source": "Siege of Belecke",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Rebellion of Thankmar",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "They besiege the castle of Belecke where Otto’s brother Henry was holed up"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "was killed in",
+     "category": "place",
+     "target": "Eresburg",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 51,
+     "evidence": "a soldier runs him through with a lance, allegedly through the back"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Eresburg",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 51,
+     "evidence": "Otto’s army follows him there and besieges the castle"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "plotted with",
+     "category": "alliance_and_politics",
+     "target": "Eberhard of Franconia",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 54,
+     "evidence": "Henry suggests burying the hatchet, being friends and going after Otto together"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "held as prisoner",
+     "category": "conflict",
+     "target": "Henry I of Bavaria",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 50,
+     "evidence": "Thankmar sends Henry down to Eberhard who puts him in a presumably comfortable jail cell"
+    },
+    {
+     "source": "Dedi",
+     "predicate": "was close to",
+     "category": "alliance_and_politics",
+     "target": "Wichmann the Elder",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 59,
+     "evidence": "a certain Dedi dies, who was close to Wichman Billung"
+    },
+    {
+     "source": "Wichmann the Elder",
+     "predicate": "returned to the side of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 59,
+     "evidence": "That brings Wichman and his Saxon supporters back into the fold with Otto"
+    },
+    {
+     "source": "Gebhard of Swabia",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Siege of Belecke",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 60,
+     "evidence": "Gebhard somehow finds his end in the siege of Belecke"
+    },
+    {
+     "source": "Gebhard of Swabia",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Eberhard of Franconia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 60,
+     "evidence": "he was also a relative of Eberhard"
+    }
+   ]
+  }
+ ]
+}

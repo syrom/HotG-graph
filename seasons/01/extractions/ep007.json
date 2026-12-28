@@ -1,0 +1,2493 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 7,
+ "title": "Episode 7 – A New Caesar",
+ "url": "https://historyofthegermans.com/2026/01/episode-7-a-new-caesar/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "Otto",
+      "king Otto I",
+      "emperor Otto I"
+     ],
+     "type": "PERSON",
+     "description": "King crowned emperor in Rome in 962 as successor of Charlemagne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 965
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 962,
+       "end_year": null
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lechfeld",
+     "aliases": [
+      "battle of the Lechfeld",
+      "the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Victory over the Hungarians that gave Otto the name the Great.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders beaten for good in 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor whose true successor Otto wanted to be.",
+     "dates": []
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who claimed that the soldiers hailed Otto as Caesar.",
+     "dates": []
+    },
+    {
+     "name": "Caliphate of Cordoba",
+     "aliases": [
+      "Caliph of Cordoba"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that sent an embassy with gifts to Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantine emperor",
+      "emperor in Constantinople",
+      "Eastern empire"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Empire that sent envoys to Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero",
+      "Gero"
+     ],
+     "type": "PERSON",
+     "description": "Commander of the eastern frontier.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Mieszko I of Poland",
+     "aliases": [
+      "Mieszko"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Poles, a friend and ally of Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Poles"
+     ],
+     "type": "LOCATION",
+     "description": "Land of Mieszko, ally against the smaller Slavic tribes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slavic tribes",
+      "Slavs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Small tribes squeezed between three enemies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Harald Bluetooth",
+     "aliases": [
+      "king Harald Bluetooth",
+      "Harald"
+     ],
+     "type": "PERSON",
+     "description": "King who unified Denmark and converted to Christianity.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "kingdom of Denmark",
+      "Denmark"
+     ],
+     "type": "LOCATION",
+     "description": "Rising kingdom in the north.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Sweyn Forkbeard",
+     "aliases": [
+      "Sweyn Forkbeard"
+     ],
+     "type": "PERSON",
+     "description": "Son of Harald Bluetooth.",
+     "dates": []
+    },
+    {
+     "name": "King Canute",
+     "aliases": [
+      "King Canute"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Harald who ruled Denmark, Norway and England.",
+     "dates": []
+    },
+    {
+     "name": "Poppo",
+     "aliases": [
+      "Poppo"
+     ],
+     "type": "PERSON",
+     "description": "Missionary said to have carried a red-hot iron bar without harm.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Hamburg-Bremen",
+     "aliases": [
+      "archbishop of Hamburg-Bremen"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See with authority over the church in Scandinavia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 969
+      }
+     ]
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "Brun"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop, duke of Lothringia and inventor of the first chancery.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Hard-to-manage duchy under Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Reginarids",
+     "aliases": [
+      "Reginars"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family of the old duke Gilbert, opponents of Conrad the Red and Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 959
+      }
+     ]
+    },
+    {
+     "name": "Gilbert of Lothringia",
+     "aliases": [
+      "old duke Gilbert"
+     ],
+     "type": "PERSON",
+     "description": "Former duke of Lothringia.",
+     "dates": []
+    },
+    {
+     "name": "Conrad the Red",
+     "aliases": [
+      "Konrad the Red"
+     ],
+     "type": "PERSON",
+     "description": "Former duke of Lothringia.",
+     "dates": []
+    },
+    {
+     "name": "Upper Lothringia",
+     "aliases": [
+      "Upper and Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Sub-duchy created by Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 959
+      }
+     ]
+    },
+    {
+     "name": "Lower Lothringia",
+     "aliases": [
+      "Lower Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Sub-duchy created by Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 959
+      }
+     ]
+    },
+    {
+     "name": "Louis IV of France",
+     "aliases": [
+      "king Louis IV"
+     ],
+     "type": "PERSON",
+     "description": "King of France whose death made Brun powerful there.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 954
+      },
+      {
+       "kind": "death",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Hugh the Great",
+     "aliases": [
+      "Hugh, called Magnus"
+     ],
+     "type": "PERSON",
+     "description": "Most important French magnate.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 956
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom controlled in practice by Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Chancery of Brun",
+     "aliases": [
+      "the first chancery",
+      "ducal chapel"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Chapel where young clerics prepared documents and were trained for bishoprics.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Berengar II of Italy",
+     "aliases": [
+      "Berengar"
+     ],
+     "type": "PERSON",
+     "description": "Client king of Italy who broke his oath and died in a German monastery.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 966
+      },
+      {
+       "kind": "death",
+       "start_year": 966,
+       "end_year": 966
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Italy",
+     "aliases": [
+      "Italy"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom taken back by Berengar and then by Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Empress Adelheid",
+     "aliases": [
+      "Adelheid",
+      "Queen Adelheid"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Otto, crowned empress with him in 962.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Pavia",
+     "aliases": [
+      "Pavia"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Milan",
+     "aliases": [
+      "bishopric of Milan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See filled by Berengar with his own man.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 952,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Italian campaign of Liudolf (956-957)",
+     "aliases": [
+      "Liudolf’s invasion of Italy"
+     ],
+     "type": "EVENT",
+     "description": "Campaign against Berengar on which Liudolf died.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 956,
+       "end_year": 957
+      }
+     ]
+    },
+    {
+     "name": "Liudolf of Swabia",
+     "aliases": [
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto who died on his way back from Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 956,
+       "end_year": 957
+      },
+      {
+       "kind": "death",
+       "start_year": 957,
+       "end_year": 957
+      }
+     ]
+    },
+    {
+     "name": "St. Alban's Abbey in Mainz",
+     "aliases": [
+      "monastery of St. Albans in Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Burial place of Liudolf.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 957,
+       "end_year": 957
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "king as Otto II",
+      "little Otto II",
+      "King Otto II",
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto I, crowned king at the age of six.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 955,
+       "end_year": 955
+      },
+      {
+       "kind": "activity",
+       "start_year": 957,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Ravenna",
+     "aliases": [
+      "Ravenna"
+     ],
+     "type": "LOCATION",
+     "description": "City occupied by Berengar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 961,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Papacy",
+     "aliases": [
+      "The papacy",
+      "papal power"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Office that had become hostage to Roman clans.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 904,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "House of Crescentii",
+     "aliases": [
+      "the Crescenti"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Roman aristocratic clan.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 900,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Counts of Tusculum",
+     "aliases": [
+      "Theophylacts",
+      "Theophylact clan"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Roman aristocratic clan of Marozia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 900,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Marozia",
+     "aliases": [
+      "Mariucca"
+     ],
+     "type": "PERSON",
+     "description": "Head of the Theophylact clan who ruled Rome and made popes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 911,
+       "end_year": 932
+      }
+     ]
+    },
+    {
+     "name": "Pope Sergius III",
+     "aliases": [
+      "Pope Sergius III"
+     ],
+     "type": "PERSON",
+     "description": "Pope whose mistress was Marozia.",
+     "dates": []
+    },
+    {
+     "name": "Pope John X",
+     "aliases": [
+      "Pope John X"
+     ],
+     "type": "PERSON",
+     "description": "Pope murdered by Marozia.",
+     "dates": []
+    },
+    {
+     "name": "Pope John XI",
+     "aliases": [
+      "Pope John XI",
+      "pope John XI"
+     ],
+     "type": "PERSON",
+     "description": "Son of Marozia, powerless under his half-brother Alberic.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 932,
+       "end_year": 935
+      }
+     ]
+    },
+    {
+     "name": "Pope John XII",
+     "aliases": [
+      "Pope John XII",
+      "John XII",
+      "Octavian",
+      "Pope John",
+      "pope John XII"
+     ],
+     "type": "PERSON",
+     "description": "Young and dissolute pope who crowned Otto and then turned against him.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 938,
+       "end_year": 938
+      },
+      {
+       "kind": "reign_or_office",
+       "start_year": 955,
+       "end_year": 963
+      },
+      {
+       "kind": "death",
+       "start_year": 964,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Hugh of Italy",
+     "aliases": [
+      "Hugh of Provence and Italy",
+      "Hugh of Provence"
+     ],
+     "type": "PERSON",
+     "description": "King of Italy and third husband of Marozia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 932,
+       "end_year": 932
+      }
+     ]
+    },
+    {
+     "name": "Alberic II",
+     "aliases": [
+      "Alberic"
+     ],
+     "type": "PERSON",
+     "description": "Son of Marozia who ruled Rome for twenty years.",
+     "dates": [
+      {
+       "kind": "reign_or_office",
+       "start_year": 932,
+       "end_year": 954
+      },
+      {
+       "kind": "death",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Rome",
+     "aliases": [
+      "Rome",
+      "holy city"
+     ],
+     "type": "LOCATION",
+     "description": "City of the popes and place of the coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 932,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Edward Gibbon",
+     "aliases": [
+      "Gibbon"
+     ],
+     "type": "PERSON",
+     "description": "Historian quoted on Pope John XII.",
+     "dates": []
+    },
+    {
+     "name": "William of Mainz",
+     "aliases": [
+      "archbishop William of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop and regent; the podcast calls him the uncle of Otto II, but he was his half-brother.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 961,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop William of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of the regent.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 961,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Royal assembly of Worms (961)",
+     "aliases": [
+      "royal assembly in Worms"
+     ],
+     "type": "EVENT",
+     "description": "Assembly that prepared Otto's absence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 961,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Worms",
+     "aliases": [
+      "Worms"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the assembly.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 961,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Coronation of Otto II as king",
+     "aliases": [
+      "crowned king as Otto II in Aachen"
+     ],
+     "type": "EVENT",
+     "description": "Coronation of a child during the life of his father.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 961,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the coronation of Otto II.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 961
+      }
+     ]
+    },
+    {
+     "name": "Second Italian campaign of Otto I",
+     "aliases": [
+      "Otto mustered his troops and marched across the Brenner"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that led to Rome and against Berengar.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 961,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Imperial coronation of Otto I",
+     "aliases": [
+      "pope crowned Otto and Adelheid in St. Peter’s"
+     ],
+     "type": "EVENT",
+     "description": "Coronation that renewed the empire of Charlemagne.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "St. Peter's Basilica",
+     "aliases": [
+      "St. Peter’s"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church of the imperial coronation.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Ottonianum",
+     "aliases": [
+      "Ottonianum"
+     ],
+     "type": "ARTIFACT",
+     "description": "Document on the lands of the church and the emperor's say in papal elections.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Donation of Constantine",
+     "aliases": [
+      "Constantine donation"
+     ],
+     "type": "ARTIFACT",
+     "description": "Forgery behind the claims of the church.",
+     "dates": []
+    },
+    {
+     "name": "Donation of Pepin",
+     "aliases": [
+      "donation of Pippin"
+     ],
+     "type": "ARTIFACT",
+     "description": "Second basis of the territorial claims of the church.",
+     "dates": []
+    },
+    {
+     "name": "Constitutio Romana",
+     "aliases": [
+      "Constitutio Romana"
+     ],
+     "type": "ARTIFACT",
+     "description": "Rule that papal elections need imperial approval.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 824,
+       "end_year": 824
+      }
+     ]
+    },
+    {
+     "name": "Hubert of Tuscany",
+     "aliases": [
+      "Hubert of Tuscany"
+     ],
+     "type": "PERSON",
+     "description": "Count in Lucca and supporter of Berengar.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Montefeltro Castle",
+     "aliases": [
+      "castle of Montefeltro",
+      "Montefeltro"
+     ],
+     "type": "LOCATION",
+     "description": "Mountain castle that Berengar held against a long siege.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Siege of Montefeltro",
+     "aliases": [
+      "siege of Montefeltro"
+     ],
+     "type": "EVENT",
+     "description": "Siege that ended with the capture of Berengar and Willa.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Adalbert of Italy",
+     "aliases": [
+      "Berengar’s son Adalbert",
+      "Adalbert"
+     ],
+     "type": "PERSON",
+     "description": "Son of Berengar who fled to Corsica.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Wido of Italy",
+     "aliases": [
+      "his brother Wido"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Adalbert who held an island in Lake Como.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Willa",
+     "aliases": [
+      "Willa"
+     ],
+     "type": "PERSON",
+     "description": "Wife of Berengar who defended San Giulio and became a nun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "San Giulio Island",
+     "aliases": [
+      "island St. Giulio"
+     ],
+     "type": "LOCATION",
+     "description": "Island in Lake Orta held by Willa for two months.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 962
+      }
+     ]
+    },
+    {
+     "name": "Liutprand of Cremona",
+     "aliases": [
+      "Liudprand of Cremona",
+      "Liutprand"
+     ],
+     "type": "PERSON",
+     "description": "Amusing but biased witness, bishop and adviser of Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Cremona",
+     "aliases": [
+      "bishop of Cremona"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See given to Liutprand by Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 962,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Tivoli",
+     "aliases": [
+      "Tivoli"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of the pope in the hills above Rome.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Roman synod of 963",
+     "aliases": [
+      "a synod of bishops led by Liudprand of Cremona"
+     ],
+     "type": "EVENT",
+     "description": "Synod that deposed John XII in his absence.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Pope Leo VIII",
+     "aliases": [
+      "Leo VIII",
+      "Pope Leo VIII",
+      "pope Leo VIII"
+     ],
+     "type": "PERSON",
+     "description": "Papal official made pope by Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 963,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Corsica",
+     "aliases": [
+      "Corsica"
+     ],
+     "type": "LOCATION",
+     "description": "Refuge of Adalbert.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 963,
+       "end_year": 963
+      }
+     ]
+    },
+    {
+     "name": "Roman uprising of 964",
+     "aliases": [
+      "instigated an uprising in Rome"
+     ],
+     "type": "EVENT",
+     "description": "Rising by which John XII came back.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 964,
+       "end_year": 964
+      }
+     ]
+    },
+    {
+     "name": "Imperial diet of Cologne (965)",
+     "aliases": [
+      "great imperial diet in Cologne"
+     ],
+     "type": "EVENT",
+     "description": "Family gathering that showed Otto as patriarch of the Frankish world.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the diet.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Gerberga of Saxony",
+     "aliases": [
+      "Gerberga"
+     ],
+     "type": "PERSON",
+     "description": "Sister of Otto and mother of King Lothar of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Lothar of France",
+     "aliases": [
+      "king Lothar of France"
+     ],
+     "type": "PERSON",
+     "description": "King of France at the diet of Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Conrad I of Burgundy",
+     "aliases": [
+      "King Konrad of Upper Burgundy"
+     ],
+     "type": "PERSON",
+     "description": "King of Upper Burgundy and brother of Adelheid.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "young Henry of Bavaria"
+     ],
+     "type": "PERSON",
+     "description": "Nephew of Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Matilda of Ringelheim",
+     "aliases": [
+      "Mathilda, abbess of Quedlinburg"
+     ],
+     "type": "PERSON",
+     "description": "Mother of Otto, 70 years old in 965.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 895,
+       "end_year": 895
+      },
+      {
+       "kind": "activity",
+       "start_year": 965,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg Abbey",
+     "aliases": [
+      "abbess of Quedlinburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Convent of Matilda.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Teutones",
+     "aliases": [
+      "Teutones"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ancient people whose name the Italians gave to Otto's soldiers.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": null,
+       "end_year": 105
+      }
+     ]
+    },
+    {
+     "name": "Gaius Marius",
+     "aliases": [
+      "Gaius Marius",
+      "Marius"
+     ],
+     "type": "PERSON",
+     "description": "Roman general who beat the Teutones.",
+     "dates": []
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 1,
+     "evidence": "The battle of the Lechfeld in 955 AD was Otto’s greatest achievement"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 1,
+     "evidence": "He did beat the pagan Hungarians so comprehensively"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Battle of the Lechfeld",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 3,
+     "evidence": "hailed him Caesar on the battlefield as Widukind claimed"
+    },
+    {
+     "source": "Caliphate of Cordoba",
+     "predicate": "sent gifts to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 3,
+     "evidence": "the Byzantine emperor and the Caliph of Cordoba came to offer gifts"
+    },
+    {
+     "source": "Byzantine Empire",
+     "predicate": "sent gifts to",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 3,
+     "evidence": "the Byzantine emperor and the Caliph of Cordoba came to offer gifts"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "was ally of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "made Mieszko, leader of the Poles, a friend and ally"
+    },
+    {
+     "source": "Mieszko I of Poland",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Poland",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 4,
+     "evidence": "Mieszko, leader of the Poles"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Slavs",
+     "start_year": 955,
+     "end_year": 963,
+     "paragraph": 4,
+     "evidence": "the murder and subjugation of Slavic people continued unabated"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": 950,
+     "end_year": 969,
+     "paragraph": 5,
+     "evidence": "king Harald Bluetooth unified the tribes"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Sweyn Forkbeard",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "father of Sweyn Forkbeard and grandfather of King Canute"
+    },
+    {
+     "source": "Harald Bluetooth",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "King Canute",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "father of Sweyn Forkbeard and grandfather of King Canute"
+    },
+    {
+     "source": "King Canute",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Denmark",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "King Canute who ruled Denmark, Norway and England"
+    },
+    {
+     "source": "Poppo",
+     "predicate": "is said to have converted",
+     "category": "church",
+     "target": "Harald Bluetooth",
+     "start_year": 950,
+     "end_year": 969,
+     "paragraph": 5,
+     "evidence": "a miracle performed by a certain Poppo who carried a red-hot iron bar"
+    },
+    {
+     "source": "Archbishopric of Hamburg-Bremen",
+     "predicate": "received church authority over",
+     "category": "church",
+     "target": "Denmark",
+     "start_year": 950,
+     "end_year": 969,
+     "paragraph": 5,
+     "evidence": "the archbishop of Hamburg-Bremen received ecclesiastical authority over the church in Scandinavia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 953,
+     "end_year": 965,
+     "paragraph": 6,
+     "evidence": "have his little brother Brun elevated to be archbishop of Cologne"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 953,
+     "end_year": 965,
+     "paragraph": 6,
+     "evidence": "Brun also became duke of Lothringia, making him the first archduke in history"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 6,
+     "evidence": "What Margrave Gero was to Otto in the east was his brother Brun in the west"
+    },
+    {
+     "source": "Reginarids",
+     "predicate": "rose up against",
+     "category": "conflict",
+     "target": "Brun of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The Reginars rose up against Brun when he took over"
+    },
+    {
+     "source": "Reginarids",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Conrad the Red",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "His biggest opponents were the Reginars, the family of the old duke Gilbert"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Reginarids",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "the Reginars, the family of the old duke Gilbert"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Upper Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "he created two new sub-duchies, Upper and Lower Lothringia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "created",
+     "category": "rule_and_office",
+     "target": "Lower Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "he created two new sub-duchies, Upper and Lower Lothringia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "controlled after the death of its king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "made Brun the de facto controller of the kingdom of France"
+    },
+    {
+     "source": "Louis IV of France",
+     "predicate": "was king when he died in",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 7,
+     "evidence": "both king Louis IV and his most important magnate Hugh, called Magnus, died"
+    },
+    {
+     "source": "Hugh the Great",
+     "predicate": "was most important magnate of",
+     "category": "alliance_and_politics",
+     "target": "Louis IV of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "both king Louis IV and his most important magnate Hugh, called Magnus, died"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Chancery of Brun",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "He created a ducal chapel attached to himself where young and promising clerics prepared important documents"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "took back",
+     "category": "conflict",
+     "target": "Kingdom of Italy",
+     "start_year": 952,
+     "end_year": 955,
+     "paragraph": 10,
+     "evidence": "went back to the capital of Italy in Pavia, took control of the kingdom"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "filled with his appointee",
+     "category": "church",
+     "target": "Archbishopric of Milan",
+     "start_year": 952,
+     "end_year": 955,
+     "paragraph": 10,
+     "evidence": "filling key positions like the bishopric of Milan with his appointees"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Italian campaign of Liudolf (956-957)",
+     "start_year": 956,
+     "end_year": 957,
+     "paragraph": 11,
+     "evidence": "The best person to hand an army to, only two years after his rebellion, is his beloved son Liudolf"
+    },
+    {
+     "source": "Italian campaign of Liudolf (956-957)",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Berengar II of Italy",
+     "start_year": 956,
+     "end_year": 957,
+     "paragraph": 12,
+     "evidence": "Liudolf managed to enter Pavia and put Berengar back in his box"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "captured",
+     "category": "conflict",
+     "target": "Pavia",
+     "start_year": 956,
+     "end_year": 957,
+     "paragraph": 12,
+     "evidence": "Liudolf managed to enter Pavia"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "St. Alban's Abbey in Mainz",
+     "start_year": 957,
+     "end_year": 957,
+     "paragraph": 12,
+     "evidence": "He was buried in the monastery of St. Albans in Mainz"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Liudolf of Swabia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "is his beloved son Liudolf"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 12,
+     "evidence": "Otto’s two-year-old son, also called Otto, becomes the new heir apparent"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "occupied",
+     "category": "conflict",
+     "target": "Ravenna",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 13,
+     "evidence": "felt strong enough to attack the pope and occupy Ravenna in 961"
+    },
+    {
+     "source": "House of Crescentii",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Papacy",
+     "start_year": 900,
+     "end_year": 961,
+     "paragraph": 14,
+     "evidence": "hostage to two Roman aristocratic clans, the Crescenti and the Theophylacts"
+    },
+    {
+     "source": "Counts of Tusculum",
+     "predicate": "controlled",
+     "category": "rule_and_office",
+     "target": "Papacy",
+     "start_year": 900,
+     "end_year": 961,
+     "paragraph": 14,
+     "evidence": "hostage to two Roman aristocratic clans, the Crescenti and the Theophylacts"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Counts of Tusculum",
+     "start_year": 911,
+     "end_year": 911,
+     "paragraph": 15,
+     "evidence": "the daughter of the count of Tusculum had become the head of the Theophylact clan"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "was mistress of",
+     "category": "family",
+     "target": "Pope Sergius III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "she managed to be the mistress of Pope Sergius III"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "murdered",
+     "category": "conflict",
+     "target": "Pope John X",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "murderess of Pope John X, mother of Pope John XI"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Pope John XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "mother of Pope John XI, grandmother of Pope John XII"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "was grandmother of",
+     "category": "family",
+     "target": "Pope John XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "mother of Pope John XI, grandmother of Pope John XII"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Hugh of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the last time to Hugh of Provence and Italy"
+    },
+    {
+     "source": "Pope John XI",
+     "predicate": "conducted the wedding of",
+     "category": "church",
+     "target": "Marozia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "the only marriage ceremony in history conducted by a pope, who also happened to be her son"
+    },
+    {
+     "source": "Marozia",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Alberic II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "his mother Mariucca disappeared into a jail never to be heard of again"
+    },
+    {
+     "source": "Alberic II",
+     "predicate": "overthrew",
+     "category": "conflict",
+     "target": "Marozia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "his mother Mariucca disappeared into a jail never to be heard of again"
+    },
+    {
+     "source": "Alberic II",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Hugh of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "instigated a rebellion that pushed Hugh of Provence out"
+    },
+    {
+     "source": "Alberic II",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Pope John XI",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 16,
+     "evidence": "Her son Alberic, half-brother of that selfsame pope John XI"
+    },
+    {
+     "source": "Alberic II",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Rome",
+     "start_year": null,
+     "end_year": 954,
+     "paragraph": 17,
+     "evidence": "Alberic reigned Rome for the next 20 years appointing and dismissing popes at will"
+    },
+    {
+     "source": "Alberic II",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Pope John XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "they would make his son, named Octavian, pope"
+    },
+    {
+     "source": "Edward Gibbon",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Pope John XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 17,
+     "evidence": "To quote from Gibbon"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "asked for help",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 19,
+     "evidence": "Pope John sent envoys to Otto asking for help against Berengar’s incursions"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Royal assembly of Worms (961)",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 23,
+     "evidence": "In May 961 he held a royal assembly in Worms"
+    },
+    {
+     "source": "Royal assembly of Worms (961)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Worms",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 23,
+     "evidence": "In May 961 he held a royal assembly in Worms"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "was crowned at",
+     "category": "participation",
+     "target": "Coronation of Otto II as king",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 23,
+     "evidence": "crowned king as Otto II in Aachen by all three main archbishops"
+    },
+    {
+     "source": "Coronation of Otto II as king",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 23,
+     "evidence": "crowned king as Otto II in Aachen by all three main archbishops"
+    },
+    {
+     "source": "William of Mainz",
+     "predicate": "was regent for",
+     "category": "rule_and_office",
+     "target": "Emperor Otto II",
+     "start_year": 961,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "archbishop William of Mainz, who became regent"
+    },
+    {
+     "source": "William of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 961,
+     "end_year": 961,
+     "paragraph": 24,
+     "evidence": "archbishop William of Mainz, who became regent"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Second Italian campaign of Otto I",
+     "start_year": 961,
+     "end_year": 965,
+     "paragraph": 25,
+     "evidence": "In August 961 Otto mustered his troops and marched across the Brenner and down to Pavia"
+    },
+    {
+     "source": "Second Italian campaign of Otto I",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Berengar II of Italy",
+     "start_year": 961,
+     "end_year": 963,
+     "paragraph": 29,
+     "evidence": "got on with the tiresome business of bringing down Berengar"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was crowned emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Otto I",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 26,
+     "evidence": "the 23-year-old pope crowned Otto and Adelheid in St. Peter’s"
+    },
+    {
+     "source": "Empress Adelheid",
+     "predicate": "was crowned empress at",
+     "category": "participation",
+     "target": "Imperial coronation of Otto I",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 26,
+     "evidence": "the 23-year-old pope crowned Otto and Adelheid in St. Peter’s"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "crowned the emperor at",
+     "category": "participation",
+     "target": "Imperial coronation of Otto I",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 26,
+     "evidence": "the 23-year-old pope crowned Otto and Adelheid in St. Peter’s"
+    },
+    {
+     "source": "Imperial coronation of Otto I",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "St. Peter's Basilica",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 26,
+     "evidence": "the 23-year-old pope crowned Otto and Adelheid in St. Peter’s"
+    },
+    {
+     "source": "Imperial coronation of Otto I",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Rome",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 26,
+     "evidence": "enter the holy city on January 31st 962"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 20,
+     "evidence": "his wife Adelheid, formerly queen of Italy and formerly prisoner of Berengar"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Ottonianum",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 28,
+     "evidence": "the pope and emperor then issued a document called the Ottonianum"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Ottonianum",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 28,
+     "evidence": "the pope and emperor then issued a document called the Ottonianum"
+    },
+    {
+     "source": "Ottonianum",
+     "predicate": "was based on",
+     "category": "other",
+     "target": "Donation of Constantine",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 28,
+     "evidence": "based on the forgery that was the Constantine donation"
+    },
+    {
+     "source": "Ottonianum",
+     "predicate": "was based on",
+     "category": "other",
+     "target": "Donation of Pepin",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 28,
+     "evidence": "the Constantine donation, the donation of Pippin"
+    },
+    {
+     "source": "Ottonianum",
+     "predicate": "confirmed",
+     "category": "rule_and_office",
+     "target": "Constitutio Romana",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 28,
+     "evidence": "In exchange the pope confirmed the “Constitutio Romana” of 824"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "subjected",
+     "category": "conflict",
+     "target": "Hubert of Tuscany",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 29,
+     "evidence": "First, he subjected Hubert of Tuscany, a powerful count based in Lucca"
+    },
+    {
+     "source": "Hubert of Tuscany",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Berengar II of Italy",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 29,
+     "evidence": "a powerful count based in Lucca and supporter of Berengar"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Adalbert of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "Berengar’s son Adalbert held out in a castle on the shore of Lago Maggiore"
+    },
+    {
+     "source": "Adalbert of Italy",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Wido of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "his brother Wido on an island in Lake Como"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Willa",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 29,
+     "evidence": "His wife Willa chose the most picturesque place to fight for her life"
+    },
+    {
+     "source": "Willa",
+     "predicate": "defended",
+     "category": "conflict",
+     "target": "San Giulio Island",
+     "start_year": 962,
+     "end_year": 962,
+     "paragraph": 29,
+     "evidence": "on the island St. Giulio in the middle of the Lago di Orta"
+    },
+    {
+     "source": "Berengar II of Italy",
+     "predicate": "defended",
+     "category": "participation",
+     "target": "Siege of Montefeltro",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 29,
+     "evidence": "Berengar himself defends the castle of Montefeltro in Emilia Romagna"
+    },
+    {
+     "source": "Willa",
+     "predicate": "joined her husband in",
+     "category": "participation",
+     "target": "Siege of Montefeltro",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 30,
+     "evidence": "she is allowed to leave and joins her husband in Montefeltro"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Montefeltro",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 30,
+     "evidence": "In May Otto begins the siege of Montefeltro"
+    },
+    {
+     "source": "Siege of Montefeltro",
+     "predicate": "took place at",
+     "category": "place",
+     "target": "Montefeltro Castle",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 30,
+     "evidence": "In May Otto begins the siege of Montefeltro"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Pope John XII",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 31,
+     "evidence": "let’s start with the report by Liudprand of Cremona"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "had served",
+     "category": "alliance_and_politics",
+     "target": "Berengar II of Italy",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "He hated Berengar, who he had served before as his adviser and ambassador"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "was envoy to",
+     "category": "alliance_and_politics",
+     "target": "Byzantine Empire",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Berengar had sent him to Constantinople on a mission"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "was adviser of",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Otto made him bishop of Cremona and his adviser on Italian matters"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Cremona",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Otto made him bishop of Cremona and his adviser on Italian matters"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "allied himself with",
+     "category": "alliance_and_politics",
+     "target": "Berengar II of Italy",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 33,
+     "evidence": "John did turn against Otto and allied himself with Berengar and his family"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "let into Rome",
+     "category": "alliance_and_politics",
+     "target": "Adalbert of Italy",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 31,
+     "evidence": "John came out in the open and admitted Adalbert, son of Berengar to Rome"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Tivoli",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 35,
+     "evidence": "Pope John XII and Adalbert fled to Tivoli in the hills above Rome"
+    },
+    {
+     "source": "Adalbert of Italy",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Tivoli",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 35,
+     "evidence": "Pope John XII and Adalbert fled to Tivoli in the hills above Rome"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "called",
+     "category": "participation",
+     "target": "Roman synod of 963",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 35,
+     "evidence": "Otto called a synod of bishops led by Liudprand of Cremona to judge the bishop of Rome"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Roman synod of 963",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 35,
+     "evidence": "Otto called a synod of bishops led by Liudprand of Cremona to judge the bishop of Rome"
+    },
+    {
+     "source": "Roman synod of 963",
+     "predicate": "deposed",
+     "category": "conflict",
+     "target": "Pope John XII",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 35,
+     "evidence": "the synod deposed him in absentia"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "chose as pope",
+     "category": "church",
+     "target": "Pope Leo VIII",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 36,
+     "evidence": "Otto then chose some papal bureaucrat who was not even a priest to be the new pope, Leo VIII"
+    },
+    {
+     "source": "Pope Leo VIII",
+     "predicate": "was made pope by",
+     "category": "participation",
+     "target": "Roman synod of 963",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 36,
+     "evidence": "The tame synod elevated him to the papal throne in early December"
+    },
+    {
+     "source": "Pope Leo VIII",
+     "predicate": "led",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 963,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "to be the new pope, Leo VIII"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "led",
+     "category": "church",
+     "target": "Papacy",
+     "start_year": 955,
+     "end_year": 963,
+     "paragraph": 37,
+     "evidence": "Otto simply deposing one pope and randomly choosing another"
+    },
+    {
+     "source": "Adalbert of Italy",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Corsica",
+     "start_year": 963,
+     "end_year": 963,
+     "paragraph": 38,
+     "evidence": "Berengar’s son Adalbert had fled to Corsica"
+    },
+    {
+     "source": "Pope John XII",
+     "predicate": "started",
+     "category": "participation",
+     "target": "Roman uprising of 964",
+     "start_year": 964,
+     "end_year": 964,
+     "paragraph": 39,
+     "evidence": "instigated an uprising in Rome"
+    },
+    {
+     "source": "Roman uprising of 964",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Pope Leo VIII",
+     "start_year": 964,
+     "end_year": 964,
+     "paragraph": 39,
+     "evidence": "Pope Leo VIII managed to get away by a hair’s breadth"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "held",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "He held a great imperial diet in Cologne where the entire family got together"
+    },
+    {
+     "source": "Imperial diet of Cologne (965)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "He held a great imperial diet in Cologne where the entire family got together"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "There were Otto’s siblings, Brun archbishop of Cologne and duke of Lothringia"
+    },
+    {
+     "source": "Gerberga of Saxony",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "his sister Gerberga, together with her son, king Lothar of France"
+    },
+    {
+     "source": "Lothar of France",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "his sister Gerberga, together with her son, king Lothar of France"
+    },
+    {
+     "source": "Conrad I of Burgundy",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "King Konrad of Upper Burgundy, brother of Queen Adelheid"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "young Henry of Bavaria, son of Otto’s brother"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "Otto’s own children, King Otto II and last but not least"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "attended",
+     "category": "participation",
+     "target": "Imperial diet of Cologne (965)",
+     "start_year": 965,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "Otto’s 70-year-old mother Mathilda, abbess of Quedlinburg"
+    },
+    {
+     "source": "Gerberga of Saxony",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Lothar of France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "his sister Gerberga, together with her son, king Lothar of France"
+    },
+    {
+     "source": "Conrad I of Burgundy",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Empress Adelheid",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 43,
+     "evidence": "King Konrad of Upper Burgundy, brother of Queen Adelheid"
+    },
+    {
+     "source": "Matilda of Ringelheim",
+     "predicate": "was abbess of",
+     "category": "church",
+     "target": "Quedlinburg Abbey",
+     "start_year": 936,
+     "end_year": 965,
+     "paragraph": 43,
+     "evidence": "Otto’s 70-year-old mother Mathilda, abbess of Quedlinburg"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "had been crowned king in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 44,
+     "evidence": "Charlemagne’s throne in Aachen at his coronation in 936"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was seen as successor of",
+     "category": "rule_and_office",
+     "target": "Emperor Charlemagne",
+     "start_year": 962,
+     "end_year": 965,
+     "paragraph": 44,
+     "evidence": "the true successor of Charlemagne"
+    },
+    {
+     "source": "Gaius Marius",
+     "predicate": "defeated",
+     "category": "conflict",
+     "target": "Teutones",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "Only after Gaius Marius was put in charge did the Romans over a period of four years gain the upper"
+    }
+   ]
+  }
+ ]
+}

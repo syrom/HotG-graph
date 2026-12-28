@@ -1,0 +1,1431 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 3,
+ "title": "Episode 3 - A Series of Fortunate Events",
+ "url": "https://historyofthegermans.com/2021/05/andernach/",
+ "published": "2021-05-24",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto",
+      "Otto the Great"
+     ],
+     "type": "PERSON",
+     "description": "King who survived the rebellion of his brother and three dukes by luck.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 942
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Bavaria",
+     "aliases": [
+      "his younger brother Henry",
+      "brother Henry",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Rebellious brother of Otto who was twice forgiven and became duke of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 948
+      }
+     ]
+    },
+    {
+     "name": "Thankmar",
+     "aliases": [
+      "half-brother Thankmar"
+     ],
+     "type": "PERSON",
+     "description": "Half-brother whose rebellion had failed.",
+     "dates": []
+    },
+    {
+     "name": "Eberhard of Franconia",
+     "aliases": [
+      "Eberhard of Franconia",
+      "Duke Eberhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Franconia who joined Henry and was killed at Andernach.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 939,
+       "end_year": 939
+      },
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Hungarian",
+      "Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders repelled from Saxony in 938.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Hungarian invasion of Saxony (938)",
+     "aliases": [
+      "traditional annual Hungarian invasion"
+     ],
+     "type": "EVENT",
+     "description": "Raid repelled without help from the other dukes.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind of Corvey",
+      "Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Factual chronicler of the rebellion.",
+     "dates": []
+    },
+    {
+     "name": "Liutprand of Cremona",
+     "aliases": [
+      "Liutprand of Cremona"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who saw the hand of God in Otto's victories.",
+     "dates": []
+    },
+    {
+     "name": "Arnulf of Bavaria",
+     "aliases": [
+      "old Bavarian duke Arnulf",
+      "Arnulf"
+     ],
+     "type": "PERSON",
+     "description": "Duke who ruled Bavaria like a king until his death.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 937,
+       "end_year": 937
+      }
+     ]
+    },
+    {
+     "name": "Eberhard of Bavaria",
+     "aliases": [
+      "his son, another Eberhard"
+     ],
+     "type": "PERSON",
+     "description": "Son of Arnulf, removed after refusing to come to court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Berthold of Bavaria",
+     "aliases": [
+      "Berthold"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria set up by Otto without the right to appoint bishops.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Bavarian war of Otto I",
+     "aliases": [
+      "Otto goes to war in Bavaria"
+     ],
+     "type": "EVENT",
+     "description": "Campaign that replaced Eberhard with Berthold.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 938,
+       "end_year": 938
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that was a kingdom in and of itself.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 938,
+       "end_year": 948
+      }
+     ]
+    },
+    {
+     "name": "Saalfeld",
+     "aliases": [
+      "castle in Saalfeld"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where Henry gathered the conspirators.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Friedrich of Mainz",
+     "aliases": [
+      "Friedrich, the archbishop of Mainz",
+      "Friedrich of Mainz",
+      "archbishop Friedrich of Mainz"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop and conspirator who failed as a go-between.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Mainz",
+     "aliases": [
+      "archbishop of Mainz"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Highest-ranking see in Germany.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Rebellion of Henry against Otto I",
+     "aliases": [
+      "the rebellion"
+     ],
+     "type": "EVENT",
+     "description": "Rising of Otto's brother with the dukes of Franconia and Lothringia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy that joined the rebellion and was claimed by France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Battle of Birten",
+     "aliases": [
+      "battle of Birten",
+      "Birten"
+     ],
+     "type": "EVENT",
+     "description": "Victory of about a hundred of Otto's knights over Henry and the Lothringians.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Rhine",
+     "aliases": [
+      "Rhine River",
+      "Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "River crossed at Birten and Andernach.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Holy Lance",
+     "aliases": [
+      "Holy Lance"
+     ],
+     "type": "ARTIFACT",
+     "description": "Relic before which Otto prayed during the battle of Birten.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Gilbert of Lothringia",
+     "aliases": [
+      "Duke Gilbert",
+      "duke Gilbert of Lothringia",
+      "Gilbert"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Lothringia who drowned at Andernach.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Merseburg",
+     "aliases": [
+      "Merseburg"
+     ],
+     "type": "LOCATION",
+     "description": "Castle where Henry held out for two months.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Siege of Merseburg (939)",
+     "aliases": [
+      "Otto’s siege for 2 months"
+     ],
+     "type": "EVENT",
+     "description": "Siege that ended with a truce of 30 days.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Gero"
+     ],
+     "type": "PERSON",
+     "description": "Commander in the east who had 30 Slavic leaders killed at a feast.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slavs",
+      "Slavic tribes"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Tribes that rose after the murder of their leaders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 941
+      }
+     ]
+    },
+    {
+     "name": "Gero's feast",
+     "aliases": [
+      "a splendid feast for 30 of the leaders of the Slavic tribes"
+     ],
+     "type": "EVENT",
+     "description": "Murder of drunken Slavic leaders that caused an uprising.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Louis IV of France",
+     "aliases": [
+      "Louis IV, king of West Francia",
+      "King Louis IV of France",
+      "Louis IV",
+      "Louis"
+     ],
+     "type": "PERSON",
+     "description": "King of France who took Lothringia as a fief from the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "West Francia",
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom whose king claimed Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Only duchy that stood by Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Chèvremont",
+     "aliases": [
+      "Chèvremont"
+     ],
+     "type": "LOCATION",
+     "description": "Castle to which Gilbert fled.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Hugh the Great",
+     "aliases": [
+      "Hugh Capet"
+     ],
+     "type": "PERSON",
+     "description": "Powerful French magnate who opposed the king; the podcast calls him Hugh Capet, the name of his son.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "William Longsword",
+     "aliases": [
+      "William Longsword of Normandy"
+     ],
+     "type": "PERSON",
+     "description": "Norman magnate who opposed King Louis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Heribert of Vermandois",
+     "aliases": [
+      "Heribert of Vermandois"
+     ],
+     "type": "PERSON",
+     "description": "French magnate who opposed King Louis.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Siege of Breisach",
+     "aliases": [
+      "besiege the castle of Breisach"
+     ],
+     "type": "EVENT",
+     "description": "Pointless siege during which Otto lost most of his allies.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Breisach",
+     "aliases": [
+      "Breisach"
+     ],
+     "type": "LOCATION",
+     "description": "Near-impregnable rock in the Rhine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Strasbourg",
+     "aliases": [
+      "bishop of Strasbourg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose bishop was the last to leave the camp.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Lorsch Abbey",
+     "aliases": [
+      "Abbey of Lorsch"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Rich abbey that a count demanded as his price.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Conrad Kurzbold",
+     "aliases": [
+      "Konrad Short’n’Bold",
+      "Short’n’Bold"
+     ],
+     "type": "PERSON",
+     "description": "Short and fierce count who surprised the rebel dukes at Andernach.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Udo of the Wetterau",
+     "aliases": [
+      "cousin Udo"
+     ],
+     "type": "PERSON",
+     "description": "Cousin of Conrad Kurzbold who fought at Andernach.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Conradines",
+     "aliases": [
+      "Konradiner family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family split between Otto and the rebels.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Limburg an der Lahn",
+     "aliases": [
+      "Limburg"
+     ],
+     "type": "LOCATION",
+     "description": "Lands raided by the rebel dukes.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Battle of Andernach",
+     "aliases": [
+      "skirmish at Andernach"
+     ],
+     "type": "EVENT",
+     "description": "Surprise attack that killed the dukes of Franconia and Lothringia.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Andernach",
+     "aliases": [
+      "near Andernach"
+     ],
+     "type": "LOCATION",
+     "description": "Rhine crossing where the rebellion ended.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Easter plot of 941",
+     "aliases": [
+      "planned to kill Otto during the Easter celebrations in Quedlinburg"
+     ],
+     "type": "EVENT",
+     "description": "Plan of Henry and angry officers to murder the king.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 941,
+       "end_year": 941
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg",
+     "aliases": [
+      "Quedlinburg"
+     ],
+     "type": "LOCATION",
+     "description": "Place of the Easter court.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 941,
+       "end_year": 941
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Henry was locked up.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 941,
+       "end_year": 942
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "type": "LOCATION",
+     "description": "Place where Henry begged for forgiveness in the snow.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 942,
+       "end_year": 942
+      }
+     ]
+    },
+    {
+     "name": "Submission of Henry at Frankfurt",
+     "aliases": [
+      "asking for forgiveness kneeling in the snow"
+     ],
+     "type": "EVENT",
+     "description": "Second reconciliation of the brothers at Christmas.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 942,
+       "end_year": 942
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Emperor Otto I",
+     "predicate": "repelled",
+     "category": "conflict",
+     "target": "Hungarian invasion of Saxony (938)",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 4,
+     "evidence": "traditional annual Hungarian invasion, which was repelled successfully"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Hungarian invasion of Saxony (938)",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 4,
+     "evidence": "stopped the Hungarians from coming back to Saxony for 30 years"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Eberhard of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "his son, another Eberhard, in his arrogance"
+    },
+    {
+     "source": "Arnulf of Bavaria",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Berthold of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 5,
+     "evidence": "replaces Eberhard with his brother Berthold"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Bavarian war of Otto I",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 5,
+     "evidence": "Otto goes to war in Bavaria and at the second attempt replaces Eberhard"
+    },
+    {
+     "source": "Eberhard of Bavaria",
+     "predicate": "was deposed in",
+     "category": "participation",
+     "target": "Bavarian war of Otto I",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 5,
+     "evidence": "at the second attempt replaces Eberhard with his brother Berthold"
+    },
+    {
+     "source": "Berthold of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 938,
+     "end_year": 938,
+     "paragraph": 5,
+     "evidence": "replaces Eberhard with his brother Berthold"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "gathered the conspirators in",
+     "category": "place",
+     "target": "Saalfeld",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 7,
+     "evidence": "Henry holds a great party at his castle in Saalfeld"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 7,
+     "evidence": "Henry gets the nobles to pledge support against Otto"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 17,
+     "evidence": "He now openly joined the rebellion"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 18,
+     "evidence": "Lothringia and Franconia were in open revolt"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "joined",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 28,
+     "evidence": "the only way to avoid humiliation was to join the rebellion"
+    },
+    {
+     "source": "Louis IV of France",
+     "predicate": "supported",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 18,
+     "evidence": "the King of France was backing up the rebels"
+    },
+    {
+     "source": "Rebellion of Henry against Otto I",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 7,
+     "evidence": "Henry gets the nobles to pledge support against Otto"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Birten",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 12,
+     "evidence": "Duke Gilbert and Henry had to flee"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of Birten",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 12,
+     "evidence": "Duke Gilbert and Henry had to flee"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Birten",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 13,
+     "evidence": "The success at Birten was indeed a miracle"
+    },
+    {
+     "source": "Battle of Birten",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Rhine",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 9,
+     "evidence": "Otto’s army reached the Rhine River at a place called Birten near Cologne"
+    },
+    {
+     "source": "Battle of Birten",
+     "predicate": "was part of",
+     "category": "participation",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 13,
+     "evidence": "proof “ clearer than the light of day” that Otto was the rightful king"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "prayed before",
+     "category": "church",
+     "target": "Holy Lance",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 10,
+     "evidence": "burst into tearful prayer, kneeling before the Holy Lance"
+    },
+    {
+     "source": "Liutprand of Cremona",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Battle of Birten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "For Liutprand of Cremona Birten was proof"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Battle of Birten",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 11,
+     "evidence": "Here is Widukind of Corvey, quote “ Since there was a fishpond"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "held out in",
+     "category": "participation",
+     "target": "Siege of Merseburg (939)",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 14,
+     "evidence": "he was able to hold out against Otto’s siege for 2 months, but in the end Henry surrendered"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Merseburg (939)",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 14,
+     "evidence": "he was able to hold out against Otto’s siege for 2 months"
+    },
+    {
+     "source": "Siege of Merseburg (939)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Merseburg",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 14,
+     "evidence": "he found all but 2 castles barred to him until he reached Merseburg"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "had the guests murdered at",
+     "category": "participation",
+     "target": "Gero's feast",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 15,
+     "evidence": "at the end of which he had them all killed in their drunken stupor"
+    },
+    {
+     "source": "Slavs",
+     "predicate": "rose up after",
+     "category": "conflict",
+     "target": "Gero's feast",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 15,
+     "evidence": "quell the inevitable uprising that followed"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "came to the aid of",
+     "category": "alliance_and_politics",
+     "target": "Margrave Gero",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 15,
+     "evidence": "Otto had to let Henry go and come to Gero’s aid"
+    },
+    {
+     "source": "Louis IV of France",
+     "predicate": "took as vassal",
+     "category": "alliance_and_politics",
+     "target": "Gilbert of Lothringia",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 17,
+     "evidence": "Louis happily took him on as a vassal"
+    },
+    {
+     "source": "Louis IV of France",
+     "predicate": "claimed",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 17,
+     "evidence": "incorporated the duchy back into France"
+    },
+    {
+     "source": "Louis IV of France",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 17,
+     "evidence": "Louis IV, king of West Francia, aka France"
+    },
+    {
+     "source": "Duchy of Swabia",
+     "predicate": "stood by",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 19,
+     "evidence": "Only the Swabian dukes, despite being close relatives of Eberhard of Franconia stood with him"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Chèvremont",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 20,
+     "evidence": "besieging Chèvremont where duke Gilbert had fled after the battle of Birten"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "besieged",
+     "category": "conflict",
+     "target": "Chèvremont",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 20,
+     "evidence": "he is at the other end of the country, besieging Chèvremont"
+    },
+    {
+     "source": "Hugh the Great",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Louis IV of France",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 22,
+     "evidence": "had taken against a strengthening of royal power"
+    },
+    {
+     "source": "William Longsword",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Louis IV of France",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 22,
+     "evidence": "had taken against a strengthening of royal power"
+    },
+    {
+     "source": "Heribert of Vermandois",
+     "predicate": "opposed",
+     "category": "conflict",
+     "target": "Louis IV of France",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 22,
+     "evidence": "had taken against a strengthening of royal power"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Siege of Breisach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 23,
+     "evidence": "besiege the castle of Breisach that was held by some of Eberhard’s soldiers"
+    },
+    {
+     "source": "Siege of Breisach",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Breisach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 23,
+     "evidence": "besiege the castle of Breisach that was held by some of Eberhard’s soldiers"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "negotiated with",
+     "category": "alliance_and_politics",
+     "target": "Eberhard of Franconia",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 26,
+     "evidence": "swore an oath to Eberhard that he would guarantee Otto’s approval of the terms"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "was related to",
+     "category": "family",
+     "target": "Gilbert of Lothringia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 26,
+     "evidence": "the highest-ranking bishop in Germany and a relative of duke Gilbert"
+    },
+    {
+     "source": "Friedrich of Mainz",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Mainz",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 26,
+     "evidence": "He sent Friedrich, archbishop of Mainz, the highest-ranking bishop in Germany"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "publicly rebuffed",
+     "category": "conflict",
+     "target": "Friedrich of Mainz",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 27,
+     "evidence": "Otto told him publicly that this was not what he had in mind"
+    },
+    {
+     "source": "Bishopric of Strasbourg",
+     "predicate": "left the king during",
+     "category": "conflict",
+     "target": "Siege of Breisach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 29,
+     "evidence": "The bishop of Strasbourg was the last of the bishops still in the camp and he now left"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "refused to give away",
+     "category": "rule_and_office",
+     "target": "Lorsch Abbey",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 29,
+     "evidence": "threatening to leave unless he was given the Abbey of Lorsch"
+    },
+    {
+     "source": "Conrad Kurzbold",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "Conradines",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 32,
+     "evidence": "Short’n’Bold was a member of the branch of the Konradiner family of Swabia that supported Otto"
+    },
+    {
+     "source": "Conrad Kurzbold",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Udo of the Wetterau",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 33,
+     "evidence": "Short’n’Bold and his cousin Udo had their lands around Limburg raided"
+    },
+    {
+     "source": "Conrad Kurzbold",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Eberhard of Franconia",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Eberhard, who was a cousin of Short’n’Bold rose to fight but was hacked to pieces"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "raided the lands around",
+     "category": "conflict",
+     "target": "Limburg an der Lahn",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 33,
+     "evidence": "had their lands around Limburg raided by Eberhard and Gilbert"
+    },
+    {
+     "source": "Conrad Kurzbold",
+     "predicate": "had lands around",
+     "category": "rule_and_office",
+     "target": "Limburg an der Lahn",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 33,
+     "evidence": "had their lands around Limburg raided by Eberhard and Gilbert"
+    },
+    {
+     "source": "Conrad Kurzbold",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Andernach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 36,
+     "evidence": "Short’n’Bold and his cousin Udo came down"
+    },
+    {
+     "source": "Udo of the Wetterau",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Andernach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 36,
+     "evidence": "Short’n’Bold and his cousin Udo came down"
+    },
+    {
+     "source": "Eberhard of Franconia",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of Andernach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 36,
+     "evidence": "rose to fight but was hacked to pieces"
+    },
+    {
+     "source": "Gilbert of Lothringia",
+     "predicate": "drowned in",
+     "category": "participation",
+     "target": "Battle of Andernach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 36,
+     "evidence": "down goes the heavily armoured duke of Lothringia"
+    },
+    {
+     "source": "Battle of Andernach",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Andernach",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 34,
+     "evidence": "They had to cross the Rhine near Andernach"
+    },
+    {
+     "source": "Battle of Andernach",
+     "predicate": "ended",
+     "category": "conflict",
+     "target": "Rebellion of Henry against Otto I",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 37,
+     "evidence": "That changed everything"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "fled to",
+     "category": "conflict",
+     "target": "Louis IV of France",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 38,
+     "evidence": "Henry fled to his new best mate Louis IV in Paris"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "planned",
+     "category": "participation",
+     "target": "Easter plot of 941",
+     "start_year": 941,
+     "end_year": 941,
+     "paragraph": 42,
+     "evidence": "Henry teamed up with the disgruntled officers and planned to kill Otto"
+    },
+    {
+     "source": "Easter plot of 941",
+     "predicate": "was directed against",
+     "category": "conflict",
+     "target": "Emperor Otto I",
+     "start_year": 941,
+     "end_year": 941,
+     "paragraph": 42,
+     "evidence": "planned to kill Otto during the Easter celebrations in Quedlinburg"
+    },
+    {
+     "source": "Easter plot of 941",
+     "predicate": "was planned for",
+     "category": "place",
+     "target": "Quedlinburg",
+     "start_year": 941,
+     "end_year": 941,
+     "paragraph": 42,
+     "evidence": "planned to kill Otto during the Easter celebrations in Quedlinburg"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was imprisoned in",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": 941,
+     "end_year": 942,
+     "paragraph": 42,
+     "evidence": "Henry is locked up in Ingelheim"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "begged for forgiveness in",
+     "category": "participation",
+     "target": "Submission of Henry at Frankfurt",
+     "start_year": 942,
+     "end_year": 942,
+     "paragraph": 43,
+     "evidence": "shows up in Frankfurt wearing a hair shirt and asking for forgiveness kneeling in the snow"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "forgave his brother in",
+     "category": "participation",
+     "target": "Submission of Henry at Frankfurt",
+     "start_year": 942,
+     "end_year": 942,
+     "paragraph": 44,
+     "evidence": "He raised his little brother up and embraced him for the second time"
+    },
+    {
+     "source": "Submission of Henry at Frankfurt",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Frankfurt",
+     "start_year": 942,
+     "end_year": 942,
+     "paragraph": 43,
+     "evidence": "shows up in Frankfurt wearing a hair shirt"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "made duke of Bavaria",
+     "category": "rule_and_office",
+     "target": "Henry I of Bavaria",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 44,
+     "evidence": "6 years later he makes him duke of Bavaria"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 948,
+     "end_year": 948,
+     "paragraph": 45,
+     "evidence": "As duke of Bavaria Henry found his vocation"
+    },
+    {
+     "source": "Thankmar",
+     "predicate": "was half-brother of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 1,
+     "evidence": "a rebellion by his half-brother Thankmar"
+    }
+   ]
+  }
+ ]
+}

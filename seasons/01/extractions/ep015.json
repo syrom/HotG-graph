@@ -1,0 +1,1369 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 15,
+ "title": "Episode 15 – Germany in the Year 1000 (Part 1)",
+ "url": "https://historyofthegermans.com/2026/01/episode-15-germany-in-the-year-1000-part-1/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto III",
+     "aliases": [
+      "Otto III"
+     ],
+     "type": "PERSON",
+     "description": "Emperor at whose death the podcast takes stock of the country.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto II"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave privileges to the traders of Magdeburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 973,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto the Great",
+      "Otto"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who gave Magdeburg its major boost and is buried there.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 936,
+       "end_year": 973
+      }
+     ]
+    },
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who made every ninth peasant a soldier.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 936
+      }
+     ]
+    },
+    {
+     "name": "Medieval Warm Period",
+     "aliases": [
+      "Medieval Warming period"
+     ],
+     "type": "EVENT",
+     "description": "Warmer climate from around 950 that raised harvests.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 950,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Northern Europe",
+     "aliases": [
+      "Northern Europe"
+     ],
+     "type": "LOCATION",
+     "description": "Region with 1 to 1.5 degrees more warmth.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Merovingian dynasty",
+     "aliases": [
+      "the Merovingians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Kings who kept the slave estates of the Romans.",
+     "dates": []
+    },
+    {
+     "name": "Roman Empire",
+     "aliases": [
+      "Roman Empire",
+      "the Romans"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Empire that ran large estates with slaves.",
+     "dates": []
+    },
+    {
+     "name": "Elbe",
+     "aliases": [
+      "Elbe"
+     ],
+     "type": "LOCATION",
+     "description": "River beyond which the Slavs were independent again.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slav tribes",
+      "the Slavs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Peoples back in control east of the Elbe.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 983,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Slavic rebellion of 983",
+     "aliases": [
+      "Slav uprising in 983"
+     ],
+     "type": "EVENT",
+     "description": "Uprising that freed the lands east of the Elbe.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 983,
+       "end_year": 983
+      }
+     ]
+    },
+    {
+     "name": "Emperor Charlemagne",
+     "aliases": [
+      "Charlemagne"
+     ],
+     "type": "PERSON",
+     "description": "Emperor who created the silver penny and the fort of Magdeburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 805,
+       "end_year": 805
+      }
+     ]
+    },
+    {
+     "name": "Silver penny",
+     "aliases": [
+      "silver penny",
+      "silver pennies"
+     ],
+     "type": "ARTIFACT",
+     "description": "Coin worth 1/240 of a pound of silver.",
+     "dates": []
+    },
+    {
+     "name": "Goslar",
+     "aliases": [
+      "Goslar"
+     ],
+     "type": "LOCATION",
+     "description": "Largest silver mines in Europe for about 100 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 970,
+       "end_year": 1070
+      }
+     ]
+    },
+    {
+     "name": "Ottonian dynasty",
+     "aliases": [
+      "the Ottonians",
+      "Ottonian emperors"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family that was always on the road.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Burgenordnung",
+     "aliases": [
+      "Burgenordnung"
+     ],
+     "type": "ARTIFACT",
+     "description": "Order on castles, markets and the ninth man.",
+     "dates": []
+    },
+    {
+     "name": "Cologne",
+     "aliases": [
+      "Cologne",
+      "Colonia Agrippina"
+     ],
+     "type": "LOCATION",
+     "description": "Largest city, a centre of trade and manufacture on the Rhine.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 950,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Agrippina the Younger",
+     "aliases": [
+      "Nero’s mum"
+     ],
+     "type": "PERSON",
+     "description": "Woman born in Cologne after whom the city was named.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Nero",
+     "aliases": [
+      "Nero"
+     ],
+     "type": "PERSON",
+     "description": "Roman emperor, son of Agrippina.",
+     "dates": []
+    },
+    {
+     "name": "Archbishopric of Cologne",
+     "aliases": [
+      "archbishop of Cologne"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See founded by Charlemagne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "Brun"
+     ],
+     "type": "PERSON",
+     "description": "Archbishop, duke of Lothringia and regent of France.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "duke of Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of Brun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 953,
+       "end_year": 965
+      }
+     ]
+    },
+    {
+     "name": "St. Pantaleon in Cologne",
+     "aliases": [
+      "St. Pantaleon"
+     ],
+     "type": "ARTIFACT",
+     "description": "Church founded by Brun.",
+     "dates": []
+    },
+    {
+     "name": "Empress Theophanu",
+     "aliases": [
+      "empress Theophanu"
+     ],
+     "type": "PERSON",
+     "description": "Empress buried in Cologne.",
+     "dates": []
+    },
+    {
+     "name": "Rhine",
+     "aliases": [
+      "Rhine River",
+      "Rhine"
+     ],
+     "type": "LOCATION",
+     "description": "Trade route between Italy and Flanders.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Verdun",
+     "aliases": [
+      "Verdun"
+     ],
+     "type": "LOCATION",
+     "description": "Town whose merchants specialised in eunuchs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "Market for slaves from Verdun.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Jewish community of Cologne",
+     "aliases": [
+      "oldest Jewish communities"
+     ],
+     "type": "ORGANIZATION",
+     "description": "One of the oldest Jewish communities in Northern Europe.",
+     "dates": []
+    },
+    {
+     "name": "Imperial Crown",
+     "aliases": [
+      "imperial crown"
+     ],
+     "type": "ARTIFACT",
+     "description": "Crown perhaps made in Cologne and used until 1806.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 970,
+       "end_year": 970
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg",
+     "aliases": [
+      "Magdeburg"
+     ],
+     "type": "LOCATION",
+     "description": "Frontier town for conquest and conversion.",
+     "dates": [
+      {
+       "kind": "founded",
+       "start_year": 805,
+       "end_year": 805
+      },
+      {
+       "kind": "activity",
+       "start_year": 805,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Saxons",
+     "aliases": [
+      "the Saxons"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People subjugated by Charlemagne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 805,
+       "end_year": 805
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Magdeburg",
+     "aliases": [
+      "archbishop of Magdeburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See charged with the conversion of the Slavs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 968,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Magdeburg Cathedral",
+     "aliases": [
+      "enormous cathedral"
+     ],
+     "type": "ARTIFACT",
+     "description": "Cathedral of Otto the Great that later burned down.",
+     "dates": []
+    },
+    {
+     "name": "Eadgyth of England",
+     "aliases": [
+      "his first wife"
+     ],
+     "type": "PERSON",
+     "description": "First wife of Otto the Great, buried in Magdeburg.",
+     "dates": []
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Bavaria.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "The only duchy held by the royal family.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Ingelheim",
+     "aliases": [
+      "Ingelheim"
+     ],
+     "type": "LOCATION",
+     "description": "Old palace built like a country villa.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Aachen",
+     "aliases": [
+      "Aachen"
+     ],
+     "type": "LOCATION",
+     "description": "Old palace and place of assemblies.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Quedlinburg",
+     "aliases": [
+      "Quedlinburg"
+     ],
+     "type": "LOCATION",
+     "description": "New palace built as a fortified castle.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Thionville",
+     "aliases": [
+      "Thionville"
+     ],
+     "type": "LOCATION",
+     "description": "Palace of the royal demesne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lechfeld",
+     "aliases": [
+      "battle of the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Battle that ended the Magyar raids.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Magyar"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Raiders whose attacks led to fortified palaces.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 919,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "France",
+     "aliases": [
+      "France"
+     ],
+     "type": "LOCATION",
+     "description": "Kingdom with a weak king and early lordships.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Capetians",
+     "aliases": [
+      "the Capetians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "French kings limited to Paris and the Loire.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 987,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung"
+     ],
+     "type": "PERSON",
+     "description": "Noble who got a march against the custom of inheritance.",
+     "dates": []
+    },
+    {
+     "name": "House of Billung",
+     "aliases": [
+      "Hermann Billung’s descendants"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that held Saxony.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Gero"
+     ],
+     "type": "PERSON",
+     "description": "Noble who got a march against the custom of inheritance.",
+     "dates": []
+    },
+    {
+     "name": "Liudolf of Swabia",
+     "aliases": [
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto the Great whose rebellion changed royal policy.",
+     "dates": []
+    },
+    {
+     "name": "Rebellion of Liudolf",
+     "aliases": [
+      "rebellion of Otto’s son Liudolf"
+     ],
+     "type": "EVENT",
+     "description": "Rebellion after which great offices went to the old clans.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 953,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Saxony",
+     "aliases": [
+      "duchy of Saxony",
+      "Saxony"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the Billungs.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy of the Conradines.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Conradines",
+     "aliases": [
+      "Konradiners"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family that held Swabia and rose again in Franconia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Franconia",
+     "aliases": [
+      "duchy of Franconia"
+     ],
+     "type": "LOCATION",
+     "description": "Former duchy taken over by the crown.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 939,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Ekkehard I of Meissen",
+     "aliases": [
+      "Margrave Ekkehard of Meissen"
+     ],
+     "type": "PERSON",
+     "description": "Margrave addressed as duke of Thuringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Thuringia",
+     "aliases": [
+      "Thuringia"
+     ],
+     "type": "LOCATION",
+     "description": "Region that grew into a new duchy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "House of Ezzonen",
+     "aliases": [
+      "the Ezzelinos"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family with large lands around Cologne.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "Otto III’s cousin three times removed"
+     ],
+     "type": "PERSON",
+     "description": "Holder of Bavaria at the death of Otto III.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1002,
+       "end_year": 1002
+      }
+     ]
+    },
+    {
+     "name": "House of Welf",
+     "aliases": [
+      "Welf family"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Family with positions in Burgundy, Bavaria and Italy.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 920
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Medieval Warm Period",
+     "predicate": "raised harvests in",
+     "category": "other",
+     "target": "Northern Europe",
+     "start_year": 950,
+     "end_year": 1000,
+     "paragraph": 6,
+     "evidence": "the Medieval Warming period that started around 950 in Northern Europe"
+    },
+    {
+     "source": "Roman Empire",
+     "predicate": "was followed by",
+     "category": "other",
+     "target": "Merovingian dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "When the Merovingians took over from the Roman Empire"
+    },
+    {
+     "source": "Slavs",
+     "predicate": "regained the land beyond",
+     "category": "conflict",
+     "target": "Elbe",
+     "start_year": 983,
+     "end_year": 1000,
+     "paragraph": 11,
+     "evidence": "these lands were back in control of the local Slav tribes"
+    },
+    {
+     "source": "Slavs",
+     "predicate": "rose in",
+     "category": "participation",
+     "target": "Slavic rebellion of 983",
+     "start_year": 983,
+     "end_year": 983,
+     "paragraph": 11,
+     "evidence": "Following the Slav uprising in 983, these lands were back in control of the local Slav tribes"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "created",
+     "category": "creation",
+     "target": "Silver penny",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "Charlemagne had created the silver penny at 1/240th of a pound of silver"
+    },
+    {
+     "source": "Silver penny",
+     "predicate": "was made of silver from",
+     "category": "creation",
+     "target": "Goslar",
+     "start_year": 970,
+     "end_year": 1070,
+     "paragraph": 13,
+     "evidence": "the silver mines in Goslar, which started in around the 970s"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "grew rich through",
+     "category": "rule_and_office",
+     "target": "Goslar",
+     "start_year": 970,
+     "end_year": null,
+     "paragraph": 13,
+     "evidence": "a major source of Ottonian wealth"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "issued",
+     "category": "creation",
+     "target": "Burgenordnung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 15,
+     "evidence": "Do you remember the Burgenordnung of Henry the Fowler"
+    },
+    {
+     "source": "Roman Empire",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Cologne had been founded by the Romans and was named Colonia Agrippina"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "was named after",
+     "category": "creation",
+     "target": "Agrippina the Younger",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "named Colonia Agrippina, after Nero’s mum who was born there"
+    },
+    {
+     "source": "Agrippina the Younger",
+     "predicate": "was mother of",
+     "category": "family",
+     "target": "Emperor Nero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "named Colonia Agrippina, after Nero’s mum who was born there"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Charlemagne had made Cologne the seat of an archbishop by the 9th century"
+    },
+    {
+     "source": "Archbishopric of Cologne",
+     "predicate": "had its seat in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "Charlemagne had made Cologne the seat of an archbishop"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was archbishop of",
+     "category": "church",
+     "target": "Archbishopric of Cologne",
+     "start_year": 953,
+     "end_year": 965,
+     "paragraph": 18,
+     "evidence": "Brun, was not just archbishop of Cologne but also duke of Lothringia"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Lothringia",
+     "start_year": 953,
+     "end_year": 965,
+     "paragraph": 18,
+     "evidence": "not just archbishop of Cologne but also duke of Lothringia and de facto regent of France"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was regent of",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "duke of Lothringia and de facto regent of France"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "was brother of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "during the reign of Otto the Great, his brother, Brun"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "St. Pantaleon in Cologne",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "He founded a number of important churches, including St. Pantaleon"
+    },
+    {
+     "source": "Empress Theophanu",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "St. Pantaleon in Cologne",
+     "start_year": 991,
+     "end_year": 991,
+     "paragraph": 18,
+     "evidence": "including St. Pantaleon, where the empress Theophanu is buried"
+    },
+    {
+     "source": "Cologne",
+     "predicate": "lived from trade on",
+     "category": "place",
+     "target": "Rhine",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 19,
+     "evidence": "Cologne was located on the all-important Rhine route"
+    },
+    {
+     "source": "Verdun",
+     "predicate": "sold slaves to",
+     "category": "other",
+     "target": "Constantinople",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 20,
+     "evidence": "this particular product that was highly prized in both Constantinople and the Muslim world"
+    },
+    {
+     "source": "Jewish community of Cologne",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Cologne",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 20,
+     "evidence": "Cologne also had one of the oldest Jewish communities in Northern Europe"
+    },
+    {
+     "source": "Imperial Crown",
+     "predicate": "was perhaps made in",
+     "category": "creation",
+     "target": "Cologne",
+     "start_year": 970,
+     "end_year": 970,
+     "paragraph": 21,
+     "evidence": "had been produced in Cologne around 970 by a jeweller"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "founded",
+     "category": "creation",
+     "target": "Magdeburg",
+     "start_year": 805,
+     "end_year": 805,
+     "paragraph": 23,
+     "evidence": "Magdeburg had been created as a fort by Charlemagne in 805"
+    },
+    {
+     "source": "Emperor Charlemagne",
+     "predicate": "subjugated",
+     "category": "conflict",
+     "target": "Saxons",
+     "start_year": 805,
+     "end_year": 805,
+     "paragraph": 23,
+     "evidence": "as part of his efforts to subjugate the Saxons"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "fortified",
+     "category": "creation",
+     "target": "Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "Henry the Fowler expanded the fortifications"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "founded",
+     "category": "church",
+     "target": "Archbishopric of Magdeburg",
+     "start_year": 968,
+     "end_year": 968,
+     "paragraph": 23,
+     "evidence": "He turned it into an archbishopric and built an enormous cathedral"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "built",
+     "category": "creation",
+     "target": "Magdeburg Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He turned it into an archbishopric and built an enormous cathedral"
+    },
+    {
+     "source": "Magdeburg Cathedral",
+     "predicate": "stands in",
+     "category": "place",
+     "target": "Magdeburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He turned it into an archbishopric and built an enormous cathedral"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Magdeburg Cathedral",
+     "start_year": 973,
+     "end_year": 973,
+     "paragraph": 23,
+     "evidence": "He is buried there together with his first wife"
+    },
+    {
+     "source": "Eadgyth of England",
+     "predicate": "was buried in",
+     "category": "place",
+     "target": "Magdeburg Cathedral",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He is buried there together with his first wife"
+    },
+    {
+     "source": "Eadgyth of England",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 23,
+     "evidence": "He is buried there together with his first wife"
+    },
+    {
+     "source": "Archbishopric of Magdeburg",
+     "predicate": "was charged to convert",
+     "category": "church",
+     "target": "Slavs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 24,
+     "evidence": "designated to supervise the Christianisation of the Slavs"
+    },
+    {
+     "source": "Emperor Otto II",
+     "predicate": "granted trade rights to",
+     "category": "rule_and_office",
+     "target": "Magdeburg",
+     "start_year": 973,
+     "end_year": 983,
+     "paragraph": 24,
+     "evidence": "granted privileges to the traders at Magdeburg"
+    },
+    {
+     "source": "Regensburg",
+     "predicate": "was capital of",
+     "category": "place",
+     "target": "Duchy of Bavaria",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 24,
+     "evidence": "south to Bavaria and its capital at Regensburg"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "had a palace in",
+     "category": "place",
+     "target": "Ingelheim",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "part of the royal demesne like Ingelheim, Aachen, Thionville and Quedlinburg"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "had a palace in",
+     "category": "place",
+     "target": "Aachen",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "part of the royal demesne like Ingelheim, Aachen, Thionville and Quedlinburg"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "had a palace in",
+     "category": "place",
+     "target": "Thionville",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "part of the royal demesne like Ingelheim, Aachen, Thionville and Quedlinburg"
+    },
+    {
+     "source": "Ottonian dynasty",
+     "predicate": "had a palace in",
+     "category": "place",
+     "target": "Quedlinburg",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 27,
+     "evidence": "part of the royal demesne like Ingelheim, Aachen, Thionville and Quedlinburg"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 30,
+     "evidence": "even after that had come to an end with the battle of the Lechfeld"
+    },
+    {
+     "source": "Capetians",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "France",
+     "start_year": 987,
+     "end_year": null,
+     "paragraph": 36,
+     "evidence": "Under the Capetians, Hugh and Robert, it was very much the city of Paris"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "gave a march to",
+     "category": "rule_and_office",
+     "target": "Hermann Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "when he gave the eastern marches to Hermann Billung and Gero"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "gave a march to",
+     "category": "rule_and_office",
+     "target": "Margrave Gero",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "when he gave the eastern marches to Hermann Billung and Gero"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Rebellion of Liudolf",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the rebellion of Otto’s son Liudolf in 955 changed that"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was son of",
+     "category": "family",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "the rebellion of Otto’s son Liudolf"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "belonged to",
+     "category": "family",
+     "target": "House of Billung",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "in the hands of Hermann Billung’s descendants"
+    },
+    {
+     "source": "House of Billung",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Saxony",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "the duchy of Saxony is in the hands of Hermann Billung’s descendants"
+    },
+    {
+     "source": "Conradines",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Duchy of Swabia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "Swabia is held again by the Konradiners"
+    },
+    {
+     "source": "Conradines",
+     "predicate": "rose again in",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "had begun to re-emerge under another branch of the Konradiners"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "took over",
+     "category": "rule_and_office",
+     "target": "Duchy of Franconia",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 37,
+     "evidence": "The former duchy of Franconia that Otto had confiscated to the crown"
+    },
+    {
+     "source": "Ekkehard I of Meissen",
+     "predicate": "was addressed as duke of",
+     "category": "rule_and_office",
+     "target": "Thuringia",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "Margrave Ekkehard of Meissen is addressed as the duke of Thuringia"
+    },
+    {
+     "source": "House of Ezzonen",
+     "predicate": "held lands around",
+     "category": "rule_and_office",
+     "target": "Cologne",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "had carved out a large demesne around Cologne on the lower Rhine"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "ruled as duke",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 1002,
+     "end_year": 1002,
+     "paragraph": 37,
+     "evidence": "was Bavaria, held by Otto III’s cousin three times removed"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was cousin of",
+     "category": "family",
+     "target": "Emperor Otto III",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 37,
+     "evidence": "was Bavaria, held by Otto III’s cousin three times removed"
+    },
+    {
+     "source": "House of Welf",
+     "predicate": "held positions in",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 920,
+     "end_year": 920,
+     "paragraph": 40,
+     "evidence": "People like the Welf family would hold positions in Burgundy, Bavaria and Italy"
+    }
+   ]
+  }
+ ]
+}

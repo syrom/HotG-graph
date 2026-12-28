@@ -1,0 +1,1727 @@
+{
+ "season": 1,
+ "season_title": "The Ottonian Emperors (919-1024 AD)",
+ "episode": 6,
+ "title": "Episode 6: The Battle on the Lechfeld",
+ "url": "https://historyofthegermans.com/2026/01/episode-6-a-conversation-with-swords/",
+ "published": "2026-01-06",
+ "model": "perplexity-computer-reading",
+ "section_models": [
+  "perplexity-computer-reading"
+ ],
+ "chunks": [
+  {
+   "entities": [
+    {
+     "name": "Emperor Otto I",
+     "aliases": [
+      "Otto",
+      "King Otto"
+     ],
+     "type": "PERSON",
+     "description": "King whose victory on the Lechfeld made him an imperial figure.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Henry I of Bavaria",
+     "aliases": [
+      "duke Henry",
+      "Duke Henry",
+      "brother Henry",
+      "Henry"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bavaria and brother of Otto who died of an old wound in 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      },
+      {
+       "kind": "death",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Bavaria",
+     "aliases": [
+      "Bavaria"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy devastated by civil war and by the Hungarians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Bavarians",
+     "aliases": [
+      "Bavarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "People who fought on against Duke Henry until May 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Bavarian uprising of 955",
+     "aliases": [
+      "they kept on fighting all the way into May 955"
+     ],
+     "type": "EVENT",
+     "description": "Last resistance of the followers of the old ducal family.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Archbishopric of Salzburg",
+     "aliases": [
+      "archbishop of Salzburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See whose archbishop was blinded by Duke Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Regensburg",
+     "aliases": [
+      "Regensburg"
+     ],
+     "type": "LOCATION",
+     "description": "Capital of Bavaria, in ruins after the civil war.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "Augsburg"
+     ],
+     "type": "LOCATION",
+     "description": "City with weak walls, besieged by the Hungarians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Siege of Augsburg (955)",
+     "aliases": [
+      "siege of Augsburg"
+     ],
+     "type": "EVENT",
+     "description": "Hungarian siege that began on 8 August 955.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungarians",
+     "aliases": [
+      "Hungarians",
+      "Magyars",
+      "proto-Hungarians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Steppe people who raided the west about 70 times in 50 years.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hungary",
+      "Carpathian basin"
+     ],
+     "type": "LOCATION",
+     "description": "Country taken over by the Magyars after 895.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Ural Mountains",
+     "aliases": [
+      "Ural Mountains"
+     ],
+     "type": "LOCATION",
+     "description": "Assumed origin of the Magyars.",
+     "dates": []
+    },
+    {
+     "name": "Attila",
+     "aliases": [
+      "Attila the Hun"
+     ],
+     "type": "PERSON",
+     "description": "King of the Huns, brother of the first leader in the Hungarian foundation myth.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Leo the Wise",
+     "aliases": [
+      "Byzantine emperor Leo the Wise"
+     ],
+     "type": "PERSON",
+     "description": "Byzantine emperor who asked the Magyars for help in 895.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 895
+      }
+     ]
+    },
+    {
+     "name": "Bulgars",
+     "aliases": [
+      "Bulgars",
+      "Bulgar kingdom"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Enemies of Byzantium and target of Hungarian raids.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 950
+      }
+     ]
+    },
+    {
+     "name": "Pechenegs",
+     "aliases": [
+      "Pechenegs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Steppe people who drove the Magyars across the Carpathians.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 895
+      }
+     ]
+    },
+    {
+     "name": "Kingdom of Moravia",
+     "aliases": [
+      "kingdom of Moravia"
+     ],
+     "type": "LOCATION",
+     "description": "Declining power that had controlled part of Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 895
+      }
+     ]
+    },
+    {
+     "name": "Árpád",
+     "aliases": [
+      "Árpád"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Magyars whose descendants ruled Hungary until 1300.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 904
+      }
+     ]
+    },
+    {
+     "name": "Kursan",
+     "aliases": [
+      "Kursan"
+     ],
+     "type": "PERSON",
+     "description": "Leader of the Magyars next to Árpád.",
+     "dates": [
+      {
+       "kind": "death",
+       "start_year": 904,
+       "end_year": 904
+      }
+     ]
+    },
+    {
+     "name": "Árpád dynasty",
+     "aliases": [
+      "descendants of Árpád",
+      "Árpáds"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Ruling family of Hungary.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 904,
+       "end_year": 1300
+      }
+     ]
+    },
+    {
+     "name": "Transylvania",
+     "aliases": [
+      "Transylvania"
+     ],
+     "type": "LOCATION",
+     "description": "Land taken over by the Magyars, now part of Romania.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 895
+      }
+     ]
+    },
+    {
+     "name": "East Francia",
+     "aliases": [
+      "East Francia",
+      "East Francian empire"
+     ],
+     "type": "LOCATION",
+     "description": "Main target of the raids, unified between 920 and 950.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 920,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Byzantine Empire",
+     "aliases": [
+      "Byzantine Empire",
+      "Byzantium",
+      "Byzantines"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Power that recovered between 920 and 950.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 895,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Composite bow",
+     "aliases": [
+      "composite bows",
+      "composite bow"
+     ],
+     "type": "ARTIFACT",
+     "description": "Small and powerful bow of wood and bone, sensitive to humidity.",
+     "dates": []
+    },
+    {
+     "name": "Hungarian invasion of 954",
+     "aliases": [
+      "raid of 954"
+     ],
+     "type": "EVENT",
+     "description": "Raid of some 4,000 km through Germany, France and Italy.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    },
+    {
+     "name": "Liudolf of Swabia",
+     "aliases": [
+      "Liudolf"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto, with the king in the campaign of 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "King Henry the Fowler",
+     "aliases": [
+      "Henry the Fowler"
+     ],
+     "type": "PERSON",
+     "description": "King who had shown how knights could beat the Hungarians.",
+     "dates": []
+    },
+    {
+     "name": "Bulcsu",
+     "aliases": [
+      "Bulcsu"
+     ],
+     "type": "PERSON",
+     "description": "Hungarian chieftain raised in Constantinople, chief judge and warlord.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      },
+      {
+       "kind": "death",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "aliases": [
+      "Constantinople"
+     ],
+     "type": "LOCATION",
+     "description": "City where Bulcsu grew up.",
+     "dates": []
+    },
+    {
+     "name": "Hungarian invasion of 955",
+     "aliases": [
+      "massive raid of the year 955"
+     ],
+     "type": "EVENT",
+     "description": "Largest force the Hungarians ever sent to Germany.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Ulrich of Augsburg",
+     "aliases": [
+      "bishop Ulrich of Augsburg"
+     ],
+     "type": "PERSON",
+     "description": "Bishop of Augsburg and strong supporter of Otto and Henry.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Bishopric of Augsburg",
+     "aliases": [
+      "bishop Ulrich of Augsburg"
+     ],
+     "type": "ORGANIZATION",
+     "description": "See of Bishop Ulrich.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Slavs",
+     "aliases": [
+      "Slavs"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Peoples whose rising kept most Saxon troops in the east.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Brun of Cologne",
+     "aliases": [
+      "his brother Brun"
+     ],
+     "type": "PERSON",
+     "description": "Brother of Otto who sent no troops from Lothringia.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Lothringia",
+     "aliases": [
+      "Lothringia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy raided in 954.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Burkhard III of Swabia",
+     "aliases": [
+      "their new duke Burkhard"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Swabia who led two contingents.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Duchy of Swabia",
+     "aliases": [
+      "Swabia"
+     ],
+     "type": "LOCATION",
+     "description": "Duchy plundered up to the Iller.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Conrad the Red",
+     "aliases": [
+      "Konrad the Red",
+      "Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Former duke who led the Franconians, saved the rear guard and was killed.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      },
+      {
+       "kind": "death",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Boleslav I of Bohemia",
+     "aliases": [
+      "fratricidal friend Boleslav",
+      "Boleslav"
+     ],
+     "type": "PERSON",
+     "description": "Duke of Bohemia who led a contingent for Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Bohemians",
+     "aliases": [
+      "Bohemians"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Contingent in Otto's army that guarded the train.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lechfeld",
+     "aliases": [
+      "battle on the Lechfeld",
+      "the Lechfeld"
+     ],
+     "type": "EVENT",
+     "description": "Victory of 10 August 955 that ended the Hungarian raids.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Lechfeld",
+     "aliases": [
+      "Lechfeld"
+     ],
+     "type": "LOCATION",
+     "description": "Large flood plain near Augsburg.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 910,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Battle of the Lechfeld (910)",
+     "aliases": [
+      "they had won a battle there already in 910"
+     ],
+     "type": "EVENT",
+     "description": "Earlier Hungarian victory on the same plain.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 910,
+       "end_year": 910
+      }
+     ]
+    },
+    {
+     "name": "Battle of Riade",
+     "aliases": [
+      "battle of Ried in 933"
+     ],
+     "type": "EVENT",
+     "description": "Earlier victory after which the Hungarians escaped.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 933,
+       "end_year": 933
+      }
+     ]
+    },
+    {
+     "name": "Battle of Birten",
+     "aliases": [
+      "his battle against Otto in Birten"
+     ],
+     "type": "EVENT",
+     "description": "Battle in which Duke Henry got the wound he died of.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 939,
+       "end_year": 939
+      }
+     ]
+    },
+    {
+     "name": "Henry the Quarrelsome",
+     "aliases": [
+      "a four-year-old son, also called Henry"
+     ],
+     "type": "PERSON",
+     "description": "Child who inherited Bavaria in 955.",
+     "dates": [
+      {
+       "kind": "birth",
+       "start_year": 951,
+       "end_year": 951
+      },
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Emperor Henry II",
+     "aliases": [
+      "his grandson, also called Henry"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Duke Henry who won the crown.",
+     "dates": []
+    },
+    {
+     "name": "Emperor Conrad II",
+     "aliases": [
+      "Konrad’s great-grandson, also called Konrad"
+     ],
+     "type": "PERSON",
+     "description": "Great-grandson of Conrad the Red who won the throne.",
+     "dates": []
+    },
+    {
+     "name": "Taksony of Hungary",
+     "aliases": [
+      "Taksony"
+     ],
+     "type": "PERSON",
+     "description": "Grandson of Árpád who made a lasting peace with Otto.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Géza of Hungary",
+     "aliases": [
+      "Geza"
+     ],
+     "type": "PERSON",
+     "description": "Son of Taksony who promoted Latin Christianity.",
+     "dates": []
+    },
+    {
+     "name": "Stephen I of Hungary",
+     "aliases": [
+      "King/Saint Stephen"
+     ],
+     "type": "PERSON",
+     "description": "King who converted to Christianity in the year 1000.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 1000,
+       "end_year": 1000
+      }
+     ]
+    },
+    {
+     "name": "Gisela of Hungary",
+     "aliases": [
+      "Gisela"
+     ],
+     "type": "PERSON",
+     "description": "Granddaughter of Duke Henry of Bavaria and wife of King Stephen.",
+     "dates": []
+    },
+    {
+     "name": "Widukind of Corvey",
+     "aliases": [
+      "Widukind of Corvey",
+      "Widukind"
+     ],
+     "type": "PERSON",
+     "description": "Chronicler who reports that the troops declared Otto emperor.",
+     "dates": []
+    },
+    {
+     "name": "Abodrites",
+     "aliases": [
+      "Abodrites"
+     ],
+     "type": "ORGANIZATION",
+     "description": "Slavic people in Mecklenburg-Vorpommern.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Mecklenburg-Vorpommern",
+     "aliases": [
+      "Mecklenburg-Vorpommern"
+     ],
+     "type": "LOCATION",
+     "description": "Land of the Abodrites by the Baltic Sea.",
+     "dates": []
+    },
+    {
+     "name": "Wichmann the Elder",
+     "aliases": [
+      "Wichman Billung"
+     ],
+     "type": "PERSON",
+     "description": "Saxon noble offended by Otto, whose descendants stirred up the Abodrites.",
+     "dates": []
+    },
+    {
+     "name": "Hermann Billung",
+     "aliases": [
+      "Hermann Billung",
+      "Hermann"
+     ],
+     "type": "PERSON",
+     "description": "Duke who could not hold off the Abodrites alone.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 954,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Margrave Gero",
+     "aliases": [
+      "Margrave Gero",
+      "Gero"
+     ],
+     "type": "PERSON",
+     "description": "Margrave who crossed the Recknitz and routed the Abodrites.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Battle on the Recknitz",
+     "aliases": [
+      "When they reached the Recknitz River"
+     ],
+     "type": "EVENT",
+     "description": "Victory over the Abodrites after Otto's army was trapped.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Recknitz",
+     "aliases": [
+      "Recknitz River"
+     ],
+     "type": "LOCATION",
+     "description": "River where Otto's army was trapped.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Emperor Otto II",
+     "aliases": [
+      "Otto’s other son, also named Otto"
+     ],
+     "type": "PERSON",
+     "description": "Son of Otto I, one year old in 955.",
+     "dates": [
+      {
+       "kind": "activity",
+       "start_year": 955,
+       "end_year": 955
+      }
+     ]
+    },
+    {
+     "name": "Second siege of Regensburg",
+     "aliases": [
+      "siege of Regensburg"
+     ],
+     "type": "EVENT",
+     "description": "Siege of the civil war before the Hungarian invasion.",
+     "dates": [
+      {
+       "kind": "event",
+       "start_year": 954,
+       "end_year": 954
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "source": "Bavarians",
+     "predicate": "rose in",
+     "category": "participation",
+     "target": "Bavarian uprising of 955",
+     "start_year": 954,
+     "end_year": 955,
+     "paragraph": 4,
+     "evidence": "the Bavarians did not want their duke Henry back"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "suppressed",
+     "category": "conflict",
+     "target": "Bavarian uprising of 955",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 4,
+     "evidence": "Duke Henry brutally suppressed these uprisings"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "had the archbishop blinded of",
+     "category": "conflict",
+     "target": "Archbishopric of Salzburg",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 4,
+     "evidence": "including by blinding the archbishop of Salzburg"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Hungarian invasion of 955",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 18,
+     "evidence": "The Hungarians muster the largest unified force to enter Germany they have ever fielded"
+    },
+    {
+     "source": "Hungarian invasion of 955",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Duchy of Bavaria",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 5,
+     "evidence": "They occupied and devastated Bavaria between the Danube and the Alps"
+    },
+    {
+     "source": "Hungarian invasion of 955",
+     "predicate": "devastated",
+     "category": "conflict",
+     "target": "Duchy of Swabia",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 5,
+     "evidence": "moved into Swabia, burning and plundering the land all the way to the Iller River"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "began",
+     "category": "participation",
+     "target": "Siege of Augsburg (955)",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 5,
+     "evidence": "on August 8th, 955 they began the siege of Augsburg"
+    },
+    {
+     "source": "Siege of Augsburg (955)",
+     "predicate": "took place in",
+     "category": "place",
+     "target": "Augsburg",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 21,
+     "evidence": "The siege of Augsburg begins on August 8th , 955"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "are assumed to come from",
+     "category": "place",
+     "target": "Ural Mountains",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "The Magyars are assumed to have originated from the Ural Mountains"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "traced their first leader to",
+     "category": "family",
+     "target": "Attila",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 7,
+     "evidence": "assumes that their first leader was a brother of Attila the Hun"
+    },
+    {
+     "source": "Emperor Leo the Wise",
+     "predicate": "asked for help",
+     "category": "alliance_and_politics",
+     "target": "Hungarians",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "the Byzantine emperor Leo the Wise asked for their help in fighting the Bulgars"
+    },
+    {
+     "source": "Emperor Leo the Wise",
+     "predicate": "fought against",
+     "category": "conflict",
+     "target": "Bulgars",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "asked for their help in fighting the Bulgars"
+    },
+    {
+     "source": "Emperor Leo the Wise",
+     "predicate": "ruled as emperor",
+     "category": "rule_and_office",
+     "target": "Byzantine Empire",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "when the Byzantine emperor Leo the Wise asked for their help"
+    },
+    {
+     "source": "Pechenegs",
+     "predicate": "drove out",
+     "category": "conflict",
+     "target": "Hungarians",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "the Pechenegs, had come under pressure from another group further east and mounted a lightning attack"
+    },
+    {
+     "source": "Kingdom of Moravia",
+     "predicate": "had controlled part of",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "the Carolingian empire and the kingdom of Moravia, were in steep decline"
+    },
+    {
+     "source": "Árpád",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Hungarians",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "Under their leaders Árpád and Kursan they took over the Carpathian basin"
+    },
+    {
+     "source": "Kursan",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Hungarians",
+     "start_year": 895,
+     "end_year": 904,
+     "paragraph": 8,
+     "evidence": "Under their leaders Árpád and Kursan they took over the Carpathian basin"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Hungary",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "they took over the Carpathian basin, which included Hungary as well as Transylvania"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "took over",
+     "category": "conflict",
+     "target": "Transylvania",
+     "start_year": 895,
+     "end_year": 895,
+     "paragraph": 8,
+     "evidence": "which included Hungary as well as Transylvania"
+    },
+    {
+     "source": "Árpád",
+     "predicate": "was ancestor of",
+     "category": "family",
+     "target": "Árpád dynasty",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 8,
+     "evidence": "the descendants of Árpád ruled Hungary until 1300"
+    },
+    {
+     "source": "Árpád dynasty",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 904,
+     "end_year": 1300,
+     "paragraph": 8,
+     "evidence": "the descendants of Árpád ruled Hungary until 1300"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "East Francia",
+     "start_year": 895,
+     "end_year": 955,
+     "paragraph": 9,
+     "evidence": "usually targeting East Francia and Italy"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Bulgars",
+     "start_year": 895,
+     "end_year": 955,
+     "paragraph": 9,
+     "evidence": "but also the Bulgar kingdom to their south and Byzantium itself"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "raided",
+     "category": "conflict",
+     "target": "Byzantine Empire",
+     "start_year": 895,
+     "end_year": 955,
+     "paragraph": 9,
+     "evidence": "but also the Bulgar kingdom to their south and Byzantium itself"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "fought with",
+     "category": "other",
+     "target": "Composite bow",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 10,
+     "evidence": "Their success was mainly down to their composite bows"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "carried out",
+     "category": "conflict",
+     "target": "Hungarian invasion of 954",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 15,
+     "evidence": "whether the Hungarians did not see the raid of 954 as a bit of a failure"
+    },
+    {
+     "source": "Hungarian invasion of 954",
+     "predicate": "plundered",
+     "category": "conflict",
+     "target": "Duchy of Bavaria",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 15,
+     "evidence": "They plundered Bavaria, Swabia, Lothringia, then entered France"
+    },
+    {
+     "source": "Hungarian invasion of 954",
+     "predicate": "plundered",
+     "category": "conflict",
+     "target": "Duchy of Lothringia",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 15,
+     "evidence": "They plundered Bavaria, Swabia, Lothringia, then entered France"
+    },
+    {
+     "source": "Hungarian invasion of 954",
+     "predicate": "plundered",
+     "category": "conflict",
+     "target": "Duchy of Swabia",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 15,
+     "evidence": "They plundered Bavaria, Swabia, Lothringia, then entered France"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "may have called in",
+     "category": "alliance_and_politics",
+     "target": "Hungarian invasion of 954",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 14,
+     "evidence": "the calculation of Otto and Liudolf during the civil war of 954"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "unified",
+     "category": "rule_and_office",
+     "target": "East Francia",
+     "start_year": 920,
+     "end_year": 936,
+     "paragraph": 16,
+     "evidence": "the East Francian empire unified and recovered under Henry the Fowler and Otto"
+    },
+    {
+     "source": "Bulcsu",
+     "predicate": "led",
+     "category": "participation",
+     "target": "Hungarian invasion of 955",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 18,
+     "evidence": "led by three of the most important chieftains, including Bulcsu"
+    },
+    {
+     "source": "Bulcsu",
+     "predicate": "grew up in",
+     "category": "place",
+     "target": "Constantinople",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 18,
+     "evidence": "who had grown up at the imperial court in Constantinople"
+    },
+    {
+     "source": "Ulrich of Augsburg",
+     "predicate": "was bishop of",
+     "category": "church",
+     "target": "Bishopric of Augsburg",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 19,
+     "evidence": "one of Henry and Otto’s strongest supporters, bishop Ulrich of Augsburg"
+    },
+    {
+     "source": "Ulrich of Augsburg",
+     "predicate": "supported",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 19,
+     "evidence": "one of Henry and Otto’s strongest supporters, bishop Ulrich of Augsburg"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "warned of the invasion",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 23,
+     "evidence": "he received a note from his brother Henry that the Hungarian army had broken into Bavaria"
+    },
+    {
+     "source": "Brun of Cologne",
+     "predicate": "sent no troops to",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 25,
+     "evidence": "his brother Brun did not send any troops from Lothringia"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 47,
+     "evidence": "making it Otto’s greatest military and political success"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 46,
+     "evidence": "The impact on the Hungarians was earth-shattering"
+    },
+    {
+     "source": "Bavarians",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 33,
+     "evidence": "The first three battlegroups of Bavarians were in the front"
+    },
+    {
+     "source": "Burkhard III of Swabia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 26,
+     "evidence": "2 contingents of Swabians, led by their new duke Burkhard"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 34,
+     "evidence": "allowed Konrad the Red to bring down his Franconians, fall on the plundering Hungarians"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "was killed in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 45,
+     "evidence": "loosened the straps of his helmet inviting Hungarian arrows to his throat"
+    },
+    {
+     "source": "Boleslav I of Bohemia",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 26,
+     "evidence": "a large contingent of Bohemians, led by our old fratricidal friend Boleslav"
+    },
+    {
+     "source": "Bohemians",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle of the Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 33,
+     "evidence": "finally the Bohemians with the baggage train"
+    },
+    {
+     "source": "Boleslav I of Bohemia",
+     "predicate": "led",
+     "category": "rule_and_office",
+     "target": "Bohemians",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 26,
+     "evidence": "a large contingent of Bohemians, led by our old fratricidal friend Boleslav"
+    },
+    {
+     "source": "Battle of the Lechfeld",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Lechfeld",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 33,
+     "evidence": "Otto took his troops down to the Lechfeld"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of the Lechfeld (910)",
+     "start_year": 910,
+     "end_year": 910,
+     "paragraph": 32,
+     "evidence": "they had won a battle there already in 910"
+    },
+    {
+     "source": "Battle of the Lechfeld (910)",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Lechfeld",
+     "start_year": 910,
+     "end_year": 910,
+     "paragraph": 32,
+     "evidence": "they had won a battle there already in 910"
+    },
+    {
+     "source": "King Henry the Fowler",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle of Riade",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 38,
+     "evidence": "Henry the Fowler had proven that an army of heavily armoured knights could break a Hungarian force"
+    },
+    {
+     "source": "Hungarians",
+     "predicate": "escaped after",
+     "category": "conflict",
+     "target": "Battle of Riade",
+     "start_year": 933,
+     "end_year": 933,
+     "paragraph": 42,
+     "evidence": "At Ried, the Hungarians could just turn their horses around and run back to Hungary"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "had been wounded in",
+     "category": "participation",
+     "target": "Battle of Birten",
+     "start_year": 939,
+     "end_year": 939,
+     "paragraph": 43,
+     "evidence": "a wound he had received not on the Lechfeld but at his battle against Otto in Birten"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Henry the Quarrelsome",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "He left a four-year-old son, also called Henry"
+    },
+    {
+     "source": "Henry the Quarrelsome",
+     "predicate": "inherited",
+     "category": "rule_and_office",
+     "target": "Duchy of Bavaria",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 44,
+     "evidence": "inherited both the duchy of Bavaria and his father’s temperament"
+    },
+    {
+     "source": "Emperor Henry II",
+     "predicate": "was grandson of",
+     "category": "family",
+     "target": "Henry I of Bavaria",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 44,
+     "evidence": "his grandson, also called Henry, will ultimately realise the dream"
+    },
+    {
+     "source": "Conrad the Red",
+     "predicate": "was great-grandfather of",
+     "category": "family",
+     "target": "Emperor Conrad II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 45,
+     "evidence": "Konrad’s great-grandson, also called Konrad, would end up on the throne"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "had hanged",
+     "category": "conflict",
+     "target": "Bulcsu",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 46,
+     "evidence": "Otto had captured the three leaders of the Hungarian army"
+    },
+    {
+     "source": "Taksony of Hungary",
+     "predicate": "was grandson of",
+     "category": "family",
+     "target": "Árpád",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Árpád’s grandson Taksony took control after the battle on the Lechfeld"
+    },
+    {
+     "source": "Taksony of Hungary",
+     "predicate": "made peace with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "agreed a lasting peace with king Otto and allowed German missionaries into Hungary"
+    },
+    {
+     "source": "Taksony of Hungary",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 955,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Taksony took control after the battle on the Lechfeld"
+    },
+    {
+     "source": "Taksony of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Géza of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "His son and successor Geza further consolidated the power of the Árpáds"
+    },
+    {
+     "source": "Géza of Hungary",
+     "predicate": "ruled",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "His son and successor Geza further consolidated the power of the Árpáds"
+    },
+    {
+     "source": "Géza of Hungary",
+     "predicate": "was allied with",
+     "category": "alliance_and_politics",
+     "target": "Emperor Otto I",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "an alliance with Otto I and his successors"
+    },
+    {
+     "source": "Géza of Hungary",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Stephen I of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "Finally his son and successor King/Saint Stephen formally converted to Christianity in the year 1000"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "ruled as king",
+     "category": "rule_and_office",
+     "target": "Hungary",
+     "start_year": 1000,
+     "end_year": 1000,
+     "paragraph": 46,
+     "evidence": "his son and successor King/Saint Stephen formally converted to Christianity"
+    },
+    {
+     "source": "Stephen I of Hungary",
+     "predicate": "was married to",
+     "category": "family",
+     "target": "Gisela of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "married Gisela, granddaughter of none other than our old friend Henry"
+    },
+    {
+     "source": "Henry I of Bavaria",
+     "predicate": "was grandfather of",
+     "category": "family",
+     "target": "Gisela of Hungary",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 46,
+     "evidence": "married Gisela, granddaughter of none other than our old friend Henry"
+    },
+    {
+     "source": "Widukind of Corvey",
+     "predicate": "wrote about",
+     "category": "creation",
+     "target": "Battle of the Lechfeld",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 47,
+     "evidence": "reports that the assembled troops declared Otto emperor on the field of battle"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "lived in",
+     "category": "place",
+     "target": "Mecklenburg-Vorpommern",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 48,
+     "evidence": "a Slavic people living in what is today Mecklenburg-Vorpommern"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "was a tribe of",
+     "category": "other",
+     "target": "Slavs",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 48,
+     "evidence": "the Abodrites, a Slavic people"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "had offended",
+     "category": "conflict",
+     "target": "Wichmann the Elder",
+     "start_year": 936,
+     "end_year": 936,
+     "paragraph": 48,
+     "evidence": "the guy Otto offended in his first year in office by promoting Hermann Billung"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "raided the land of",
+     "category": "conflict",
+     "target": "Hermann Billung",
+     "start_year": 954,
+     "end_year": 955,
+     "paragraph": 49,
+     "evidence": "The Abodrites had raided Saxony whilst duke Hermann Billung could not hold them off"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle on the Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 51,
+     "evidence": "In the night Otto brought up all the heavy weapons and bowmen to the river shore"
+    },
+    {
+     "source": "Margrave Gero",
+     "predicate": "won",
+     "category": "conflict",
+     "target": "Battle on the Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 51,
+     "evidence": "Gero fell on them from the side and routed their forces"
+    },
+    {
+     "source": "Hermann Billung",
+     "predicate": "fought in",
+     "category": "participation",
+     "target": "Battle on the Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 49,
+     "evidence": "Otto and Margrave Gero joined Hermann with some of the forces that had fought the Hungarians"
+    },
+    {
+     "source": "Liudolf of Swabia",
+     "predicate": "was with the king in",
+     "category": "participation",
+     "target": "Battle on the Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 52,
+     "evidence": "His son Liudolf was with the king"
+    },
+    {
+     "source": "Abodrites",
+     "predicate": "lost",
+     "category": "conflict",
+     "target": "Battle on the Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 51,
+     "evidence": "Their leader was decapitated and 700 Abodrites were executed"
+    },
+    {
+     "source": "Battle on the Recknitz",
+     "predicate": "took place on",
+     "category": "place",
+     "target": "Recknitz",
+     "start_year": 955,
+     "end_year": 955,
+     "paragraph": 49,
+     "evidence": "When they reached the Recknitz River, they suddenly found themselves trapped"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "was father of",
+     "category": "family",
+     "target": "Emperor Otto II",
+     "start_year": null,
+     "end_year": null,
+     "paragraph": 52,
+     "evidence": "Otto’s other son, also named Otto, was just 1 year old"
+    },
+    {
+     "source": "Emperor Otto I",
+     "predicate": "had been at",
+     "category": "participation",
+     "target": "Second siege of Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 23,
+     "evidence": "King Otto had returned to Saxony after the siege of Regensburg"
+    },
+    {
+     "source": "Second siege of Regensburg",
+     "predicate": "left in ruins",
+     "category": "conflict",
+     "target": "Regensburg",
+     "start_year": 954,
+     "end_year": 954,
+     "paragraph": 4,
+     "evidence": "its capital Regensburg lay in ruins"
+    }
+   ]
+  }
+ ]
+}
